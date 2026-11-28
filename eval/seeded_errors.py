@@ -30,11 +30,21 @@ from masader.store.db import pool
 MONTHS = "January February March April May June July August September October November December".split()
 
 
+def _support(payload: dict) -> dict:
+    """The support check: Claude through the gateway in live mode (the same role, prompt and model routing as
+    the validate stage), otherwise the labelled heuristic simulator."""
+    from masader.settings import settings
+    if settings.model_mode == "live":
+        from masader.gateway.client import one_off
+        return one_off("support", payload, timeout_s=110, purpose="eval").output
+    return support(payload)
+
+
 def validate(a: Assertion, claims, labels, evidence_of) -> tuple[bool, str]:
     fails = check_assertion(a, claims, labels)
     if fails:
         return True, "rules: " + ",".join(fails)
-    res = support({"assertions": [{"n": a.n, "text": a.text, "cites": a.cited, "evidence": evidence_of(a.cited)}]})
+    res = _support({"assertions": [{"n": a.n, "text": a.text, "cites": a.cited, "evidence": evidence_of(a.cited)}]})
     r = res["results"][0]
     return r["result"] == "fail", f"support: {r['reason']}"
 
@@ -148,7 +158,11 @@ def main() -> dict:
         s["detection_rate"] = round(s["caught"] / s["seeded_total"], 3)
         s["detection_ci95_wilson"] = wilson(s["caught"], s["seeded_total"])
         s["false_block_rate"] = round(s["good_blocked"] / s["good_total"], 3)
-    out = {"what": "seeded-error detection: rules + SIMULATED lexical support check (not Claude)", "target": ">= 0.95",
+    from masader.settings import settings
+    live = settings.model_mode == "live"
+    what = ("seeded-error detection: rules + LIVE support check (Claude, routing in config/routing.yaml)" if live
+            else "seeded-error detection: rules + SIMULATED lexical support check (not Claude)")
+    out = {"what": what, "target": ">= 0.95",
            "set_a_e3_handwritten": a, "set_b_generated_from_pipeline_report": b}
     out["investigation"] = [
         "Fixed before the reported run (bugs, not tuning): set-B mutations kept the original speaker field while the "
@@ -156,11 +170,13 @@ def main() -> dict:
         "Fixed: the support check's pass reason claimed every word was present even when up to 30% was absent.",
         "Known limitation, not fixed: an added unsupported clause of about 6 content words in a 20+ word sentence "
         "stays under the 30% absent-word tolerance of the lexical check.",
-        "Known limitation, not fixed: the forecast-wording rule exempts sentences with attribution ('said', "
-        "'according to'), so an unattributed forecast appended to an attributed sentence passes.",
+        "Fixed on 28 Nov (rules-1.2.0): the forecast-wording rule exempted any sentence with attribution, so a "
+        "forecast appended to an attributed sentence passed (2/10). The check is now per clause (10/10). The fix "
+        "targets a failure seen in this set, so the simulated set-B figure is a re-test; the live run's set B is "
+        "built from a new, model-written report and is the unbiased check.",
         "Known limitation, not fixed: the direction check has no deployed/withdrew pair.",
     ]
-    save("seeded_errors", out)
+    save("seeded_errors_live" if live else "seeded_errors", out)
     print({k: (v["caught"], v["seeded_total"], v["good_blocked"], v["good_total"]) for k, v in out.items() if isinstance(v, dict)})
     if "by_type" in b:
         print(b["by_type"])

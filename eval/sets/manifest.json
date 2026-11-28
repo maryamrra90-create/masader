@@ -1,0 +1,139 @@
+{
+  "created": "2026-11-28T15:24:08",
+  "seed": 20261128,
+  "candidates_file": "candidates.csv",
+  "candidates_sha256": "c5bbcf4333a71789d3c17b338e626840fc4a8789803cdb597a3da26c94cd344a",
+  "sizes_per_stratum": {
+    "development": 2,
+    "validation": 4,
+    "final_test": 5,
+    "reserve": 3
+  },
+  "strata": [
+    "economy, trade and energy",
+    "security and diplomacy"
+  ],
+  "ineligible": 0,
+  "files": {
+    "development.csv": "61ad3b67ffef7022f95af9789f00d545fc8512cb07a1a3fc83248362f911f34f",
+    "validation.csv": "ceae14cfda35c3ea8b6b8728117605217252f53f018edcc1a16f53fa8541f3d4",
+    "final_test.csv": "663982db6a3d87f67df4ac109587cee215d1e8fcdc8a7b30d80556829c77f2e4",
+    "reserve.csv": "2466e4db97486c07ba7d559144c970970a53a80a8791429aa60cb0f03ad1c401",
+    "ineligible.csv": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc"
+  },
+  "requests": {
+    "EE08": {
+      "set": "development",
+      "sha256": "69549f839bae6e0cc6d8bf758c2ae975f35b463ed3eac79fb2b40b6662b585ae"
+    },
+    "EE05": {
+      "set": "development",
+      "sha256": "c71c16cc88877d75d66e12e2ba07dd4828e8150eedb82cf24ac54e8a2d82b258"
+    },
+    "SD04": {
+      "set": "development",
+      "sha256": "d3b885d002c31a7222c69c479359e70492ceb73a4828d065f38732dfb4e3a7ad"
+    },
+    "SD08": {
+      "set": "development",
+      "sha256": "815f7fe02877531f03204d2e21ee09257876d7a347d25f9c2e53eda1b059a66b"
+    },
+    "EE14": {
+      "set": "validation",
+      "sha256": "50d21cbea0ae8917dcb4d4e50e6d2db539f9b49fff2615d443aca1990c3d1f93"
+    },
+    "EE04": {
+      "set": "validation",
+      "sha256": "e04d79888ee569cb216722bf9b88f7b62a4f910fef75b089ca8b0b864daf6df5"
+    },
+    "EE01": {
+      "set": "validation",
+      "sha256": "55835849fb05e463b769c49ee023cc713d85f6d693a774bf3dfc7bac99e209a3"
+    },
+    "EE02": {
+      "set": "validation",
+      "sha256": "af8106e38e8510cbc061fe3fd4cfd5736477e391fa6b7e6588b178affd25c6c4"
+    },
+    "SD14": {
+      "set": "validation",
+      "sha256": "881b036e096c5749d6c8bfbefeb5bcbe36451c8a6521dba0ef24dcaa5a1100be"
+    },
+    "SD09": {
+      "set": "validation",
+      "sha256": "ecd7c1c565ee9bd0683bb008e71e8c938718bbbaa21ebfb3374f443d0607b116"
+    },
+    "SD10": {
+      "set": "validation",
+      "sha256": "95bdedae90bba4f486b668c95f43b1f98a1f2b9308e9de45ca9f6fb03289aa99"
+    },
+    "SD05": {
+      "set": "validation",
+      "sha256": "107a0e2984aecf76e5e5723697a773b936889d24283a9c30c903bd31ec516847"
+    },
+    "EE09": {
+      "set": "final_test",
+      "sha256": "345d93985bf89346933d25818536c608ced505ae625f5711009355b56bce646b"
+    },
+    "EE11": {
+      "set": "final_test",
+      "sha256": "a348b9c35611aabe96f8522539294cbbc1212b28991da0e50ee2568fb835e5b1"
+    },
+    "EE06": {
+      "set": "final_test",
+      "sha256": "374e1faddc1f9d2b3854803ba2a4235032c63415a218da8432a5ce4e95c4a6b6"
+    },
+    "EE12": {
+      "set": "final_test",
+      "sha256": "86cb788371b1c344b20b535b24e6a04bb8d4b70a4ea89d0706aaf19adb2a8b10"
+    },
+    "EE10": {
+      "set": "final_test",
+      "sha256": "d2bfc74e767ce79d67d6aa3949cbba70bf006a0951a093988885b3fce23772ed"
+    },
+    "SD06": {
+      "set": "final_test",
+      "sha256": "88bc564388538691dcecfdc357edbc387732c81245fb44ea4a7c3e17b1fbc267"
+    },
+    "SD12": {
+      "set": "final_test",
+      "sha256": "64651d58ef91022b5492c8547ab597cda62285f06b363a60781d672501db0634"
+    },
+    "SD03": {
+      "set": "final_test",
+      "sha256": "283901fea5d35941c85bb68c9c6a4d21d333fe3ad7f656733800168c26b11c4c"
+    },
+    "SD11": {
+      "set": "final_test",
+      "sha256": "7253bd3d6a16d61fe4b4933158eb7af4b1b169d9ee09e073edaa17f741d9bc88"
+    },
+    "SD13": {
+      "set": "final_test",
+      "sha256": "2b1b7407e059e6730d40b44aeeb1b6f19b01050ea1cb517db48c983db2fc1b6a"
+    },
+    "EE07": {
+      "set": "reserve",
+      "sha256": "43041abff0362e26d67c9b6f47ab11a113d15114970a20ff26cf79e9e1524285"
+    },
+    "EE03": {
+      "set": "reserve",
+      "sha256": "53f33921f898b23adf20389031be8cd156fba9884e4bbba835cf34969989bb4e"
+    },
+    "EE13": {
+      "set": "reserve",
+      "sha256": "102edb6dd0cdc57dcd02b801a4f54aef902adb0eec8d3f52727cacf97175bab8"
+    },
+    "SD01": {
+      "set": "reserve",
+      "sha256": "78cfabb2453f59e556e2f19a191f3682cd767276b4d87cc8547fb4577b5caa68"
+    },
+    "SD07": {
+      "set": "reserve",
+      "sha256": "dab283fe9ac34f5380c8a686b17a718cad42529045905088f31bbdc4a22016c7"
+    },
+    "SD02": {
+      "set": "reserve",
+      "sha256": "cabe6134cb2a83191024b8a0f6a7abee93b8d4c8a0c4ab9b6a74c3d9a1199510"
+    }
+  },
+  "snapshots": {}
+}

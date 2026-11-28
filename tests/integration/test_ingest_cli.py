@@ -84,3 +84,11 @@ def test_retention_purges_old_full_text_and_traces_but_keeps_excerpts(db):
     with db.connection() as c:
         c.execute("UPDATE items SET fetched_at = now(), full_text=%s, raw_object_key=%s, text_purged_at=NULL WHERE id=%s",
                   (it["full_text"], it["raw_object_key"], it["id"]))
+
+
+def test_relevant_count_ignores_generic_keyword_hits(db):
+    d0, d1 = dt.date(2026, 10, 12), dt.date(2026, 10, 19)
+    on_topic = ["Commercial shipping through the Strait of Hormuz"]
+    generic = ["Georgia port traffic"]
+    assert retrieve.relevant_count(on_topic, d0, d1) >= 5
+    assert retrieve.relevant_count(generic, d0, d1) < retrieve.hit_count(generic, d0, d1)

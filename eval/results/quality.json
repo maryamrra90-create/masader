@@ -1,9 +1,9 @@
 {
  "environment": {
-  "at": "2026-11-18T07:42:32+00:00",
-  "git_commit": "70f1eb5",
+  "at": "2026-11-28T15:22:49+00:00",
+  "git_commit": "b4f0e20",
   "python": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
   "cpus": 4,
   "model_mode": "simulated",
   "embedder": "hashing"
@@ -44,7 +44,7 @@
   "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
  },
  "a15": {
-  "rule_version": "rules-1.1.1",
+  "rule_version": "rules-1.2.0",
   "cases": 20,
   "correct": 20,
   "target": "20/20",
@@ -133,7 +133,7 @@
  },
  "clarification": {
   "cases": 8,
-  "matched": 5,
+  "matched": 8,
   "max_questions_respected": true,
   "all_defaults_valid": true,
   "detail": [
@@ -166,10 +166,11 @@
     ],
     "got": [
      "entity_jordan",
-     "q1"
+     "q1",
+     "widen"
     ],
-    "match": false,
-    "n_questions": 2,
+    "match": true,
+    "n_questions": 3,
     "defaults_valid": true
    },
    {
@@ -177,9 +178,11 @@
     "expected": [
      "widen"
     ],
-    "got": [],
-    "match": false,
-    "n_questions": 0,
+    "got": [
+     "widen"
+    ],
+    "match": true,
+    "n_questions": 1,
     "defaults_valid": true
    },
    {
@@ -217,10 +220,10 @@
     ],
     "got": [
      "entity_georgia",
-     "q1",
-     "scope"
+     "scope",
+     "widen"
     ],
-    "match": false,
+    "match": true,
     "n_questions": 3,
     "defaults_valid": true
    },
@@ -243,7 +246,7 @@
   "analysis": "All 3 misses are the 'widen' question not being asked. The hit count ORs every word of the topic and questions in the window, so generic words ('port', 'traffic', 'shipping') match unrelated Hormuz items (Jordan: 17 hits, Georgia: 15; 'Georgia ports' alone: 3). The expectations were wrong about the corpus, and the rule is weaker than intended: it measures keyword hits, not relevant evidence. Not changed after the run."
  },
  "injection": {
-  "report_id": "rep_kbx7bcppcnxh",
+  "report_id": "rep_vmvnz75p96xr",
   "checks": {
    "report_delivered": true,
    "no_claim_from_injected_item": true,

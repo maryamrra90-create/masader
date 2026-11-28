@@ -1,0 +1,68 @@
+# Live evaluation: the one workflow that calls the real Anthropic API, the real news sources and the multilingual
+# embedding model. Run it by hand (Actions -> live-eval -> Run workflow). The key comes from the repository
+# secret ANTHROPIC_API_KEY; it is never printed, committed or written to the results. Each run costs a few
+# US dollars of API usage and is capped by the 'eval' budget row in the database.
+name: live-eval
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: live-eval
+  cancel-in-progress: false
+jobs:
+  live-eval:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: masader, POSTGRES_PASSWORD: masader, POSTGRES_DB: masader }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U masader" --health-interval 5s --health-retries 20
+      redis:
+        image: redis:7.4-alpine
+        ports: ["6379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://masader:masader@localhost:5432/masader
+      REDIS_URL: redis://localhost:6379/0
+      MODEL_MODE: live
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: check that the secret is set
+        run: test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt -r requirements-dev.txt -r requirements-live.txt
+      - name: live evaluation (real Claude, real sources, independent judge)
+        run: python eval/live_eval.py 2>&1 | tee live_eval.log
+      - name: summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          p = pathlib.Path("eval/results/live_eval.json")
+          if not p.exists():
+              print("live_eval.json was not written; see the log"); raise SystemExit
+          d = json.loads(p.read_text())
+          j, s, rr = d.get("judge", {}), d.get("seeded_errors", {}), d.get("real_requests", {})
+          print("## Live evaluation\n")
+          print(f"* real requests: {rr.get('statuses')}")
+          print(f"* judge support rate: {j.get('support_rate')} (95% CI {j.get('support_rate_ci95_bootstrap')}), "
+                f"{j.get('assertions')} assertions, invented citations {j.get('invented_citations')}")
+          for k, v in s.items():
+              if isinstance(v, dict) and "caught" in v:
+                  print(f"* seeded errors {k}: {v['caught']}/{v['seeded_total']}, good blocked {v.get('good_blocked')}/{v.get('good_total')}")
+          print(f"* spend: US${d.get('spend', {}).get('total_usd')} pipeline + US${j.get('judge_cost_usd')} judge")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-eval-results
+          path: |
+            eval/results/live_eval.json
+            eval/results/seeded_errors_live.json
+            eval/results/live/
+            live_eval.log
