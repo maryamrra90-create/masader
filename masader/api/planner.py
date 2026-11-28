@@ -26,7 +26,10 @@ def ambiguous(req: dict) -> list[dict]:
     return out
 
 
-def rule_questions(req: dict, hits: int) -> list[dict]:
+def rule_questions(req: dict, hits: int, relevant: int | None = None) -> list[dict]:
+    """hits: keyword matches in the window (too broad); relevant: items that also pass the semantic floor
+    (too little evidence). Without `relevant`, the keyword count is used for both."""
+    relevant = hits if relevant is None else relevant
     cfg = config.thresholds()["planner"]
     qs = []
     for a in ambiguous(req):
@@ -36,8 +39,8 @@ def rule_questions(req: dict, hits: int) -> list[dict]:
         qs.append({"id": "narrow", "text": f"The request matches {hits:,} items. Narrow it to one country, actor or aspect "
                    "(type it), or proceed with the most relevant items?", "default": "proceed_top_items",
                    "options": ["proceed_top_items"]})
-    if hits < cfg["too_little_evidence_hits"]:
-        qs.append({"id": "widen", "text": f"Only {hits} item(s) match in this date range. Widen the range to 30 days?",
+    if relevant < cfg["too_little_evidence_hits"]:
+        qs.append({"id": "widen", "text": f"Only {relevant} relevant item(s) match in this date range. Widen the range to 30 days?",
                    "default": "widen_30_days", "options": ["widen_30_days", "keep_range"]})
     text = " ".join([req["topic"]] + req.get("questions", []))
     if UNSUPPORTED.search(text):
@@ -52,9 +55,11 @@ def plan(req: dict, purpose: str = "live") -> tuple[dict, list[dict]]:
     d0, d1 = dt.date.fromisoformat(req["from"]), dt.date.fromisoformat(req["to"])
     terms = [req["topic"]] + req.get("questions", []) + req.get("entities", [])
     hits = retrieve.hit_count(terms, d0, d1)
-    questions = rule_questions(req, hits)
+    relevant = retrieve.relevant_count(terms, d0, d1)
+    questions = rule_questions(req, hits, relevant)
     model_req = {k: req[k] for k in ("topic", "questions", "from", "to", "geography", "entities", "sources") if k in req}
-    p: dict = {"hits": hits, "purpose": purpose, "queries_en": [req["topic"]], "queries_ar": [], "planner": "rules"}
+    p: dict = {"hits": hits, "relevant_hits": relevant, "purpose": purpose, "queries_en": [req["topic"]], "queries_ar": [],
+               "planner": "rules"}
     try:
         res = one_off("planner", {"request": model_req}, timeout_s=settings.planner_timeout_s, purpose=purpose)
         out = res.output

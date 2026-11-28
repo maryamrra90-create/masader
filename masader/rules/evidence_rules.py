@@ -1,4 +1,4 @@
-"""Evidence labels, reliability reasons and the rule part of the output validator (rules-1.1.1).
+"""Evidence labels, reliability reasons and the rule part of the output validator (rules-1.2.0).
 
 Carried over unchanged from validation experiment E3 (architecture I.4), where the 20 A15 cases pass;
 the same cases run as unit tests in tests/unit/test_rules_a15.py.
@@ -16,7 +16,8 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 
-RULE_VERSION = "rules-1.1.1"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
+RULE_VERSION = "rules-1.2.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
+# 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
 #                               1.1.1: reason wording only (no stray comma without an official source); labels unchanged
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
 MONTHS = ("January February March April May June July August September October November December").split()
@@ -112,6 +113,13 @@ def label_claim(claim: Claim, evidence: list[Evidence]) -> Label:
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
 ATTRIB = re.compile(r"\b(according to|said|says|stated|reported|announced|told)\b", re.I)
 HEDGE = re.compile(r"\b(may|might|could|likely|expected to|is set to|would|will)\b", re.I)
+# clause boundaries for the forecast check: a reporting verb covers its own clause, not one joined after it
+CLAUSE = re.compile(r";|\s[-\u2013\u2014]\s|,\s*(?:and|but|while|whereas|with|which)\b|\s(?:and|but)\s(?=(?:it|this|they)\b)", re.I)
+
+
+def _unattributed_forecast(text: str) -> bool:
+    """True when some clause has forecast wording and no reporting verb of its own (rules-1.2.0)."""
+    return any(HEDGE.search(c) and not ATTRIB.search(c) for c in CLAUSE.split(text))
 
 
 @dataclass
@@ -160,6 +168,6 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
             fails.append("attribution_missing")
         if lab.label == "disputed" and len(a.cited) < 2:
             fails.append("disputed_without_other_version")
-    if a.section in ("key_findings", "by_the_numbers") and HEDGE.search(a.text) and not ATTRIB.search(a.text):
+    if a.section in ("key_findings", "by_the_numbers") and _unattributed_forecast(a.text):
         fails.append("forecast_wording_in_findings")
     return sorted(set(fails))

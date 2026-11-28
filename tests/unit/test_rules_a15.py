@@ -7,7 +7,7 @@ from masader.rules import RULE_VERSION, check_assertion, label_claim
 
 
 def test_rule_version_is_recorded():
-    assert RULE_VERSION == "rules-1.1.1"
+    assert RULE_VERSION == "rules-1.2.0"
 
 
 @pytest.mark.parametrize("name,claim,evidence,expected", E3.A15, ids=[c[0] for c in E3.A15])
@@ -38,3 +38,17 @@ def test_reason_wording_without_official_source():
     from masader.rules import Claim, Evidence
     lab = label_claim(Claim(1, "x", "fact"), [Evidence(1, 1, "B", "supports", False, datetime(2026, 10, 3), "p")])
     assert lab.reason.startswith("1 independent origin (best tier B); newest 3 October")
+
+
+@pytest.mark.parametrize("text, blocked", [
+    ("Oman's ministry said transits fell, and it will continue next week.", True),   # forecast joined after attribution
+    ("Insurers raised premiums, according to Gulf Wire, and rates will rise further.", True),
+    ("Tanker transits fell and it is likely to continue.", True),
+    ("Oman's ministry said transits will recover next week.", False),               # reported forecast, own clause
+    ("Transits will recover, the ministry said.", False),
+    ("Officials said shipping will resume and that traffic would recover.", False),
+    ("Tanker transits fell 30% in the week.", False),
+])
+def test_forecast_check_is_per_clause(text, blocked):
+    from masader.rules.evidence_rules import _unattributed_forecast
+    assert _unattributed_forecast(text) is blocked

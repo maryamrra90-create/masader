@@ -16,8 +16,9 @@ from eval import cases_e3 as E3
 
 
 # ---------------------------------------------------------------------------------------------- dedup
-def dedup() -> dict:
-    """Pairwise precision / recall of origin grouping against the corpus ground truth (truth_group)."""
+def dedup(embedder=None) -> dict:
+    """Pairwise precision / recall of origin grouping against the corpus ground truth (truth_group).
+    embedder: the offline hashing embedder by default; live_eval.py also passes the multilingual MiniLM."""
     from masader import config
     from masader.connectors import fixture
     from masader.ids import url_hash
@@ -27,7 +28,8 @@ def dedup() -> dict:
 
     rows = fixture.load()
     outlets = {s["code"]: s for s in config.sources()}
-    emb = HashingEmbedder().embed([f"{r['title']}\n{r['body']}" for r in rows])
+    embedder = embedder or HashingEmbedder()
+    emb = embedder.embed([f"{r['title']}\n{r['body']}" for r in rows])
     items = []
     for i, (r, v) in enumerate(zip(rows, emb, strict=True)):
         s = outlets[r["source"]]
@@ -54,7 +56,9 @@ def dedup() -> dict:
     return {"items": len(rows), "true_groups": len({r["truth_group"] for r in rows}),
             "predicted_groups": len({g for g, _ in res.values()}), "all_pairs": prf(*tot),
             "by_language_pair": {k: prf(*v) for k, v in buckets.items()}, "items_by_method": methods,
-            "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"}
+            "embedder": getattr(embedder, "name", type(embedder).__name__),
+            "note": ("hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
+                     if isinstance(embedder, HashingEmbedder) else "multilingual MiniLM, as designed (thresholds not re-tuned)")}
 
 
 # ------------------------------------------------------------------------------------------------ A15
@@ -99,11 +103,13 @@ def clarification() -> dict:
             "max_questions_respected": all(o["n_questions"] <= 3 for o in out),
             "all_defaults_valid": all(o["defaults_valid"] for o in out), "detail": out,
             "note": "the shipping-company question (q1) comes from the SIMULATED planner, not Claude",
-            "analysis": "All 3 misses are the 'widen' question not being asked. The hit count ORs every word of the "
-                        "topic and questions in the window, so generic words ('port', 'traffic', 'shipping') match "
-                        "unrelated Hormuz items (Jordan: 17 hits, Georgia: 15; 'Georgia ports' alone: 3). The "
-                        "expectations were wrong about the corpus, and the rule is weaker than intended: it measures "
-                        "keyword hits, not relevant evidence. Not changed after the run."}
+            "analysis": "First run (19 Nov, rules hit count): 5/8. All 3 misses were the 'widen' question not being "
+                        "asked, because the hit count ORed every word of the request, so generic words ('port', "
+                        "'traffic', 'shipping') matched unrelated Hormuz items. Fixed on 28 Nov: 'too little evidence' "
+                        "now counts relevant items (full-text match AND cosine >= 0.30 to the topic, "
+                        "retrieve.relevant_count); 'too broad' still uses the keyword count. The expectations were "
+                        "not changed. Because the fix was made after seeing these 8 cases, 8/8 is a re-test, not a "
+                        "blind result."}
 
 
 # ------------------------------------------------------------------------------------------ injection

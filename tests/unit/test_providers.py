@@ -72,12 +72,18 @@ def test_live_provider_request_shape_and_usage():
     assert kw["system"][0]["cache_control"] == {"type": "ephemeral"}
     assert kw["output_config"]["format"]["type"] == "json_schema" and kw["output_config"]["effort"] == "low"
     assert res.input_tokens == 150 and res.output_tokens == 20 and fake.timeout == 5
+    assert kw["thinking"] == {"type": "between_tools"}                 # pipeline roles run with thinking off (D-25)
+
+
+def test_live_provider_thinking_setting_per_model():
+    assert P.thinking_off("claude-haiku-5-5") == {"type": "disabled"}
+    assert P.thinking_off("claude-haiku-4-5") is None
 
 
 def test_live_provider_omits_effort_for_haiku_4_5():
     fake = FakeClient(_resp())
     _call(P.AnthropicProvider(client_factory=lambda: fake), model="claude-haiku-4-5")
-    assert "effort" not in fake.messages.kwargs["output_config"]
+    assert "effort" not in fake.messages.kwargs["output_config"] and "thinking" not in fake.messages.kwargs
 
 
 def test_live_provider_maps_errors():

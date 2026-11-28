@@ -42,6 +42,20 @@ def hit_count(terms: list[str], date_from: dt.date, date_to: dt.date) -> int:
                          (lo, hi, _tsquery(terms))).fetchone()["n"]
 
 
+def relevant_count(terms: list[str], date_from: dt.date, date_to: dt.date) -> int:
+    """Items in the window that are relevant evidence, not just keyword hits (planner rule 'too little
+    evidence'): a full-text match AND a cosine of at least MIN_COSINE to the topic (terms[0]). A generic word such
+    as 'port' or 'traffic' matches many unrelated items, but those items are not semantically close to the
+    request, so they no longer hide that the evidence is thin (finding in eval/results/quality.json)."""
+    lo, hi = window(date_from, date_to)
+    qvec = get_embedder().embed([terms[0]])[0]      # the topic, as in candidates(): the questions dilute the vector
+    with pool().connection() as c:
+        return c.execute("SELECT count(*) AS n FROM items i JOIN sources s ON s.id=i.source_id WHERE s.active "
+                         "AND i.published_at BETWEEN %s AND %s AND i.fts @@ to_tsquery('simple', %s) "
+                         "AND 1 - (i.embedding <=> %s::vector) >= %s",
+                         (lo, hi, _tsquery(terms), to_pgvector(qvec), MIN_COSINE)).fetchone()["n"]
+
+
 def candidates(queries_en: list[str], queries_ar: list[str], date_from: dt.date, date_to: dt.date,
                exclude_sources: list[str] | None = None, limit: int = 80) -> list[dict]:
     """Candidate items ranked by the hybrid score, best first."""

@@ -1,8 +1,8 @@
 """Model providers behind one interface. Roles never import a provider SDK; only the gateway does.
 
 * AnthropicProvider (MODEL_MODE=live): the official Anthropic Python SDK, Messages API with a JSON-schema
-  structured output and a cached system prompt. It is unit-tested against a fake SDK client only: no API
-  key was available while this was built, so it has NOT been run against the real API.
+  structured output and a cached system prompt. Unit-tested against a fake SDK client, and run against the
+  real API by eval/live_eval.py (the live-eval GitHub Actions workflow).
 * SimulatedProvider (MODEL_MODE=simulated, the default): returns outputs from the deterministic heuristic
   simulator in masader/simulated, computed from the real stage input. It exists so the whole system can
   run, be tested and be demonstrated without an API key. Its outputs are not model outputs, and any
@@ -102,6 +102,19 @@ def provider_schema(schema: dict) -> dict:
 
 
 # ---------------------------------------------------------------- live provider
+def thinking_off(model: str) -> dict | None:
+    """Pipeline roles produce one JSON object from given evidence; they run with thinking off so the answer fits
+    the role's max_tokens and the 110 s call timeout (deviation D-25). Current Sonnet and Haiku models think by
+    default: Sonnet 5.5 turns it off with 'between_tools', Haiku 5.5 with 'disabled' (both valid at effort
+    high or below, which is all the routing uses). Haiku 4.5 does not think unless asked, so nothing is sent."""
+    if model.startswith("claude-sonnet-5-5"):
+        return {"type": "between_tools"}
+    if model.startswith("claude-haiku-5-5"):
+        return {"type": "disabled"}
+    return None
+
+
+
 class AnthropicProvider:
     """One SDK client per stage execution, closed by the stage's cancel switch so calls waiting on the
     network return at once (architecture B.3.4)."""
@@ -145,12 +158,16 @@ class AnthropicProvider:
         output_config: dict[str, Any] = {"format": {"type": "json_schema", "schema": provider_schema(schema)}}
         if effort and not model.startswith("claude-haiku-4"):        # Haiku 4.5 does not take effort
             output_config["effort"] = effort
+        extra: dict[str, Any] = {}
+        thinking = thinking_off(model)
+        if thinking:
+            extra["thinking"] = thinking
         try:
             resp = self.client_for(cancel).with_options(timeout=timeout_s).messages.create(
                 model=model, max_tokens=max_tokens,
                 system=[{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],
                 messages=[{"role": "user", "content": user}],
-                output_config=output_config,
+                output_config=output_config, **extra,
             )
         except anthropic.APITimeoutError as e:
             if cancel.is_set():

@@ -3,7 +3,7 @@
 PY ?= python
 export PYTHONPATH := $(CURDIR)
 
-.PHONY: help install services migrate seed run worker beat test test-fast e2e cov lint security eval openapi docker up down precommit docs docs-serve
+.PHONY: help install services migrate seed run worker beat test test-fast e2e cov lint security eval live-eval openapi docker up down precommit docs docs-serve
 help:            ## list targets
 	@grep -E '^[a-z-]+:.*##' $(MAKEFILE_LIST) | sed 's/:.*##/\t/'
 install:         ## install pinned runtime and dev dependencies
@@ -36,6 +36,8 @@ security:        ## static analysis (bandit) and dependency audit (pip-audit); r
 	$(PY) -m pip_audit -r requirements.txt -f json -o eval/results/security_pip_audit.json; $(PY) -m pip_audit -r requirements.txt
 eval:            ## evaluation scripts; results in eval/results/
 	cd eval && $(PY) quality.py && $(PY) seeded_errors.py && $(PY) drills.py && $(PY) report_time.py
+live-eval:       ## live evaluation with real Claude and real sources (MODEL_MODE=live, key in .env; costs a few US$)
+	set -a; [ -f .env ] && . ./.env; set +a; MODEL_MODE=live $(PY) eval/live_eval.py
 openapi:         ## regenerate docs/openapi.v1.json
 	$(PY) -m masader.cli openapi > docs/openapi.v1.json
 docker:          ## build the image
