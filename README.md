@@ -171,7 +171,7 @@ Scripts in [eval/](eval/) write raw results with the environment and commit id t
 | `perf/run_load.py` | NFR1 read load: 50 Locust users for 3 minutes |
 
 Results and their limits are summarised in the implementation report. The figures from these scripts
-describe the simulator and the synthetic corpus, not Claude on live news.
+describe the simulator and the synthetic corpus; the live results are below.
 
 ### Live evaluation
 
@@ -187,6 +187,12 @@ supported / partly / not supported / no citation, with a bootstrap 95% interval 
 * **On GitHub:** add the repository secret `ANTHROPIC_API_KEY`, then run the **live-eval** workflow
   (Actions → live-eval → Run workflow). It pushes the results to the `live-eval-results` branch.
 * **Locally:** put `ANTHROPIC_API_KEY=...` in `.env` (ignored by Git) and run `make live-eval`.
+
+**Results (29 Nov 2026, final test set, run once after tuning on the development and validation sets):**
+10 of 10 briefs delivered; an automated judge (Claude Opus 5.5) rated 125 of 166 cited sentences fully
+supported, 75% (bootstrap 95% CI 0.69–0.83), none unsupported, 0 invented citations (target 90%: not met);
+seeded errors caught with the Claude support check 118/120 = 98% (target 95%); US$0.13 per brief, 12–51 s per
+report. The first test run, before the fixes in D-28, is kept in `eval/results/live_test_run1/`.
 
 The key is read from the environment only; it is never printed, logged or written to a result file. The
 judge's labels are a model's opinion: the scoring sheet is in the pilot format so a person can re-score it.

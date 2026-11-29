@@ -22,8 +22,12 @@ people who will use the system are users, not contributors.
 ## Statement on AI-generated content
 
 * The Masader system itself uses AI models at run time (planner, extractor, verifier, writer, splitter,
-  support check). In this build those calls are answered by a **deterministic heuristic simulator**; no
-  output presented in the report or demo is a real model output, and this is labelled wherever it appears.
+  support check). By default they are answered by a **deterministic heuristic simulator**, and the simulated
+  results are labelled as such wherever they appear. The live results in the report (Section 5, "Live
+  evaluation") are real Claude outputs on real sources, produced by `eval/live_eval.py` in GitHub Actions on
+  29 Nov 2026; the briefs, per-sentence validator results and judge labels are in `eval/results/live/`.
+* The quality score of the live briefs comes from an automated judge (Claude Opus 5.5), not from the two
+  human reviewers the proposal planned; this is stated wherever the score appears.
 * No measurement in the report was invented or estimated without saying so. Cost figures are estimates at
   list prices on estimated token counts and are labelled as estimates.
 * No credentials are included in the repository.
