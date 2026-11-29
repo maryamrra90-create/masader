@@ -1,0 +1,360 @@
+{
+ "notes": [
+  "in review: 13 of 16 assertions (81%) failed validation, more than 20%"
+ ],
+ "title": "India-Gulf trade and investment",
+ "method": {
+  "claims": 16,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 16,
+   "low_reliability": 15
+  },
+  "simulated": false,
+  "assertions": 16,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 1,
+  "origin_groups": 49,
+  "items_in_window": 233,
+  "assertions_removed": 13,
+  "duplicates_grouped": 31,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.16867,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "ORF and the UAE's ECSSR expanded their partnership and announced a joint study on Arabian Sea security.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aninews.in/news/world/middle-east/orf-uae8217s-ecssr-expand-partnership-announce-joint-study-on-arabian-sea-security20261128065158/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 92,
+     "passage": "ORF , UAE ECSSR expand partnership , announce joint study on Arabian Sea security",
+     "verdict": "supports",
+     "published": "2026-11-28T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 82
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Despite the Houthi strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 38,
+     "passage": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+     "verdict": "supports",
+     "published": "2026-11-27T06:04:51+00:00",
+     "first_hand": false,
+     "origin_group": 28
+    }
+   ],
+   "claim_id": 13,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Brent crude dipped below $91 on November 25 as traders weighed new attacks and rising supply.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-25-brent-crude-dips-below-91-as-traders-weigh-new-attacks-rising-supply-what-are-experts-saying/articleshow/136145786.cms",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 141,
+     "passage": "Brent crude dips below $91 as traders weigh new attacks , rising supply",
+     "verdict": "supports",
+     "published": "2026-11-25T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 116
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "The Houthis claimed attacks on Riyadh airport and energy sites in Saudi Arabia.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 207,
+     "passage": "Houthis claim attacks on Riyadh airport and energy sites in Saudi Arabia",
+     "verdict": "supports",
+     "published": "2026-11-29T01:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 155
+    }
+   ],
+   "claim_id": 8,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "India and the UAE are to fast-track the co-development of next-generation defence equipment.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.asianage.com/world/india-uae-to-fast-track-co-development-of-next-gen-defence-equipment-2008286",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 90,
+     "passage": "India , UAE to Fast - Track Co - Development of Next - Gen Defence Equipment",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 80
+    },
+    {
+     "url": "https://timesofoman.com/article/179676-india-and-uae-agree-to-accelerate-co-development-of-next-generation-defence-equipment-in-abu-dhabi-meeting",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 91,
+     "passage": "India and UAE agree to accelerate co - development of next generation defence equipment in Abu Dhabi meeting",
+     "verdict": "supports",
+     "published": "2026-11-28T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 81
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f6",
+   "text": "India and the UAE agreed at a meeting in Abu Dhabi to accelerate co-development of next generation defence equipment.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://timesofoman.com/article/179676-india-and-uae-agree-to-accelerate-co-development-of-next-generation-defence-equipment-in-abu-dhabi-meeting",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 91,
+     "passage": "India and UAE agree to accelerate co - development of next generation defence equipment in Abu Dhabi meeting",
+     "verdict": "supports",
+     "published": "2026-11-28T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 81
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "According to the BBC, markets and restaurants in Riyadh remain busy despite the Houthi strikes.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to the BBC, residents of Riyadh express trust in the government to protect them.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "ORF and the UAE's ECSSR announced a joint study on Arabian Sea security.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What trade or investment news between India and Gulf states was reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Further Houthi attacks on Saudi energy sites and airports could affect oil prices and Gulf economic activity.",
+    "findings": [
+     "f3",
+     "f4"
+    ]
+   },
+   {
+    "text": "Follow-up on the India-UAE defence co-development agreement and the ORF-ECSSR joint study might show how the partnership develops.",
+    "findings": [
+     "f1",
+     "f5",
+     "f6"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What trade or investment news between India and Gulf states was reported in the last 7 days?"
+ ],
+ "report_id": "rep_dku88hsj5p82",
+ "duration_s": 33,
+ "request_id": "req_wkg5ac6fn766",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 880740846621.545,
+   "country": "IND",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 46.2682006859907,
+   "country": "IND",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 3956067115771.63,
+   "country": "IND",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:04:03.624133+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

@@ -1,0 +1,166 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "India and the UAE agreed at a meeting in Abu Dhabi to accelerate co-development of next generation defence equipment.",
+  "cites": [
+   5,
+   6
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "ORF and the UAE's ECSSR expanded their partnership.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "ORF and the UAE's ECSSR announced a joint study on Arabian Sea security.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Saudi Arabia participated in the 25th IORA Council of Ministers meeting in New Delhi.",
+  "cites": [
+   10
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The Indonesian Ministry of Trade is targeting the UAE market to boost Indonesia's service exports.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The UAE aviation sector is advancing with major investments and network expansion.",
+  "cites": [
+   9
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Saudi Arabia intercepted missiles fired by the Houthis.",
+  "cites": [
+   7,
+   11
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Nepal confirmed the death of one of its citizens amid escalating attacks in Saudi Arabia.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Brent crude dipped below $91 on November 25.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Traders weighed new attacks and rising supply when Brent crude dipped below $91 on November 25.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The Houthis claimed attacks on Riyadh airport in Saudi Arabia.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 12,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The Houthis claimed attacks on energy sites in Saudi Arabia.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "India called for an immediate end to attacks on Black Sea shipping.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 14,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "India and the UAE have a defence co-development agreement and a joint Arabian Sea security study.",
+  "cites": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to the BBC, markets and restaurants in Riyadh remain busy despite the Houthi strikes.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 16,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to the BBC, residents of Riyadh express trust in the government to protect them.",
+  "cites": [
+   13
+  ]
+ }
+]
