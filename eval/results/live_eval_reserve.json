@@ -1,0 +1,858 @@
+{
+ "environment": {
+  "at": "2026-11-29T11:44:47+00:00",
+  "git_commit": "4f6c1e2",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "live evaluation: real Claude calls, real sources, independent judge",
+ "config_dir": "config/ with live sources on",
+ "eval_set": "reserve",
+ "frozen_sets": {
+  "verified": true,
+  "seed": 20261128,
+  "output": [
+   "All 5 set files and 0 snapshots match the manifest."
+  ],
+  "seconds": 0.0
+ },
+ "preflight": {
+  "models": {
+   "claude-haiku-4-5": "Claude Haiku 4.5",
+   "claude-haiku-5-5": "Claude Haiku 5.5",
+   "claude-opus-5-5": "Claude Opus 5.5",
+   "claude-sonnet-5-5": "Claude Sonnet 5.5"
+  },
+  "seconds": 1.6
+ },
+ "real_sources": {
+  "sources": {
+   "worldbank.api": [
+    {
+     "ok": true,
+     "fetched": null,
+     "stored_new": 77,
+     "seconds": 0.4
+    }
+   ],
+   "rss.bbc.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 27,
+     "stored_new": 27,
+     "seconds": 0.1
+    }
+   ],
+   "rss.aljazeera.all.en": [
+    {
+     "ok": true,
+     "fetched": 25,
+     "stored_new": 25,
+     "seconds": 0.1
+    }
+   ],
+   "gdelt.doc": [
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 13,
+     "stored_new": 13,
+     "seconds": 13.1
+    },
+    {
+     "ok": true,
+     "fetched": 44,
+     "stored_new": 44,
+     "seconds": 19.9
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    }
+   ]
+  },
+  "ok_calls": 5,
+  "failed_calls": 4,
+  "note": "raw headlines and links saved in eval/results/live/source_snapshot.json",
+  "seconds": 293.7
+ },
+ "real_requests": {
+  "requests": [
+   {
+    "report_id": "rep_vxh9ckcmfdh6",
+    "status": "delivered",
+    "cost_usd": 0.0133,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.6,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.7,
+    "calls": 3,
+    "calls_by_outcome": {
+     "ok": 3
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "EE07",
+    "stratum": "economy, trade and energy",
+    "topic": "Container shipping freight rates",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.7
+   },
+   {
+    "report_id": "rep_cajpkwykuwer",
+    "status": "delivered",
+    "cost_usd": 0.028,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.8,
+     "verify": 3.2,
+     "label": 0.0,
+     "write": 2.4,
+     "validate": 6.9,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 14.4,
+    "calls": 12,
+    "calls_by_outcome": {
+     "ok": 12
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 1,
+     "rewritten": 2
+    },
+    "claim_labels": {
+     "single_source": 1
+    },
+    "notes": [],
+    "fail_reasons": {
+     "actor_not_in_evidence": 2
+    },
+    "candidate_id": "EE03",
+    "stratum": "economy, trade and energy",
+    "topic": "Qatar's liquefied natural gas exports",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 16.5
+   },
+   {
+    "report_id": "rep_snhd9n9dvj6c",
+    "status": "delivered",
+    "cost_usd": 0.0056,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.6,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.7,
+    "calls": 4,
+    "calls_by_outcome": {
+     "ok": 4
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "EE13",
+    "stratum": "economy, trade and energy",
+    "topic": "Saudi giga-projects and Vision 2030 spending",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.6
+   },
+   {
+    "report_id": "rep_r4xbr72bfn5w",
+    "status": "delivered",
+    "cost_usd": 0.0251,
+    "stage_seconds": {
+     "extract": 4.3,
+     "verify": 3.3,
+     "label": 0.0,
+     "write": 1.9,
+     "validate": 6.9,
+     "render": 0.0,
+     "collect": 0.0,
+     "dedup": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 16.3,
+    "calls": 11,
+    "calls_by_outcome": {
+     "ok": 11
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 2,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "single_source": 1
+    },
+    "notes": [],
+    "fail_reasons": {
+     "unsupported": 1
+    },
+    "candidate_id": "SD01",
+    "stratum": "security and diplomacy",
+    "topic": "Security of commercial shipping in the Red Sea and Bab el-Mandeb",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 17.9
+   },
+   {
+    "report_id": "rep_xj9suqctyr5j",
+    "status": "delivered",
+    "cost_usd": 0.0476,
+    "stage_seconds": {
+     "write": 4.6,
+     "render": 0.0,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 3.8,
+     "verify": 9.2,
+     "label": 0.0,
+     "validate": 10.4
+    },
+    "stage_errors": {},
+    "report_seconds": 28.1,
+    "calls": 10,
+    "calls_by_outcome": {
+     "ok": 10
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 7,
+     "removed": 1,
+     "rewritten": 3
+    },
+    "claim_labels": {
+     "single_source": 4
+    },
+    "notes": [],
+    "fail_reasons": {
+     "forecast_wording_in_findings; forecast_wording_in_findings": 1,
+     "attribution_missing": 2,
+     "unsupported": 1
+    },
+    "candidate_id": "SD07",
+    "stratum": "security and diplomacy",
+    "topic": "Houthi attacks and strikes in Yemen",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 31.3
+   },
+   {
+    "report_id": "rep_fzgpb3jhn684",
+    "status": "delivered",
+    "cost_usd": 0.0054,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.6,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.6,
+    "calls": 4,
+    "calls_by_outcome": {
+     "ok": 4
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "SD02",
+    "stratum": "security and diplomacy",
+    "topic": "Iran's nuclear programme and talks with the IAEA",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 4.1
+   }
+  ],
+  "delivered": 6,
+  "in_review": 0,
+  "statuses": {
+   "delivered": 6
+  },
+  "seconds": 77.0
+ },
+ "seeded_errors": {
+  "set_a_e3_handwritten": {
+   "caught": 20,
+   "seeded_total": 20,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.839,
+    1.0
+   ],
+   "good_blocked": 2,
+   "good_total": 10,
+   "false_block_rate": 0.2
+  },
+  "set_b_generated_from_pipeline_report": {
+   "caught": 140,
+   "seeded_total": 140,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.973,
+    1.0
+   ],
+   "good_blocked": 3,
+   "good_total": 24,
+   "false_block_rate": 0.125,
+   "by_type": {
+    "wrong number": "12/12",
+    "wrong date": "3/3",
+    "direction flipped": "6/6",
+    "unsupported clause": "24/24",
+    "actor added": "9/9",
+    "date added": "24/24",
+    "forecast wording": "17/17",
+    "citation dropped": "24/24",
+    "negation": "11/11",
+    "wrong speaker": "10/10"
+   },
+   "report_id": "rep_y93m4z38z69n"
+  },
+  "seconds": 111.9
+ },
+ "corpus_report": {
+  "report_id": "rep_y93m4z38z69n",
+  "status": "delivered",
+  "cost_usd": 0.2582,
+  "stage_seconds": {
+   "write": 8.2,
+   "render": 0.0,
+   "validate": 18.8,
+   "collect": 0.0,
+   "dedup": 0.0,
+   "extract": 8.1,
+   "verify": 10.5,
+   "label": 0.0
+  },
+  "stage_errors": {},
+  "report_seconds": 45.6,
+  "calls": 16,
+  "calls_by_outcome": {
+   "ok": 16
+  },
+  "models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "assertions": {
+   "pass": 20,
+   "removed": 6,
+   "rewritten": 4
+  },
+  "claim_labels": {
+   "corroborated": 3,
+   "disputed": 2,
+   "insufficient": 1,
+   "single_source": 23
+  },
+  "notes": [],
+  "fail_reasons": {
+   "attribution_missing": 4,
+   "attribution_missing; attribution_missing": 3,
+   "unsupported": 3
+  }
+ },
+ "judge": {
+  "judge_model": "claude-opus-5-5",
+  "judge_prompt": "v2 (passages + verified publisher, date and headline as metadata)",
+  "requests": {
+   "assertions": 16,
+   "supported": 16,
+   "support_rate": 1.0,
+   "relevant": 10,
+   "relevance_rate": 0.625,
+   "useful_supported_and_relevant": 10,
+   "briefs": 6,
+   "briefs_with_no_sentence": 3,
+   "useful_per_brief": 1.67,
+   "support_rate_ci95_bootstrap": [
+    1.0,
+    1.0
+   ],
+   "labels": {
+    "supported": 16
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "EE07": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "EE03": {
+     "supported": 3,
+     "scored": 3,
+     "useful": 3
+    },
+    "EE13": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "SD01": {
+     "supported": 3,
+     "scored": 3,
+     "useful": 0
+    },
+    "SD07": {
+     "supported": 10,
+     "scored": 10,
+     "useful": 7
+    },
+    "SD02": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    }
+   }
+  },
+  "corpus_brief": {
+   "assertions": 24,
+   "supported": 23,
+   "support_rate": 0.958,
+   "relevant": 24,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 23,
+   "briefs": 1,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 23.0,
+   "support_rate_ci95_bootstrap": [
+    0.958,
+    0.958
+   ],
+   "labels": {
+    "supported": 23,
+    "partly": 1
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "HORMUZ_CORPUS": {
+     "supported": 23,
+     "scored": 24,
+     "useful": 23
+    }
+   }
+  },
+  "requests_and_corpus_combined": {
+   "assertions": 40,
+   "supported": 39,
+   "support_rate": 0.975,
+   "relevant": 34,
+   "relevance_rate": 0.85,
+   "useful_supported_and_relevant": 33,
+   "briefs": 4,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 8.25,
+   "support_rate_ci95_bootstrap": [
+    0.96,
+    1.0
+   ],
+   "labels": {
+    "supported": 39,
+    "partly": 1
+   },
+   "invented_citations": 0
+  },
+  "requests_judge_v1_same_assertions": {
+   "assertions": 16,
+   "supported": 11,
+   "support_rate": 0.688,
+   "relevant": 10,
+   "relevance_rate": 0.625,
+   "useful_supported_and_relevant": 6,
+   "briefs": 3,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 2.0,
+   "support_rate_ci95_bootstrap": [
+    0.6,
+    1.0
+   ],
+   "labels": {
+    "supported": 11,
+    "not_supported": 1,
+    "partly": 4
+   },
+   "invented_citations": 0
+  },
+  "removed_by_validator": {
+   "requests": 1,
+   "judged_supported": 1,
+   "labels": {
+    "supported": 1
+   },
+   "note": "removed assertions the judge labels supported are correct statements the validator wrongly blocked (the real-request counterpart of the seeded test's false blocks)"
+  },
+  "judge_tokens": {
+   "input": 25065,
+   "output": 7221
+  },
+  "judge_cost_usd": 0.2447,
+  "targets": "M5: support rate >= 0.90 with lower 95% bound >= 0.85; 0 invented citations",
+  "caveat": "automated judge, not the two human reviewers of proposal M5; human scoring sheets are in live*/human_scoring/",
+  "seconds": 70.5
+ },
+ "baseline_relevance": {
+  "what": "first final test (run 46238249970), request sentences only",
+  "by_request": {
+   "EE09": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "EE11": {
+    "sentences": 4,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE06": {
+    "sentences": 10,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE12": {
+    "sentences": 1,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE10": {
+    "sentences": 23,
+    "relevant": 18,
+    "useful_supported_and_relevant": 12
+   },
+   "SD06": {
+    "sentences": 15,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "SD12": {
+    "sentences": 21,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "SD03": {
+    "sentences": 28,
+    "relevant": 22,
+    "useful_supported_and_relevant": 15
+   },
+   "SD11": {
+    "sentences": 16,
+    "relevant": 8,
+    "useful_supported_and_relevant": 7
+   },
+   "SD13": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   }
+  },
+  "sentences": 138,
+  "relevance_rate": 0.391,
+  "useful_supported_and_relevant": 40,
+  "useful_per_brief": 4.0,
+  "cost_usd": 0.1022,
+  "seconds": 31.3
+ },
+ "human_scoring": {
+  "sample": 16,
+  "seed": 20261129,
+  "files": [
+   "evidence_pack.md",
+   "judge_key_do_not_show_scorers.csv",
+   "sheet_scorer_A.csv",
+   "sheet_scorer_B.csv"
+  ],
+  "seconds": 0.0
+ },
+ "spend": {
+  "by_role_model_outcome": [
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 31,
+    "tin": 58799,
+    "tout": 7627,
+    "cache_read": 34944,
+    "cache_write": 3744,
+    "cost": 0.12932,
+    "booked": 0.12932,
+    "overrun": 0.0,
+    "reserved": 1.43587,
+    "p50_ms": 1373.0,
+    "p95_ms": 6813.0
+   },
+   {
+    "role": "planner",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 7,
+    "tin": 7217,
+    "tout": 1847,
+    "cache_read": 5370,
+    "cache_write": 895,
+    "cost": 0.00118,
+    "booked": 0.00118,
+    "overrun": 0.0,
+    "reserved": 0.00421,
+    "p50_ms": 1917.0,
+    "p95_ms": 2923.9999999999995
+   },
+   {
+    "role": "splitter",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 4,
+    "tin": 4850,
+    "tout": 3422,
+    "cache_read": 2133,
+    "cache_write": 711,
+    "cost": 0.00202,
+    "booked": 0.00202,
+    "overrun": 0.0,
+    "reserved": 0.00884,
+    "p50_ms": 2235.5,
+    "p95_ms": 6158.749999999998
+   },
+   {
+    "role": "support",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 60,
+    "tin": 65453,
+    "tout": 7479,
+    "cache_read": 37347,
+    "cache_write": 633,
+    "cost": 0.00694,
+    "booked": 0.00694,
+    "overrun": 0.0,
+    "reserved": 0.13222,
+    "p50_ms": 1181.0,
+    "p95_ms": 2447.8499999999995
+   },
+   {
+    "role": "verifier",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 9,
+    "tin": 24454,
+    "tout": 12396,
+    "cache_read": 5272,
+    "cache_write": 659,
+    "cost": 0.1632,
+    "booked": 0.1632,
+    "overrun": 0.0,
+    "reserved": 0.26048,
+    "p50_ms": 9282.0,
+    "p95_ms": 10310.6
+   },
+   {
+    "role": "writer",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 8,
+    "tin": 38528,
+    "tout": 3504,
+    "cache_read": 14546,
+    "cache_write": 2078,
+    "cost": 0.08551,
+    "booked": 0.08551,
+    "overrun": 0.0,
+    "reserved": 0.76924,
+    "p50_ms": 2655.0,
+    "p95_ms": 6921.649999999998
+   }
+  ],
+  "total_usd": 0.3882,
+  "booked_usd": 0.3882,
+  "overrun_usd": 0.0,
+  "calls_costing_more_than_their_reservation": 0,
+  "basis": "recorded: provider token counts x list prices (config/routing.yaml), cache reads/writes priced separately; not reconciled with the provider invoice",
+  "budgets": [
+   {
+    "purpose": "dev",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "eval",
+    "cap_usd": 70.0,
+    "reserved_usd": 0.0011,
+    "spent_usd": 0.3894
+   },
+   {
+    "purpose": "live",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "other",
+    "cap_usd": 10.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "stage2",
+    "cap_usd": 60.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   }
+  ],
+  "seconds": 0.0
+ },
+ "embeddings": {
+  "hashing": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 27,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 6,
+    "attribution": 9,
+    "single": 20,
+    "quote_set": 2
+   },
+   "embedder": "hashing-ngram-v1",
+   "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
+  },
+  "multilingual_minilm": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 23,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 8,
+    "fn": 8,
+    "precision": 0.636,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.6,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 18,
+    "attribution": 3,
+    "single": 14,
+    "quote_set": 2
+   },
+   "embedder": "paraphrase-multilingual-MiniLM-L12-v2-onnx",
+   "note": "multilingual MiniLM, as designed (thresholds not re-tuned)"
+  },
+  "seconds": 3.4
+ }
+}

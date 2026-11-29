@@ -1,0 +1,23 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "EE07", "status": "delivered", "assertions": {}, "cost_usd": 0.0133, "error": null}
+{"candidate_id": "EE03", "status": "delivered", "assertions": {"pass": 1, "rewritten": 2}, "cost_usd": 0.028, "error": null}
+{"candidate_id": "EE13", "status": "delivered", "assertions": {}, "cost_usd": 0.0056, "error": null}
+{"candidate_id": "SD01", "status": "delivered", "assertions": {"pass": 2, "rewritten": 1}, "cost_usd": 0.0251, "error": null}
+{"candidate_id": "SD07", "status": "delivered", "assertions": {"pass": 7, "removed": 1, "rewritten": 3}, "cost_usd": 0.0476, "error": null}
+{"candidate_id": "SD02", "status": "delivered", "assertions": {}, "cost_usd": 0.0054, "error": null}
+--- seeded_errors
+wrote eval/results/seeded_errors_live_reserve.json
+{'set_a_e3_handwritten': (20, 20, 2, 10), 'set_b_generated_from_pipeline_report': (140, 140, 3, 24)}
+{'wrong number': '12/12', 'wrong date': '3/3', 'direction flipped': '6/6', 'unsupported clause': '24/24', 'actor added': '9/9', 'date added': '24/24', 'forecast wording': '17/17', 'citation dropped': '24/24', 'negation': '11/11', 'wrong speaker': '10/10'}
+--- judge
+--- baseline_relevance
+--- human_scoring
+--- spend
+--- embeddings
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 11.04it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  9.85it/s]
+wrote eval/results/live_eval_reserve.json
+results in eval/results/live_eval_reserve.json
