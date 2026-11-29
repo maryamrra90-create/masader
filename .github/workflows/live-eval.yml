@@ -6,7 +6,7 @@ name: live-eval
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write          # only to push the results to the live-eval-results branch
 concurrency:
   group: live-eval
   cancel-in-progress: false
@@ -37,7 +37,9 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt -r requirements-dev.txt -r requirements-live.txt
       - name: live evaluation (real Claude, real sources, independent judge)
-        run: python eval/live_eval.py 2>&1 | tee live_eval.log
+        run: |
+          set -o pipefail
+          python eval/live_eval.py 2>&1 | tee live_eval.log
       - name: summary
         if: always()
         run: |
@@ -57,6 +59,16 @@ jobs:
                   print(f"* seeded errors {k}: {v['caught']}/{v['seeded_total']}, good blocked {v.get('good_blocked')}/{v.get('good_total')}")
           print(f"* spend: US${d.get('spend', {}).get('total_usd')} pipeline + US${j.get('judge_cost_usd')} judge")
           PY
+      - name: push the results to the live-eval-results branch (results hold model names and numbers, never the key)
+        if: always()
+        run: |
+          test -f eval/results/live_eval.json || exit 0
+          git config user.name "live-eval workflow"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B live-eval-results
+          git add -f eval/results/live_eval.json eval/results/seeded_errors_live.json eval/results/live/ live_eval.log
+          git commit -m "Live evaluation results, run ${{ github.run_id }}"
+          git push -f origin live-eval-results
       - uses: actions/upload-artifact@v4
         if: always()
         with:
