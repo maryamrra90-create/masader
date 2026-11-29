@@ -37,7 +37,8 @@ def labelled_claims(report_id: str, label_out: dict) -> list[dict]:
 
 
 def rule_inputs(claims: list[dict]) -> tuple[dict[int, Claim], dict[int, Label]]:
-    cmap = {c["id"]: Claim(c["id"], c["text"], c["type"], c["speaker"], passages=c["passages"]) for c in claims}
+    cmap = {c["id"]: Claim(c["id"], c["text"], c["type"], c["speaker"], passages=c["passages"],
+                           outlets=[c["outlet"]] if c.get("outlet") else []) for c in claims}
     lmap = {c["id"]: Label(c["label"], c["low_reliability"], c["attribution_required"], c["cite_items"], c["reason"])
             for c in claims}
     return cmap, lmap

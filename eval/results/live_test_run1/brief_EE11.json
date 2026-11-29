@@ -1,0 +1,262 @@
+{
+ "notes": [
+  "in review: 14 of 17 assertions (82%) failed validation, more than 20%"
+ ],
+ "title": "Green hydrogen projects in the Gulf",
+ "method": {
+  "claims": 8,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 8,
+   "low_reliability": 7
+  },
+  "simulated": false,
+  "assertions": 17,
+  "candidates": 46,
+  "items_kept": 40,
+  "config_hash": "cfg-7034cfc42988",
+  "rule_version": "rules-1.2.0",
+  "claims_merged": 0,
+  "origin_groups": 40,
+  "items_in_window": 412,
+  "assertions_removed": 14,
+  "duplicates_grouped": 6,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.114,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "UBA unveiled a green loan product offering a 2% rate discount for women-led firms.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://thebftonline.com/article/uba-ghana-unveils-green-loan-product-with-2-rate-discount-for-women-led-firms",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 462,
+     "passage": "UBA unveils green loan product with 2 % rate discount for women - led firms",
+     "verdict": "supports",
+     "published": "2026-11-27T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 321
+    }
+   ],
+   "claim_id": 12,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "PureLube won GH¢150,000 at the Green Tech Innovation Challenge.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://thebftonline.com/article/purelube-wins-gh-150-000-at-green-tech-innovation-challenge",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 463,
+     "passage": "PureLube wins GH¢150 , 000 at Green Tech Innovation Challenge",
+     "verdict": "supports",
+     "published": "2026-11-25T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 322
+    }
+   ],
+   "claim_id": 10,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/videos/cx30gmy6qqn1o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 61,
+     "passage": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+     "verdict": "supports",
+     "published": "2026-11-20T17:39:00+00:00",
+     "first_hand": false,
+     "origin_group": 51
+    }
+   ],
+   "claim_id": 15,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 20 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to GDELT DOC 2.0 (discovery only), UBA unveiled a green loan product offering a 2% rate discount for women-led firms; this is not a Gulf hydrogen item.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What green hydrogen projects or agreements in the Gulf were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Corroboration of the Saudi attack-related warning by additional outlets might clarify the security context for Gulf energy infrastructure.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "GH¢150,000 was the prize reported for PureLube at the Green Tech Innovation Challenge.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0 (discovery only), UBA's green loan product for women-led firms carries a 2% rate discount.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-7034cfc42988",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.0",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.0",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.0"
+ },
+ "questions": [
+  "What green hydrogen projects or agreements in the Gulf were reported in the last 7 days?"
+ ],
+ "report_id": "rep_wyaanw3txva6",
+ "duration_s": 34,
+ "request_id": "req_nzqan4hye3rb",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 68100000000.0,
+   "country": "OMN",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 94.7,
+   "country": "OMN",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 109604780696.23,
+   "country": "OMN",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T06:48:39.998049+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

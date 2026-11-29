@@ -7,7 +7,7 @@ from masader.rules import RULE_VERSION, check_assertion, label_claim
 
 
 def test_rule_version_is_recorded():
-    assert RULE_VERSION == "rules-1.2.0"
+    assert RULE_VERSION == "rules-1.3.0"
 
 
 @pytest.mark.parametrize("name,claim,evidence,expected", E3.A15, ids=[c[0] for c in E3.A15])
@@ -52,3 +52,47 @@ def test_reason_wording_without_official_source():
 def test_forecast_check_is_per_clause(text, blocked):
     from masader.rules.evidence_rules import _unattributed_forecast
     assert _unattributed_forecast(text) is blocked
+
+
+@pytest.mark.parametrize("a,b,same", [
+    ("Zelenskyy", "Volodymyr Zelenskyy", True),
+    ("President Erdogan", "Recep Tayyip Erdogan", True),
+    ("the IAEA", "IAEA", True),
+    ("Putin", "Zelenskyy", False),
+    ("Saudi Aramco", "Aramco", True),
+    ("Qatar", "Qatar Energy", True),
+    ("Iran's foreign ministry", "Israel's foreign ministry", False),
+    ("Iran", "Iran's security chief", True),
+    ("Iran", "Iraq's oil ministry", False),
+])
+def test_speaker_named_two_ways_is_the_same_speaker(a, b, same):
+    from masader.rules.evidence_rules import same_speaker
+    assert same_speaker(a, b) is same
+
+
+def test_attribution_is_checked_on_the_brief_sentence_and_outlet_names_are_evidence():
+    from masader.pipeline.stages.validate import _attributed
+    from masader.rules import Assertion, Claim, Label
+    claims = {1: Claim(1, "Seven people died in the collision.", "fact", passages=["Seven people died in the collision."],
+                       outlets=["GDELT DOC 2.0 (discovery only)"])}
+    labels = {1: Label("single_source", False, True, [10], "1 independent origin")}
+    bare = Assertion(1, "key_findings", "Seven people died in the collision.", [1])
+    assert check_assertion(bare, claims, labels) == ["attribution_missing"]
+    assert check_assertion(bare, claims, labels, attributed=True) == []
+    named = Assertion(2, "key_findings", "According to GDELT DOC 2.0 (discovery only), seven people died.", [1])
+    assert check_assertion(named, claims, labels) == []                  # "2.0" is the outlet's name, not a figure
+    sentences = {"key_findings": [{"text": "According to BBC News, seven people died in the collision.", "cites": [1]}]}
+    assert _attributed({"section": "key_findings", "cites": [1]}, sentences)
+    assert not _attributed({"section": "analysis", "cites": [1]}, sentences)
+    assert not _attributed({"section": "key_findings", "cites": [2]}, sentences)
+
+
+def test_attribution_to_the_cited_outlet_is_not_a_wrong_speaker():
+    from masader.rules import Assertion, Claim, Label
+    claims = {1: Claim(1, "Iraq's oil ministry rejected the review.", "attributed", speaker="Iraq's oil ministry",
+                       passages=["Iraq's oil ministry rejected the review."], outlets=["Reuters"])}
+    labels = {1: Label("single_source", False, True, [10], "1 independent origin")}
+    ok = Assertion(1, "key_findings", "According to Reuters, Iraq rejected the review.", [1], "Reuters")
+    bad = Assertion(2, "key_findings", "According to Reuters, Kuwait rejected the review.", [1], "Kuwait")
+    assert check_assertion(ok, claims, labels) == []
+    assert check_assertion(bad, claims, labels) == ["speaker_mismatch"]

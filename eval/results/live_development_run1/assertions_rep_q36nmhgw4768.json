@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, two Italians were killed in a strike in Kuwait while Iran denied responsibility.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "Iran denied responsibility for the strike in Kuwait.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "speaker_mismatch",
+  "text": "According to BBC News, Houthi attacks are testing Saudi Arabia's image of security, yet markets and restaurants in Riyadh remain busy and residents say they trust the government to protect them.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Houthi attacks are testing Saudi Arabia's image of security.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Markets and restaurants in Riyadh remain busy.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Residents in Riyadh say they trust the government to protect them.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "India and the UAE agreed at a meeting in Abu Dhabi to accelerate co-development of next generation defence equipment.",
+  "cites": [
+   54,
+   57
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Saudi Arabia participates in the 25th IORA Council of Ministers meeting in New Delhi.",
+  "cites": [
+   52,
+   53
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Shakhboot bin Nahyan leads the UAE delegation at the IORA Council of Ministers meeting.",
+  "cites": [
+   52,
+   53
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "One person was killed after an attack on Saudi Arabia's Jazan Aramco refinery.",
+  "cites": [
+   60
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Operations came to a halt at Saudi Arabia's Jazan Aramco refinery after the attack.",
+  "cites": [
+   60
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "ORF and the UAE's ECSSR expanded their partnership.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "ORF and the UAE's ECSSR announced a joint study on Arabian Sea security.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['25']; number_not_in_evidence:['2']",
+  "text": "Brent crude dipped below $91 as of 25 November.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Traders weighed new attacks and rising supply when Brent crude dipped below $91.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['24']; number_not_in_evidence:['2']",
+  "text": "Eleven people were hurt when a skyscraper in the Saudi capital was struck, as of 24 November.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['26']; number_not_in_evidence:['2']",
+  "text": "Four bidders are set to compete for a major Saudi Aramco gas expansion project, as of 26 November.",
+  "cites": [
+   64
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "India and the UAE are set to reach $200bn in annual trade by 2032.",
+  "cites": [
+   62,
+   66
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The Houthis claimed attacks on Riyadh airport.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; speaker_mismatch",
+  "text": "The Houthis claimed attacks on energy sites in Saudi Arabia.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Italy's foreign ministry said the two killed in Kuwait were technicians for German company Rheinmetall.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 22,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The assertion turns reported and claimed events into a firm conclusion that regional security pressures are directly affecting Gulf states; the sources report strikes and Houthi claims, with Iran denying responsibility for the Kuwait strike, and do not establish the causal link the assertion draws.; unsupported: The assertion cites the Jazan refinery attack and Houthi claims on Riyadh airport, but states them as established incidents affecting multiple Gulf states; the sources are G",
+  "text": "Reported strikes in Kuwait and Saudi Arabia, alongside Houthi attacks on Saudi energy and infrastructure targets, suggest regional security pressures are directly affecting Gulf states.",
+  "cites": [
+   55,
+   58,
+   60,
+   68
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The assertion treats reported IORA participation and India-UAE agreements as indicating continuing diplomatic activity alongside the incidents; the cited claims are GDELT discovery-only reports of meetings and proposals (e.g., 'set for' $200bn trade by 2032, 'are to fast-track'), so presenting them as established activity overstates them, and the link to the incidents is an added inference.",
+  "text": "Gulf states are pursuing diplomatic engagement, including IORA participation and UAE-India defence and trade engagement, despite the security strain.",
+  "cites": [
+   52,
+   53,
+   54,
+   57
+  ]
+ }
+]

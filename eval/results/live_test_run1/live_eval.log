@@ -1,0 +1,23 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "EE09", "status": "in_review", "assertions": {"pass": 2, "removed": 16, "rewritten": 2}, "cost_usd": 0.121, "error": null}
+{"candidate_id": "EE11", "status": "in_review", "assertions": {"pass": 1, "removed": 14, "rewritten": 2}, "cost_usd": 0.114, "error": null}
+{"candidate_id": "EE06", "status": "in_review", "assertions": {"removed": 5, "rewritten": 3}, "cost_usd": 0.0578, "error": null}
+{"candidate_id": "EE12", "status": "in_review", "assertions": {"removed": 6}, "cost_usd": 0.0434, "error": null}
+{"candidate_id": "EE10", "status": "in_review", "assertions": {"removed": 9}, "cost_usd": 0.0504, "error": null}
+{"candidate_id": "SD06", "status": "in_review", "assertions": {"pass": 2, "removed": 17, "rewritten": 1}, "cost_usd": 0.1735, "error": null}
+{"candidate_id": "SD12", "status": "in_review", "assertions": {"pass": 1, "removed": 24, "rewritten": 3}, "cost_usd": 0.2804, "error": null}
+{"candidate_id": "SD03", "status": "in_review", "assertions": {"pass": 4, "removed": 7, "rewritten": 12}, "cost_usd": 0.2148, "error": null}
+{"candidate_id": "SD11", "status": "in_review", "assertions": {}, "cost_usd": 0.0, "error": null}
+{"candidate_id": "SD13", "status": "in_review", "assertions": {}, "cost_usd": 0.0, "error": null}
+--- seeded_errors
+RuntimeError: report rep_fdbw7s7r5x3e has no label output (status in_review; stages [{'stage': 'collect', 'status': 'done', 'error': None}, {'stage': 'dedup', 'status': 'done', 'error': None}, {'stage': 'extract', 'status': 'failed', 'error': 'extractor: invalid output twice from claude-sonnet-5-5'}, {'stage': 'verify', 'status': 'pending', 'error': None}, {'stage': 'label', 'status': 'pending', 'error': None}, {'stage': 'write', 'status': 'pending', 'error': None}, {'stage': 'validate', 'status': 'pending', 'error': None}, {'stage': 'render', 'status': 'pending', 'error': None}])
+--- judge
+--- spend
+--- embeddings
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 10.02it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  8.62it/s]
+wrote eval/results/live_eval.json
+results in eval/results/live_eval.json

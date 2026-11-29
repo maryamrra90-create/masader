@@ -1,0 +1,392 @@
+{
+ "notes": [
+  "in review: 8 of 16 assertions (50%) failed validation, more than 20%"
+ ],
+ "title": "Security in Iraq",
+ "method": {
+  "claims": 12,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 12,
+   "low_reliability": 12
+  },
+  "simulated": false,
+  "assertions": 16,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 1,
+  "origin_groups": 62,
+  "items_in_window": 539,
+  "assertions_removed": 8,
+  "duplicates_grouped": 18,
+  "assertions_rewritten": 1,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.13396,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Iraq's prime minister ordered a ministry to manage oilfields in areas under Kurdish control, and Kurds rejected the move.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.arabnews.com/middle-east/iraqi-pm-cracks-down-on-kurds-control-of-oil-fields-kurds-reject-risky-move-3013810",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 369,
+     "passage": "Iraqi PM orders ministry to manage oilfields in areas under Kurdish control , Kurds reject move",
+     "verdict": "supports",
+     "published": "2026-11-24T20:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 279
+    }
+   ],
+   "claim_id": 77,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The Iraqi federal government is moving to take border control from the northern Kurds.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.wcbe.org/2026-11-28/iraqs-federal-government-moves-to-take-border-control-from-northern-kurds",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 472,
+     "passage": "Iraq federal government moves to take border control from northern Kurds",
+     "verdict": "supports",
+     "published": "2026-11-28T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 342
+    },
+    {
+     "url": "https://www.wkyufm.org/2026-11-28/iraqs-federal-government-moves-to-take-border-control-from-northern-kurds",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 474,
+     "passage": "Iraq federal government moves to take border control from northern Kurds",
+     "verdict": "supports",
+     "published": "2026-11-28T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 342
+    },
+    {
+     "url": "https://www.spokanepublicradio.org/2026-11-28/iraqs-federal-government-moves-to-take-border-control-from-northern-kurds",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 473,
+     "passage": "Iraq federal government moves to take border control from northern Kurds",
+     "verdict": "supports",
+     "published": "2026-11-28T13:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 342
+    }
+   ],
+   "claim_id": 75,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "A senior ISIS leader was killed in eastern Iraq.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://en.apa.az/asia/senior-isis-leader-killed-in-eastern-iraq-537814",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 440,
+     "passage": "Senior ISIS leader killed in eastern Iraq",
+     "verdict": "supports",
+     "published": "2026-11-23T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 325
+    }
+   ],
+   "claim_id": 78,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "An ISIS attack in northeastern Syria killed two security personnel.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.israelnationalnews.com/news/437165",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 365,
+     "passage": "ISIS attack in northeastern Syria kills two security personnel",
+     "verdict": "supports",
+     "published": "2026-11-26T06:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 276
+    }
+   ],
+   "claim_id": 73,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Iran warned Iraq against becoming a tool of Donald Trump as an Iranian security delegation visited.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 382,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 290
+    },
+    {
+     "url": "http://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 383,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T17:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 290
+    }
+   ],
+   "claim_id": 72,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Trump backs Iraqi PM al-Zaidi's efforts to assert state authority throughout Iraq to curb oil smuggling and end corruption.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aninews.in/news/world/us/trump-backs-iraqi-pm-al-zaidi8217s-efforts-to-assert-state-authority-throughout-iraq-to-curb-oil-smuggling-end-corruption20261128005918/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 373,
+     "passage": "Trump backs Iraqi PM al - Zaidi efforts to assert state authority throughout Iraq to curb oil smuggling , end corruption",
+     "verdict": "supports",
+     "published": "2026-11-27T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 283
+    },
+    {
+     "url": "https://news.webindia123.com/news/Articles/World/20261128/4525482.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 379,
+     "passage": "Trump backs Iraqi PM al - Zaidis efforts to assert state authority throughout Iraq to curb oil smuggling , end corruption",
+     "verdict": "supports",
+     "published": "2026-11-27T23:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 283
+    }
+   ],
+   "claim_id": 76,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Iran has warned Iraq against adopting Trump policies.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.globalarabnetwork.com/2026/11/28/iran-warns-iraq-against-adopting-trumps-policies/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 400,
+     "passage": "Iran Warns Iraq Against Adopting Trump Policies",
+     "verdict": "supports",
+     "published": "2026-11-28T18:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 304
+    },
+    {
+     "url": "http://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 383,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T17:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 290
+    },
+    {
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 382,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 290
+    }
+   ],
+   "claim_id": 79,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "Iraq is under competing pressure from Tehran and Washington.",
+    "findings": [
+     "f5",
+     "f6",
+     "f7"
+    ]
+   },
+   {
+    "text": "There is a widening federal-Kurdish contest over resources.",
+    "findings": [
+     "f2",
+     "f1"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Iraq's prime minister ordered a ministry to manage oilfields in areas under Kurdish control.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Kurds rejected the move to manage oilfields in Kurdish-controlled areas.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Iraqi federal government is moving to take border control from the northern Kurds.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "A senior ISIS leader was killed in eastern Iraq.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "An ISIS attack in northeastern Syria killed two security personnel.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What security incidents or political decisions in Iraq were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Observers might monitor whether Kurdish authorities accept or continue to resist federal management of oilfields and border control.",
+    "findings": [
+     "f2",
+     "f1"
+    ]
+   },
+   {
+    "text": "Further ISIS attacks or leadership losses in Iraq and neighboring Syria could be an indicator of the group's activity.",
+    "findings": [
+     "f4",
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "An ISIS attack in northeastern Syria killed two security personnel, according to GDELT DOC 2.0.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What security incidents or political decisions in Iraq were reported in the last 7 days?"
+ ],
+ "report_id": "rep_jbhk239q59uu",
+ "duration_s": 31,
+ "request_id": "req_p79rnfr85yer",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:23:29.496193+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

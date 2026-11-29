@@ -13,7 +13,7 @@ also labelled in the code, the API (`model_mode`, `sim:` model names) and every 
 | D-05 | PII redaction | Presidio pattern recognizers | Hand-written regular expressions for the same kinds (email, phone, IBAN, payment card, Emirates ID, passport number), plus policy patterns for credentials, confidentiality markings and profiling of private individuals | Presidio pulls spaCy into the image for regexes | Names and street addresses are not detected (as with Presidio's pattern-only mode). |
 | D-06 | Article extraction | trafilatura 2.3 | Feed summaries / HTML stripped with the standard library | Dependency and network constraints | Full-page extraction is not available for live RSS items. |
 | D-07 | Report schema | `sections` held plain strings (C.3) | Each section holds sentences `{text, findings[]}` that reference finding ids | The validator and the reader both need to know which finding a sentence rests on | API contract change from C.3; recorded in `docs/openapi.v1.json` and tested. |
-| D-08 | Evidence rules | rules-1.1.0 | rules-1.1.1 | The reason text had a stray comma ("2 independent origins, (best tier A)") | Wording only; labels unchanged (A15 still 20/20). |
+| D-08 | Evidence rules | rules-1.1.0 | rules-1.1.1, then rules-1.2.0 (28 Nov) | 1.1.1: the reason text had a stray comma ("2 independent origins, (best tier A)"). 1.2.0: the forecast-wording check is per clause, because a forecast appended to an attributed sentence passed | Labels unchanged (A15 still 20/20); simulated set B forecast wording 2/10 → 10/10, E3 good sentences blocked unchanged (3/10). |
 | D-09 | Migrations | Alembic | Plain numbered SQL files applied by `masader migrate` with a `schema_migrations` table | The schema is SQL-first (pgvector, CHECK constraints); one less framework | No auto-generated down migrations; rollback is restore-from-backup (as NFR12 already planned). |
 | D-10 | Migration 0002 | — | Adds `sources.official`, correction resolution columns, `reports.stats`, `reports.trace_id`, `claims.item_id`, `requests.plan`, two indexes | Needed by the rules (official source), corrections workflow, and to keep the planner's plan with the request | Additive only. |
 | D-11 | Near-duplicate test | MinHash LSH | Exact Jaccard over word shingles inside the request window | The window holds at most a few hundred items, so exact comparison is cheap and has no false negatives from hashing | Would need LSH for a much larger window. |
@@ -30,14 +30,32 @@ also labelled in the code, the API (`model_mode`, `sim:` model names) and every 
 | D-22 | Claim merging | Merge near-identical claims | Merge only when the claims' numbers are equal | Two claims that differ only in a figure (6 vs 4 hours) were merged, hiding a superseded figure | Fewer merges; a changed figure stays visible as its own claim. |
 | D-23 | Simulator limit | — | The simulated Writer leaves Arabic claims out of the brief | The simulator cannot translate | Arabic-only evidence does not appear in simulated briefs; a real model would translate it. |
 | D-24 | Retention | Daily retention task (NFR9) | `masader.ops.retention` (daily beat task and `masader retention`) purges full text and raw objects after `sources.fulltext_days` and AI call traces after 90 days | As designed | Log retention is left to the Docker log driver. |
+| D-25 | Live provider | Effort per role, thinking not specified | Pipeline roles run with thinking off on Claude Sonnet 5.5 (`between_tools`) and Haiku 5.5 (`disabled`); Haiku 4.5 is unchanged | Current Sonnet and Haiku think by default; thinking tokens count against each role's max_tokens and the 110 s call timeout, which were sized for JSON-only answers | Each role answers one structured JSON object from given evidence; effort per role is unchanged. |
+| D-26 | Planner | "Too little evidence" from the hit count | "Too broad" still uses the keyword hit count; "too little evidence" counts relevant items: a full-text match AND cosine ≥ 0.30 to the topic (`retrieve.relevant_count`) | Generic words in a request ("port", "traffic") matched unrelated items and hid thin evidence (clarification eval 5/8) | Clarification eval 8/8 (a re-test: the fix followed the finding). |
+| D-27 | Evaluation sets | DVC-tracked development / validation / final test sets drawn after the pilot | `eval/sets/`: 28 candidate requests (14 per stratum) drawn with the proposal's `freeze_sets.py`, seed 20261128, into development 4, validation 8, final test 10 and reserve 6, with a SHA-256 manifest verified before every live run | No pilot with human scoring was run, so the test size could not be derived from it; Git instead of DVC (D-18) | The final test set is smaller than the 30–40 the proposal planned; the raw source snapshot is saved at run time, not before. |
+| D-28 | Live pipeline fixes from the first live run | Prompts v1.0, rules-1.2.0, extractor schema bound of 8 claims | Splitter v1.1 keeps the sentence's attribution; writer v1.1 writes about events only, attributes every single-source sentence and returns one rewrite per failing sentence; extractor v1.1 and no `maxItems` in its schema (the stage keeps 8 per call); rules-1.3.0: attribution is checked on the brief sentence, a cited outlet's name counts as evidence and as a valid attribution, and one speaker named two ways is one speaker | Live test run 1 sent 9 of 10 briefs to review: the splitter dropped "according to …" so attributed sentences failed, "GDELT DOC 2.0" failed the number check, and the extractor schema rejected valid answers with more than 8 claims | Found on test run 1, then tuned only on the development and validation sets; the final test set was run once more. Both test runs are reported (`eval/results/live_test_run1/`, `eval/results/live/`). |
 
 ## Results that miss their targets
 
 These are reported, not hidden; see the implementation report, Section 5.
 
-* Seeded errors caught by the validator: target ≥ 95%. Measured with the **simulated** support check:
-  60/82 = 73% (Wilson 95% CI 0.63–0.82) on errors generated from a pipeline report; 20/20 on the
-  hand-written E3 set, which the heuristic was written against (optimistic).
-* Clarification: 5 of 8 cases asked the expected questions; the three misses are the "widen" question,
-  because the hit count matches generic words.
-* Cross-language duplicate detection: recall 0.20 (hashing embedder, D-02).
+* Seeded errors caught by the validator: target ≥ 95%. Measured with the **simulated** support check on
+  rules-1.2.0: 68/83 = 82% (Wilson 95% CI 0.72–0.89) on errors generated from a pipeline report, with 0 of
+  16 good sentences blocked; 20/20 on the hand-written E3 set, which the heuristic was written against
+  (optimistic), with 3 of 10 good sentences blocked. Most misses are "unsupported clause" (5/16), which a
+  lexical check cannot see; this is the job of the model support check, which `eval/live_eval.py` measures
+  with Claude Haiku 5.5. (First run on rules-1.1.1: 60/82 = 73%.) With the live Claude support check the
+  target is met: 118/120 = 98% (Wilson CI 0.94–0.99), with 7 of 27 good sentences blocked
+  (`eval/results/live_seeded_only/`).
+* Clarification: first run 5 of 8; the three misses were the "widen" question, because the hit count
+  matched generic words. After D-26 the re-test is 8 of 8; this is a re-test on the same 8 cases, not an
+  independent measurement.
+* Real-model quality (M5), live final test (Claude, real sources, 10 requests, 29 Nov): an automated judge
+  (Claude Opus 5.5) rated 125 of 166 cited sentences fully supported, 75% (bootstrap 95% CI 0.69–0.83),
+  41 partly supported, none unsupported, and 0 invented citations. Target ≥ 90% with a lower bound ≥ 85%:
+  **not met**. The judge is a model standing in for the two human reviewers of the proposal; its labels are in
+  `eval/results/live/scoring_sheet.csv` for a person to check. Test run 1, before D-28: 67% (CI 0.55–0.77),
+  1 of 10 briefs delivered.
+* Live sources: GDELT answered 4 of 10 requests (HTTP 429 rate limits); RSS and World Bank answered all.
+* Cross-language duplicate detection with the multilingual MiniLM embedder, thresholds not re-tuned: recall
+  still 0.20 and same-language precision fell to 0.60, so the hashing embedder stays the default (D-02).

@@ -1,0 +1,947 @@
+{
+ "notes": [],
+ "title": "Humanitarian aid and ceasefire talks in Gaza",
+ "method": {
+  "claims": 38,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 38,
+   "low_reliability": 33
+  },
+  "simulated": false,
+  "assertions": 29,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 1,
+  "origin_groups": 68,
+  "items_in_window": 330,
+  "assertions_removed": 1,
+  "duplicates_grouped": 12,
+  "assertions_rewritten": 7,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-11-22"
+ },
+ "version": 1,
+ "cost_usd": 0.32608,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "A Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 41,
+     "passage": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+     "verdict": "supports",
+     "published": "2026-11-26T10:14:08+00:00",
+     "first_hand": false,
+     "origin_group": 31
+    }
+   ],
+   "claim_id": 88,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The killings are the latest in a series of near-daily Israeli attacks on what Israel says are Hamas targets.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 41,
+     "passage": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
+     "verdict": "supports",
+     "published": "2026-11-26T10:14:08+00:00",
+     "first_hand": false,
+     "origin_group": 31
+    }
+   ],
+   "claim_id": 89,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Doctors say Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed along with his wife and two teenage daughters in an Israeli strike in Gaza City.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 45,
+     "passage": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters, doctors say.",
+     "verdict": "supports",
+     "published": "2026-11-25T14:06:13+00:00",
+     "first_hand": false,
+     "origin_group": 35
+    }
+   ],
+   "claim_id": 101,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 25 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Oxfam says Israeli attacks have turned Gaza into a 'toxic wasteland'.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 49,
+     "passage": "Israeli attacks have turned Gaza into 'toxic wasteland', Oxfam says",
+     "verdict": "supports",
+     "published": "2026-11-23T17:07:25+00:00",
+     "first_hand": false,
+     "origin_group": 39
+    }
+   ],
+   "claim_id": 91,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 23 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "The Oxfam report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 49,
+     "passage": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+     "verdict": "supports",
+     "published": "2026-11-23T17:07:25+00:00",
+     "first_hand": false,
+     "origin_group": 39
+    }
+   ],
+   "claim_id": 92,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 23 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "An Israeli strike killed two MSF workers at a Gaza City clinic.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.netnewsledger.com/2026/11/28/israeli-strike-kills-two-msf-workers-at-gaza-city-clinic/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 357,
+     "passage": "Israeli strike kills two MSF workers at Gaza City clinic",
+     "verdict": "supports",
+     "published": "2026-11-28T13:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 273
+    },
+    {
+     "url": "https://dominicanrepublicpost.com/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 203,
+     "passage": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+     "verdict": "supports",
+     "published": "2026-11-28T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 177
+    }
+   ],
+   "claim_id": 99,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f7",
+   "text": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff members.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dominicanrepublicpost.com/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 203,
+     "passage": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
+     "verdict": "supports",
+     "published": "2026-11-28T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 177
+    },
+    {
+     "url": "https://www.netnewsledger.com/2026/11/28/israeli-strike-kills-two-msf-workers-at-gaza-city-clinic/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 357,
+     "passage": "NetNewsLedger - Israeli strike kills two MSF workers at Gaza City clinic",
+     "verdict": "supports",
+     "published": "2026-11-28T13:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 273
+    }
+   ],
+   "claim_id": 102,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f8",
+   "text": "The head of COGAT discussed a Gaza winter aid plan with UN officials.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/middle-east/article-915903",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 227,
+     "passage": "COGAT chief discusses Gaza winter aid plan with UN officials",
+     "verdict": "supports",
+     "published": "2026-11-24T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 199
+    },
+    {
+     "url": "https://www.jpost.com/middle-east/article-915903",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 228,
+     "passage": "COGAT chief discusses Gaza winter aid plan with UN officials",
+     "verdict": "supports",
+     "published": "2026-11-24T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 199
+    }
+   ],
+   "claim_id": 73,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Kushner is pushing Netanyahu to approve a Gaza multinational force and to expand humanitarian aid.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.i24news.tv/en/news/israel/diplomacy/artc-kushner-pushes-netanyahu-to-approve-gaza-multinational-force-expand-humanitarian-aid",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 239,
+     "passage": "Kushner Pushes Netanyahu To Approve Gaza Multinational Force , Expand Humanitarian Aid",
+     "verdict": "supports",
+     "published": "2026-11-26T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 208
+    }
+   ],
+   "claim_id": 69,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Israeli ceasefire violations in Gaza have killed 1,690 people and injured 6,120.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://thepeninsulaqatar.com/article/25/11/2026/gaza-1690-killed-6120-injured-in-israeli-ceasefire-violations",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 171,
+     "passage": "Gaza : 1 , 690 Killed , 6 , 120 Injured in Israeli Ceasefire Violations",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 148
+    }
+   ],
+   "claim_id": 76,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Israel has committed 6,464 ceasefire violations in Gaza in 413 days, according to the headline.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.siasat.com/israel-commits-6464-ceasefire-violations-in-gaza-in-413-days-3589231/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 183,
+     "passage": "Israel commits 6 , 464 ceasefire violations in Gaza in 413 days",
+     "verdict": "supports",
+     "published": "2026-11-28T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 160
+    }
+   ],
+   "claim_id": 72,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "According to the UN, an Israeli strike in Gaza brought the aid worker death toll to 600 since October 2023.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.news.cn/20261125/cdcc11383d264fb7b7f8f72211299dac/c.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 286,
+     "passage": "Israeli strike in Gaza brings aid worker death toll to 600 since October 2023 : UN - Xinhua",
+     "verdict": "supports",
+     "published": "2026-11-25T00:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 242
+    }
+   ],
+   "claim_id": 85,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f13",
+   "text": "A weather system threatens 1.3 million Palestinians in Gaza with a humanitarian disaster.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://tribune.com.pk/story/2642789/gaza-weather-system-threatens-13m-palestinians-with-humanitarian-disaster",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 252,
+     "passage": "Gaza weather system threatens 1 . 3m Palestinians with humanitarian disaster",
+     "verdict": "supports",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 219
+    }
+   ],
+   "claim_id": 84,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f14",
+   "text": "A Hamas minister was among 10 people killed in Gaza City, and Hamas is taking a tough line in talks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.gdnonline.com:443/Details/1414149",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 189,
+     "passage": "Hamas talks tough as minister among 10 killed in Gaza City",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 165
+    }
+   ],
+   "claim_id": 74,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f15",
+   "text": "The UN relief chief condemned the killing of two aid workers in a strike in Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://news.az/news/un-relief-chief-condemns-killing-of-2-aid-workers-in-gaza-strike",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 217,
+     "passage": "UN relief chief condemns killing of 2 aid workers in Gaza strike",
+     "verdict": "supports",
+     "published": "2026-11-29T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 189
+    }
+   ],
+   "claim_id": 78,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f16",
+   "text": "Israel says the UN has failed to deliver promised aid to Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://freebeacon.com/israel/un-fails-to-deliver-promised-aid-to-gaza-israel-says-claims-un-is-falsely-blaming-israel-for-its-own-logistical-and-budget-problems/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 218,
+     "passage": "UN Fails To Deliver Promised Aid to Gaza , Israel Says",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 190
+    }
+   ],
+   "claim_id": 86,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f17",
+   "text": "Israel claims the UN is falsely blaming Israel for the UN's own logistical and budget problems.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://freebeacon.com/israel/un-fails-to-deliver-promised-aid-to-gaza-israel-says-claims-un-is-falsely-blaming-israel-for-its-own-logistical-and-budget-problems/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 218,
+     "passage": "Claims UN Is Falsely Blaming Israel for Its Own Logistical and Budget Problems",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 190
+    }
+   ],
+   "claim_id": 87,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f18",
+   "text": "Minister Hamad called for international pressure to open Gaza crossings and expedite the entry of relief aid.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.wafa.ps/Pages/Details/177295",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 370,
+     "passage": "Minister Hamad calls for international pressure to open Gaza crossings , expedite entry of relief aid",
+     "verdict": "supports",
+     "published": "2026-11-24T20:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 285
+    }
+   ],
+   "claim_id": 68,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f19",
+   "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279452768/egypt-jordan-call-for-stabilizing-gaza-ensuring-aid-delivery",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 194,
+     "passage": "Egypt , Jordan call for stabilizing Gaza , ensuring aid delivery",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 170
+    }
+   ],
+   "claim_id": 70,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f20",
+   "text": "US senators are urging Secretary of State Rubio to press Israel on winter aid for Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://tribune.com.pk/story/2642032/us-senators-urge-rubio-to-press-israel-on-winter-aid-for-gaza",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 238,
+     "passage": "US senators urge Rubio to press Israel on winter aid for Gaza",
+     "verdict": "supports",
+     "published": "2026-11-24T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 207
+    }
+   ],
+   "claim_id": 79,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f21",
+   "text": "Israel is intensifying assassinations in Gaza while the US urges Netanyahu to proceed with the ceasefire plan.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://krdo.com/news/national-world/cnn-world/2026/11/26/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 176,
+     "passage": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+     "verdict": "supports",
+     "published": "2026-11-26T20:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 153
+    },
+    {
+     "url": "https://www.cbc.bb/news/international-news/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 215,
+     "passage": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 153
+    }
+   ],
+   "claim_id": 81,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f22",
+   "text": "An official told JNS that Netanyahu and Kushner held a substantive call to advance humanitarian support for Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.jns.org/news/u-s-news/netanyahu-kushner-had-substantive-conversation-tuesday-evening-senior-israeli-official-tells-jns",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 255,
+     "passage": "Netanyahu , Kushner hold substantive call to advance humanitarian support for Gaza , official tells JNS",
+     "verdict": "supports",
+     "published": "2026-11-25T00:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 222
+    }
+   ],
+   "claim_id": 82,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f23",
+   "text": "Hamas is weighing its response after Israel killed 10 people in Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://arynews.tv/hamas-weighs-response-after-israel-kills-10-people-in-gaza",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 181,
+     "passage": "Hamas weighs response after Israel kills 10 people in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 158
+    }
+   ],
+   "claim_id": 90,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "The UN relief chief condemned the killing of two aid workers in a strike in Gaza.",
+    "findings": [
+     "f15"
+    ]
+   },
+   {
+    "text": "Israel said the UN has failed to deliver promised aid to Gaza, according to GDELT-indexed reporting.",
+    "findings": [
+     "f16"
+    ]
+   },
+   {
+    "text": "Israel claimed the UN is falsely blaming Israel for the UN's own logistical and budget problems.",
+    "findings": [
+     "f16",
+     "f17"
+    ]
+   },
+   {
+    "text": "Minister Hamad called for international pressure to open Gaza crossings.",
+    "findings": [
+     "f18"
+    ]
+   },
+   {
+    "text": "Minister Hamad called for expediting the entry of relief aid into Gaza.",
+    "findings": [
+     "f18"
+    ]
+   },
+   {
+    "text": "Egypt and Jordan called for stabilizing Gaza.",
+    "findings": [
+     "f19"
+    ]
+   },
+   {
+    "text": "Egypt and Jordan called for ensuring aid delivery to Gaza.",
+    "findings": [
+     "f19"
+    ]
+   },
+   {
+    "text": "US senators are urging Secretary of State Rubio to press Israel on winter aid for Gaza.",
+    "findings": [
+     "f20"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "Reported strikes on Hamas figures occurred alongside US pressure for a ceasefire plan.",
+    "findings": [
+     "f1",
+     "f2",
+     "f21"
+    ]
+   },
+   {
+    "text": "Reported strikes on aid workers occurred alongside US pressure for expanded humanitarian aid.",
+    "findings": [
+     "f7",
+     "f9"
+    ]
+   },
+   {
+    "text": "Strikes on Gaza continued, including the killings of a Hamas security official and of two MSF staff, while Kushner was pushing Netanyahu to approve a multinational force, according to the cited reports.",
+    "findings": [
+     "f3",
+     "f7",
+     "f9"
+    ]
+   },
+   {
+    "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery, and US senators urged Secretary of State Rubio to press Israel on winter aid, according to GDELT-indexed reporting.",
+    "findings": [
+     "f19",
+     "f20"
+    ]
+   },
+   {
+    "text": "Minister Hamad called for international pressure to open Gaza crossings and expedite the entry of relief aid, according to GDELT-indexed reporting.",
+    "findings": [
+     "f18"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "A Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The killings are the latest in a series of near-daily Israeli attacks on what Israel says are Hamas targets.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Doctors said Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed along with his wife and two teenage daughters in an Israeli strike in Gaza City, according to BBC News.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Oxfam said Israeli attacks have turned Gaza into a 'toxic wasteland'.",
+    "findings": [
+     "f4",
+     "f5"
+    ]
+   },
+   {
+    "text": "Oxfam said its report shows signs of possible contamination across almost all of Gaza.",
+    "findings": [
+     "f4",
+     "f5"
+    ]
+   },
+   {
+    "text": "According to BBC News, an Israeli strike killed two Doctors Without Borders (MSF) staff members at a clinic in Gaza City, a report that two further outlets also carried.",
+    "findings": [
+     "f6",
+     "f7"
+    ]
+   },
+   {
+    "text": "The head of COGAT discussed a Gaza winter aid plan with UN officials.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "According to GDELT-indexed reporting, Kushner is pushing Netanyahu to approve a Gaza multinational force.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Kushner is pushing Netanyahu to expand humanitarian aid to Gaza.",
+    "findings": [
+     "f9"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What was reported in the last 7 days about aid deliveries and ceasefire negotiations in Gaza?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Whether Netanyahu approves the multinational force and expanded aid that Kushner is reported to be pushing for could be an indicator to monitor.",
+    "findings": [
+     "f9",
+     "f22"
+    ]
+   },
+   {
+    "text": "Any Hamas response to the recent killings of its officials could be a signal for the direction of the talks.",
+    "findings": [
+     "f1",
+     "f23"
+    ]
+   },
+   {
+    "text": "Implementation of the winter aid plan discussed by COGAT and UN officials, given the weather threat reported for Gaza, may be worth monitoring.",
+    "findings": [
+     "f8",
+     "f13"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Israeli ceasefire violations in Gaza have killed 1,690 people.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Israeli ceasefire violations in Gaza have injured 6,120 people.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Israel has committed 6,464 ceasefire violations in Gaza in 413 days.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "An Israeli strike brought the aid worker death toll in Gaza to 600 since October 2023.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "A weather system threatens 1.3 million Palestinians in Gaza with a humanitarian disaster.",
+    "findings": [
+     "f13"
+    ]
+   },
+   {
+    "text": "A Hamas minister was among 10 people killed in Gaza City.",
+    "findings": [
+     "f14"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What was reported in the last 7 days about aid deliveries and ceasefire negotiations in Gaza?"
+ ],
+ "report_id": "rep_qu8h6yirsayj",
+ "duration_s": 51,
+ "request_id": "req_hq967pah6uye",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 161692857142.857,
+   "country": "QAT",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 100.213647199618,
+   "country": "QAT",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 215559615384.615,
+   "country": "QAT",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:44:10.933553+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

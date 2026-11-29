@@ -1,0 +1,102 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, RT's top stories of the week included a story about a Zelensky attack in Libya.",
+  "cites": [
+   116
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, RT's top stories of the week included a story about an attack by Zelensky.",
+  "cites": [
+   116
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, RT's top stories of the week included a story about an attack in Libya.",
+  "cites": [
+   116
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, RT's top stories of the week included a story from RT.",
+  "cites": [
+   116
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, Qatar urged restraint and dialogue amid US-Iran tensions.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, Qatar said diplomacy is the only viable path.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, there are US-Iran tensions.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 8,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar said diplomacy is the only viable path amid US-Iran tensions, according to GDELT DOC 2.0.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar said diplomacy is the only viable path, according to GDELT DOC 2.0.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 10,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "There are US-Iran tensions, according to GDELT DOC 2.0.",
+  "cites": [
+   115
+  ]
+ }
+]

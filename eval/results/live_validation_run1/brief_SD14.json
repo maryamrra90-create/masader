@@ -1,0 +1,272 @@
+{
+ "notes": [
+  "in review: 7 of 11 assertions (64%) failed validation, more than 20%"
+ ],
+ "title": "Pakistan-Afghanistan border tensions",
+ "method": {
+  "claims": 6,
+  "labels": {
+   "disputed": 2,
+   "corroborated": 0,
+   "insufficient": 2,
+   "single_source": 2,
+   "low_reliability": 2
+  },
+  "simulated": false,
+  "assertions": 11,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 53,
+  "items_in_window": 539,
+  "assertions_removed": 7,
+  "duplicates_grouped": 27,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.08388,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "An explosion at a middle school in eastern Afghanistan killed or wounded several students.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://abcnews.com/International/wireStory/explosion-middle-school-eastern-afghanistan-kills-wounds-students-138493977",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 95,
+     "passage": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
+     "verdict": "supports",
+     "published": "2026-11-28T09:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "https://www.therecord.com/news/world/asia/an-explosion-at-a-middle-school-in-eastern-afghanistan-killed-or-wounded-several-students/article_e6525421-ea9f-5807-bd88-acf15f18e7e0.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 100,
+     "passage": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
+     "verdict": "supports",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "https://panow.com/2026/11/28/an-explosion-at-a-middle-school-in-eastern-afghanistan-killed-or-wounded-several-students/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 96,
+     "passage": "An explosion at a middle school in eastern Afghanistan kills or wounds several students",
+     "verdict": "supports",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    }
+   ],
+   "claim_id": 43,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "A massive blast near a middle school in Afghanistan's Kunar Province killed 7 students and injured 97.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.newsx.com/world/afghanistan-school-explosion-7-students-killed-97-injured-in-massive-blast-near-middle-school-in-kunar-province-what-caused-the-explosion-295737/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 98,
+     "passage": "Afghanistan School Explosion : 7 Students Killed , 97 Injured In Massive Blast Near Middle School In Kunar Province",
+     "verdict": "supports",
+     "published": "2026-11-28T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 87
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 88,
+     "passage": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+     "verdict": "contradicts",
+     "published": "2026-11-28T20:41:24+00:00",
+     "first_hand": false,
+     "origin_group": 78
+    },
+    {
+     "url": "https://www.moneycontrol.com/world/at-least-six-students-killed-97-injured-in-explosion-near-school-in-afghanistan-s-kunar-article-14090775.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 94,
+     "passage": "At least six students killed , 97 injured in explosion near school in Afghanistan Kunar",
+     "verdict": "contradicts",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 84
+    },
+    {
+     "url": "https://dailypioneer.com/world/afghanistan-school-blast-kills-6-students-injures-97-in-kunar-province",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 92,
+     "passage": "Afghanistan School Blast in Kunar Province Claims 6 Lives , Injures 97 Students",
+     "verdict": "contradicts",
+     "published": "2026-11-28T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 82
+    }
+   ],
+   "claim_id": 42,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "At least 10 students were killed and 110 injured in a blast beside a school in Afghanistan's Kunar.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 88,
+     "passage": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+     "verdict": "supports",
+     "published": "2026-11-28T20:41:24+00:00",
+     "first_hand": false,
+     "origin_group": 78
+    },
+    {
+     "url": "https://www.newsx.com/world/afghanistan-school-explosion-7-students-killed-97-injured-in-massive-blast-near-middle-school-in-kunar-province-what-caused-the-explosion-295737/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 98,
+     "passage": "Afghanistan School Explosion : 7 Students Killed , 97 Injured In Massive Blast Near Middle School In Kunar Province ; What Caused The Explosion ?",
+     "verdict": "contradicts",
+     "published": "2026-11-28T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 87
+    },
+    {
+     "url": "https://www.moneycontrol.com/world/at-least-six-students-killed-97-injured-in-explosion-near-school-in-afghanistan-s-kunar-article-14090775.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 94,
+     "passage": "At least six students killed , 97 injured in explosion near school in Afghanistan Kunar",
+     "verdict": "contradicts",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 84
+    },
+    {
+     "url": "https://dailypioneer.com/world/afghanistan-school-blast-kills-6-students-injures-97-in-kunar-province",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 92,
+     "passage": "Afghanistan School Blast in Kunar Province Claims 6 Lives , Injures 97 Students",
+     "verdict": "contradicts",
+     "published": "2026-11-28T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 82
+    }
+   ],
+   "claim_id": 44,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "An explosion at a middle school in eastern Afghanistan killed or wounded several students.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "Not established: A school blast in Afghanistan's Kunar Province killed 6 people and injured 97 students. (only superseded figures support it)",
+   "Not established: At least six students were killed and 97 injured in an explosion near a school in Afghanistan's Kunar province. (only superseded figures support it)",
+   "No checked finding addresses this part of the request: \"What incidents or talks about the Pakistan-Afghanistan border were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [],
+  "by_the_numbers": [
+   {
+    "text": "According to GDELT DOC 2.0, a blast near a middle school in Kunar Province killed 7 students, while Al Jazeera English reported at least 10 students killed.",
+    "findings": [
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, the Kunar blast injured 97 people, while Al Jazeera English reported 110 students injured.",
+    "findings": [
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "At least 10 students were killed in a blast beside a school in Kunar.",
+    "findings": [
+     "f2",
+     "f3"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What incidents or talks about the Pakistan-Afghanistan border were reported in the last 7 days?"
+ ],
+ "report_id": "rep_ksgqfp44yn8v",
+ "duration_s": 26,
+ "request_id": "req_acf7sttmdwpf",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:22:10.510723+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

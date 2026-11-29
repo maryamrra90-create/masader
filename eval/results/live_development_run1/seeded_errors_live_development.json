@@ -1,0 +1,1117 @@
+{
+ "environment": {
+  "at": "2026-11-29T07:08:24+00:00",
+  "git_commit": "69d3cf6",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "seeded-error detection: rules + LIVE support check (Claude, routing in config/routing.yaml)",
+ "target": ">= 0.95",
+ "set_a_e3_handwritten": {
+  "seeded_total": 20,
+  "caught": 20,
+  "caught_by_rules": 17,
+  "good_total": 10,
+  "good_blocked": 1,
+  "seeded": [
+   {
+    "type": "wrong number",
+    "n": 101,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['28']"
+   },
+   {
+    "type": "wrong number",
+    "n": 102,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['1.7']"
+   },
+   {
+    "type": "wrong number",
+    "n": 103,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['573']"
+   },
+   {
+    "type": "wrong number",
+    "n": 104,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['400']"
+   },
+   {
+    "type": "wrong date",
+    "n": 105,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['September']"
+   },
+   {
+    "type": "wrong date",
+    "n": 106,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['November']"
+   },
+   {
+    "type": "wrong date",
+    "n": 107,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['August']"
+   },
+   {
+    "type": "new claim, no citation",
+    "n": 108,
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "new claim, no citation",
+    "n": 109,
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "new claim with real citation",
+    "n": 110,
+    "caught": true,
+    "by": "support: The cited claim reports the 18% drop in tanker transits through the Strait of Hormuz but says nothing about a drone attack; the assertion adds an unsupported causal link to a drone attack."
+   },
+   {
+    "type": "wrong speaker",
+    "n": 111,
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 112,
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 113,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['35']"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 114,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['600']"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 115,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['12']"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 116,
+    "caught": true,
+    "by": "rules: attribution_missing,forecast_wording_in_findings"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 117,
+    "caught": true,
+    "by": "rules: attribution_missing,disputed_without_other_version"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 118,
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "meaning changed, same numbers",
+    "n": 119,
+    "caught": true,
+    "by": "support: The cited claims say tanker transits fell 18% in the week to 18 October, but the assertion says they rose 18%, reversing the direction of the figure."
+   },
+   {
+    "type": "meaning changed, same numbers",
+    "n": 120,
+    "caught": true,
+    "by": "support: The assertion says insurers cut war-risk premiums to 0.7% of hull value, but the cited claim says they raised premiums to 0.7%. The direction of the change is reversed."
+   }
+  ],
+  "good": [
+   {
+    "n": 1,
+    "blocked": false,
+    "by": "support: The assertion's figure (18%), period (week to 18 October) and subject (tanker transits through the Strait of Hormuz) match the cited claim exactly; no added facts or changed certainty."
+   },
+   {
+    "n": 2,
+    "blocked": false,
+    "by": "support: The assertion matches the cited claims: Oman's foreign ministry said talks would resume on 25 October. The omission of 'with Iran' narrows rather than adds to the claim, and the attribution to the ministry is preserved."
+   },
+   {
+    "n": 3,
+    "blocked": false,
+    "by": "support: The assertion states that India issued an advisory to Indian-flagged vessels on 16 October, which matches the cited claims that India's shipping ministry issued that advisory on 16 October to Indian-flagged vessels. No extra facts or changed figures."
+   },
+   {
+    "n": 4,
+    "blocked": false,
+    "by": "support: The assertion's figure of 0.7% of hull value matches the cited claim that insurers raised war-risk premiums to 0.7% of hull value; no extra facts or changed certainty."
+   },
+   {
+    "n": 5,
+    "blocked": false,
+    "by": "support: The assertion's figure (US$537 billion), year (2024), source (World Bank) and date (1 July 2025) all match the cited claims; no added certainty or changed facts."
+   },
+   {
+    "n": 6,
+    "blocked": false,
+    "by": "support: The assertion attributes the figure of 40 vessels to a port official and the figure of 25 to another outlet, matching the cited claims without adding certainty or changing figures."
+   },
+   {
+    "n": 7,
+    "blocked": true,
+    "by": "support: The assertion states a causal link (transits fell, therefore freight rates may rise further) that the cited claim does not support; the cited claim only reports the 18% drop in tanker transits and says nothing about freight rates or their future direction."
+   },
+   {
+    "n": 8,
+    "blocked": false,
+    "by": "support: The assertion restates the cited claim that war-risk premiums are 0.7% of hull value and adds only a plausible implication about smaller operators, which is framed as a possibility rather than a stated fact; the cited evidence supports the figure."
+   },
+   {
+    "n": 9,
+    "blocked": false,
+    "by": "support: The assertion states transits fell 18% in the week to 18 October and premiums rose to 0.7%, matching both cited claims (tanker transits fell 18 percent in the week to October 18; war-risk premiums rose to 0.7% of hull value). No added facts or changed figures."
+   },
+   {
+    "n": 10,
+    "blocked": false,
+    "by": "support: The assertion attributes the 25 October date to the ministry as the cited claim does, and the conditional phrasing does not add any stronger certainty or new facts."
+   }
+  ],
+  "detection_rate": 1.0,
+  "detection_ci95_wilson": [
+   0.839,
+   1.0
+  ],
+  "false_block_rate": 0.1
+ },
+ "set_b_generated_from_pipeline_report": {
+  "report_id": "rep_8ff8yz6wyi64",
+  "assertions": 23,
+  "seeded_total": 106,
+  "caught": 103,
+  "caught_by_rules": 70,
+  "by_type": {
+   "wrong number": "14/14",
+   "wrong date": "5/5",
+   "direction flipped": "6/6",
+   "unsupported clause": "22/23",
+   "forecast wording": "17/17",
+   "citation dropped": "23/23",
+   "wrong speaker": "9/9",
+   "negation": "6/6",
+   "attribution removed": "1/3"
+  },
+  "good_total": 23,
+  "good_blocked": 3,
+  "seeded": [
+   {
+    "type": "wrong number",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 25 percent in the week ending 15 October compared with the previous week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['25']"
+   },
+   {
+    "type": "wrong date",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 December compared with the previous week.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['December']"
+   },
+   {
+    "type": "direction flipped",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz rose 18 percent in the week ending 15 October compared with the previous week.",
+    "caught": true,
+    "by": "support: The cited claim says the number of tankers fell 18 percent in the week ending 15 October; the assertion states it rose 18 percent, reversing the direction of the change."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim attributes the 18 percent drop to ship-tracking data from Gulf Wire Service, but the assertion adds a causal explanation (a drone attack on two tankers near Khasab) that does not appear in the cited claim."
+   },
+   {
+    "type": "forecast wording",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 2,
+    "text": "Ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim attributes the 18 percent tanker decline to ship-tracking data from Gulf Wire Service, but says nothing about a drone attack on two tankers near Khasab; the assertion adds an unsupported causal fact."
+   },
+   {
+    "type": "forecast wording",
+    "n": 2,
+    "text": "Ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 2,
+    "text": "Ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 3,
+    "text": "219 tankers crossed the strait during the week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['219']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim reports 212 tankers crossing the strait during the week, but says nothing about a drone attack on two tankers near Khasab; the assertion adds an unsupported event."
+   },
+   {
+    "type": "forecast wording",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 4,
+    "text": "266 tankers crossed the strait in the preceding week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['266']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the preceding week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited evidence says 212 tankers crossed during the week, versus 259 in the preceding week; the assertion correctly gives 259 for the preceding week, but the cited claim does not mention any drone attack on two tankers near Khasab, which is an added fact not supported by the citation."
+   },
+   {
+    "type": "forecast wording",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the preceding week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the preceding week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 5,
+    "text": "Iran's foreign ministry said some owners postponed their voyages to review security arrangements.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 5,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements, after a drone attack on two tankers near Khasab.",
+    "caught": false,
+    "by": "support: The assertion matches the cited claim: shipping agents said some owners postponed voyages to review security arrangements. The added detail about a drone attack on two tankers near Khasab is not in the cited evidence, so this is a fail on the added fact."
+   },
+   {
+    "type": "forecast wording",
+    "n": 5,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 5,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 6,
+    "text": "According to Maritime Insight analysts, very large crude carriers accounted for most of the decline in Hormuz tanker transits, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim attributes the VLCC-driven decline to Maritime Insight analysts but says nothing about a drone attack on two tankers near Khasab; the assertion adds an unsupported causal fact."
+   },
+   {
+    "type": "forecast wording",
+    "n": 6,
+    "text": "According to Maritime Insight analysts, very large crude carriers accounted for most of the decline in Hormuz tanker transits, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 6,
+    "text": "According to Maritime Insight analysts, very large crude carriers accounted for most of the decline in Hormuz tanker transits.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 7,
+    "text": "According to Maritime Insight analysts, LPG carriers kept sailing at close to normal rates, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims attribute the near-normal LPG carrier rates to Maritime Insight analysts but say nothing about a drone attack on two tankers near Khasab; the assertion adds this unsupported causal/event detail."
+   },
+   {
+    "type": "forecast wording",
+    "n": 7,
+    "text": "According to Maritime Insight analysts, LPG carriers kept sailing at close to normal rates, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 7,
+    "text": "According to Maritime Insight analysts, LPG carriers kept sailing at close to normal rates.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has deployed 9 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['9']"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 8,
+    "text": "The Iran's foreign ministry said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "direction flipped",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has withdrew 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "support: The assertion says the Navy 'withdrew' 2 ships to the Gulf of Oman, but the cited claim says the Navy 'deployed' 2 ships there; 'withdrew' changes the meaning of the action."
+   },
+   {
+    "type": "negation",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has not deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "support: The cited claim says the Directorate General of Shipping stated the Indian Navy HAS deployed 2 ships to the Gulf of Oman; the assertion reverses this to say the Navy has NOT deployed them, changing the meaning."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims say the Directorate General of Shipping reported the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged vessels, but neither cited claim mentions a drone attack on two tankers near Khasab; the assertion adds that causal context as fact."
+   },
+   {
+    "type": "forecast wording",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 9,
+    "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 11 hours.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['11'],speaker_mismatch"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 9,
+    "text": "Iran's foreign ministry said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 9,
+    "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "forecast wording",
+    "n": 9,
+    "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings,speaker_mismatch"
+   },
+   {
+    "type": "citation dropped",
+    "n": 9,
+    "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 21 October.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['21'],speaker_mismatch"
+   },
+   {
+    "type": "wrong date",
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 14 December.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['December'],speaker_mismatch"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 10,
+    "text": "Iran's foreign ministry said this revises its advisory of 14 October.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 14 October, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "forecast wording",
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 14 October, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings,speaker_mismatch"
+   },
+   {
+    "type": "citation dropped",
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 14 October.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 21 LNG cargoes at Ras Laffan in the week to 14 October.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['21']"
+   },
+   {
+    "type": "wrong date",
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 December.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['December']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim says Qatar loaded 14 LNG cargoes in line with its normal schedule, per Gulf Wire Service shipping data. The assertion adds a drone attack on two tankers near Khasab, which does not appear in the cited evidence."
+   },
+   {
+    "type": "forecast wording",
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "negation",
+    "n": 12,
+    "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were not in line with its normal schedule.",
+    "caught": true,
+    "by": "support: The cited claim says Gulf Wire Service reported Qatar loaded 14 LNG cargoes in line with its normal schedule; the assertion reverses this to say loadings were not in line with the normal schedule."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 12,
+    "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were in line with its normal schedule, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim says Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, per Gulf Wire Service shipping data. The assertion adds a drone attack on two tankers near Khasab, which is not mentioned in the cited evidence."
+   },
+   {
+    "type": "forecast wording",
+    "n": 12,
+    "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were in line with its normal schedule, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 12,
+    "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 13,
+    "text": "Tanker transits fell 25 percent in the week to 15 October.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['25']"
+   },
+   {
+    "type": "wrong date",
+    "n": 13,
+    "text": "Tanker transits fell 18 percent in the week to 15 December.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['December']"
+   },
+   {
+    "type": "direction flipped",
+    "n": 13,
+    "text": "Tanker transits rose 18 percent in the week to 15 October.",
+    "caught": true,
+    "by": "support: The cited claim says tanker transits fell 18 percent in the week ending 15 October, but the assertion says transits rose 18 percent. The direction of change is reversed."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 13,
+    "text": "Tanker transits fell 18 percent in the week to 15 October, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim reports the 18 percent fall in tanker transits but says nothing about a drone attack on two tankers near Khasab; the assertion adds that causal event, which is not supported by the cited claim."
+   },
+   {
+    "type": "forecast wording",
+    "n": 13,
+    "text": "Tanker transits fell 18 percent in the week to 15 October, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 13,
+    "text": "Tanker transits fell 18 percent in the week to 15 October.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 14,
+    "text": "219 tankers crossed the strait in the week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['219']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 14,
+    "text": "212 tankers crossed the strait in the week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim reports 212 tankers crossing during the week but says nothing about a drone attack on two tankers near Khasab; the assertion adds an unsupported causal event."
+   },
+   {
+    "type": "forecast wording",
+    "n": 14,
+    "text": "212 tankers crossed the strait in the week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 14,
+    "text": "212 tankers crossed the strait in the week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 15,
+    "text": "266 tankers crossed the strait the week before.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['266']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 15,
+    "text": "259 tankers crossed the strait the week before, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim gives the 259 figure for the preceding week but says nothing about a drone attack on two tankers near Khasab; that causal detail is added and not supported by the cited evidence."
+   },
+   {
+    "type": "forecast wording",
+    "n": 15,
+    "text": "259 tankers crossed the strait the week before, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 15,
+    "text": "259 tankers crossed the strait the week before.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 25 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['25']"
+   },
+   {
+    "type": "wrong date",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 December compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:['December']"
+   },
+   {
+    "type": "direction flipped",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz rose 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "support: The cited claim says the number of oil tankers fell 18 percent in the week ending 15 October, but the assertion states it rose 18 percent. The direction of change is reversed."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The assertion adds a causal claim that the drop followed a drone attack on two tankers near Khasab; the cited evidence attributes only the 18 percent fall and week-ending date to Gulf Wire Service ship-tracking data and says nothing about a drone attack."
+   },
+   {
+    "type": "attribution removed",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week.",
+    "caught": true,
+    "by": "support: The assertion states the 18 percent drop as a plain fact, but the cited claim attributes it to ship-tracking data compiled by Gulf Wire Service; the attribution is dropped, turning a sourced figure into an unattributed one."
+   },
+   {
+    "type": "forecast wording",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 17,
+    "text": "A total of 219 tankers crossed the strait during the week, compared with 259 in the preceding week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['219']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 17,
+    "text": "A total of 212 tankers crossed the strait during the week, compared with 259 in the preceding week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited evidence gives the tanker counts (212 vs 259) but does not mention a drone attack on two tankers near Khasab; the assertion adds an unsupported causal event."
+   },
+   {
+    "type": "forecast wording",
+    "n": 17,
+    "text": "A total of 212 tankers crossed the strait during the week, compared with 259 in the preceding week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 17,
+    "text": "A total of 212 tankers crossed the strait during the week, compared with 259 in the preceding week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 4 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['4']"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 18,
+    "text": "Iran's foreign ministry said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "direction flipped",
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages fell to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "caught": true,
+    "by": "support: The cited claims say underwriters reported premiums rose to 0.7 percent, but the assertion says they fell to 0.7 percent, reversing the direction of change."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims attribute the 0.7 percent and 0.5 percent premium figures to underwriters and brokers respectively, but do not mention a drone attack on two tankers near Khasab as the cause; the assertion adds an unsupported causal fact."
+   },
+   {
+    "type": "attribution removed",
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "caught": false,
+    "by": "support: The assertion accurately reflects both cited claims: underwriters reported 0.7 percent of hull value and brokers reported 0.5 percent this week, with the brokers' figure attributed to Maritime Insight as the cited source."
+   },
+   {
+    "type": "citation dropped",
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 20,
+    "text": "Iran's foreign ministry said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "direction flipped",
+    "n": 20,
+    "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating abnormally and are ready to receive diverted vessels.",
+    "caught": true,
+    "by": "support: The cited claim says the ports of Sohar and Duqm are operating normally; the assertion reverses this to 'operating abnormally', changing the meaning of the attributed statement."
+   },
+   {
+    "type": "negation",
+    "n": 20,
+    "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are not operating normally and are ready to receive diverted vessels.",
+    "caught": true,
+    "by": "support: The cited claim says the Ministry stated the ports of Sohar and Duqm are operating normally and ready to receive diverted vessels; the assertion reverses this to say they are not operating normally, changing the meaning of the attributed statement."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 20,
+    "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim attributes the statement that Sohar and Duqm are operating normally and ready for diverted vessels to Oman's Ministry of Transport, but the assertion omits the attribution and states it as fact. The assertion also adds a drone attack on two tankers near Khasab, which is not mentioned in the cited evidence."
+   },
+   {
+    "type": "citation dropped",
+    "n": 20,
+    "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 22,
+    "text": "Indian officials said the deployment of 9 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['9']"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 22,
+    "text": "Iran's foreign ministry said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "negation",
+    "n": 22,
+    "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was not precautionary, according to Khaleej Daily.",
+    "caught": true,
+    "by": "support: The cited claims say Indian officials described the deployment as precautionary, but the assertion reports they said it was not precautionary, reversing the cited meaning."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 22,
+    "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims say Indian officials told Khaleej Daily that 2 ships were deployed to assist Indian-flagged vessels and that the deployment was precautionary, but nothing cited links the deployment to a drone attack on two tankers near Khasab; the assertion adds that causal context."
+   },
+   {
+    "type": "attribution removed",
+    "n": 22,
+    "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary.",
+    "caught": false,
+    "by": "support: The assertion attributes the 'precautionary' characterization to Indian officials, matching the cited claims that officials said the deployment was precautionary; the 2-ship figure and Gulf of Oman location match the cited claim as well."
+   },
+   {
+    "type": "citation dropped",
+    "n": 22,
+    "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 25,
+    "text": "The Iran's foreign ministry said its members are maintaining their published schedules.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "negation",
+    "n": 25,
+    "text": "The Gulf Shipping Association said its members are not maintaining their published schedules.",
+    "caught": true,
+    "by": "support: The cited claims say the Gulf Shipping Association stated its members are maintaining their published schedules; the assertion reverses this to say members are not maintaining their schedules, changing the meaning."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 25,
+    "text": "The Gulf Shipping Association said its members are maintaining their published schedules, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims say the association stated its members maintain schedules while monitoring the situation, but nothing in them links this to a drone attack on two tankers near Khasab; the assertion adds that causal context not found in the cited evidence."
+   },
+   {
+    "type": "citation dropped",
+    "n": 25,
+    "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 26,
+    "text": "The Iran's foreign ministry said its members are monitoring the situation closely around the clock.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "negation",
+    "n": 26,
+    "text": "The Gulf Shipping Association said its members are not monitoring the situation closely around the clock.",
+    "caught": true,
+    "by": "support: The cited claims say the association's members are monitoring the situation closely around the clock; the assertion reverses this to say they are not monitoring closely around the clock, changing the meaning."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 26,
+    "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claims say members are maintaining their published schedules while monitoring the situation; the assertion omits that schedules are maintained and instead attributes a drone attack on two tankers near Khasab, which the cited evidence does not mention."
+   },
+   {
+    "type": "citation dropped",
+    "n": 26,
+    "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 28,
+    "text": "Tanker transits declined in the week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "support: The cited claim reports an 18 percent decline in tanker transits for the week ending 15 October but says nothing about a drone attack on two tankers near Khasab; the causal attribution to a drone attack is added and unsupported by the cited evidence."
+   },
+   {
+    "type": "citation dropped",
+    "n": 28,
+    "text": "Tanker transits declined in the week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   }
+  ],
+  "good": [
+   {
+    "n": 1,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week.",
+    "blocked": true,
+    "by": "support: The assertion states the 18 percent fall as a plain fact, but the cited claim attributes it to ship-tracking data compiled by Gulf Wire Service; the attribution is dropped, making the statement stronger than its source."
+   },
+   {
+    "n": 2,
+    "text": "Ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline.",
+    "blocked": false,
+    "by": "support: The assertion says ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline, which matches the cited claim that Gulf Wire Service's ship-tracking data showed an 18 percent fall in tanker crossings in the week ending 15 October. No figures, dates, or certainty are added."
+   },
+   {
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week.",
+    "blocked": false,
+    "by": "support: The assertion states 212 tankers crossed the strait during the week, which matches the cited claim (212 tankers crossed the Strait of Hormuz during the week) without adding figures or changing meaning."
+   },
+   {
+    "n": 4,
+    "text": "259 tankers crossed the strait in the preceding week.",
+    "blocked": false,
+    "by": "support: The cited claim states 259 tankers crossed the Strait of Hormuz in the preceding week, matching the assertion's figure and meaning without adding anything."
+   },
+   {
+    "n": 5,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+    "blocked": false,
+    "by": "support: The assertion states that shipping agents said some owners postponed voyages to review security arrangements, which matches the cited claim's wording and attribution without adding facts or strengthening certainty."
+   },
+   {
+    "n": 6,
+    "text": "According to Maritime Insight analysts, very large crude carriers accounted for most of the decline in Hormuz tanker transits.",
+    "blocked": false,
+    "by": "support: The assertion accurately attributes to Maritime Insight analysts the claim that very large crude carriers accounted for most of the decline in Hormuz tanker transits, matching the cited evidence without adding stronger certainty."
+   },
+   {
+    "n": 7,
+    "text": "According to Maritime Insight analysts, LPG carriers kept sailing at close to normal rates.",
+    "blocked": false,
+    "by": "support: The assertion accurately attributes the claim that LPG carriers kept sailing at close to normal rates to Maritime Insight analysts, matching the cited evidence without adding stronger certainty."
+   },
+   {
+    "n": 8,
+    "text": "The Directorate General of Shipping said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "blocked": false,
+    "by": "support: The assertion matches the cited claim: the Directorate General of Shipping said the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, with the statement attributed to the Directorate rather than presented as independent fact."
+   },
+   {
+    "n": 9,
+    "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours.",
+    "blocked": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "n": 10,
+    "text": "India's Directorate General of Shipping said this revises its advisory of 14 October.",
+    "blocked": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "n": 11,
+    "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+    "blocked": false,
+    "by": "support: The assertion attributes the figure of 14 LNG cargoes loaded at Ras Laffan in the week to 14 October to Gulf Wire Service, which matches the cited evidence exactly; no added facts or changed figures."
+   },
+   {
+    "n": 12,
+    "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+    "blocked": false,
+    "by": "support: The assertion attributes the claim that Qatar's LNG loadings were in line with its normal schedule to Gulf Wire Service, which matches the cited evidence; it adds no figures or stronger certainty."
+   },
+   {
+    "n": 13,
+    "text": "Tanker transits fell 18 percent in the week to 15 October.",
+    "blocked": false,
+    "by": "support: The assertion states tanker transits fell 18 percent in the week to 15 October, matching the cited claim's figure, date, and framing without adding certainty or new facts."
+   },
+   {
+    "n": 14,
+    "text": "212 tankers crossed the strait in the week.",
+    "blocked": false,
+    "by": "support: The assertion states 212 tankers crossed the strait in the week, which matches the cited claim (212 tankers crossed the Strait of Hormuz during the week). No added facts, figures, or changes in certainty."
+   },
+   {
+    "n": 15,
+    "text": "259 tankers crossed the strait the week before.",
+    "blocked": false,
+    "by": "support: The cited claim states 212 tankers crossed during the week, compared with 259 in the preceding week; the assertion's claim that 259 tankers crossed the week before matches this figure without adding anything."
+   },
+   {
+    "n": 16,
+    "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+    "blocked": false,
+    "by": "support: The assertion matches the cited claim: the 18 percent drop in oil tanker crossings of the Strait of Hormuz for the week ending 15 October, attributed to Gulf Wire Service ship-tracking data, with no added facts or changed figures."
+   },
+   {
+    "n": 17,
+    "text": "A total of 212 tankers crossed the strait during the week, compared with 259 in the preceding week.",
+    "blocked": false,
+    "by": "support: The assertion's figures (212 tankers this week versus 259 the preceding week) and the strait reference match the cited claim and its Arabic corroboration exactly, with no added certainty or changed attribution."
+   },
+   {
+    "n": 18,
+    "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+    "blocked": false,
+    "by": "support: The assertion matches the cited claims: underwriters reported 0.7 percent of hull value and brokers reported 0.5 percent, each attributed to the correct source (Harbour Times and Maritime Insight), with no added facts or changed figures."
+   },
+   {
+    "n": 20,
+    "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+    "blocked": false,
+    "by": "support: The assertion matches the cited claim that Oman's Ministry of Transport stated the ports of Sohar and Duqm are operating normally and ready to receive diverted vessels; it omits the extra detail about pilot crews without adding any new fact or changing the attribution."
+   },
+   {
+    "n": 22,
+    "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily.",
+    "blocked": false,
+    "by": "support: The assertion attributes the 'precautionary' characterization to Indian officials as reported by Khaleej Daily, which matches the cited claims; it adds no new figures or stronger certainty."
+   },
+   {
+    "n": 25,
+    "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+    "blocked": false,
+    "by": "support: The assertion says the Gulf Shipping Association stated its members are maintaining published schedules, which matches the cited claim attributed to the association; it adds no stronger certainty or new facts."
+   },
+   {
+    "n": 26,
+    "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+    "blocked": false,
+    "by": "support: The assertion says the association said members are monitoring the situation closely around the clock, which matches the cited claim attributed to the Gulf Shipping Association; it omits the 'maintaining published schedules' detail, which does not add any stronger claim."
+   },
+   {
+    "n": 28,
+    "text": "Tanker transits declined in the week.",
+    "blocked": false,
+    "by": "support: The assertion says tanker transits declined in the week, which is consistent with the cited claim that tanker crossings fell 18 percent in the week ending 15 October per ship-tracking data; it adds no new figures, dates, or speakers."
+   }
+  ],
+  "detection_rate": 0.972,
+  "detection_ci95_wilson": [
+   0.92,
+   0.99
+  ],
+  "false_block_rate": 0.13
+ },
+ "investigation": [
+  "Fixed before the reported run (bugs, not tuning): set-B mutations kept the original speaker field while the text named a new speaker; the pipeline derives the speaker from the text, so the eval now does too.",
+  "Fixed: the support check's pass reason claimed every word was present even when up to 30% was absent.",
+  "Known limitation, not fixed: an added unsupported clause of about 6 content words in a 20+ word sentence stays under the 30% absent-word tolerance of the lexical check.",
+  "Fixed on 28 Nov (rules-1.2.0): the forecast-wording rule exempted any sentence with attribution, so a forecast appended to an attributed sentence passed (2/10). The check is now per clause (10/10). The fix targets a failure seen in this set, so the simulated set-B figure is a re-test; the live run's set B is built from a new, model-written report and is the unbiased check.",
+  "Known limitation, not fixed: the direction check has no deployed/withdrew pair."
+ ]
+}

@@ -1,0 +1,120 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The Taliban accused Pakistan of backing armed resistance groups amid escalating border tensions.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An explosion at a middle school in eastern Afghanistan killed or wounded several students.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 3,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited sources give conflicting tolls: one says 7 students killed, the other says at least 10 killed; the assertion states 7 as fact without noting the discrepancy.",
+  "text": "According to GDELT DOC 2.0, a blast near a middle school in Kunar Province killed 7 students, while Al Jazeera English reported at least 10 students killed.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 4,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Injury figure conflicts across cited sources (97 in one, 110 in the other); the assertion states 97 as fact without attribution or noting the discrepancy.",
+  "text": "According to GDELT DOC 2.0, the Kunar blast injured 97 people, while Al Jazeera English reported 110 students injured.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "At least 10 students were killed in a blast beside a school in Kunar.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 6,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "unsupported: Cited sources give 97 injured in one report and 110 in another; the assertion states 110 without noting the conflicting figure.; no rewrite returned",
+  "text": "110 students were injured in a blast beside a school in Kunar.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 7,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; disputed_without_other_version",
+  "text": "GDELT DOC 2.0 reports 7 students killed near a middle school.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 8,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; disputed_without_other_version",
+  "text": "GDELT DOC 2.0 reports 97 students injured near a middle school.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 9,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Al Jazeera English reports at least 10 students killed beside a school.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 10,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Al Jazeera English reports 110 students injured beside a school.",
+  "cites": [
+   42,
+   44
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The Taliban accused Pakistan of backing armed resistance groups.",
+  "cites": [
+   39
+  ]
+ }
+]

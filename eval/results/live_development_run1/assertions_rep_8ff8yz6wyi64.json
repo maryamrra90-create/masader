@@ -1,0 +1,308 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Ship-tracking data compiled by Gulf Wire Service showed the tanker transit decline.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "212 tankers crossed the strait during the week.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "259 tankers crossed the strait in the preceding week.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+  "cites": [
+   94
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Maritime Insight analysts, very large crude carriers accounted for most of the decline in Hormuz tanker transits.",
+  "cites": [
+   80
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Maritime Insight analysts, LPG carriers kept sailing at close to normal rates.",
+  "cites": [
+   80
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "The Directorate General of Shipping said the Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "India's Directorate General of Shipping said it now advises all Indian-flagged vessels transiting the strait to report their position to the Information Fusion Centre every 4 hours.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "India's Directorate General of Shipping said this revises its advisory of 14 October.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Gulf Wire Service, Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+  "cites": [
+   95
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Gulf Wire Service, Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+  "cites": [
+   95
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits fell 18 percent in the week to 15 October.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "212 tankers crossed the strait in the week.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "259 tankers crossed the strait the week before.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "speaker_mismatch",
+  "text": "The number of oil tankers crossing the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "speaker_mismatch",
+  "text": "A total of 212 tankers crossed the strait during the week, compared with 259 in the preceding week.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 18,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week, according to Harbour Times, while brokers said they rose to 0.5 percent of hull value this week, according to Maritime Insight.",
+  "cites": [
+   88,
+   90
+  ]
+ },
+ {
+  "n": 19,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Brokers put war-risk premiums for Hormuz voyages at 0.5 percent of hull value.",
+  "cites": [
+   88,
+   90
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; speaker_mismatch",
+  "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Indian officials said the deployment of 2 Indian Navy ships to the Gulf of Oman was precautionary, according to Khaleej Daily.",
+  "cites": [
+   85,
+   86
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "India's Directorate General of Shipping advised masters to keep the Automatic Identification System switched on at all times.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "India's Directorate General of Shipping advised masters to maintain a continuous watch on VHF channel 16.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+  "cites": [
+   100,
+   101
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+  "cites": [
+   100,
+   101
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; speaker_mismatch",
+  "text": "A major container line will reroute two of its Asia-Gulf services through Salalah from next week.",
+  "cites": [
+   98,
+   99
+  ]
+ },
+ {
+  "n": 28,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits declined in the week.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 29,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The assertion adds an interpretive link that the postponements are consistent with the transit fall; the cited claims only report each fact separately, not any causal or consistency judgment.",
+  "text": "Owners postponed voyages.",
+  "cites": [
+   94
+  ]
+ },
+ {
+  "n": 30,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "LNG loadings at Ras Laffan stayed on schedule.",
+  "cites": [
+   95
+  ]
+ }
+]

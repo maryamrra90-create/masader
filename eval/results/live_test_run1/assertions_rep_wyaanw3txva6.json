@@ -1,0 +1,206 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['October']; number_not_in_evidence:['2026', '29', '30']; attribution_missing",
+  "text": "None of the checked claims describes a green hydrogen project or agreement in the Gulf between 30 October and 29 November 2026.",
+  "cites": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The request's central question cannot be answered from the available material.",
+  "cites": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to GDELT DOC 2.0 (discovery only), UBA unveiled a green loan product offering a 2% rate discount for women-led firms; this is not a Gulf hydrogen item.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "PureLube won GH\u00a2150,000 at the Green Tech Innovation Challenge.",
+  "cites": [
+   10
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "UBA unveiled a green loan product offering a 2% rate discount for women-led firms.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "A Russian cargo ship was attacked by drones in the Gulf of Finland and is on fire and drifting towards the NATO coast.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The Gulf of Finland is a different 'Gulf' from the Persian/Arabian Gulf.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "GH\u00a2150,000 was the prize reported for PureLube at the Green Tech Innovation Challenge.",
+  "cites": [
+   10
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['25']; number_not_in_evidence:['2']",
+  "text": "The newest report on the PureLube prize is dated 25 November.",
+  "cites": [
+   10
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to GDELT DOC 2.0 (discovery only), UBA's green loan product for women-led firms carries a 2% rate discount.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['27']; no rewrite returned",
+  "text": "The newest report on UBA's green loan product is dated 27 November.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; speaker_mismatch",
+  "text": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Libya's eastern government suspects a drone attack caused an explosion on a Russian ship in Benghazi.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The claim set contains no Gulf green hydrogen reporting.",
+  "cites": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ {
+  "n": 16,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The absence of Gulf green hydrogen reporting may reflect a gap in source coverage or a quiet news week rather than an absence of activity.",
+  "cites": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ]
+ },
+ {
+  "n": 17,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Most claims rest on a single low-reliability discovery source (tier C).",
+  "cites": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   16,
+   17
+  ]
+ }
+]

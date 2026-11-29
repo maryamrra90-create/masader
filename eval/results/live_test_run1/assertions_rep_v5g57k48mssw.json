@@ -1,0 +1,238 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, a Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+  "cites": [
+   71
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, the killings are the latest in a series of near daily Israeli attacks against what Israel says are Hamas targets.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Doctors said an Israeli strike in Gaza City killed Mohammed Abu al-Ouf.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, and as reported by doctors, an Israeli strike in Gaza City killed Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, together with his wife and two teenage daughters.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, Naeem Abu Nahel, who had been Hamas internal security chief for two months, was killed in an Israeli air strike in Gaza.",
+  "cites": [
+   87
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+  "cites": [
+   88
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The assertion says the characterisation is carried by two independent outlets, which the cited claim (a single Oxfam statement from BBC) does not support; it adds an unsupported corroboration fact.",
+  "text": "Naeem Abu Nahel was killed in an Israeli air strike in Gaza.",
+  "cites": [
+   87
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, an Oxfam report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+  "cites": [
+   75
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli attacks against what Israel says are Hamas targets occur in a series of near daily strikes.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Israeli attacks have turned Gaza into a 'toxic wasteland'.",
+  "cites": [
+   74
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "There are signs of possible contamination across almost all of Gaza.",
+  "cites": [
+   74,
+   75
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Children from Gaza have arrived in the United Kingdom for treatment.",
+  "cites": [
+   73
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "Eight Palestinians were killed in Israeli strikes on Gaza, according to BBC News.",
+  "cites": [
+   71
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday, according to BBC News.",
+  "cites": [
+   88
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; speaker_mismatch",
+  "text": "Wars jeopardise food aid for 7.3 million more people.",
+  "cites": [
+   78,
+   80
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel says its near daily attacks target Hamas targets.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Jared Kushner said Israel could become a global pariah if it continues its current course in Gaza, according to a low-reliability GDELT listing.",
+  "cites": [
+   89
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Minister McConalogue said the situation in Gaza remains dire, according to a low-reliability GDELT listing.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Qatar urged restraint and dialogue amid US-Iran tensions and said diplomacy is the only viable path, according to a low-reliability GDELT listing.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "Diplomacy is the only viable path amid US-Iran tensions.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 21,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Strikes on senior Hamas security figures occurred alongside a stated US push for a ceasefire plan.",
+  "cites": [
+   70,
+   77,
+   87
+  ]
+ },
+ {
+  "n": 22,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The US-push claim rests on a single low-reliability source.",
+  "cites": [
+   70,
+   77,
+   87
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "A GDELT listing says Israel is intensifying assassinations while the US urges Netanyahu to proceed with a ceasefire plan, but this rests on a single low-reliability source and is not independently confirmed.",
+  "cites": [
+   70
+  ]
+ }
+]

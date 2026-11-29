@@ -1,4 +1,4 @@
-"""Evidence labels, reliability reasons and the rule part of the output validator (rules-1.2.0).
+"""Evidence labels, reliability reasons and the rule part of the output validator (rules-1.3.0).
 
 Carried over unchanged from validation experiment E3 (architecture I.4), where the 20 A15 cases pass;
 the same cases run as unit tests in tests/unit/test_rules_a15.py.
@@ -16,8 +16,11 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 
-RULE_VERSION = "rules-1.2.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
+RULE_VERSION = "rules-1.3.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
 # 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
+# 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker; attribution is
+#      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check and
+#      an attribution to it is not a wrong speaker; "Iran" and "Iran's security chief" are one speaker
 #                               1.1.1: reason wording only (no stray comma without an official source); labels unchanged
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
 MONTHS = ("January February March April May June July August September October November December").split()
@@ -45,6 +48,7 @@ class Claim:
     speaker: str | None = None
     party_to_dispute: bool = False   # figure given by a party about the other side
     passages: list[str] = field(default_factory=list)
+    outlets: list[str] = field(default_factory=list)   # naming a source is not a number "not in the evidence"
 
 
 @dataclass
@@ -142,13 +146,30 @@ def _months(s: str) -> set[str]:
     return {m for m in MONTHS if re.search(rf"\b{m}\b", s)}
 
 
-def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, Label]) -> list[str]:
-    """Return the reasons the assertion fails; [] means it passes to the LLM support check."""
+_TITLE = re.compile(r"\b(president|prime minister|minister|king|crown prince|sheikh|emir|dr|mr|mrs|ms|the)\b\.?", re.I)
+
+
+def same_speaker(a: str, b: str) -> bool:
+    """One speaker named two ways: "Zelenskyy" and "Volodymyr Zelenskyy", "President Erdogan" and "Erdogan".
+    The words of the shorter name (titles and "the" removed) must all appear in the longer one."""
+    wa, wb = (set(re.findall(r"[\w-]+", re.sub(r"['\u2019]s\b", "", _TITLE.sub(" ", x)).lower())) for x in (a, b))
+    if not wa or not wb:
+        return a.strip().lower() == b.strip().lower()
+    return wa <= wb or wb <= wa
+
+
+def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, Label], *,
+                    attributed: bool = False) -> list[str]:
+    """Return the reasons the assertion fails; [] means it passes to the LLM support check.
+
+    attributed=True: the brief sentence the assertion was split from carries the attribution (rules-1.3.0);
+    the attribution is a property of the published sentence, and the split assertion may restate only its
+    content."""
     fails = []
     cited = [claims[i] for i in a.cited if i in claims]
     if not cited:                                                    # step 2
         return ["no_citation"]
-    support_text = " ".join([c.text for c in cited] + [p for c in cited for p in c.passages])
+    support_text = " ".join([c.text for c in cited] + [p for c in cited for p in c.passages] + [o for c in cited for o in c.outlets])
     extra_nums = _numbers(a.text) - _numbers(support_text)          # step 3
     if extra_nums:
         fails.append(f"number_not_in_evidence:{sorted(extra_nums)}")
@@ -156,7 +177,8 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
     if extra_months:
         fails.append(f"date_not_in_evidence:{sorted(extra_months)}")
     speakers = {c.speaker for c in cited if c.speaker}
-    if a.speaker and speakers and a.speaker not in speakers:
+    outlets = {o for c in cited for o in c.outlets}
+    if a.speaker and speakers and not any(same_speaker(a.speaker, s) for s in speakers | outlets):
         fails.append("speaker_mismatch")
     for i in a.cited:                                                # step 5: wording must match the label
         lab = labels.get(i)
@@ -164,7 +186,7 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
             continue
         if lab.label == "insufficient":
             fails.append("cites_insufficient_claim")
-        if lab.attribution_required and not ATTRIB.search(a.text):
+        if lab.attribution_required and not attributed and not ATTRIB.search(a.text):
             fails.append("attribution_missing")
         if lab.label == "disputed" and len(a.cited) < 2:
             fails.append("disputed_without_other_version")

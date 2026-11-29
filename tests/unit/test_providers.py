@@ -21,11 +21,16 @@ def test_source_text_cannot_close_or_forge_a_source_block():
 
 
 def test_provider_schema_strips_bounds_and_rewrites_nullable():
-    s = P.provider_schema(SCHEMAS["extractor"])
-    claims = s["properties"]["claims"]
-    assert "maxItems" not in claims
+    s = P.provider_schema(SCHEMAS["planner"])
+    assert "maxItems" not in s["properties"]["questions"]
+    assert "maxItems" in SCHEMAS["planner"]["properties"]["questions"]          # the original is untouched
+    claims = P.provider_schema(SCHEMAS["extractor"])["properties"]["claims"]
     assert claims["items"]["properties"]["speaker"] == {"anyOf": [{"type": "string"}, {"type": "null"}]}
-    assert "maxItems" in SCHEMAS["extractor"]["properties"]["claims"]          # the original is untouched
+
+
+def test_extractor_schema_leaves_the_claim_limit_to_the_stage():
+    # the stage keeps claims_per_call_max; a schema bound the provider cannot enforce made valid answers fail (D-28)
+    assert "maxItems" not in SCHEMAS["extractor"]["properties"]["claims"]
 
 
 class FakeMessages:

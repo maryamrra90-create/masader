@@ -1,0 +1,216 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Operations came to a halt after an attack on the Jazan Aramco refinery.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The attack on the Jazan Aramco refinery killed one person.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Houthis struck Saudi oil infrastructure.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Riyadh intensified attacks on Yemen.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "At least 11 people were injured in a Houthi attack on the Saudi PIF Tower.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Saudi Arabia intercepted missiles from Houthis.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Markets and restaurants in Riyadh remain busy despite the Houthi strikes.",
+  "cites": [
+   37
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Four parties are set to compete for a major Saudi Aramco gas expansion project.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Brent crude dipped below $91 on November 25.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Traders weighed new attacks and rising supply when Brent crude dipped below $91 on November 25.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Eleven people were hurt when a skyscraper in the Saudi capital was struck.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Houthis claimed attacks on Riyadh and Saudi energy facilities.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Houthis claimed to have carried out strikes on a Saudi refinery.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Houthis claimed to have carried out strikes on a district of Riyadh.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The US military said it disabled another ship that tried to breach a naval blockade on Iranian ports.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom, according to BBC News - Middle East.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Nepal confirmed the death of one of its citizens amid escalating attacks in Saudi Arabia.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 19,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Attacks on Saudi energy sites included a refinery strike that reportedly halted operations.",
+  "cites": [
+   18,
+   19,
+   28
+  ]
+ },
+ {
+  "n": 20,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Attacks on Saudi energy sites included a refinery strike that reportedly killed one person.",
+  "cites": [
+   18,
+   19,
+   28
+  ]
+ },
+ {
+  "n": 21,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Oil notched its first weekly gain in November on supply fears amid the Middle East war.",
+  "cites": [
+   34
+  ]
+ }
+]

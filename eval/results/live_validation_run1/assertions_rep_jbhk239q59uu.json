@@ -1,0 +1,166 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iranian and Iraqi officials discussed bilateral security cooperation.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iran's security chief warned against foreign interference in economic ties between Iran and Iraq.",
+  "cites": [
+   70,
+   71
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iran warned Iraq against becoming a tool of Donald Trump.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "An Iranian security delegation visited Iraq.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq's prime minister ordered a ministry to manage oilfields in areas under Kurdish control.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Kurds rejected the move to manage oilfields in Kurdish-controlled areas.",
+  "cites": [
+   77
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Iraqi federal government is moving to take border control from the northern Kurds.",
+  "cites": [
+   75
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A senior ISIS leader was killed in eastern Iraq.",
+  "cites": [
+   78
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An ISIS attack in northeastern Syria killed two security personnel.",
+  "cites": [
+   73
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "An ISIS attack in northeastern Syria killed two security personnel, according to GDELT DOC 2.0.",
+  "cites": [
+   73
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump backs Iraqi PM al-Zaidi's efforts to assert state authority throughout Iraq to curb oil smuggling.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 12,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump backs Iraqi PM al-Zaidi's efforts to end corruption in Iraq.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iran has warned Iraq against adopting Trump policies.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iran's security chief warned against foreign interference in economic ties with Iraq.",
+  "cites": [
+   70
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq is under competing pressure from Tehran and Washington.",
+  "cites": [
+   72,
+   76,
+   79
+  ]
+ },
+ {
+  "n": 16,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "There is a widening federal-Kurdish contest over resources.",
+  "cites": [
+   75,
+   77
+  ]
+ }
+]

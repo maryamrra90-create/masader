@@ -12,6 +12,7 @@ from __future__ import annotations
 from ... import config
 from ...gateway.client import base_model
 from ...rules import Assertion, check_assertion
+from ...rules.evidence_rules import ATTRIB
 from ..kit import Ctx, StageResult, run_calls
 from .brief import labelled_claims, rule_inputs
 from .write import WRITER_FIELDS
@@ -30,12 +31,19 @@ def _evidence(cites: list[int], by_id: dict[int, dict]) -> list[str]:
     return out
 
 
-def _check(ctx: Ctx, assertions: list[dict], by_id, cmap, lmap, exclude) -> dict[int, list[str]]:
+def _attributed(a: dict, sentences: dict) -> bool:
+    """The brief sentence this assertion was split from (same section, a shared citation) carries an attribution."""
+    return any(set(a["cites"]) & set(s.get("cites") or []) and ATTRIB.search(s.get("text") or "")
+               for s in sentences.get(a["section"], []))
+
+
+def _check(ctx: Ctx, assertions: list[dict], by_id, cmap, lmap, exclude, sentences: dict | None = None) -> dict[int, list[str]]:
     """Rule check, then support check for those that pass the rules. Returns {n: fail reasons}."""
     fails = {}
     for a in assertions:
         cites = [int(x) for x in a["cites"] if isinstance(x, int)]
-        fails[a["n"]] = check_assertion(Assertion(a["n"], a["section"], a["text"], cites, a.get("speaker")), cmap, lmap)
+        fails[a["n"]] = check_assertion(Assertion(a["n"], a["section"], a["text"], cites, a.get("speaker")), cmap, lmap,
+                                        attributed=bool(sentences) and _attributed(a, sentences))
     to_support = [a for a in assertions if not fails[a["n"]]]
     if to_support:
         payload = {"assertions": [{"n": a["n"], "text": a["text"], "cites": a["cites"],
@@ -63,7 +71,7 @@ def run(ctx: Ctx) -> StageResult:
         return StageResult({"sections": {"what_to_watch": watch}, "assertions": [], "removed_share": 0.0})
     exclude = (base_model(draft.get("writer_model")),) if draft.get("writer_model") else ()
     assertions = run_calls(ctx, "splitter", [{"sections": {k: sections.get(k, []) for k in CHECKED}}])[0].output["assertions"]
-    fails = _check(ctx, assertions, by_id, cmap, lmap, exclude)
+    fails = _check(ctx, assertions, by_id, cmap, lmap, exclude, sections)
     final = {a["n"]: dict(a, result="pass", fail_reason=None) for a in assertions if not fails[a["n"]]}
     failing = [a for a in assertions if fails[a["n"]]]
     if failing:

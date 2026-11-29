@@ -43,7 +43,12 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
-OUT = ROOT / "eval" / "results" / "live"
+EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
+if EVAL_SET not in ("final_test", "development", "validation", "seeded_only"):
+    raise SystemExit(f"EVAL_SET must be final_test, development, validation or seeded_only, not {EVAL_SET!r}")
+SEEDED_ONLY = EVAL_SET == "seeded_only"      # only the seeded-error test (with the live support check) and its spend
+SUFFIX = "" if EVAL_SET == "final_test" else f"_{EVAL_SET}"
+OUT = ROOT / "eval" / "results" / f"live{SUFFIX}"
 JUDGE_MODEL = "claude-opus-5-5"
 JUDGE_PRICE = (4.00, 20.00)          # US$ per million input / output tokens (list price, Nov 2026)
 
@@ -93,7 +98,8 @@ def verify_sets() -> dict:
 
 
 def final_test() -> list[dict]:
-    with open(SETS / "final_test.csv", newline="") as f:
+    """The requests of the chosen set (EVAL_SET); prompts and rules are tuned only on development / validation."""
+    with open(SETS / f"{EVAL_SET}.csv", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -109,7 +115,7 @@ def preflight() -> dict:
         try:
             out[m] = client.models.retrieve(m).display_name
         except anthropic.AuthenticationError as e:
-            raise SystemExit("the Anthropic API rejected the key (check the ANTHROPIC_API_KEY secret)") from e
+            raise SystemExit(f"the Anthropic API rejected the key (HTTP {e.status_code}: {getattr(e, 'message', '')[:200]}); check the secret") from e
         except anthropic.APIError as e:
             out[m] = f"unavailable: {type(e).__name__}"
     return {"models": out}
@@ -168,6 +174,11 @@ def report_detail(rid: str) -> dict:
         calls = c.execute("SELECT role, model, outcome, input_tokens, output_tokens, cost_usd, latency_ms FROM ai_calls "
                           "WHERE report_id=%s ORDER BY id", (rid,)).fetchall()
         asr = c.execute("SELECT result, count(*) AS n FROM report_assertions WHERE report_id=%s GROUP BY result", (rid,)).fetchall()
+        every = c.execute("SELECT assertion_no AS n, section, result, fail_reason, text, cited_claim_ids AS cites "
+                          "FROM report_assertions WHERE report_id=%s ORDER BY assertion_no", (rid,)).fetchall()
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"assertions_{rid}.json").write_text(json.dumps([dict(a, cites=list(a["cites"])) for a in every], indent=1, default=str))
+    with pool().connection() as c:
         labels = c.execute("SELECT l.label::text AS label, count(*) AS n FROM claim_labels l JOIN claims cl ON cl.id=l.claim_id "
                            "WHERE cl.report_id=%s GROUP BY 1", (rid,)).fetchall()
     return {"report_id": rid, "status": rep["status"] if rep else None, "cost_usd": float(rep["cost_usd"]) if rep else None,
@@ -177,7 +188,8 @@ def report_detail(rid: str) -> dict:
             "calls": len(calls), "calls_by_outcome": _count(c["outcome"] for c in calls),
             "models": sorted({c["model"] for c in calls}),
             "assertions": {a["result"]: a["n"] for a in asr}, "claim_labels": {x["label"]: x["n"] for x in labels},
-            "notes": rep["notes"] if rep else None}
+            "notes": rep["notes"] if rep else None,
+            "fail_reasons": _count((a["fail_reason"] or "").split(":")[0] for a in every if a["result"] != "pass")}
 
 
 def _count(xs) -> dict:
@@ -367,14 +379,16 @@ def main() -> dict:
     if settings.model_mode != "live" or not settings.anthropic_api_key:
         raise SystemExit("live_eval.py needs MODEL_MODE=live and ANTHROPIC_API_KEY (from .env or a CI secret)")
     started = dt.datetime.now(dt.UTC)
-    out: dict = {"what": "live evaluation: real Claude calls, real sources, independent judge", "config_dir": "config/ with live sources on"}
+    out: dict = {"what": "live evaluation: real Claude calls, real sources, independent judge", "config_dir": "config/ with live sources on",
+                 "eval_set": EVAL_SET}
     step("frozen_sets", verify_sets, out)
     step("preflight", preflight, out)
-    requests = final_test()
     prepare()
     client, key = client_and_key()
-    step("real_sources", lambda: ingest_real(requests), out)
-    step("real_requests", lambda: real_requests(requests, client, key), out)
+    if not SEEDED_ONLY:
+        requests = final_test()
+        step("real_sources", lambda: ingest_real(requests), out)
+        step("real_requests", lambda: real_requests(requests, client, key), out)
     import seeded_errors
     step("seeded_errors", lambda: {k: {x: v[x] for x in ("caught", "seeded_total", "detection_rate", "detection_ci95_wilson",
                                                            "good_blocked", "good_total", "false_block_rate", "by_type", "report_id")
@@ -385,13 +399,15 @@ def main() -> dict:
         out["corpus_report"] = report_detail(corpus_rid)
         save_brief(client, key, corpus_rid, "brief_hormuz_corpus")
         ids["HORMUZ_CORPUS"] = corpus_rid
-    step("judge", lambda: judge(ids), out)
+    if not SEEDED_ONLY:
+        step("judge", lambda: judge(ids), out)
     step("spend", lambda: spend(started), out)
-    step("embeddings", embeddings, out)
-    save("live_eval", out)
+    if not SEEDED_ONLY:
+        step("embeddings", embeddings, out)
+    save(f"live_eval{SUFFIX}", out)
     return out
 
 
 if __name__ == "__main__":
     main()
-    print(f"results in {RESULTS.relative_to(ROOT)}/live_eval.json")
+    print(f"results in {RESULTS.relative_to(ROOT)}/live_eval{SUFFIX}.json")

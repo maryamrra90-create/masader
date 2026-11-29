@@ -26,7 +26,7 @@ SCHEMAS: dict[str, dict] = {
         "queries_en": _STRS,
         "queries_ar": _STRS,
     }),
-    "extractor": _obj({"claims": {"type": "array", "maxItems": 8, "items": _obj({
+    "extractor": _obj({"claims": {"type": "array", "items": _obj({             # the stage keeps claims_per_call_max (D-28)
         "text": _STR,
         "type": {"enum": ["fact", "attributed", "opinion", "forecast", "other"]},
         "speaker": {"type": ["string", "null"]},

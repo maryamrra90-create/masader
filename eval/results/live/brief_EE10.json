@@ -1,0 +1,652 @@
+{
+ "notes": [],
+ "title": "Gold prices",
+ "method": {
+  "claims": 22,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 22,
+   "low_reliability": 22
+  },
+  "simulated": false,
+  "assertions": 28,
+  "candidates": 74,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 65,
+  "items_in_window": 330,
+  "assertions_removed": 5,
+  "duplicates_grouped": 9,
+  "assertions_rewritten": 6,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-11-22"
+ },
+ "version": 1,
+ "cost_usd": 0.21601,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Gold prices rebounded on November 24 after a sharp crash, with 24K gold rising to ₹1.26 lakh and 22K gold at ₹1.16 lakh.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-november-24-gold-prices-rebound-after-sharp-crash-24k-gold-rises-to-126-lakh-22k-at-116-lakh-check-citywise-rates-1820014085-1",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 106,
+     "passage": "Gold Prices Rebound After Sharp Crash ; 24K Gold Rises to ₹1 . 26 Lakh , 22K at ₹1 . 16 Lakh",
+     "verdict": "supports",
+     "published": "2026-11-24T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 96
+    }
+   ],
+   "claim_id": 20,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Gold prices in India crashed by more than ₹4,000, according to a headline published on 26 November 2026.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.jagranjosh.com/general-knowledge/gold-rate-today-gold-prices-crash-over-4000-in-india-will-the-yellow-metal-lose-more-shine-check-24k-rates-in-20-cities-and-30day-trend-1820014155-1",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 115,
+     "passage": "Gold Prices Crash Over ₹4 , 000 in India",
+     "verdict": "supports",
+     "published": "2026-11-26T04:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 105
+    }
+   ],
+   "claim_id": 26,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "The gold price rebounded 3.9% after a steep weekly drop as buyers returned.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.naturalnews.com/2026-11-24-gold-rebounds-after-steep-weekly-drop.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 104,
+     "passage": "Gold Price Rebounds 3 . 9 % After Steep Weekly Drop as Buyers Return",
+     "verdict": "supports",
+     "published": "2026-11-25T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 94
+    }
+   ],
+   "claim_id": 30,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "MCX gold rate jumped on 27 November 2026 but remains 31% below its record high.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.livemint.com/market/commodities/gold-price-today-27-november-2026-mcx-gold-rate-jumps-but-still-31-down-from-record-high-is-it-the-right-time-to-buy-11795752383038.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 110,
+     "passage": "MCX gold rate jumps but still 31 % down from record high",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 100
+    }
+   ],
+   "claim_id": 25,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Gold held its decline as US tariff plans reinforced rate-hike bets.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-silver-price-today-live-updates-mcx-gold-silver-liveblog-14088337.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 105,
+     "passage": "Gold holds decline amid US tariff plans reinforce rate - hike bets",
+     "verdict": "supports",
+     "published": "2026-11-25T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 95
+    }
+   ],
+   "claim_id": 37,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Gold soared as Trump's stance on diplomacy in the Iran crisis clouded concerns about a Fed rate hike.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.rttnews.com/3718745/gold-soars-as-trump-s-stance-on-diplomacy-in-iran-crisis-clouds-fed-rate-hike-concerns.aspx",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 145,
+     "passage": "Gold Soars As Trump Stance On Diplomacy In Iran Crisis Clouds Fed Rate Hike Concerns",
+     "verdict": "supports",
+     "published": "2026-11-27T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    }
+   ],
+   "claim_id": 40,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Gold and silver prices recovered, but risks of a Fed rate hike persist.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 138,
+     "passage": "Gold and silver prices recover , but Fed rate - hike risks persist",
+     "verdict": "supports",
+     "published": "2026-11-28T08:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 124
+    }
+   ],
+   "claim_id": 29,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "The price of 10g of gold in India has fallen by Rs 51,700 from its January peaks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://economictimes.indiatimes.com/wealth/invest/rs-51700-fall-in-mcx-10g-gold-rate-price-today-from-january-peaks-should-you-invest-now/articleshow/136166158.cms",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 116,
+     "passage": "Rs 51 , 700 fall in 10g gold price from January peaks",
+     "verdict": "supports",
+     "published": "2026-11-26T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 106
+    }
+   ],
+   "claim_id": 33,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Gold finance stocks such as Manappuram and Muthoot Finance gained up to 4% as MCX gold prices recovered.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.livemint.com/market/stock-market-news/gold-finance-stocks-rally-manappuram-muthoot-finance-gain-up-to-4-as-mcx-gold-prices-recover-which-stock-to-buy-11795754757869.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 99,
+     "passage": "Manappuram , Muthoot Finance gain up to 4 % as MCX gold prices recover",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 89
+    }
+   ],
+   "claim_id": 28,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Gold price in Pakistan fell by Rs2,300 per tola.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://pakobserver.net/gold-price-in-pakistan-falls-by-rs2300-per-tola/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 98,
+     "passage": "Gold price in Pakistan falls by Rs2 , 300 per tola",
+     "verdict": "supports",
+     "published": "2026-11-28T10:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 88
+    }
+   ],
+   "claim_id": 34,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "An expert sees gold reaching ₹1.50 lakh in one year.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 103,
+     "passage": "expert sees ₹1 . 50 lakh in one year",
+     "verdict": "supports",
+     "published": "2026-11-28T08:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 93
+    }
+   ],
+   "claim_id": 24,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "Theo Iggy Ioppe argues that the gold selloff is sowing the seeds of its next rally.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.kitco.com/news/article/2026-11-24/golds-selloff-sowing-seeds-its-next-rally-theos-iggy-ioppe",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 126,
+     "passage": "Gold selloff is sowing the seeds of its next rally – Theo Iggy Ioppe",
+     "verdict": "supports",
+     "published": "2026-11-24T23:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 114
+    }
+   ],
+   "claim_id": 41,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f13",
+   "text": "The Reserve Bank of India stepped up scrutiny of gold loans because a bullion rout signals borrower stress.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.business-standard.com/finance/news/rbi-checks-gold-loan-collateral-cover-amid-sharp-fall-in-bullion-prices-126112800358_1.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 125,
+     "passage": "RBI steps up gold loan scrutiny as bullion rout signals borrower stress",
+     "verdict": "supports",
+     "published": "2026-11-28T08:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 113
+    }
+   ],
+   "claim_id": 38,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f14",
+   "text": "Gold edged lower as markets awaited US inflation data.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.aawsat.com/business/5344936-gold-edges-lower-markets-await-us-inflation-data",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 121,
+     "passage": "Gold Edges Lower as Markets Await US Inflation Data",
+     "verdict": "supports",
+     "published": "2026-11-24T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 109
+    }
+   ],
+   "claim_id": 32,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f15",
+   "text": "Lenders are demanding extra collateral on gold loans as bullion prices fall and repayments slip.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.livemint.com/market/commodities/why-your-gold-loan-terms-may-get-tougher-lenders-demand-extra-collateral-as-bullion-prices-fall-and-repayments-slip-11795867754945.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 113,
+     "passage": "Lenders demand extra collateral as bullion prices fall and repayments slip",
+     "verdict": "supports",
+     "published": "2026-11-28T13:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 103
+    }
+   ],
+   "claim_id": 31,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f16",
+   "text": "Gold held steady ahead of US inflation data.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279453126/gold-holds-steady-ahead-of-us-inflation-data",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 140,
+     "passage": "Gold holds steady ahead of US inflation data",
+     "verdict": "supports",
+     "published": "2026-11-25T05:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 126
+    }
+   ],
+   "claim_id": 39,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "An expert said gold could reach ₹1.50 lakh in one year, according to GDELT DOC 2.0.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "Theo Iggy Ioppe argued that the gold selloff is sowing the seeds of its next rally, according to GDELT DOC 2.0.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, the Reserve Bank of India stepped up scrutiny of gold loans because a bullion rout signals borrower stress.",
+    "findings": [
+     "f13"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to GDELT DOC 2.0, reasons cited for gold's moves over the week included US tariff plans reinforcing rate-hike bets, Trump's stance on Iran diplomacy clouding Fed rate-hike concerns, and awaited US inflation data.",
+    "findings": [
+     "f5",
+     "f6",
+     "f14"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, lenders are demanding extra collateral on gold loans as bullion prices fall and repayments slip, which may point to stress in gold-backed lending.",
+    "findings": [
+     "f15"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Gold prices rebounded on November 24 after a sharp crash.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "24K gold rose to ₹1.26 lakh.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "22K gold was at ₹1.16 lakh.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Gold prices in India crashed by more than ₹4,000.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "A headline was published on 26 November 2026 about the gold price crash in India.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The gold price rebounded 3.9%.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The gold price rebounded after a steep weekly drop as buyers returned.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "MCX gold rate jumped on 27 November 2026.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Gold held its decline as US tariff plans reinforced rate-hike bets.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Gold soared as Trump's stance on diplomacy in the Iran crisis clouded concerns about a Fed rate hike.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Gold and silver prices recovered.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Risks of a Fed rate hike persist.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "US inflation data could influence gold, since GDELT DOC 2.0 reported gold edging lower and holding steady ahead of the release.",
+    "findings": [
+     "f14",
+     "f16"
+    ]
+   },
+   {
+    "text": "Fed rate-hike expectations may remain a driver, as GDELT DOC 2.0 reported that rate-hike risks persist.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Further pressure on gold-backed lending could emerge, given the collateral demands and RBI scrutiny reported by GDELT DOC 2.0.",
+    "findings": [
+     "f15",
+     "f13"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "According to GDELT DOC 2.0, the price of 10g of gold in India has fallen by Rs 51,700 from its January peaks.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "MCX gold remains 31% below its record high.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "MCX gold jumped on 27 November 2026.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Gold finance stocks such as Manappuram and Muthoot Finance gained up to 4%.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "MCX gold prices recovered.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "The gold price in Pakistan fell by Rs2,300 per tola.",
+    "findings": [
+     "f10"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "How did gold prices move in the last 7 days, and what reasons were given?"
+ ],
+ "report_id": "rep_mvg7rnqpfqhr",
+ "duration_s": 42,
+ "request_id": "req_atvwpde55sa4",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:42:02.712659+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

@@ -1,0 +1,208 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Drones hit a UN building in Khartoum.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Drones hit a residential area in Khartoum.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Drone strikes hit homes in Khartoum.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Drone strikes hit a UN facility in Khartoum.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The civilian toll in Sudan is rising.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Fighting in Sudan is pushing families across the border.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The war in Sudan is stealing the childhood of millions.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The war in Sudan is creating a lost generation.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Around 19 civilians were killed in drone attacks in south-eastern Sudan.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['25']; speaker_mismatch; no rewrite returned",
+  "text": "The newest report on the drone attacks is dated 25 November.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 12,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Sudan accused South Sudan of backing the RSF.",
+  "cites": [
+   40
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Sudan accused other neighbouring countries of backing the RSF.",
+  "cites": [
+   40
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The Sudanese army accuses the RSF of executing captured soldiers in Blue Nile.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Saudi Arabia condemned drone strikes on Sudan's capital.",
+  "cites": [
+   44
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "The drone strikes on Sudan's capital hit a UN building.",
+  "cites": [
+   44
+  ]
+ },
+ {
+  "n": 17,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Drone strikes hit a UN facility in Khartoum.",
+  "cites": [
+   39,
+   49,
+   50
+  ]
+ },
+ {
+  "n": 18,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The Sudanese Army reportedly rejected an Ethiopian proposal to end the war.",
+  "cites": [
+   39,
+   49,
+   50
+  ]
+ },
+ {
+  "n": 19,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Families are crossing the border amid fighting.",
+  "cites": [
+   40,
+   41
+  ]
+ },
+ {
+  "n": 20,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Sudan has accused neighbouring countries of backing the RSF.",
+  "cites": [
+   40,
+   41
+  ]
+ }
+]
