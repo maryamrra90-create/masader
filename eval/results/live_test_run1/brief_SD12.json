@@ -1,0 +1,351 @@
+{
+ "notes": [
+  "in review: 24 of 28 assertions (86%) failed validation, more than 20%"
+ ],
+ "title": "The UN Security Council and the Middle East",
+ "method": {
+  "claims": 31,
+  "labels": {
+   "disputed": 1,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 30,
+   "low_reliability": 26
+  },
+  "simulated": false,
+  "assertions": 28,
+  "candidates": 79,
+  "items_kept": 40,
+  "config_hash": "cfg-7034cfc42988",
+  "rule_version": "rules-1.2.0",
+  "claims_merged": 4,
+  "origin_groups": 63,
+  "items_in_window": 412,
+  "assertions_removed": 24,
+  "duplicates_grouped": 16,
+  "assertions_rewritten": 3,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.28036,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "An Israeli air strike killed Naeem Abu Nahel, the Hamas internal security chief in Gaza, who had been in the post for two months.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Naeem Abu Nahel, who had been in the post for two months",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": true,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 47,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": true,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 48,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "The Iran-backed Houthis are gaining ground in Yemen, and their advance could have dangerous consequences.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 51,
+     "passage": "The Iran-backed Houthis are gaining ground and their advance could have dangerous consequences, writes the BBC's security correspondent.",
+     "verdict": "supports",
+     "published": "2026-11-16T21:40:07+00:00",
+     "first_hand": true,
+     "origin_group": 41
+    }
+   ],
+   "claim_id": 45,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 16 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Turkey said Israel could use Druze tensions to justify a Syria operation.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.middle-east-online.com/en/turkey-says-israel-could-use-druze-tensions-justify-syria-operation",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 107,
+     "passage": "Turkey says Israel could use Druze tensions to justify Syria operation",
+     "verdict": "supports",
+     "published": "2026-11-22T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 95
+    }
+   ],
+   "claim_id": 62,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "The head of the World Food Programme warned the UN Security Council that a triple chokepoint is driving up hunger.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://allafrica.com/stories/202611240146.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 271,
+     "passage": "Africa : WFP Chief Warns UN Security Council That Triple Chokepoint Is Driving Up Hunger",
+     "verdict": "supports",
+     "published": "2026-11-24T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 212
+    }
+   ],
+   "claim_id": 39,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "The eastern Libyan authorities have ordered an inquiry into an explosion on a Russian ship.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.inquisitr.com/libya-inquiry-russian-ship-explosion/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 328,
+     "passage": "Libya east orders inquiry into Russian ship explosion",
+     "verdict": "supports",
+     "published": "2026-11-22T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 251
+    }
+   ],
+   "claim_id": 55,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Libya's eastern government suspects a drone attack caused an explosion on a Russian ship in Benghazi.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.arabnews.com/middle-east/libyas-eastern-government-suspects-drone-attack-caused-explosion-on-russian-ship-in-benghazi-3013570",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 358,
+     "passage": "Libya eastern government suspects drone attack caused explosion on Russian ship in Benghazi",
+     "verdict": "supports",
+     "published": "2026-11-22T18:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 277
+    }
+   ],
+   "claim_id": 63,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "The US is discussing military training for Syrian forces.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/middle-east/article-915877",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 95,
+     "passage": "US discussing military training for Syrian forces",
+     "verdict": "supports",
+     "published": "2026-11-23T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "https://www.algemeiner.com/2026/11/23/us-discussing-military-training-syrian-forces/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 96,
+     "passage": "US discussing military training for Syrian forces",
+     "verdict": "supports",
+     "published": "2026-11-24T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "https://www.zerohedge.com/geopolitical/us-weighs-military-training-syrian-army-despite-massacres-alawites-christians-druze",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 137,
+     "passage": "US Weighs Military Training for Syrian Army Despite Massacres of Alawites , Christians & Druze",
+     "verdict": "supports",
+     "published": "2026-11-24T05:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 121
+    }
+   ],
+   "claim_id": 69,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "A BBC security correspondent said the Iran-backed Houthis are gaining ground in Yemen and that their advance could have dangerous consequences.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Turkey said Israel could use Druze tensions to justify a Syria operation.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to BBC News, an Israeli air strike killed Naeem Abu Nahel, the Hamas internal security chief in Gaza, who had been in the post for two months.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to BBC News, seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What did the UN Security Council discuss or decide about the Middle East in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Whether the Security Council holds further sessions on hunger or Gaza that could be confirmed by higher-tier sources.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Whether the inquiry ordered by eastern Libyan authorities into the Benghazi explosion yields findings on its cause.",
+    "findings": [
+     "f6",
+     "f7"
+    ]
+   },
+   {
+    "text": "Whether the US discussions on military training for Syrian forces lead to any formal announcement.",
+    "findings": [
+     "f8"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-7034cfc42988",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.0",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.0",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.0"
+ },
+ "questions": [
+  "What did the UN Security Council discuss or decide about the Middle East in the last 7 days?"
+ ],
+ "report_id": "rep_ieathfxcr9w8",
+ "duration_s": 45,
+ "request_id": "req_xgnjd93yixad",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T06:50:58.574473+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

@@ -1,0 +1,208 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "None of the checked claims concerns Egypt's economy, currency or IMF programme.",
+  "cites": [
+   1,
+   2,
+   5
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The available material is thin.",
+  "cites": [
+   1,
+   2,
+   5
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, at least seven people died when two trains collided in Egypt, causing several carriages to derail and fall down an embankment.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Piyush Goyal ended his visit to Egypt.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Discussions on a proposed CEPA are to begin.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "At least seven people died when two trains collided in Egypt.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Two trains collided in Egypt, causing several carriages to derail and fall down an embankment.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Egypt denies that a military expert withdrew from Libya.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Egypt denies a rift with the LNA.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Zelenskyy confirmed that Ukrainian naval drones sank the Russian warship Merkury in Libya.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "A Russian military flotilla bound for Libya turned around after a warship was sunk on November 22.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, at least seven people died in the Egyptian train collision.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['8']; no rewrite returned",
+  "text": "The newest BBC News report on the train collision is dated 8 November.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egypt said it denies that a military expert withdrew from Libya.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egypt said it denies a rift with the LNA.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Ukraine has no intention of spreading the war to Libya.",
+  "cites": [
+   7
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Libya's eastern government suspects a drone attack caused an explosion on a Russian ship in Benghazi.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Zelenskyy confirmed that Ukrainian naval drones sank the Russian warship Merkury.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 19,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The checked claims contain nothing on the IMF programme, the Egyptian pound or macroeconomic data.",
+  "cites": [
+   1,
+   2,
+   5
+  ]
+ },
+ {
+  "n": 20,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The proposed CEPA discussions following Goyal's visit rest on a single low-reliability source.",
+  "cites": [
+   1
+  ]
+ }
+]

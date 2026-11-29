@@ -1,0 +1,205 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "An Islamic State attack in northeastern Syria killed two security personnel.",
+  "cites": [
+   22,
+   24
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Syrian state media said two Syrian security personnel died.",
+  "cites": [
+   22,
+   24
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Two Syrian security personnel were killed and several injured in an armed attack in Deir ez-Zor.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Syria and Iraq announced the seizure of 400,000 Captagon pills in a joint operation.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to GDELT DOC 2.0 (discovery only), two Syrian security personnel were killed and several were injured in an armed attack in Deir ez-Zor.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Jordan and Uzbekistan reaffirmed support for Syria's unity, sovereignty and stability.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The United States is discussing military training for Syrian forces.",
+  "cites": [
+   34,
+   37
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Israeli forces continue incursions in southern Syria.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Israeli airstrikes hit Lebanon's Bekaa Valley.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The United Kingdom has pledged up to \u00a325 million to support education recovery in Syria.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']; number_not_in_evidence:['2']",
+  "text": "The UK education pledge was reported in a newest report dated 28 November.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: Assertion omits the cited claim that several were injured; it is narrower, not stronger, so it still matches the source, but it drops the injury detail and the claim is only attributed to GDELT as discovery-only, which is consistent with the evidence.",
+  "text": "400,000 Captagon pills were seized in a joint Syria-Iraq operation.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['27']; no rewrite returned",
+  "text": "The Captagon seizure was reported in a newest report dated 27 November.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Two Syrian security personnel were killed in an attack in Deir ez-Zor.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['27']; no rewrite returned",
+  "text": "The Deir ez-Zor attack was reported in a newest report dated 27 November.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The OPCW commended Syria's cooperation in destroying chemical weapons from the ousted regime.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited evidence says Turkey says Israel could use Druze tensions to justify a Syria operation, which is a hedged statement; the assertion as written is consistent with that, but the cited sources only report the claim as Turkey's assertion. Given the cited claim is attributed to Turkey and the assertion states it plainly without attribution, it presents the attributed statement as a fact about Israel's intentions, which is a stronger certainty than the evidence supports.; number_",
+  "text": "Turkey said Israel could use Druze tensions to justify an operation in Syria.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['22']; number_not_in_evidence:['2']",
+  "text": "The Turkey statement was reported in a newest report dated 22 November.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Iran's security chief warned against foreign interference in Iran's economic ties with Iraq.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "An article in The Armenian Mirror - Spectator argued that Syria is becoming unlivable for Christians.",
+  "cites": [
+   36
+  ]
+ }
+]

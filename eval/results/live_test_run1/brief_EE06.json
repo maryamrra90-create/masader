@@ -1,0 +1,147 @@
+{
+ "notes": [
+  "in review: 5 of 8 assertions (62%) failed validation, more than 20%"
+ ],
+ "title": "Suez Canal traffic and revenue",
+ "method": {
+  "claims": 2,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 2,
+   "low_reliability": 0
+  },
+  "simulated": false,
+  "assertions": 8,
+  "candidates": 41,
+  "items_kept": 40,
+  "config_hash": "cfg-7034cfc42988",
+  "rule_version": "rules-1.2.0",
+  "claims_merged": 0,
+  "origin_groups": 35,
+  "items_in_window": 412,
+  "assertions_removed": 5,
+  "duplicates_grouped": 6,
+  "assertions_rewritten": 3,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.05781,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Egyptian authorities arrested a motorist over a tanker crash that killed 31 people.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 40,
+     "passage": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+     "verdict": "supports",
+     "published": "2026-11-26T12:16:06+00:00",
+     "first_hand": false,
+     "origin_group": 30
+    }
+   ],
+   "claim_id": 18,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Officials say the arrested man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 40,
+     "passage": "Officials say the man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
+     "verdict": "supports",
+     "published": "2026-11-26T12:16:06+00:00",
+     "first_hand": false,
+     "origin_group": 30
+    }
+   ],
+   "claim_id": 19,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Officials said, according to BBC News - Middle East, that the arrested man confessed to travelling at speed and clipping the fuel truck while overtaking.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "The checked claims contain no reporting on Suez Canal traffic or revenue; they concern only a tanker crash and an arrest, as reported by BBC News - Middle East.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to BBC News - Middle East, Egyptian authorities arrested a motorist over a tanker crash that killed 31 people.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-7034cfc42988",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.0",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.0",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.0"
+ },
+ "questions": [
+  "What was reported about Suez Canal traffic or revenue in the last 7 days?"
+ ],
+ "report_id": "rep_39hrpnf9rarv",
+ "duration_s": 17,
+ "request_id": "req_ywj9nqns2vxb",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T06:48:59.086365+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

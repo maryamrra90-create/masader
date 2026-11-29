@@ -43,7 +43,7 @@ transaction, fenced on its lease:
 `collect → dedup → extract → verify → label → write → validate → render`
 
 * **cpu stages** (worker-cpu): collect (hybrid keyword + vector retrieval), dedup (exact, near-duplicate and
-  origin grouping), label (evidence rules `rules-1.2.0`), render (JSON + HTML).
+  origin grouping), label (evidence rules `rules-1.3.0`), render (JSON + HTML).
 * **llm stages** (worker-llm): extract claims, verify them against other sources, write the brief, validate
   every sentence (rule checks + an independent support check by a different model than the writer).
 * **gateway**: every call reserves its worst-case cost first (a database CHECK makes overspending
@@ -240,7 +240,7 @@ masader/            application package
   api/              FastAPI app, models, planner, minimal UI
   pipeline/         Celery app, stage protocol (kit.py), stages/, retention
   gateway/          model client, budget reservation, providers (live + simulated)
-  rules/            evidence rules and assertion checks (rules-1.2.0)
+  rules/            evidence rules and assertion checks (rules-1.3.0)
   processing/       ingest, retrieval, embeddings, origin groups, text, redaction
   connectors/       GDELT, RSS, World Bank, synthetic fixture
   render/           Jinja2 brief template

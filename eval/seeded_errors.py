@@ -16,6 +16,7 @@ Run: python eval/seeded_errors.py   (needs PostgreSQL and Redis; uses the DATABA
 """
 from __future__ import annotations
 
+import os
 import random
 import re
 
@@ -182,7 +183,7 @@ def main() -> dict:
         "built from a new, model-written report and is the unbiased check.",
         "Known limitation, not fixed: the direction check has no deployed/withdrew pair.",
     ]
-    save("seeded_errors_live" if live else "seeded_errors", out)
+    save(("seeded_errors_live" + ("" if os.environ.get("EVAL_SET", "final_test") == "final_test" else "_" + os.environ["EVAL_SET"])) if live else "seeded_errors", out)
     print({k: (v["caught"], v["seeded_total"], v["good_blocked"], v["good_total"]) for k, v in out.items() if isinstance(v, dict)})
     if "by_type" in b:
         print(b["by_type"])

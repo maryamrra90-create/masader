@@ -1,0 +1,886 @@
+{
+ "environment": {
+  "at": "2026-11-29T06:54:08+00:00",
+  "git_commit": "be4a596",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "live evaluation: real Claude calls, real sources, independent judge",
+ "config_dir": "config/ with live sources on",
+ "frozen_sets": {
+  "verified": true,
+  "seed": 20261128,
+  "output": [
+   "All 5 set files and 0 snapshots match the manifest."
+  ],
+  "seconds": 0.0
+ },
+ "preflight": {
+  "models": {
+   "claude-haiku-4-5": "Claude Haiku 4.5",
+   "claude-haiku-5-5": "Claude Haiku 5.5",
+   "claude-opus-5-5": "Claude Opus 5.5",
+   "claude-sonnet-5-5": "Claude Sonnet 5.5"
+  },
+  "seconds": 1.5
+ },
+ "real_sources": {
+  "sources": {
+   "worldbank.api": [
+    {
+     "ok": true,
+     "fetched": null,
+     "stored_new": 77,
+     "seconds": 0.7
+    }
+   ],
+   "rss.bbc.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 27,
+     "stored_new": 27,
+     "seconds": 0.2
+    }
+   ],
+   "rss.aljazeera.all.en": [
+    {
+     "ok": true,
+     "fetched": 25,
+     "stored_new": 25,
+     "seconds": 0.1
+    }
+   ],
+   "gdelt.doc": [
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 5,
+     "stored_new": 5,
+     "seconds": 14.8
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 128,
+     "stored_new": 128,
+     "seconds": 58.3
+    },
+    {
+     "ok": true,
+     "fetched": 96,
+     "stored_new": 84,
+     "seconds": 63.2
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 166,
+     "stored_new": 150,
+     "seconds": 72.7
+    }
+   ]
+  },
+  "ok_calls": 7,
+  "failed_calls": 6,
+  "note": "raw headlines and links saved in eval/results/live/source_snapshot.json",
+  "seconds": 576.6
+ },
+ "real_requests": {
+  "requests": [
+   {
+    "report_id": "rep_u54jud46id95",
+    "status": "in_review",
+    "cost_usd": 0.121,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 4.4,
+     "verify": 9.0,
+     "label": 0.0,
+     "write": 6.7,
+     "validate": 13.9,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 34.0,
+    "calls": 15,
+    "calls_by_outcome": {
+     "ok": 15
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 2,
+     "removed": 16,
+     "rewritten": 2
+    },
+    "claim_labels": {
+     "single_source": 9
+    },
+    "notes": [
+     "in review: 16 of 20 assertions (80%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing; attribution_missing": 3,
+     "attribution_missing; number_not_in_evidence": 5,
+     "attribution_missing": 2,
+     "attribution_missing; no rewrite returned": 1,
+     "attribution_missing; speaker_mismatch; no rewrite returned": 4,
+     "attribution_missing; date_not_in_evidence": 1,
+     "attribution_missing; speaker_mismatch; number_not_in_evidence": 2
+    },
+    "candidate_id": "EE09",
+    "stratum": "economy, trade and energy",
+    "topic": "Egypt's economy and IMF programme",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 36.2
+   },
+   {
+    "report_id": "rep_wyaanw3txva6",
+    "status": "in_review",
+    "cost_usd": 0.114,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 4.3,
+     "verify": 9.3,
+     "render": 0.0,
+     "label": 0.0,
+     "write": 8.0,
+     "validate": 12.8
+    },
+    "stage_errors": {},
+    "report_seconds": 34.4,
+    "calls": 15,
+    "calls_by_outcome": {
+     "ok": 15
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 1,
+     "removed": 14,
+     "rewritten": 2
+    },
+    "claim_labels": {
+     "single_source": 8
+    },
+    "notes": [
+     "in review: 14 of 17 assertions (82%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing; date_not_in_evidence": 3,
+     "attribution_missing; number_not_in_evidence": 2,
+     "attribution_missing": 2,
+     "attribution_missing; speaker_mismatch": 1,
+     "attribution_missing; speaker_mismatch; no rewrite returned": 1,
+     "attribution_missing; no rewrite returned": 2,
+     "attribution_missing; speaker_mismatch; speaker_mismatch": 1,
+     "attribution_missing; speaker_mismatch; number_not_in_evidence": 1,
+     "attribution_missing; attribution_missing": 3
+    },
+    "candidate_id": "EE11",
+    "stratum": "economy, trade and energy",
+    "topic": "Green hydrogen projects in the Gulf",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 35.9
+   },
+   {
+    "report_id": "rep_39hrpnf9rarv",
+    "status": "in_review",
+    "cost_usd": 0.0578,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 2.9,
+     "verify": 4.4,
+     "label": 0.0,
+     "write": 3.7,
+     "validate": 6.6,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 17.6,
+    "calls": 13,
+    "calls_by_outcome": {
+     "ok": 13
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "removed": 5,
+     "rewritten": 3
+    },
+    "claim_labels": {
+     "single_source": 2
+    },
+    "notes": [
+     "in review: 5 of 8 assertions (62%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing": 3,
+     "attribution_missing; speaker_mismatch": 1,
+     "attribution_missing; speaker_mismatch; no rewrite returned": 2,
+     "attribution_missing; date_not_in_evidence": 2
+    },
+    "candidate_id": "EE06",
+    "stratum": "economy, trade and energy",
+    "topic": "Suez Canal traffic and revenue",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 19.1
+   },
+   {
+    "report_id": "rep_p8z3mpw9gg8n",
+    "status": "in_review",
+    "cost_usd": 0.0434,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 2.6,
+     "verify": 3.1,
+     "label": 0.0,
+     "write": 2.6,
+     "validate": 3.9,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 12.3,
+    "calls": 10,
+    "calls_by_outcome": {
+     "ok": 10
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "removed": 6
+    },
+    "claim_labels": {
+     "single_source": 1
+    },
+    "notes": [
+     "in review: 6 of 6 assertions (100%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing; number_not_in_evidence": 3,
+     "attribution_missing; no rewrite returned": 3
+    },
+    "candidate_id": "EE12",
+    "stratum": "economy, trade and energy",
+    "topic": "Gulf central banks and interest rates",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 14.2
+   },
+   {
+    "report_id": "rep_2xjz4zbyn63w",
+    "status": "in_review",
+    "cost_usd": 0.0504,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.8,
+     "verify": 2.6,
+     "label": 0.0,
+     "validate": 8.0,
+     "render": 0.0,
+     "write": 3.5
+    },
+    "stage_errors": {},
+    "report_seconds": 15.9,
+    "calls": 14,
+    "calls_by_outcome": {
+     "ok": 14
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "removed": 9
+    },
+    "claim_labels": {
+     "single_source": 1
+    },
+    "notes": [
+     "in review: 9 of 9 assertions (100%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "unsupported": 2,
+     "attribution_missing; number_not_in_evidence": 3,
+     "attribution_missing; no rewrite returned": 2,
+     "number_not_in_evidence": 1,
+     "attribution_missing; unsupported": 1
+    },
+    "candidate_id": "EE10",
+    "stratum": "economy, trade and energy",
+    "topic": "Gold prices",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 18.6
+   },
+   {
+    "report_id": "rep_5vn32822ptq6",
+    "status": "in_review",
+    "cost_usd": 0.1735,
+    "stage_seconds": {
+     "extract": 4.8,
+     "verify": 9.5,
+     "render": 0.0,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "label": 0.0,
+     "write": 7.4,
+     "validate": 14.7
+    },
+    "stage_errors": {},
+    "report_seconds": 36.5,
+    "calls": 17,
+    "calls_by_outcome": {
+     "ok": 17
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 2,
+     "removed": 17,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "single_source": 17
+    },
+    "notes": [
+     "in review: 17 of 20 assertions (85%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing; number_not_in_evidence": 8,
+     "attribution_missing": 1,
+     "date_not_in_evidence": 4,
+     "attribution_missing; unsupported": 1,
+     "attribution_missing; no rewrite returned": 2,
+     "unsupported": 1,
+     "attribution_missing; speaker_mismatch; number_not_in_evidence": 1
+    },
+    "candidate_id": "SD06",
+    "stratum": "security and diplomacy",
+    "topic": "Syria's political transition and security",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 38.7
+   },
+   {
+    "report_id": "rep_ieathfxcr9w8",
+    "status": "in_review",
+    "cost_usd": 0.2804,
+    "stage_seconds": {
+     "verify": 9.8,
+     "collect": 0.0,
+     "extract": 7.9,
+     "dedup": 0.0,
+     "render": 0.0,
+     "label": 0.0,
+     "write": 8.3,
+     "validate": 19.4
+    },
+    "stage_errors": {},
+    "report_seconds": 45.3,
+    "calls": 20,
+    "calls_by_outcome": {
+     "ok": 20
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 1,
+     "removed": 24,
+     "rewritten": 3
+    },
+    "claim_labels": {
+     "single_source": 30,
+     "disputed": 1
+    },
+    "notes": [
+     "in review: 24 of 28 assertions (86%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing; number_not_in_evidence": 6,
+     "attribution_missing; speaker_mismatch": 1,
+     "attribution_missing": 2,
+     "attribution_missing; no rewrite returned": 5,
+     "attribution_missing; date_not_in_evidence": 5,
+     "unsupported": 1,
+     "attribution_missing; speaker_mismatch; no rewrite returned": 2,
+     "attribution_missing; speaker_mismatch; number_not_in_evidence": 2,
+     "attribution_missing; attribution_missing": 3
+    },
+    "candidate_id": "SD12",
+    "stratum": "security and diplomacy",
+    "topic": "The UN Security Council and the Middle East",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 47.9
+   },
+   {
+    "report_id": "rep_v5g57k48mssw",
+    "status": "in_review",
+    "cost_usd": 0.2148,
+    "stage_seconds": {
+     "extract": 9.5,
+     "render": 0.0,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "verify": 10.7,
+     "label": 0.0,
+     "write": 8.6,
+     "validate": 18.4
+    },
+    "stage_errors": {},
+    "report_seconds": 47.2,
+    "calls": 17,
+    "calls_by_outcome": {
+     "ok": 17
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 4,
+     "removed": 7,
+     "rewritten": 12
+    },
+    "claim_labels": {
+     "corroborated": 2,
+     "single_source": 18
+    },
+    "notes": [
+     "in review: 7 of 23 assertions (30%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "attribution_missing": 10,
+     "attribution_missing; unsupported": 1,
+     "attribution_missing; no rewrite returned": 3,
+     "date_not_in_evidence": 2,
+     "attribution_missing; speaker_mismatch; speaker_mismatch": 1,
+     "attribution_missing; speaker_mismatch": 1,
+     "attribution_missing; attribution_missing": 1
+    },
+    "candidate_id": "SD03",
+    "stratum": "security and diplomacy",
+    "topic": "Humanitarian aid and ceasefire talks in Gaza",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 49.9
+   },
+   {
+    "report_id": "rep_34wzmgyf3snb",
+    "status": "in_review",
+    "cost_usd": 0.0,
+    "stage_seconds": {
+     "label": null,
+     "write": null,
+     "validate": null,
+     "render": null,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 5.0,
+     "verify": 21.3
+    },
+    "stage_errors": {
+     "verify": "verifier: invalid output twice from claude-sonnet-5-5"
+    },
+    "report_seconds": 26.3,
+    "calls": 14,
+    "calls_by_outcome": {
+     "ok": 12,
+     "invalid_json": 2
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "stage verify stopped: verifier: invalid output twice from claude-sonnet-5-5"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "SD11",
+    "stratum": "security and diplomacy",
+    "topic": "Security in the Strait of Hormuz",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 29.4
+   },
+   {
+    "report_id": "rep_fcca4guwq6wy",
+    "status": "in_review",
+    "cost_usd": 0.0,
+    "stage_seconds": {
+     "dedup": 0.0,
+     "verify": 25.0,
+     "extract": 5.5,
+     "label": null,
+     "write": null,
+     "validate": null,
+     "render": null,
+     "collect": 0.0
+    },
+    "stage_errors": {
+     "verify": "verifier: invalid output twice from claude-sonnet-5-5"
+    },
+    "report_seconds": 30.5,
+    "calls": 15,
+    "calls_by_outcome": {
+     "ok": 13,
+     "invalid_json": 2
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "extract: 1 claim(s) dropped because their passage was not in the source",
+     "stage verify stopped: verifier: invalid output twice from claude-sonnet-5-5"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "SD13",
+    "stratum": "security and diplomacy",
+    "topic": "Conflict and diplomacy in Libya",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 32.0
+   }
+  ],
+  "delivered": 0,
+  "in_review": 10,
+  "statuses": {
+   "in_review": 10
+  },
+  "seconds": 322.0
+ },
+ "seeded_errors": {
+  "error": "RuntimeError: report rep_fdbw7s7r5x3e has no label output (status in_review; stages [{'stage': 'collect', 'status': 'done', 'error': None}, {'stage': 'dedup', 'status': 'done', 'error': None}, {'stage': 'extract', 'status': 'failed', 'error': 'extractor: invalid output twice from claude-sonnet-5-5'}, {'stage': 'verify', 'status': 'pending', 'error': None}, {'stage': 'label', 'status': 'pending', 'error': None}, {'stage': 'write', 'status': 'pending', 'error': None}, {'stage': 'validate', 'status': 'pending', 'error': None}, {'stage': 'render', 'status': 'pending', 'error': None}])",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/masader/masader/eval/live_eval.py\", line 77, in step\n    out[name] = fn()\n                ^^^^\n  File \"/home/runner/work/masader/masader/eval/live_eval.py\", line 387, in <lambda>\n    if x in v} for k, v in seeded_errors.main().items() if isinstance(v, dict)}, out)\n                           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/masader/masader/eval/seeded_errors.py\", line 162, in main\n    a, b = set_a(), set_b()\n                    ^^^^^^^\n  File \"/home/runner/work/masader/masader/eval/seeded_errors.py\", line 115, in set_b\n    raise RuntimeError(f\"report {rid} has no label output (status {st and st['s']}; stages {[dict(x) for x in sg]})\")\nRuntimeError: report rep_fdbw7s7r5x3e has no label output (status in_review; stages [{'stage': 'collect', 'status': 'done', 'error': None}, {'stage': 'dedup', 'status': 'done', 'error': None}, {'stage': 'extract', 'status': 'failed', 'error': 'extractor: invalid output twice from claude-sonnet-5-5'}, {'stage': 'verify', 'status': 'pending', 'error': None}, {'stage': 'label', 'status': 'pending', 'error': None}, {'stage': 'write', 'status': 'pending', 'error': None}, {'stage': 'validate', 'status': 'pending', 'error': None}, {'stage': 'render', 'status': 'pending', 'error': None}])\n",
+  "seconds": 38.0
+ },
+ "judge": {
+  "judge_model": "claude-opus-5-5",
+  "assertions": 33,
+  "supported": 22,
+  "support_rate": 0.667,
+  "support_rate_ci95_bootstrap": [
+   0.545,
+   0.774
+  ],
+  "labels": {
+   "partly": 11,
+   "supported": 22
+  },
+  "invented_citations": 0,
+  "by_report": {
+   "EE09": {
+    "supported": 2,
+    "scored": 4
+   },
+   "EE11": {
+    "supported": 2,
+    "scored": 3
+   },
+   "EE06": {
+    "supported": 2,
+    "scored": 3
+   },
+   "SD06": {
+    "supported": 3,
+    "scored": 3
+   },
+   "SD12": {
+    "supported": 2,
+    "scored": 4
+   },
+   "SD03": {
+    "supported": 11,
+    "scored": 16
+   }
+  },
+  "judge_tokens": {
+   "input": 7952,
+   "output": 3274
+  },
+  "judge_cost_usd": 0.0973,
+  "targets": "M5: support rate >= 0.90 with lower 95% bound >= 0.85; 0 invented citations",
+  "caveat": "automated judge, not the two human reviewers of proposal M5; labels are in live/scoring_sheet.csv for checking",
+  "seconds": 37.9
+ },
+ "spend": {
+  "by_role_model_outcome": [
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "cancelled",
+    "calls": 2,
+    "tin": 0,
+    "tout": 0,
+    "cost": 0.0,
+    "p50_ms": 9483.0,
+    "p95_ms": 10259.7
+   },
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "invalid_json",
+    "calls": 4,
+    "tin": 7476,
+    "tout": 6768,
+    "cost": 0.08263,
+    "p50_ms": 8854.5,
+    "p95_ms": 10557.05
+   },
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 80,
+    "tin": 128718,
+    "tout": 24977,
+    "cost": 0.50724,
+    "p50_ms": 2518.0,
+    "p95_ms": 7215.849999999999
+   },
+   {
+    "role": "planner",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 11,
+    "tin": 11312,
+    "tout": 3009,
+    "cost": 0.00263,
+    "p50_ms": 2103.0,
+    "p95_ms": 2850.0
+   },
+   {
+    "role": "splitter",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 8,
+    "tin": 10999,
+    "tout": 8377,
+    "cost": 0.0053,
+    "p50_ms": 4416.5,
+    "p95_ms": 5902.25
+   },
+   {
+    "role": "support",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 26,
+    "tin": 21697,
+    "tout": 4436,
+    "cost": 0.00439,
+    "p50_ms": 1274.0,
+    "p95_ms": 2720.5
+   },
+   {
+    "role": "verifier",
+    "model": "claude-sonnet-5-5",
+    "outcome": "invalid_json",
+    "calls": 4,
+    "tin": 14564,
+    "tout": 8192,
+    "cost": 0.11105,
+    "p50_ms": 10981.0,
+    "p95_ms": 13403.0
+   },
+   {
+    "role": "verifier",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 31,
+    "tin": 92068,
+    "tout": 45653,
+    "cost": 0.64071,
+    "p50_ms": 8955.0,
+    "p95_ms": 11317.5
+   },
+   {
+    "role": "writer",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 16,
+    "tin": 68086,
+    "tout": 13374,
+    "cost": 0.26989,
+    "p50_ms": 6069.5,
+    "p95_ms": 8456.75
+   }
+  ],
+  "total_usd": 1.6238,
+  "budgets": [
+   {
+    "purpose": "dev",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "eval",
+    "cap_usd": 70.0,
+    "reserved_usd": 0.0018,
+    "spent_usd": 1.7184
+   },
+   {
+    "purpose": "live",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "other",
+    "cap_usd": 10.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "stage2",
+    "cap_usd": 60.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   }
+  ],
+  "seconds": 0.0
+ },
+ "embeddings": {
+  "hashing": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 27,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 6,
+    "attribution": 9,
+    "single": 20,
+    "quote_set": 2
+   },
+   "embedder": "hashing-ngram-v1",
+   "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
+  },
+  "multilingual_minilm": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 23,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 8,
+    "fn": 8,
+    "precision": 0.636,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.6,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 18,
+    "attribution": 3,
+    "single": 14,
+    "quote_set": 2
+   },
+   "embedder": "paraphrase-multilingual-MiniLM-L12-v2-onnx",
+   "note": "multilingual MiniLM, as designed (thresholds not re-tuned)"
+  },
+  "seconds": 2.7
+ }
+}

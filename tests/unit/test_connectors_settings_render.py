@@ -119,7 +119,7 @@ def test_html_render_escapes_source_text():
                           "sources": [{"outlet": "o", "tier": "A", "published": "2026-10-16T09:40:00+04:00",
                                        "url": "javascript:alert(1)", "passage": "<b>p</b>", "first_hand": False,
                                        "verdict": "supports"}]}],
-            "method": {"rule_version": "rules-1.2.0", "simulated": True}, "versions": {}, "notes": []}
+            "method": {"rule_version": "rules-1.3.0", "simulated": True}, "versions": {}, "notes": []}
     html = render_html(body)
     assert "<script>alert" not in html and "&lt;img" in html and "&lt;b&gt;p" in html
     assert "Simulated model output" in html

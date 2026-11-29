@@ -5,6 +5,12 @@
 name: live-eval
 on:
   workflow_dispatch:
+    inputs:
+      eval_set:
+        description: "request set: final_test (the reported result) or development / validation (for tuning)"
+        default: final_test
+        type: choice
+        options: [final_test, development, validation]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:
@@ -28,6 +34,7 @@ jobs:
       DATABASE_URL: postgresql://masader:masader@localhost:5432/masader
       REDIS_URL: redis://localhost:6379/0
       MODEL_MODE: live
+      EVAL_SET: ${{ inputs.eval_set || 'final_test' }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY26 || secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
     steps:
       - name: check that the secret is set (prints only its shape, never the value)
@@ -57,7 +64,7 @@ jobs:
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json, pathlib
-          p = pathlib.Path("eval/results/live_eval.json")
+          import os; p = pathlib.Path("eval/results/live_eval" + ("" if os.environ["EVAL_SET"] == "final_test" else "_" + os.environ["EVAL_SET"]) + ".json")
           if not p.exists():
               print("live_eval.json was not written; see the log"); raise SystemExit
           d = json.loads(p.read_text())
@@ -74,13 +81,13 @@ jobs:
       - name: push the results to the live-eval-results branch (results hold model names and numbers, never the key)
         if: always()
         run: |
-          test -f eval/results/live_eval.json || exit 0
+          ls eval/results/live_eval*.json >/dev/null 2>&1 || exit 0
           git config user.name "live-eval workflow"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B live-eval-results
-          for f in eval/results/live_eval.json eval/results/seeded_errors_live.json eval/results/live live_eval.log; do if [ -e "$f" ]; then git add -f "$f"; fi; done
+          git checkout -B "live-eval-results-${EVAL_SET}"
+          for f in eval/results/live_eval*.json eval/results/seeded_errors_live*.json eval/results/live* live_eval.log; do if [ -e "$f" ]; then git add -f "$f"; fi; done
           git commit -m "Live evaluation results, run ${{ github.run_id }}"
-          git push -f origin live-eval-results
+          git push -f origin "live-eval-results-${EVAL_SET}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

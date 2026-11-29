@@ -1,0 +1,295 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; number_not_in_evidence:['2']",
+  "text": "GDELT DOC 2.0 is a discovery source with low reliability.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "According to BBC News, an Israeli air strike killed Naeem Abu Nahel, the Hamas internal security chief in Gaza, who had been in the post for two months.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News, seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Naeem Abu Nahel was the Hamas internal security chief in Gaza.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Naeem Abu Nahel had been in the post for two months.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "An Islamic State attack in northeastern Syria killed two security personnel.",
+  "cites": [
+   41,
+   44
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "An attack on a Russian ship in Benghazi, Libya injured 10 port workers.",
+  "cites": [
+   42,
+   55
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Eastern Libyan authorities ordered an inquiry into the explosion in Benghazi.",
+  "cites": [
+   42,
+   55
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The United States is discussing military training for Syrian forces.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['27']",
+  "text": "Two Syrian security personnel were killed in an attack in Deir ez-Zor.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['27']; date_not_in_evidence:['November']; number_not_in_evidence:['2', '22']",
+  "text": "The newest GDELT DOC 2.0 report on the Deir ez-Zor attack is dated 27 November.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "Ten port workers were injured in the attack on a Russian ship in Benghazi.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['2', '22']; no rewrite returned",
+  "text": "The newest GDELT DOC 2.0 report on the Benghazi attack is dated 22 November.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['24']; no rewrite returned",
+  "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday, as of 24 November.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 16,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "unsupported: The assertion states as fact that the strike killed Abu al-Ouf and that doctors told BBC News this, but the cited evidence is attributed to doctors and BBC reporting; it also omits that the evidence names his wife and daughters and does not confirm BBC News as the source of the doctors' statement. The core claim matches the cited evidence, but the assertion's attribution to BBC News is only weakly supported by a source line and the evidence describes a different strike-victim named ",
+  "text": "Doctors told BBC News that an Israeli strike in Gaza City killed Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza.",
+  "cites": [
+   40,
+   47,
+   48
+  ]
+ },
+ {
+  "n": 17,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Mohammed Abu al-Ouf was killed together with his wife and two teenage daughters.",
+  "cites": [
+   40,
+   47,
+   48
+  ]
+ },
+ {
+  "n": 18,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "A separate BBC report names the Hamas internal security chief killed in an Israeli air strike as Naeem Abu Nahel.",
+  "cites": [
+   40,
+   47,
+   48
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "A BBC security correspondent said the Iran-backed Houthis are gaining ground in Yemen and that their advance could have dangerous consequences.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "The Houthis' advance could have dangerous consequences.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Turkey said Israel could use Druze tensions to justify a Syria operation.",
+  "cites": [
+   62
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Palestine called for deterrent measures against what it termed occupier terrorism in the West Bank.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Iran's security chief warned against foreign interference in Iran's economic ties with Iraq.",
+  "cites": [
+   67,
+   68
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; number_not_in_evidence:['2']; speaker_mismatch",
+  "text": "Libya's UN-backed government condemned a Kyiv strike on Russian ships in Benghazi.",
+  "cites": [
+   66,
+   63
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Libya's eastern government suspects a drone attack caused the explosion in Benghazi.",
+  "cites": [
+   66,
+   63
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "The available claims describe regional security incidents and diplomacy.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 27,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Only one low-reliability item mentions the Security Council.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 28,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Early reporting on the Gaza strike victims is conflicting.",
+  "cites": [
+   40,
+   47
+  ]
+ }
+]

@@ -1,4 +1,4 @@
-"""Stage 5, label: the evidence rules (rules-1.2.0, masader.rules) turn verdicts, origin groups and tiers
+"""Stage 5, label: the evidence rules (rules-1.3.0, masader.rules) turn verdicts, origin groups and tiers
 into a label and a reliability reason for every claim. No AI is involved (architecture D.2 step 8, FR8)."""
 from __future__ import annotations
 

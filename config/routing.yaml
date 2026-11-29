@@ -11,8 +11,8 @@ cache_write_factor: 1.25      # reservations price input at the cache-write rate
 input_margin: 1.10
 roles:
   planner:   {primary: claude-haiku-5-5,  fallback: null,             max_tokens: 1024, effort: low,    prompt: planner.en.v1.0}
-  extractor: {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 4096, effort: medium, prompt: extractor.en.v1.0}
+  extractor: {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 4096, effort: medium, prompt: extractor.en.v1.1}
   verifier:  {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 2048, effort: medium, prompt: verifier.en.v1.0}
-  writer:    {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 8192, effort: medium, prompt: writer.en.v1.0}
-  splitter:  {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: splitter.en.v1.0}
+  writer:    {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 8192, effort: medium, prompt: writer.en.v1.1}
+  splitter:  {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: splitter.en.v1.1}
   support:   {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: support.en.v1.0}

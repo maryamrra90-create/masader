@@ -43,7 +43,11 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
-OUT = ROOT / "eval" / "results" / "live"
+EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
+if EVAL_SET not in ("final_test", "development", "validation"):
+    raise SystemExit(f"EVAL_SET must be final_test, development or validation, not {EVAL_SET!r}")
+SUFFIX = "" if EVAL_SET == "final_test" else f"_{EVAL_SET}"
+OUT = ROOT / "eval" / "results" / f"live{SUFFIX}"
 JUDGE_MODEL = "claude-opus-5-5"
 JUDGE_PRICE = (4.00, 20.00)          # US$ per million input / output tokens (list price, Nov 2026)
 
@@ -93,7 +97,8 @@ def verify_sets() -> dict:
 
 
 def final_test() -> list[dict]:
-    with open(SETS / "final_test.csv", newline="") as f:
+    """The requests of the chosen set (EVAL_SET); prompts and rules are tuned only on development / validation."""
+    with open(SETS / f"{EVAL_SET}.csv", newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -373,7 +378,8 @@ def main() -> dict:
     if settings.model_mode != "live" or not settings.anthropic_api_key:
         raise SystemExit("live_eval.py needs MODEL_MODE=live and ANTHROPIC_API_KEY (from .env or a CI secret)")
     started = dt.datetime.now(dt.UTC)
-    out: dict = {"what": "live evaluation: real Claude calls, real sources, independent judge", "config_dir": "config/ with live sources on"}
+    out: dict = {"what": "live evaluation: real Claude calls, real sources, independent judge", "config_dir": "config/ with live sources on",
+                 "eval_set": EVAL_SET}
     step("frozen_sets", verify_sets, out)
     step("preflight", preflight, out)
     requests = final_test()
@@ -394,10 +400,10 @@ def main() -> dict:
     step("judge", lambda: judge(ids), out)
     step("spend", lambda: spend(started), out)
     step("embeddings", embeddings, out)
-    save("live_eval", out)
+    save(f"live_eval{SUFFIX}", out)
     return out
 
 
 if __name__ == "__main__":
     main()
-    print(f"results in {RESULTS.relative_to(ROOT)}/live_eval.json")
+    print(f"results in {RESULTS.relative_to(ROOT)}/live_eval{SUFFIX}.json")
