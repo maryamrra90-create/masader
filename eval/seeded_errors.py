@@ -85,6 +85,13 @@ def mutate(a: dict, claims_by_id: dict, rng: random.Random) -> list[tuple[str, A
     if m:
         out.append(("negation", t[:m.end()] + " not" + t[m.end():]))
     out.append(("unsupported clause", t.rstrip(".") + ", after a drone attack on two tankers near Khasab."))
+    # rules-1.4.0 (D-29): details added to or removed from what the source says
+    m = re.search(r"\bthe (?=[a-z])", t)
+    if m:
+        out.append(("actor added", t[:m.end()] + "Iranian " + t[m.end():]))
+    out.append(("date added", t.rstrip(".") + " on 3 March."))
+    if re.search(r"\b(reportedly|allegedly)\s", t):
+        out.append(("qualifier dropped", re.sub(r"\b(reportedly|allegedly)\s", "", t, count=1)))
     if re.search(r",? according to [^,.;]+", t):
         out.append(("attribution removed", re.sub(r",? according to [^,.;]+", "", t, count=1)))
     if sec in ("key_findings", "by_the_numbers"):
@@ -122,12 +129,10 @@ def set_b() -> dict:
     by_id = {c["id"]: c for c in claims}
     cmap, lmap = rule_inputs(claims)
 
-    def ev(cites):
-        out = []
-        for i in cites:
-            if i in by_id:
-                out += [by_id[i]["text"], *by_id[i]["passages"]] + ([f"Source: {by_id[i]['outlet']}"] if by_id[i]["outlet"] else [])
-        return out
+    from masader.pipeline.stages.validate import _evidence
+
+    def ev(cites):                       # exactly the evidence the validate stage gives the support check
+        return _evidence(cites, by_id)
     from masader.simulated.heuristics import SPEAKER_START
     rng = random.Random(7)
     good, seeded = [], []

@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
     inputs:
       eval_set:
-        description: "request set: final_test (the reported result), development / validation (for tuning), or seeded_only (only the seeded-error test)"
+        description: "request set: final_test (first reported result), reserve (the 6 reserved requests: held-out test of D-29/D-31, run once), development / validation (for tuning), seeded_only (only the seeded-error test), release_gate (the AI release gate)"
         default: final_test
         type: choice
-        options: [final_test, development, validation, seeded_only]
+        options: [final_test, reserve, development, validation, seeded_only, release_gate]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   live-eval:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 150
     services:
       postgres:
         image: pgvector/pgvector:pg16
@@ -58,17 +58,25 @@ jobs:
         run: |
           set -o pipefail
           export ANTHROPIC_API_KEY="$(printf '%s' "$ANTHROPIC_API_KEY" | tr -d '[:space:]')"
-          python eval/live_eval.py 2>&1 | tee live_eval.log
+          if [ "$EVAL_SET" = release_gate ]; then
+            python eval/release_gate.py 2>&1 | tee live_eval.log
+          else
+            python eval/live_eval.py 2>&1 | tee live_eval.log
+          fi
       - name: summary
         if: always()
         run: |
           python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json, pathlib
           import os; p = pathlib.Path("eval/results/live_eval" + ("" if os.environ["EVAL_SET"] == "final_test" else "_" + os.environ["EVAL_SET"]) + ".json")
+          if os.environ["EVAL_SET"] == "release_gate":
+              g = pathlib.Path("eval/results/release_gate.json")
+              print(g.read_text()[:3000] if g.exists() else "release_gate.json was not written; see the log"); raise SystemExit
           if not p.exists():
               print("live_eval.json was not written; see the log"); raise SystemExit
           d = json.loads(p.read_text())
           j, s, rr = d.get("judge", {}), d.get("seeded_errors", {}), d.get("real_requests", {})
+          j = j.get("requests", j)
           print("## Live evaluation\n")
           print(f"* real requests: {rr.get('statuses')}")
           print(f"* judge support rate: {j.get('support_rate')} (95% CI {j.get('support_rate_ci95_bootstrap')}), "
@@ -76,16 +84,16 @@ jobs:
           for k, v in s.items():
               if isinstance(v, dict) and "caught" in v:
                   print(f"* seeded errors {k}: {v['caught']}/{v['seeded_total']}, good blocked {v.get('good_blocked')}/{v.get('good_total')}")
-          print(f"* spend: US${d.get('spend', {}).get('total_usd')} pipeline + US${j.get('judge_cost_usd')} judge")
+          print(f"* spend: US${d.get('spend', {}).get('total_usd')} pipeline + US${d.get('judge', {}).get('judge_cost_usd')} judge")
           PY
       - name: push the results to the live-eval-results branch (results hold model names and numbers, never the key)
         if: always()
         run: |
-          ls eval/results/live_eval*.json >/dev/null 2>&1 || exit 0
+          compgen -G "eval/results/live_eval*.json" >/dev/null || compgen -G "eval/results/release_gate*.json" >/dev/null || exit 0
           git config user.name "live-eval workflow"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "live-eval-results-${EVAL_SET}"
-          for f in eval/results/live_eval*.json eval/results/seeded_errors_live*.json eval/results/live* live_eval.log; do if [ -e "$f" ]; then git add -f "$f"; fi; done
+          for f in eval/results/live_eval*.json eval/results/seeded_errors_live*.json eval/results/live* eval/results/release_gate* live_eval.log; do if [ -e "$f" ]; then git add -f "$f"; fi; done
           git commit -m "Live evaluation results, run ${{ github.run_id }}"
           git push -f origin "live-eval-results-${EVAL_SET}"
       - uses: actions/upload-artifact@v4
@@ -93,7 +101,8 @@ jobs:
         with:
           name: live-eval-results
           path: |
-            eval/results/live_eval.json
-            eval/results/seeded_errors_live.json
-            eval/results/live/
+            eval/results/live_eval*.json
+            eval/results/seeded_errors_live*.json
+            eval/results/release_gate*.json
+            eval/results/live*/
             live_eval.log

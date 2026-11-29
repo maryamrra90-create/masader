@@ -1,0 +1,5050 @@
+{
+ "delivered": [
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 1,
+   "section": "key_findings",
+   "text": "UAE Chambers discussed strengthening trade and investment partnerships with South Africa.",
+   "urls": [
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that UAE Chambers discusses strengthening trade and investment partnerships with South Africa.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The report about UAE Chambers and South Africa is dated 22 November.",
+   "urls": [
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata published date is 2026-11-22, and the assertion gives it as the report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Dubai Chambers discussed strengthening trade and investment ties with Canada.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The report about Dubai Chambers and Canada is dated 26 November.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata published date is 2026-11-26, given as the report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Indonesian Ministry of Trade is targeting the UAE market to boost service exports.",
+   "urls": [
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/"
+   ],
+   "meta": [
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states this directly.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 6,
+   "section": "key_findings",
+   "text": "India and the UAE agreed a broader defence cooperation agenda.",
+   "urls": [
+    "https://thearabianpost.com/india-and-uae-agree-broader-defence-cooperation-agenda/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-29",
+     "headline": "India and UAE agree broader defence cooperation agenda"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline supports it, but a defence cooperation agenda is not a trade or investment agreement.",
+   "relevant": false
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 7,
+   "section": "key_findings",
+   "text": "The India and UAE defence cooperation agenda was reported on 29 November.",
+   "urls": [
+    "https://thearabianpost.com/india-and-uae-agree-broader-defence-cooperation-agenda/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-29",
+     "headline": "India and UAE agree broader defence cooperation agenda"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata date supports the report date, but the topic is defence rather than trade.",
+   "relevant": false
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 8,
+   "section": "key_findings",
+   "text": "A UAE emirate announced digital development deals.",
+   "urls": [
+    "https://developingtelecoms.com/telecom-technology/data-centres-networks/21183-uae-emirate-announces-digital-development-deals.html"
+   ],
+   "meta": [
+    {
+     "publisher": "developingtelecoms.com",
+     "published": "2026-11-25",
+     "headline": "UAE emirate announces digital development deals - Developing Telecoms"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that a UAE emirate announces digital development deals.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 9,
+   "section": "key_findings",
+   "text": "A UAE delegation is exploring Russian industrial partnerships at a forum.",
+   "urls": [
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches the assertion.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "India and the UAE are set for $200bn in annual trade by 2032.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states India-UAE set for $200bn annual trade by 2032.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 11,
+   "section": "by_the_numbers",
+   "text": "The report about India and UAE annual trade of $200bn by 2032 is dated 28 November.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata published date is 2026-11-28, given as the report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 12,
+   "section": "analysis",
+   "text": "The reported items are mostly discussions, targets and exploratory talks rather than concluded agreements.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada",
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa",
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/",
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    },
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    },
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The cited headlines describe discussions, targets and explorations rather than concluded agreements.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 13,
+   "section": "analysis",
+   "text": "The reported items may indicate ongoing UAE trade outreach across several regions.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada",
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa",
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/",
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    },
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    },
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headlines show UAE trade discussions with South Africa, Canada, Russia and Indonesia; hedged inference of outreach across several regions is reasonable.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 1,
+   "section": "key_findings",
+   "text": "OPEC+ ministers are to discuss oil production plans for 2027.",
+   "urls": [
+    "https://en.apa.az/energy-and-industry/opec-ministers-to-discuss-oil-production-plans-for-2027-539175"
+   ],
+   "meta": [
+    {
+     "publisher": "en.apa.az",
+     "published": "2026-11-29",
+     "headline": "OPEC+ ministers to discuss oil production plans for 2027"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states OPEC+ ministers to discuss oil production plans for 2027.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The report was published on 29 November.",
+   "urls": [
+    "https://en.apa.az/energy-and-industry/opec-ministers-to-discuss-oil-production-plans-for-2027-539175"
+   ],
+   "meta": [
+    {
+     "publisher": "en.apa.az",
+     "published": "2026-11-29",
+     "headline": "OPEC+ ministers to discuss oil production plans for 2027"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata gives published date 2026-11-29, framed as report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 3,
+   "section": "key_findings",
+   "text": "OPEC+ is bracing for difficult talks on 2027 oil output.",
+   "urls": [
+    "https://www.freemalaysiatoday.com/category/business/2026/11/27/opec-facing-tricky-talks-on-2027-output-capacity-targets",
+    "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+   ],
+   "meta": [
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-29",
+     "headline": "Opec+ braces for difficult 2027 oil output talks"
+    },
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-27",
+     "headline": "Opec+ facing tricky talks on 2027 output , capacity targets"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline: Opec+ braces for difficult 2027 oil output talks.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 4,
+   "section": "key_findings",
+   "text": "OPEC+ is facing tricky talks on its 2027 output and capacity targets.",
+   "urls": [
+    "https://www.freemalaysiatoday.com/category/business/2026/11/27/opec-facing-tricky-talks-on-2027-output-capacity-targets",
+    "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+   ],
+   "meta": [
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-29",
+     "headline": "Opec+ braces for difficult 2027 oil output talks"
+    },
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-27",
+     "headline": "Opec+ facing tricky talks on 2027 output , capacity targets"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline: Opec+ facing tricky talks on 2027 output, capacity targets.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to thecourier.com.au, a headline stated that the Iran war is set to keep OPEC+ oil output unchanged.",
+   "urls": [
+    "https://www.thecourier.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/"
+   ],
+   "meta": [
+    {
+     "publisher": "thecourier.com.au",
+     "published": "2026-11-29",
+     "headline": "Iran war to keep OPEC+ oil output unchanged"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline and publisher match, but 'set to' adds a hedge/nuance; headline says 'to keep', essentially same. Minor stretch.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 8,
+   "section": "by_the_numbers",
+   "text": "According to hindustantimes.com, in a report published on 25 November, Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Publisher, report date 25 November and headline content all match.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 9,
+   "section": "by_the_numbers",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 10,
+   "section": "actors",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, which reported on 28 November, oil prices posted their first weekly gain in November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices post first weekly gain in November as relentless attacks raise supply worries . Will liquid gold rise further ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline and metadata match publisher, report date and first weekly gain in November.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, which reported on 28 November, relentless attacks raised supply worries.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices post first weekly gain in November as relentless attacks raise supply worries . Will liquid gold rise further ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states relentless attacks raise supply worries; publisher and report date match metadata.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, crude oil snapped a 3-week losing streak.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Moneycontrol headline says crude oil snaps 3-week losing streak.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 4,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, Brent was back near $100.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says Brent is back near $100.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 5,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, Middle East tensions flared.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says Middle East tensions flare.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 6,
+   "section": "key_findings",
+   "text": "According to Business Standard, oil prices rose on supply concerns.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Business Standard headline: oil prices rise on supply concerns.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to Business Standard, Iran claimed mine strikes on ships.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Iran claims mine strikes on ships.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 8,
+   "section": "key_findings",
+   "text": "According to asiabulletin.com, Brent crude surged above $96.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "asiabulletin.com headline says Brent crude surges above $96.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to asiabulletin.com, Sensex and Nifty opened lower as geopolitical tensions weighed on market sentiment.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says Sensex, Nifty open lower; geopolitical tensions weigh on sentiment.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 10,
+   "section": "key_findings",
+   "text": "According to Morningstar, oil prices rose.",
+   "urls": [
+    "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstar.com",
+     "published": "2026-11-27",
+     "headline": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting | OPEC , ... "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Morningstar headline: Oil Prices Rise.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 11,
+   "section": "key_findings",
+   "text": "According to Morningstar, traders weighed Middle East supply risks and an OPEC+ meeting.",
+   "urls": [
+    "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstar.com",
+     "published": "2026-11-27",
+     "headline": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting | OPEC , ... "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says traders weigh Middle East supply risks and OPEC+ meeting.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 12,
+   "section": "key_findings",
+   "text": "According to Arab News, oil prices were near three-month lows.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arab News headline: oil prices near three-month lows.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 13,
+   "section": "key_findings",
+   "text": "According to Arab News, rising supply offset the Hormuz threat.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arab News headline states rising supply offsets Hormuz threat.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 14,
+   "section": "key_findings",
+   "text": "According to interest.co.nz, oil prices were lower.",
+   "urls": [
+    "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities"
+   ],
+   "meta": [
+    {
+     "publisher": "interest.co.nz",
+     "published": "2026-11-23",
+     "headline": "Oil prices are lower , with the risk premium built into the market easing further"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "interest.co.nz headline says oil prices are lower.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 15,
+   "section": "key_findings",
+   "text": "According to interest.co.nz, the risk premium built into the market eased further.",
+   "urls": [
+    "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities"
+   ],
+   "meta": [
+    {
+     "publisher": "interest.co.nz",
+     "published": "2026-11-23",
+     "headline": "Oil prices are lower , with the risk premium built into the market easing further"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states the risk premium built into the market is easing further.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "According to asiabulletin.com, Brent crude surged above $96, in a report dated 27 November.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "asiabulletin.com headline says Brent surges above $96; published 27 November matches report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "According to Moneycontrol, Brent was back near $100 after crude snapped a 3-week losing streak, in a report dated 28 November.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Moneycontrol headline states the streak snap and Brent near $100; published 28 November.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "According to economictimes.indiatimes.com, the rupee slid to 92.44 as crude oil prices rose, in a report dated 27 November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/forex/rupee-slides-to-92-44-as-crude-oil-prices-rise/articleshow/136206425.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-27",
+     "headline": "Rupee slides to 92 . 44 as crude oil prices rise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Economic Times headline states rupee slides to 92.44 as crude rises; published 27 November.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "According to Arab News, oil prices were near three-month lows in a report dated 24 November.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arab News headline says oil near three-month lows; published 24 November.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 22,
+   "section": "disputed",
+   "text": "rttnews.com reported that crude oil soared amid Strait of Hormuz attacks and a Saudi Arabia-Houthi escalation, while baystreet.ca reported that oil prices slid despite mounting threats in the Strait of Hormuz.",
+   "urls": [
+    "https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz",
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    },
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    },
+    {
+     "publisher": "baystreet.ca",
+     "published": "2026-11-28",
+     "headline": "Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both headlines match their respective publishers rttnews.com and baystreet.ca.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 30,
+   "section": "actors",
+   "text": "Jefferies said buying BPCL and IOCL shares offers a favourable risk-reward as crude oil prices fall.",
+   "urls": [
+    "https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26"
+   ],
+   "meta": [
+    {
+     "publisher": "businesstoday.in",
+     "published": "2026-11-26",
+     "headline": "Buy BPCL , IOCL shares as crude oil prices fall , risk reward favourable , says Jefferies"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline attributes buy call and favourable risk-reward to Jefferies as crude falls.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 31,
+   "section": "actors",
+   "text": "Iran claimed mine strikes on ships.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Iran claims mine strikes on ships.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 1,
+   "section": "key_findings",
+   "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly this.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Kremlin's statement about the proposed EU Ukraine fund was reported by latintimes.com.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata lists latintimes.com as the publisher of this headline.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Peskov said that Europe wants to expand the format of the Ukraine talks.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline attributes this statement to Peskov.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Peskov's statement was reported by azernews.az.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata lists azernews.az as the publisher.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Russia has drawn a red line on foreign troops in Ukraine.",
+   "urls": [
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that Russia draws a red line on foreign troops in Ukraine.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to themoscowtimes.com, which cited the FT, plans for business deals with Russia to end the Ukraine war have been shelved.",
+   "urls": [
+    "https://www.themoscowtimes.com/2026/11/25/us-shelves-plans-for-business-deals-with-russia-to-end-ukraine-war-ft-a94370"
+   ],
+   "meta": [
+    {
+     "publisher": "themoscowtimes.com",
+     "published": "2026-11-25",
+     "headline": "U . S . Shelves Plans for Business Deals With Russia to End Ukraine War – FT"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline from themoscowtimes.com cites the FT on the shelved plans.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+   "urls": [
+    "https://www.straitstimes.com/asia/trump-and-nato-chief-urge-russia-to-avoid-actions-that-widen-ukraine-war"
+   ],
+   "meta": [
+    {
+     "publisher": "straitstimes.com",
+     "published": "2026-11-26",
+     "headline": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly this.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 10,
+   "section": "key_findings",
+   "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place \"very soon, before the holidays\".",
+   "urls": [
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches the US envoy's statement, including the quoted timing.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 11,
+   "section": "key_findings",
+   "text": "The US envoy's statement about the prisoner swap was reported by aa.com.tr.",
+   "urls": [
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata lists aa.com.tr as the publisher.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 12,
+   "section": "by_the_numbers",
+   "text": "The proposed EU Ukraine fund that the Kremlin criticised is worth €100B.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline specifies a €100B fund.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "latintimes.com reported on the proposed EU Ukraine fund on 28 November.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The published date of 2026-11-28 matches the stated report date.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 14,
+   "section": "actors",
+   "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly this.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 15,
+   "section": "actors",
+   "text": "Peskov said Europe wants to expand the format of the Ukraine talks.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Peskov said Europe wants to expand Ukraine talks format.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 16,
+   "section": "actors",
+   "text": "Zelenskyy warned of a major Russian attack.",
+   "urls": [
+    "https://dominicanrepublicpost.com/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back/",
+    "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+   ],
+   "meta": [
+    {
+     "publisher": "aljazeera.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  | Russia - Ukraine war News"
+    },
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Zelenskyy warns of major Russian attack.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 17,
+   "section": "actors",
+   "text": "Trump urged Putin to pull back.",
+   "urls": [
+    "https://dominicanrepublicpost.com/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back/",
+    "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+   ],
+   "meta": [
+    {
+     "publisher": "aljazeera.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  | Russia - Ukraine war News"
+    },
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Trump urges Putin to pull back.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 18,
+   "section": "actors",
+   "text": "Zelensky said he will seek more military aid from the new US Congress if peace talks fail.",
+   "urls": [
+    "https://news.antiwar.com/2026/11/24/zelensky-says-he-will-seek-more-military-aid-from-new-us-congress-if-peace-talks-fail/"
+   ],
+   "meta": [
+    {
+     "publisher": "news.antiwar.com",
+     "published": "2026-11-24",
+     "headline": "Zelensky Says He Will Seek More Military Aid From New US Congress if Peace Talks Fail"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 19,
+   "section": "actors",
+   "text": "Jørgensen told Euronews that the EU will not return to Russian energy regardless of US-led peace talks.",
+   "urls": [
+    "https://www.euronews.com/2026/11/24/eu-rules-out-russian-energy-return-regardless-of-us-russia-peace-talks-jorgensen-tells-eur"
+   ],
+   "meta": [
+    {
+     "publisher": "euronews.com",
+     "published": "2026-11-24",
+     "headline": "EU wont return to Russian energy regardless of US - led peace talks , Jørgensen tells Euronews"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Jørgensen told Euronews EU won't return to Russian energy regardless of talks.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 20,
+   "section": "actors",
+   "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+   "urls": [
+    "https://www.politico.eu/article/ukraine-peace-wont-end-russian-sabotage-in-europe-poland-warns/"
+   ],
+   "meta": [
+    {
+     "publisher": "politico.eu",
+     "published": "2026-11-24",
+     "headline": "Peace in Ukraine wont end Russian sabotage in Europe , Poland warns – POLITICO"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Poland warns peace won't end Russian sabotage in Europe.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 21,
+   "section": "actors",
+   "text": "Trump described talks with the NATO chief on the Ukraine war and U.S. defense production as \"very impactful\".",
+   "urls": [
+    "https://www.oann.com/newsroom/trump-very-impactful-talks-with-nato-chief-on-ukraine-war-u-s-defense-production/"
+   ],
+   "meta": [
+    {
+     "publisher": "oann.com",
+     "published": "2026-11-26",
+     "headline": "Trump :  Very impactful  talks with NATO chief on Ukraine war , U . S . defense production"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline quotes Trump calling talks with NATO chief 'very impactful' on these topics.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 22,
+   "section": "actors",
+   "text": "Ukraine said a major prisoner swap with Russia could begin as early as late November.",
+   "urls": [
+    "http://en.ce.cn/main/latest/202611/t20261126_3307877.shtml"
+   ],
+   "meta": [
+    {
+     "publisher": "en.ce.cn",
+     "published": "2026-11-26",
+     "headline": "Ukraine says major prisoner swap with Russia could begin as early as late November -- China Economic Net"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches the assertion.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 24,
+   "section": "analysis",
+   "text": "According to thenews.com.pk, Russia has drawn a red line on foreign troops in Ukraine.",
+   "urls": [
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Publisher thenews.com.pk; headline says Russia draws red line on foreign troops in Ukraine.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 26,
+   "section": "analysis",
+   "text": "An expected prisoner swap is reported.",
+   "urls": [
+    "http://en.ce.cn/main/latest/202611/t20261126_3307877.shtml",
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    },
+    {
+     "publisher": "en.ce.cn",
+     "published": "2026-11-26",
+     "headline": "Ukraine says major prisoner swap with Russia could begin as early as late November -- China Economic Net"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both headlines report an upcoming prisoner swap.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, a piece was published on 28 November 2026.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata lists presstv.co.uk as publisher with a published date of 2026-11-28; it only states a publication date, not security content.",
+   "relevant": false
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, the piece carried the headline \"The US push to disarm the PMU puts Iraq national security and sovereignty on the line\".",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline in the metadata and passage matches exactly, attributed to presstv.co.uk.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, the US push to disarm the PMU puts Iraq's national security and sovereignty on the line.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states this claim verbatim; the presstv.co.uk attribution matches the metadata.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 4,
+   "section": "actors",
+   "text": "According to presstv.co.uk, a piece published on 28 November 2026 argued that the US push to disarm the PMU puts Iraq national security and sovereignty on the line.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline expresses this argument; the date is given as the report date and matches the metadata.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 5,
+   "section": "actors",
+   "text": "According to presstv.co.uk, a piece published on 28 November 2026 was headlined \"The US push to disarm the PMU puts Iraq national security and sovereignty on the line\".",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline, publisher and published date all match the metadata.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 18 percent fall in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 2,
+   "section": "key_findings",
+   "text": "212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 3,
+   "section": "key_findings",
+   "text": "259 tankers crossed the strait in the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage states 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 4,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, its own analysis of satellite position reports shows tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Maritime Insight passage states its own satellite analysis showed the 18 percent fall in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysts found that very large crude carriers accounted for most of the decline, according to Maritime Insight.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Maritime Insight says its analysts found VLCCs accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysts found that LPG carriers kept sailing at close to normal rates, according to Maritime Insight.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Maritime Insight says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim, attributed to shipping agents in Fujairah.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Ministry quote matches; metadata identifies Oman Ministry of Transport press office.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said it had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Ministry said it added 6 pilot crews at Sohar.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 10,
+   "section": "key_findings",
+   "text": "India's Directorate General of Shipping revised its advisory of 14 October, according to the Directorate General of Shipping press office.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Press office passage says the DGS revised its advisory of 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 11,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping press office, India's Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the advisory content exactly, published by the DGS press office.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Press note states Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "212 tankers crossed the strait in the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "259 tankers crossed the strait the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the loadings were in line with Qatar's normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Oman's Ministry of Transport said it had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry, identified by the publisher metadata, said it had added 6 pilot crews at Sohar.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "The Directorate General of Shipping said 2 Indian Navy ships have been deployed to the Gulf of Oman.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The DG Shipping press note says the Indian Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 22,
+   "section": "actors",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry's quote matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 23,
+   "section": "actors",
+   "text": "India's Directorate General of Shipping said Indian-flagged vessels transiting the strait must now report their position every 4 hours.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the 4-hour position reporting rule, attributed to DG Shipping.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 24,
+   "section": "actors",
+   "text": "India's Directorate General of Shipping tightened an advisory issued three days earlier.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the rule tightens an advisory issued three days earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 25,
+   "section": "actors",
+   "text": "Indian officials said the Indian Navy has deployed 2 ships to the Gulf of Oman.",
+   "urls": [
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Indian officials told Khaleej Daily the Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 26,
+   "section": "actors",
+   "text": "Indian officials said the deployment was precautionary.",
+   "urls": [
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The officials said the deployment was precautionary.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The association said members are maintaining their published schedules; the headline identifies the association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 28,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The association said members are monitoring the situation closely around the clock; the headline names the Gulf shipping association.",
+   "relevant": true
+  }
+ ],
+ "removed": [
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Iraq seeks a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/international/business/iraq-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-sources-say/articleshow/136146808.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate , sources say"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The headline supports Iraq seeking a higher capacity estimate, but it attributes this to unnamed sources; the assertion drops the 'sources say' hedge.",
+   "relevant": true,
+   "fail_reason": "unsupported: The evidence says Iraq, according to sources, is seeking a higher estimate; the assertion drops the attribution to sources and states it as fact.; actor_not_in_evidence:['Times']"
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 11,
+   "section": "actors",
+   "text": "Iraq is seeking a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/international/business/iraq-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-sources-say/articleshow/136146808.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate , sources say"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The core claim matches the headline, but the assertion states it as fact and omits the 'sources say' attribution.",
+   "relevant": true,
+   "fail_reason": "unsupported: The evidence attributes the claim to sources ('according to sources'); the assertion drops this hedge and states it as fact.; actor_not_in_evidence:['Times']"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "According to Economic Times, the report was dated 27 November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/forex/rupee-slides-to-92-44-as-crude-oil-prices-rise/articleshow/136206425.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-27",
+     "headline": "Rupee slides to 92 . 44 as crude oil prices rise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata lists Economic Times publishing on 2026-11-27; the assertion only gives a report date and says nothing about price moves.",
+   "relevant": false,
+   "fail_reason": "actor_not_in_evidence:['Times']; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 21,
+   "section": "disputed",
+   "text": "Economic Times reported on 26 November that Brent crude rose to $95 as fresh attacks renewed supply fears.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-25-brent-crude-dips-below-91-as-traders-weigh-new-attacks-rising-supply-what-are-experts-saying/articleshow/136145786.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-26-brent-crude-rises-to-95-as-fresh-attacks-renew-supply-fears-what-are-experts-saying/articleshow/136176331.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-26",
+     "headline": "Oil Price Today ( November 26 ): Brent crude rises to $95 as fresh attacks renew supply fears . What are experts saying ? "
+    },
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-25",
+     "headline": "Oil Price Today ( November 25 ): Brent crude dips below $91 as traders weigh new attacks , rising supply . What are experts saying ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline and metadata match: Economic Times, 26 November, Brent rises to $95 as fresh attacks renew supply fears.",
+   "relevant": true,
+   "fail_reason": "actor_not_in_evidence:['Times']; disputed_without_other_version; unsupported: The Brent $95 figure is from a 26 November headline, but the Brent futures fall is attributed to thehindubusinessline.com, while the evidence's Brent futures fall source is rttnews/thehindubusinessline; the assertion's attribution of 'Brent futures fell' to thehindubusinessline is roughly supported, but the assertion pairs economictimes with a 26 November date for Brent at $95 whereas the metadata shows that headline d"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 23,
+   "section": "disputed",
+   "text": "RTTNews reported that crude oil soared amid Strait of Hormuz attacks.",
+   "urls": [
+    "https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz",
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    },
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    },
+    {
+     "publisher": "baystreet.ca",
+     "published": "2026-11-28",
+     "headline": "Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The RTTNews headline states crude oil soars amid Strait of Hormuz attacks.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; disputed_without_other_version"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 24,
+   "section": "disputed",
+   "text": "RTTNews reported a Saudi Arabia-Houthi escalation.",
+   "urls": [
+    "https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz",
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    },
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    },
+    {
+     "publisher": "baystreet.ca",
+     "published": "2026-11-28",
+     "headline": "Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The RTTNews headline mentions a Saudi Arabia-Houthi escalation.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; unsupported: The assertion says news.az asked why oil prices were falling, which the evidence supports, but the claim that middle-east-online.com reported a rebound of more than 2% is supported only as a headline; the cited source pairing with news.az is acceptable, though the evidence for 'falling despite threats' is the question headline, so the attribution holds and the assertion is supported."
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 25,
+   "section": "disputed",
+   "text": "The Hindu BusinessLine reported that Brent futures fell despite attacks on vessels in the Strait of Hormuz.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-26-brent-crude-rises-to-95-as-fresh-attacks-renew-supply-fears-what-are-experts-saying/articleshow/136176331.cms",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    },
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-26",
+     "headline": "Oil Price Today ( November 26 ): Brent crude rises to $95 as fresh attacks renew supply fears . What are experts saying ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Hindu BusinessLine headline matches the assertion exactly.",
+   "relevant": true,
+   "fail_reason": "actor_not_in_evidence:['BusinessLine', 'Hindu']; disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 26,
+   "section": "disputed",
+   "text": "Business Standard reported that oil prices fell as supply glut concerns offset West Asia disruption fears.",
+   "urls": [
+    "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+    "https://www.rttnews.com/story.aspx?Id=3717654"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset West Asia disruption fears"
+    },
+    {
+     "publisher": "aol.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset Middle East disruption fears"
+    },
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    },
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-25",
+     "headline": "Crude Oil Surges As Rising Geopolitical Concerns Override Surplus Outlook Pressure"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Business Standard headline matches the assertion.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 27,
+   "section": "disputed",
+   "text": "Business Standard reported that oil prices rose on supply concerns as Iran claimed mine strikes on ships.",
+   "urls": [
+    "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+    "https://www.rttnews.com/story.aspx?Id=3717654"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset West Asia disruption fears"
+    },
+    {
+     "publisher": "aol.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset Middle East disruption fears"
+    },
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    },
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-25",
+     "headline": "Crude Oil Surges As Rising Geopolitical Concerns Override Surplus Outlook Pressure"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Business Standard 26 Nov headline states prices rose on supply concerns as Iran claimed mine strikes on ships.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 28,
+   "section": "disputed",
+   "text": "Middle East Online reported that oil prices rebounded by more than 2% on fresh shipping attacks near Hormuz.",
+   "urls": [
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.middle-east-online.com/en/oil-prices-rebound-more-2-fresh-shipping-attacks-near-hormuz"
+   ],
+   "meta": [
+    {
+     "publisher": "middle-east-online.com",
+     "published": "2026-11-24",
+     "headline": "Oil prices rebound more than 2 % on fresh shipping attacks near Hormuz"
+    },
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Middle East Online headline matches the assertion.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 29,
+   "section": "disputed",
+   "text": "News.az asked why oil prices were falling despite Strait of Hormuz threats.",
+   "urls": [
+    "https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz",
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.kitv.com/news/business/oil-prices-are-again-rising-here-s-why/article_45e7e0f8-e990-5b75-8fb9-4c2cfcd7c15e.html",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    },
+    {
+     "publisher": "baystreet.ca",
+     "published": "2026-11-28",
+     "headline": "Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
+    },
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "kitv.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices are again rising – here why | Business"
+    },
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The News.az headline poses exactly this question.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 32,
+   "section": "analysis",
+   "text": "Reports across the week point in opposite directions, with some describing prices rising on attacks and supply fears and others describing declines on supply surplus concerns.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms",
+    "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html",
+    "https://www.morningstar.com/news/dow-jones/2026112438/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-fall-as-traders-weigh-supply-surplus-gulf-attacks-texas",
+    "https://www.rttnews.com/story.aspx?Id=3717654"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices post first weekly gain in November as relentless attacks raise supply worries . Will liquid gold rise further ? "
+    },
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    },
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset West Asia disruption fears"
+    },
+    {
+     "publisher": "aol.com",
+     "published": "2026-11-25",
+     "headline": "Oil prices fall as supply glut concerns offset Middle East disruption fears"
+    },
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    },
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-25",
+     "headline": "Crude Oil Surges As Rising Geopolitical Concerns Override Surplus Outlook Pressure"
+    },
+    {
+     "publisher": "morningstar.com",
+     "published": "2026-11-24",
+     "headline": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Fall as Traders Weigh Supply Surplus , Gulf Attacks | Texas ... "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headlines show both rises on attacks and supply worries and falls on supply surplus or glut concerns.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; attribution_missing"
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Russia demands that Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+   "urls": [
+    "https://www.dailykos.com/stories/2026/11/25/800134195/community/1736/"
+   ],
+   "meta": [
+    {
+     "publisher": "dailykos.com",
+     "published": "2026-11-26",
+     "headline": "Ukraine Invasion Day 1 , 736 : RU demands UKR cede Donbas as a precondition of ceasefire negotiations"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Russia demands Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+   "relevant": true,
+   "fail_reason": "unsupported: Evidence only shows the headline reporting that Russia demands Ukraine cede Donbas; the claim is stated as fact without the attribution the source gives. Passage is essentially the same, so this is a stronger certainty only if the source is a headline; the passage itself states it directly, so this passes on its own terms.; actor_not_in_evidence:['Russia']"
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 8,
+   "section": "key_findings",
+   "text": "The US shelved plans for business deals with Russia to end the Ukraine war, as reported by the FT.",
+   "urls": [
+    "https://www.themoscowtimes.com/2026/11/25/us-shelves-plans-for-business-deals-with-russia-to-end-ukraine-war-ft-a94370"
+   ],
+   "meta": [
+    {
+     "publisher": "themoscowtimes.com",
+     "published": "2026-11-25",
+     "headline": "U . S . Shelves Plans for Business Deals With Russia to End Ukraine War – FT"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states US shelves plans for business deals with Russia to end Ukraine war, attributed to FT.",
+   "relevant": true,
+   "fail_reason": "actor_not_in_evidence:['US']; no rewrite returned"
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 23,
+   "section": "analysis",
+   "text": "Russia has made a demand over Donbas.",
+   "urls": [
+    "https://www.dailykos.com/stories/2026/11/25/800134195/community/1736/",
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926",
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "dailykos.com",
+     "published": "2026-11-26",
+     "headline": "Ukraine Invasion Day 1 , 736 : RU demands UKR cede Donbas as a precondition of ceasefire negotiations"
+    },
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    },
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says Russia demands Ukraine cede Donbas.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; actor_not_in_evidence:['Russia']"
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 25,
+   "section": "analysis",
+   "text": "The Kremlin criticised a proposed EU fund.",
+   "urls": [
+    "https://www.dailykos.com/stories/2026/11/25/800134195/community/1736/",
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926",
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "dailykos.com",
+     "published": "2026-11-26",
+     "headline": "Ukraine Invasion Day 1 , 736 : RU demands UKR cede Donbas as a precondition of ceasefire negotiations"
+    },
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    },
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Kremlin says proposed €100B EU Ukraine fund could hurt peace talks, which amounts to criticism.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; unsupported: The evidence attributes the statement that the fund could hurt peace talks to the Kremlin, but the assertion presents it as the publisher's own statement rather than the Kremlin's position as reported by latintimes.com; the speaker is misattributed."
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Tanker transits fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage states tanker transits through Hormuz fell 18 percent in the week ending 15 October.",
+   "relevant": true,
+   "fail_reason": "date_not_in_evidence:15 October; actor_not_in_evidence:['Strait']; date_not_in_evidence:15 October"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 20,
+   "section": "disputed",
+   "text": "Underwriters said war-risk insurance premiums for Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states underwriters said premiums rose to 0.7 percent of hull value this week.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; unsupported: The assertion adds that brokers said premiums rose to 0.5 percent of hull value 'this week' as a figure, which the evidence supports, but it also merges the two statements into one sentence that the evidence keeps separate; the underlying figures and speakers are supported, so the substance matches, though the combined phrasing is not stated in any single passage. Judged strictly on the evidence, the claims are individually supported."
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 21,
+   "section": "disputed",
+   "text": "Brokers said war-risk insurance premiums for Hormuz voyages rose to 0.5 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states brokers said premiums rose to 0.5 percent of hull value this week.",
+   "relevant": true,
+   "fail_reason": "disputed_without_other_version; no rewrite returned"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 29,
+   "section": "analysis",
+   "text": "Authorities are trying to keep shipping moving while security concerns persist.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2",
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Oman keeping ports open and India's advisory and naval support fit the claim, but 'security concerns persist' is inferred, not stated.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; unsupported: The assertion characterizes the Omani statement and India's rule as authorities 'responding on different fronts' to the reported drop in tanker transits, adding an interpretive causal link that the passages do not state; the evidence gives no link between the advisories and the transit decline."
+  }
+ ],
+ "delivered_judge_v1": [
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 1,
+   "section": "key_findings",
+   "text": "UAE Chambers discussed strengthening trade and investment partnerships with South Africa.",
+   "urls": [
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states UAE Chambers discusses strengthening trade and investment partnerships with South Africa.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The report about UAE Chambers and South Africa is dated 22 November.",
+   "urls": [
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence contains no date for the report.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Dubai Chambers discussed strengthening trade and investment ties with Canada.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Dubai Chambers discusses strengthening trade and investment ties with Canada.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The report about Dubai Chambers and Canada is dated 26 November.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence contains no date for the report.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Indonesian Ministry of Trade is targeting the UAE market to boost service exports.",
+   "urls": [
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/"
+   ],
+   "meta": [
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches: Indonesian Ministry of Trade targets UAE market to boost service exports.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 6,
+   "section": "key_findings",
+   "text": "India and the UAE agreed a broader defence cooperation agenda.",
+   "urls": [
+    "https://thearabianpost.com/india-and-uae-agree-broader-defence-cooperation-agenda/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-29",
+     "headline": "India and UAE agree broader defence cooperation agenda"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states India and UAE agree broader defence cooperation agenda.",
+   "relevant": false
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 7,
+   "section": "key_findings",
+   "text": "The India and UAE defence cooperation agenda was reported on 29 November.",
+   "urls": [
+    "https://thearabianpost.com/india-and-uae-agree-broader-defence-cooperation-agenda/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-29",
+     "headline": "India and UAE agree broader defence cooperation agenda"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence gives no report date.",
+   "relevant": false
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 8,
+   "section": "key_findings",
+   "text": "A UAE emirate announced digital development deals.",
+   "urls": [
+    "https://developingtelecoms.com/telecom-technology/data-centres-networks/21183-uae-emirate-announces-digital-development-deals.html"
+   ],
+   "meta": [
+    {
+     "publisher": "developingtelecoms.com",
+     "published": "2026-11-25",
+     "headline": "UAE emirate announces digital development deals - Developing Telecoms"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states a UAE emirate announces digital development deals.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 9,
+   "section": "key_findings",
+   "text": "A UAE delegation is exploring Russian industrial partnerships at a forum.",
+   "urls": [
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states UAE delegation explores Russian industrial partnerships at forum.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "India and the UAE are set for $200bn in annual trade by 2032.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states India-UAE set for $200bn annual trade by 2032.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 11,
+   "section": "by_the_numbers",
+   "text": "The report about India and UAE annual trade of $200bn by 2032 is dated 28 November.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence gives no report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 12,
+   "section": "analysis",
+   "text": "The reported items are mostly discussions, targets and exploratory talks rather than concluded agreements.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada",
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa",
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/",
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    },
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    },
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Cited items are discussions, targets and explorations, but 'mostly' and the contrast with concluded agreements is an interpretive generalization not stated.",
+   "relevant": true
+  },
+  {
+   "report": "EE04",
+   "report_id": "rep_eghjuncpeexj",
+   "n": 13,
+   "section": "analysis",
+   "text": "The reported items may indicate ongoing UAE trade outreach across several regions.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada",
+    "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa",
+    "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/",
+    "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/"
+   ],
+   "meta": [
+    {
+     "publisher": "kenyastar.com",
+     "published": "2026-11-22",
+     "headline": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa"
+    },
+    {
+     "publisher": "indonesiatribune.com",
+     "published": "2026-11-28",
+     "headline": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports – Indonesia Tribune"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-26",
+     "headline": "Dubai Chambers discusses strengthening trade and investment ties with Canada"
+    },
+    {
+     "publisher": "thearabianpost.com",
+     "published": "2026-11-26",
+     "headline": "UAE delegation explores Russian industrial partnerships at forum"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence shows UAE trade discussions with South Africa, Canada, Russia, and Indonesia, which supports a hedged claim of outreach across several regions.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 1,
+   "section": "key_findings",
+   "text": "OPEC+ ministers are to discuss oil production plans for 2027.",
+   "urls": [
+    "https://en.apa.az/energy-and-industry/opec-ministers-to-discuss-oil-production-plans-for-2027-539175"
+   ],
+   "meta": [
+    {
+     "publisher": "en.apa.az",
+     "published": "2026-11-29",
+     "headline": "OPEC+ ministers to discuss oil production plans for 2027"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states OPEC+ ministers to discuss oil production plans for 2027.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The report was published on 29 November.",
+   "urls": [
+    "https://en.apa.az/energy-and-industry/opec-ministers-to-discuss-oil-production-plans-for-2027-539175"
+   ],
+   "meta": [
+    {
+     "publisher": "en.apa.az",
+     "published": "2026-11-29",
+     "headline": "OPEC+ ministers to discuss oil production plans for 2027"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence contains no publication date.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 3,
+   "section": "key_findings",
+   "text": "OPEC+ is bracing for difficult talks on 2027 oil output.",
+   "urls": [
+    "https://www.freemalaysiatoday.com/category/business/2026/11/27/opec-facing-tricky-talks-on-2027-output-capacity-targets",
+    "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+   ],
+   "meta": [
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-29",
+     "headline": "Opec+ braces for difficult 2027 oil output talks"
+    },
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-27",
+     "headline": "Opec+ facing tricky talks on 2027 output , capacity targets"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline says Opec+ braces for difficult 2027 oil output talks.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 4,
+   "section": "key_findings",
+   "text": "OPEC+ is facing tricky talks on its 2027 output and capacity targets.",
+   "urls": [
+    "https://www.freemalaysiatoday.com/category/business/2026/11/27/opec-facing-tricky-talks-on-2027-output-capacity-targets",
+    "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks"
+   ],
+   "meta": [
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-29",
+     "headline": "Opec+ braces for difficult 2027 oil output talks"
+    },
+    {
+     "publisher": "freemalaysiatoday.com",
+     "published": "2026-11-27",
+     "headline": "Opec+ facing tricky talks on 2027 output , capacity targets"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline says Opec+ facing tricky talks on 2027 output, capacity targets.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to thecourier.com.au, a headline stated that the Iran war is set to keep OPEC+ oil output unchanged.",
+   "urls": [
+    "https://www.thecourier.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/"
+   ],
+   "meta": [
+    {
+     "publisher": "thecourier.com.au",
+     "published": "2026-11-29",
+     "headline": "Iran war to keep OPEC+ oil output unchanged"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline content matches, but the evidence does not identify thecourier.com.au as the source.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 8,
+   "section": "by_the_numbers",
+   "text": "According to hindustantimes.com, in a report published on 25 November, Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline content matches, but the source hindustantimes.com and the 25 November date are not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 9,
+   "section": "by_the_numbers",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE01",
+   "report_id": "rep_vjn99whaj3dp",
+   "n": 10,
+   "section": "actors",
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "urls": [
+    "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html"
+   ],
+   "meta": [
+    {
+     "publisher": "hindustantimes.com",
+     "published": "2026-11-25",
+     "headline": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, which reported on 28 November, oil prices posted their first weekly gain in November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices post first weekly gain in November as relentless attacks raise supply worries . Will liquid gold rise further ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The headline confirms the first weekly gain in November, but the 28 November report date is not stated in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, which reported on 28 November, relentless attacks raised supply worries.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-28",
+     "headline": "Oil prices post first weekly gain in November as relentless attacks raise supply worries . Will liquid gold rise further ? "
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The headline confirms that relentless attacks raised supply worries, but the 28 November report date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, crude oil snapped a 3-week losing streak.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states crude oil snapped a 3-week losing streak.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 4,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, Brent was back near $100.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Brent is back near $100.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 5,
+   "section": "key_findings",
+   "text": "According to Moneycontrol, Middle East tensions flared.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Middle East tensions flare.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 6,
+   "section": "key_findings",
+   "text": "According to Business Standard, oil prices rose on supply concerns.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states oil prices rise on supply concerns.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to Business Standard, Iran claimed mine strikes on ships.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Iran claims mine strikes on ships.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 8,
+   "section": "key_findings",
+   "text": "According to asiabulletin.com, Brent crude surged above $96.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Brent crude surges above $96.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to asiabulletin.com, Sensex and Nifty opened lower as geopolitical tensions weighed on market sentiment.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Sensex and Nifty opened lower and geopolitical tensions weighed on market sentiment.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 10,
+   "section": "key_findings",
+   "text": "According to Morningstar, oil prices rose.",
+   "urls": [
+    "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstar.com",
+     "published": "2026-11-27",
+     "headline": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting | OPEC , ... "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states oil prices rise.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 11,
+   "section": "key_findings",
+   "text": "According to Morningstar, traders weighed Middle East supply risks and an OPEC+ meeting.",
+   "urls": [
+    "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstar.com",
+     "published": "2026-11-27",
+     "headline": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting | OPEC , ... "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states traders weigh Middle East supply risks and an OPEC+ meeting.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 12,
+   "section": "key_findings",
+   "text": "According to Arab News, oil prices were near three-month lows.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states oil prices are near three-month lows.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 13,
+   "section": "key_findings",
+   "text": "According to Arab News, rising supply offset the Hormuz threat.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states rising supply offsets the Hormuz threat.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 14,
+   "section": "key_findings",
+   "text": "According to interest.co.nz, oil prices were lower.",
+   "urls": [
+    "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities"
+   ],
+   "meta": [
+    {
+     "publisher": "interest.co.nz",
+     "published": "2026-11-23",
+     "headline": "Oil prices are lower , with the risk premium built into the market easing further"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states oil prices are lower.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 15,
+   "section": "key_findings",
+   "text": "According to interest.co.nz, the risk premium built into the market eased further.",
+   "urls": [
+    "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities"
+   ],
+   "meta": [
+    {
+     "publisher": "interest.co.nz",
+     "published": "2026-11-23",
+     "headline": "Oil prices are lower , with the risk premium built into the market easing further"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the risk premium built into the market is easing further.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "According to asiabulletin.com, Brent crude surged above $96, in a report dated 27 November.",
+   "urls": [
+    "http://www.asiabulletin.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment",
+    "http://www.bignewsnetwork.com/news/279464551/sensex-nifty-open-lower-as-brent-crude-surges-above-96-geopolitical-tensions-weigh-on-market-sentiment"
+   ],
+   "meta": [
+    {
+     "publisher": "asiabulletin.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-27",
+     "headline": "Sensex , Nifty open lower as Brent crude surges above $96 ; Geopolitical tensions weigh on market sentiment"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Brent surging above $96 is stated, but the 27 November report date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "According to Moneycontrol, Brent was back near $100 after crude snapped a 3-week losing streak, in a report dated 28 November.",
+   "urls": [
+    "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html"
+   ],
+   "meta": [
+    {
+     "publisher": "moneycontrol.com",
+     "published": "2026-11-28",
+     "headline": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Snapped 3-week losing streak and Brent near $100 are stated; the 28 November date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "According to economictimes.indiatimes.com, the rupee slid to 92.44 as crude oil prices rose, in a report dated 27 November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/markets/forex/rupee-slides-to-92-44-as-crude-oil-prices-rise/articleshow/136206425.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-27",
+     "headline": "Rupee slides to 92 . 44 as crude oil prices rise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Rupee sliding to 92.44 on rising crude is stated; the 27 November date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "According to Arab News, oil prices were near three-month lows in a report dated 24 November.",
+   "urls": [
+    "https://english.aawsat.com/business/5344924-oil-prices-near-three-month-lows-rising-supply-offsets-hormuz-threat",
+    "https://tribune.com.pk/story/2642028/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat",
+    "https://www.arabnews.com/energy/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat-3013802"
+   ],
+   "meta": [
+    {
+     "publisher": "arabnews.com",
+     "published": "2026-11-24",
+     "headline": "Arab News | Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "tribune.com.pk",
+     "published": "2026-11-24",
+     "headline": "Oil prices near three - month lows as rising supply offsets Hormuz threat"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-24",
+     "headline": "Oil Prices Near Three - Month Lows as Rising Supply Offsets Hormuz Threat"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Near three-month lows is stated; the 24 November report date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 22,
+   "section": "disputed",
+   "text": "rttnews.com reported that crude oil soared amid Strait of Hormuz attacks and a Saudi Arabia-Houthi escalation, while baystreet.ca reported that oil prices slid despite mounting threats in the Strait of Hormuz.",
+   "urls": [
+    "https://baystreet.ca/articles/commodities/125634/Oil-Prices-Slide-Despite-Mounting-Threats-in-the-Strait-of-Hormuz",
+    "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+    "https://www.rttnews.com/story.aspx?Id=3718053",
+    "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-despite-attacks-on-vessels-in-strait-of-hormuz/article71741053.ece"
+   ],
+   "meta": [
+    {
+     "publisher": "rttnews.com",
+     "published": "2026-11-26",
+     "headline": "Crude Oil Soars Amid Strait Of Hormuz Attacks , Saudi Arabia - Houthi Escalation"
+    },
+    {
+     "publisher": "thehindubusinessline.com",
+     "published": "2026-11-25",
+     "headline": "Crude oil price today : Brent futures fall despite attacks on vessels in Strait of Hormuz"
+    },
+    {
+     "publisher": "news.az",
+     "published": "2026-11-25",
+     "headline": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ? "
+    },
+    {
+     "publisher": "baystreet.ca",
+     "published": "2026-11-28",
+     "headline": "Baystreet . ca - Oil Prices Slide Despite Mounting Threats in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both headlines match: crude soars amid Hormuz attacks and Saudi-Houthi escalation; prices slide despite Hormuz threats.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 30,
+   "section": "actors",
+   "text": "Jefferies said buying BPCL and IOCL shares offers a favourable risk-reward as crude oil prices fall.",
+   "urls": [
+    "https://www.businesstoday.in/markets/stocks/story/buy-bpcl-iocl-shares-as-crude-oil-prices-fall-risk-reward-favourable-says-jefferies-569567-2026-11-26"
+   ],
+   "meta": [
+    {
+     "publisher": "businesstoday.in",
+     "published": "2026-11-26",
+     "headline": "Buy BPCL , IOCL shares as crude oil prices fall , risk reward favourable , says Jefferies"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Jefferies says buy BPCL and IOCL as crude falls, with favourable risk-reward.",
+   "relevant": true
+  },
+  {
+   "report": "EE02",
+   "report_id": "rep_mz8a9reprd2x",
+   "n": 31,
+   "section": "actors",
+   "text": "Iran claimed mine strikes on ships.",
+   "urls": [
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html"
+   ],
+   "meta": [
+    {
+     "publisher": "business-standard.com",
+     "published": "2026-11-26",
+     "headline": "Oil prices rise on supply concerns as Iran claims mine strikes on ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Iran claims mine strikes on ships.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 1,
+   "section": "key_findings",
+   "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly that the Kremlin says the proposed €100B EU Ukraine fund could hurt peace talks.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Kremlin's statement about the proposed EU Ukraine fund was reported by latintimes.com.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The Kremlin statement appears in the evidence, but nothing identifies latintimes.com as the outlet that reported it.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Peskov said that Europe wants to expand the format of the Ukraine talks.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline attributes to Peskov that Europe wants to expand the Ukraine talks format.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Peskov's statement was reported by azernews.az.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Peskov's statement appears in the evidence, but azernews.az is not named as the reporting outlet.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Russia has drawn a red line on foreign troops in Ukraine.",
+   "urls": [
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that Russia draws a red line on foreign troops in Ukraine.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to themoscowtimes.com, which cited the FT, plans for business deals with Russia to end the Ukraine war have been shelved.",
+   "urls": [
+    "https://www.themoscowtimes.com/2026/11/25/us-shelves-plans-for-business-deals-with-russia-to-end-ukraine-war-ft-a94370"
+   ],
+   "meta": [
+    {
+     "publisher": "themoscowtimes.com",
+     "published": "2026-11-25",
+     "headline": "U . S . Shelves Plans for Business Deals With Russia to End Ukraine War – FT"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The headline cites the FT on shelved plans, but themoscowtimes.com is not named, and the evidence specifies U.S. plans.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+   "urls": [
+    "https://www.straitstimes.com/asia/trump-and-nato-chief-urge-russia-to-avoid-actions-that-widen-ukraine-war"
+   ],
+   "meta": [
+    {
+     "publisher": "straitstimes.com",
+     "published": "2026-11-26",
+     "headline": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches: Trump and the NATO chief urge Russia to avoid actions that widen the Ukraine war.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 10,
+   "section": "key_findings",
+   "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place \"very soon, before the holidays\".",
+   "urls": [
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states the US envoy says the largest prisoner swap will happen very soon, before the holidays.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 11,
+   "section": "key_findings",
+   "text": "The US envoy's statement about the prisoner swap was reported by aa.com.tr.",
+   "urls": [
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The envoy's statement appears in the evidence, but aa.com.tr is not identified as the reporting outlet.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 12,
+   "section": "by_the_numbers",
+   "text": "The proposed EU Ukraine fund that the Kremlin criticised is worth €100B.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline gives the proposed EU Ukraine fund's value as €100B.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "latintimes.com reported on the proposed EU Ukraine fund on 28 November.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence shows the fund story, but neither latintimes.com nor a 28 November date appears in it.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 14,
+   "section": "actors",
+   "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+   "urls": [
+    "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926"
+   ],
+   "meta": [
+    {
+     "publisher": "latintimes.com",
+     "published": "2026-11-28",
+     "headline": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly that the Kremlin says the proposed €100B fund could hurt peace talks.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 15,
+   "section": "actors",
+   "text": "Peskov said Europe wants to expand the format of the Ukraine talks.",
+   "urls": [
+    "https://www.azernews.az/region/268038.html"
+   ],
+   "meta": [
+    {
+     "publisher": "azernews.az",
+     "published": "2026-11-25",
+     "headline": "Peskov : Europe wants to expand Ukraine talks format"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states Peskov said Europe wants to expand the Ukraine talks format.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 16,
+   "section": "actors",
+   "text": "Zelenskyy warned of a major Russian attack.",
+   "urls": [
+    "https://dominicanrepublicpost.com/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back/",
+    "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+   ],
+   "meta": [
+    {
+     "publisher": "aljazeera.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  | Russia - Ukraine war News"
+    },
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Zelenskyy warns of a major Russian attack.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 17,
+   "section": "actors",
+   "text": "Trump urged Putin to pull back.",
+   "urls": [
+    "https://dominicanrepublicpost.com/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back/",
+    "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back"
+   ],
+   "meta": [
+    {
+     "publisher": "aljazeera.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  | Russia - Ukraine war News"
+    },
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Zelenskyy warns of major Russian attack as Trump urges Putin to  pull back  - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Trump urges Putin to pull back.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 18,
+   "section": "actors",
+   "text": "Zelensky said he will seek more military aid from the new US Congress if peace talks fail.",
+   "urls": [
+    "https://news.antiwar.com/2026/11/24/zelensky-says-he-will-seek-more-military-aid-from-new-us-congress-if-peace-talks-fail/"
+   ],
+   "meta": [
+    {
+     "publisher": "news.antiwar.com",
+     "published": "2026-11-24",
+     "headline": "Zelensky Says He Will Seek More Military Aid From New US Congress if Peace Talks Fail"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline matches: Zelensky will seek more military aid from the new US Congress if peace talks fail.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 19,
+   "section": "actors",
+   "text": "Jørgensen told Euronews that the EU will not return to Russian energy regardless of US-led peace talks.",
+   "urls": [
+    "https://www.euronews.com/2026/11/24/eu-rules-out-russian-energy-return-regardless-of-us-russia-peace-talks-jorgensen-tells-eur"
+   ],
+   "meta": [
+    {
+     "publisher": "euronews.com",
+     "published": "2026-11-24",
+     "headline": "EU wont return to Russian energy regardless of US - led peace talks , Jørgensen tells Euronews"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Jørgensen told Euronews the EU won't return to Russian energy regardless of US-led talks.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 20,
+   "section": "actors",
+   "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+   "urls": [
+    "https://www.politico.eu/article/ukraine-peace-wont-end-russian-sabotage-in-europe-poland-warns/"
+   ],
+   "meta": [
+    {
+     "publisher": "politico.eu",
+     "published": "2026-11-24",
+     "headline": "Peace in Ukraine wont end Russian sabotage in Europe , Poland warns – POLITICO"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Poland warns peace in Ukraine won't end Russian sabotage in Europe.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 21,
+   "section": "actors",
+   "text": "Trump described talks with the NATO chief on the Ukraine war and U.S. defense production as \"very impactful\".",
+   "urls": [
+    "https://www.oann.com/newsroom/trump-very-impactful-talks-with-nato-chief-on-ukraine-war-u-s-defense-production/"
+   ],
+   "meta": [
+    {
+     "publisher": "oann.com",
+     "published": "2026-11-26",
+     "headline": "Trump :  Very impactful  talks with NATO chief on Ukraine war , U . S . defense production"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence quotes Trump calling the NATO chief talks on the Ukraine war and US defense production 'very impactful'.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 22,
+   "section": "actors",
+   "text": "Ukraine said a major prisoner swap with Russia could begin as early as late November.",
+   "urls": [
+    "http://en.ce.cn/main/latest/202611/t20261126_3307877.shtml"
+   ],
+   "meta": [
+    {
+     "publisher": "en.ce.cn",
+     "published": "2026-11-26",
+     "headline": "Ukraine says major prisoner swap with Russia could begin as early as late November -- China Economic Net"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Ukraine says a major prisoner swap could begin as early as late November.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 24,
+   "section": "analysis",
+   "text": "According to thenews.com.pk, Russia has drawn a red line on foreign troops in Ukraine.",
+   "urls": [
+    "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine"
+   ],
+   "meta": [
+    {
+     "publisher": "thenews.com.pk",
+     "published": "2026-11-25",
+     "headline": "Russia draws red line on foreign troops in Ukraine"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The red-line claim is in the evidence, but attribution to thenews.com.pk is not stated.",
+   "relevant": true
+  },
+  {
+   "report": "SD09",
+   "report_id": "rep_xt43pju5abj5",
+   "n": 26,
+   "section": "analysis",
+   "text": "An expected prisoner swap is reported.",
+   "urls": [
+    "http://en.ce.cn/main/latest/202611/t20261126_3307877.shtml",
+    "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-26",
+     "headline": "US envoy says largest prisoner swap of Russia - Ukraine war to take place  very soon , before the holidays  "
+    },
+    {
+     "publisher": "en.ce.cn",
+     "published": "2026-11-26",
+     "headline": "Ukraine says major prisoner swap with Russia could begin as early as late November -- China Economic Net"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both passages report an expected Russia-Ukraine prisoner swap.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, a piece was published on 28 November 2026.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence contains only a headline; no publication date of 28 November 2026 or source is stated.",
+   "relevant": false
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, the piece carried the headline \"The US push to disarm the PMU puts Iraq national security and sovereignty on the line\".",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline text matches exactly, but evidence does not establish presstv.co.uk as the source.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to presstv.co.uk, the US push to disarm the PMU puts Iraq's national security and sovereignty on the line.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Claim matches headline text, but attribution to presstv.co.uk is not shown in evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 4,
+   "section": "actors",
+   "text": "According to presstv.co.uk, a piece published on 28 November 2026 argued that the US push to disarm the PMU puts Iraq national security and sovereignty on the line.",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Argument matches headline, but the 28 November 2026 date and presstv.co.uk source are not in evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD10",
+   "report_id": "rep_7x3ks7rq4hjf",
+   "n": 5,
+   "section": "actors",
+   "text": "According to presstv.co.uk, a piece published on 28 November 2026 was headlined \"The US push to disarm the PMU puts Iraq national security and sovereignty on the line\".",
+   "urls": [
+    "https://www.presstv.co.uk/Detail/2026/11/28/781788/iraqs-government-is-waging-an-ill-advised-campaign-to-disarm-its-best-soldiers"
+   ],
+   "meta": [
+    {
+     "publisher": "presstv.co.uk",
+     "published": "2026-11-28",
+     "headline": "The US push to disarm the PMU puts Iraq national security and sovereignty on the line"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline matches, but publication date and presstv.co.uk source are not stated in evidence.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 18 percent fall in tanker transits in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 2,
+   "section": "key_findings",
+   "text": "212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic evidence states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 3,
+   "section": "key_findings",
+   "text": "259 tankers crossed the strait in the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic evidence states 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 4,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, its own analysis of satellite position reports shows tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Maritime Insight's own satellite analysis shows the 18 percent fall in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysts found that very large crude carriers accounted for most of the decline, according to Maritime Insight.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence, in first person ('our analysts'), says VLCCs accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysts found that LPG carriers kept sailing at close to normal rates, according to Maritime Insight.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence, in first person ('our analysts'), says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence matches verbatim, including attribution to shipping agents in Fujairah.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote is attributed to 'the ministry'; the evidence never identifies it as Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said it had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The 6 pilot crews at Sohar are attributed to 'the ministry'; Ministry of Transport is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 10,
+   "section": "key_findings",
+   "text": "India's Directorate General of Shipping revised its advisory of 14 October, according to the Directorate General of Shipping press office.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the Directorate General of Shipping revised its advisory of 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 11,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping press office, India's Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the advisory requiring Indian-flagged vessels to report position to the IFC every 4 hours.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "212 tankers crossed the strait in the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic evidence states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "259 tankers crossed the strait the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states exactly 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says the loadings were in line with its normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Oman's Ministry of Transport said it had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence attributes the statement to 'the ministry' without naming Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "The Directorate General of Shipping said 2 Indian Navy ships have been deployed to the Gulf of Oman.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Directorate General of Shipping said the Indian Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 22,
+   "section": "actors",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The quote matches, but the evidence only says 'the ministry'; Oman's Ministry of Transport is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 23,
+   "section": "actors",
+   "text": "India's Directorate General of Shipping said Indian-flagged vessels transiting the strait must now report their position every 4 hours.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the DG Shipping requirement for 4-hourly position reports by Indian-flagged vessels in Hormuz.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 24,
+   "section": "actors",
+   "text": "India's Directorate General of Shipping tightened an advisory issued three days earlier.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says the new requirement tightened an advisory issued three days earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 25,
+   "section": "actors",
+   "text": "Indian officials said the Indian Navy has deployed 2 ships to the Gulf of Oman.",
+   "urls": [
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Indian officials told Khaleej Daily the Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 26,
+   "section": "actors",
+   "text": "Indian officials said the deployment was precautionary.",
+   "urls": [
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the officials said the deployment was precautionary.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The quote matches, but the speaker is only 'it'/'the association'; the Gulf Shipping Association is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_sh98ze9azu8w",
+   "n": 28,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "An association says members are monitoring around the clock, but the evidence never names it as the Gulf Shipping Association.",
+   "relevant": true
+  }
+ ]
+}

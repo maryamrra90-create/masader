@@ -4,6 +4,13 @@ Every model call attempt (first try, retry, fallback, JSON repair) reserves its 
 is sent, in the same transaction that writes its ai_calls row with outcome 'started'. The budgets table's
 CHECK (reserved + spent <= cap) refuses an overspend even under concurrent reservations (measured in E1).
 After the call, `settle` releases the reservation and books the charge.
+
+Recorded spend and provider billing are different numbers. `call_cost` prices the token counts the provider
+returns with each response at the list prices in config/routing.yaml, cache reads and writes included; the
+result is stored in ai_calls.cost_usd and booked in full against the budget, even when it is above the
+reservation (D-30; until 29 Nov 2026 the booked charge was capped at the reservation). What the
+provider bills is on its invoice; eval/live_eval.py reports the recorded figure and says it was not
+reconciled against the invoice.
 """
 from __future__ import annotations
 
@@ -27,9 +34,21 @@ def price(model: str) -> tuple[float, float]:
     return float(pin), float(pout)
 
 
-def call_cost(model: str, input_tokens: int, output_tokens: int) -> float:
+def cache_read_price(model: str) -> float:
+    r = config.routing()
+    base = model.removeprefix("sim:")
+    if base in (r.get("cache_read_usd_per_mtok") or {}):
+        return float(r["cache_read_usd_per_mtok"][base])
+    return price(model)[0] * float(r.get("cache_read_factor", 0.1))
+
+
+def call_cost(model: str, input_tokens: int, output_tokens: int, cache_read: int = 0, cache_write: int = 0) -> float:
+    """List-price cost of one call from the provider's token counts. input_tokens includes the cached tokens;
+    cache reads and writes are priced at their own rates (writes at cache_write_factor x the input price)."""
     pin, pout = price(model)
-    return round((input_tokens * pin + output_tokens * pout) / 1e6, 5)
+    plain = max(input_tokens - cache_read - cache_write, 0)
+    wf = float(config.routing().get("cache_write_factor", 1.25))
+    return round((plain * pin + cache_read * cache_read_price(model) + cache_write * pin * wf + output_tokens * pout) / 1e6, 5)
 
 
 def worst_case(model: str, input_tokens: int, max_tokens: int) -> float:
@@ -55,22 +74,36 @@ def reserve(report_id: str | None, purpose: str, role: str, model: str, prompt_v
     return row["id"]
 
 
-def settle(call_id: int, tin: int, tout: int, cost: float, ms: int | None, outcome: str) -> None:
-    """Completed and invalid outputs are booked at their real cost (never above the reservation); a fast
-    HTTP error costs nothing; a timed-out, cancelled or lost call keeps its whole reservation as spent,
-    because the provider may still bill it (reconciled later against the provider's usage report)."""
+def settle(call_id: int, tin: int, tout: int, cost: float, ms: int | None, outcome: str, *,
+           cache_read: int = 0, cache_write: int = 0) -> float:
+    """Release the reservation and book the charge; returns the amount booked.
+
+    Completed, invalid and refused outputs are booked at their recorded cost, even above the reservation
+    (the reservation is an estimate made before the call); a fast HTTP error costs nothing; a timed-out,
+    cancelled or lost call keeps its whole reservation as spent, because the provider may still bill it.
+    The booking is limited only by what is left under the cap (the CHECK would refuse more); the part that
+    did not fit is kept in ai_calls.overrun_usd so it is never silently lost."""
     with pool().connection() as c, c.transaction():
-        row = c.execute("UPDATE ai_calls SET input_tokens=%s, output_tokens=%s, cost_usd=%s, latency_ms=%s, outcome=%s "
-                        "WHERE id=%s AND outcome='started' RETURNING purpose, reserved_usd",
-                        (tin, tout, cost, ms, outcome, call_id)).fetchone()
+        row = c.execute("UPDATE ai_calls SET input_tokens=%s, output_tokens=%s, cache_read_tokens=%s, cache_write_tokens=%s, "
+                        "cost_usd=%s, latency_ms=%s, outcome=%s WHERE id=%s AND outcome='started' RETURNING purpose, reserved_usd",
+                        (tin, tout, cache_read, cache_write, cost, ms, outcome, call_id)).fetchone()
         if row is None:                                   # already settled by the stage or the reaper
-            return
+            return 0.0
         reserved = row["reserved_usd"]
-        charge = reserved if outcome in ("timeout", "cancelled", "lost") else min(cost, reserved)
-        if outcome in ("error", "refusal"):
-            charge = 0 if outcome == "error" else min(cost, reserved)
+        if outcome in ("timeout", "cancelled", "lost"):
+            charge = reserved
+        elif outcome == "error":
+            charge = 0
+        else:
+            charge = type(reserved)(str(cost))
+        b = c.execute("SELECT cap_usd, reserved_usd, spent_usd FROM budgets WHERE purpose=%s AND period_start=%s FOR UPDATE",
+                      (row["purpose"], settings.budget_period)).fetchone()
+        room = b["cap_usd"] - (b["reserved_usd"] - reserved) - b["spent_usd"]
+        booked = max(min(charge, room), 0)
         c.execute("UPDATE budgets SET reserved_usd = reserved_usd - %s, spent_usd = spent_usd + %s "
-                  "WHERE purpose=%s AND period_start=%s", (reserved, charge, row["purpose"], settings.budget_period))
+                  "WHERE purpose=%s AND period_start=%s", (reserved, booked, row["purpose"], settings.budget_period))
+        c.execute("UPDATE ai_calls SET booked_usd=%s, overrun_usd=%s WHERE id=%s", (booked, charge - booked, call_id))
+    return float(booked)
 
 
 def remaining(purpose: str) -> float:

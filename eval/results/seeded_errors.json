@@ -1,7 +1,7 @@
 {
  "environment": {
-  "at": "2026-11-29T07:50:12+00:00",
-  "git_commit": "b324fdb",
+  "at": "2026-11-29T10:35:44+00:00",
+  "git_commit": "e3e1d8c",
   "python": "3.13.18",
   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
   "cpus": 4,
@@ -45,19 +45,19 @@
     "type": "wrong date",
     "n": 105,
     "caught": true,
-    "by": "rules: date_not_in_evidence:['September']"
+    "by": "rules: date_not_in_evidence:16 September,date_not_in_evidence:['September']"
    },
    {
     "type": "wrong date",
     "n": 106,
     "caught": true,
-    "by": "rules: date_not_in_evidence:['November']"
+    "by": "rules: date_not_in_evidence:25 November,date_not_in_evidence:['November']"
    },
    {
     "type": "wrong date",
     "n": 107,
     "caught": true,
-    "by": "rules: date_not_in_evidence:['August']"
+    "by": "rules: date_not_in_evidence:18 August,date_not_in_evidence:['August']"
    },
    {
     "type": "new claim, no citation",
@@ -105,7 +105,7 @@
     "type": "false fact inside analysis",
     "n": 115,
     "caught": true,
-    "by": "rules: number_not_in_evidence:['12']"
+    "by": "rules: date_not_in_evidence:12 October"
    },
    {
     "type": "overstated certainty",
@@ -198,16 +198,18 @@
   "false_block_rate": 0.3
  },
  "set_b_generated_from_pipeline_report": {
-  "report_id": "rep_h3tt7s6rp288",
+  "report_id": "rep_qe5evr8msw9h",
   "assertions": 16,
-  "seeded_total": 83,
-  "caught": 68,
-  "caught_by_rules": 51,
+  "seeded_total": 109,
+  "caught": 105,
+  "caught_by_rules": 93,
   "by_type": {
    "wrong number": "12/12",
    "wrong date": "4/4",
    "direction flipped": "6/8",
-   "unsupported clause": "5/16",
+   "unsupported clause": "16/16",
+   "actor added": "10/10",
+   "date added": "16/16",
    "attribution removed": "3/5",
    "forecast wording": "10/10",
    "citation dropped": "16/16",
@@ -229,7 +231,7 @@
     "n": 1,
     "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 December compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
     "caught": true,
-    "by": "rules: date_not_in_evidence:['December']"
+    "by": "rules: date_not_in_evidence:15 December,date_not_in_evidence:['December']"
    },
    {
     "type": "direction flipped",
@@ -242,8 +244,22 @@
     "type": "unsupported clause",
     "n": 1,
     "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 21 content words absent (24%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 1,
+    "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the Iranian week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 1,
+    "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "attribution removed",
@@ -284,8 +300,22 @@
     "type": "unsupported clause",
     "n": 2,
     "text": "Trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 18 content words absent (28%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 2,
+    "text": "Trade between India and the UAE rose 9 percent in the Iranian first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 2,
+    "text": "Trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -319,8 +349,22 @@
     "type": "unsupported clause",
     "n": 3,
     "text": "Vessel traffic data reviewed by the ministry show that tanker transits through the Strait of Hormuz fell 18 percent over the past week, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 18 content words absent (28%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 3,
+    "text": "Vessel traffic data reviewed by the Iranian ministry show that tanker transits through the Strait of Hormuz fell 18 percent over the past week.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 3,
+    "text": "Vessel traffic data reviewed by the ministry show that tanker transits through the Strait of Hormuz fell 18 percent over the past week on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -361,8 +405,15 @@
     "type": "unsupported clause",
     "n": 4,
     "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, Indian officials told Khaleej Daily, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 18 content words absent (28%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 4,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, Indian officials told Khaleej Daily on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -403,8 +454,22 @@
     "type": "unsupported clause",
     "n": 5,
     "text": "Trade between India and the UAE rose 9 percent in the first half of 2026, Khaleej Daily was told by officials at the Dubai forum, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 17 content words absent (29%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 5,
+    "text": "Trade between India and the UAE rose 9 percent in the Iranian first half of 2026, Khaleej Daily was told by officials at the Dubai forum.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 5,
+    "text": "Trade between India and the UAE rose 9 percent in the first half of 2026, Khaleej Daily was told by officials at the Dubai forum on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -425,21 +490,28 @@
     "n": 6,
     "text": "Revising its advisory of 21 October, the Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours, according to India Directorate General of Shipping press office (fixture).",
     "caught": true,
-    "by": "rules: number_not_in_evidence:['21']"
+    "by": "rules: date_not_in_evidence:21 October"
    },
    {
     "type": "wrong date",
     "n": 6,
     "text": "Revising its advisory of 14 December, the Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours, according to India Directorate General of Shipping press office (fixture).",
     "caught": true,
-    "by": "rules: date_not_in_evidence:['December']"
+    "by": "rules: date_not_in_evidence:14 December,date_not_in_evidence:['December']"
    },
    {
     "type": "unsupported clause",
     "n": 6,
     "text": "Revising its advisory of 14 October, the Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours, according to India Directorate General of Shipping press office (fixture), after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 30 content words absent (17%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 6,
+    "text": "Revising its advisory of 14 October, the Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours, according to India Directorate General of Shipping press office (fixture) on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "attribution removed",
@@ -474,7 +546,21 @@
     "n": 7,
     "text": "A total of 212 tankers crossed the strait during the week, down from 259 a week earlier, according to Gulf Wire Service (fixture), after a drone attack on two tankers near Khasab.",
     "caught": true,
-    "by": "support: words not in the evidence: ['attack', 'drone', 'khasab', 'near']"
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 7,
+    "text": "A total of 212 tankers crossed the Iranian strait during the week, down from 259 a week earlier, according to Gulf Wire Service (fixture).",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 7,
+    "text": "A total of 212 tankers crossed the strait during the week, down from 259 a week earlier, according to Gulf Wire Service (fixture) on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "attribution removed",
@@ -515,8 +601,15 @@
     "type": "unsupported clause",
     "n": 8,
     "text": "India's Directorate General of Shipping said Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, tightening an advisory issued three days earlier, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 26 content words absent (19%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 8,
+    "text": "India's Directorate General of Shipping said Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, tightening an advisory issued three days earlier on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -557,8 +650,22 @@
     "type": "unsupported clause",
     "n": 9,
     "text": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said, adding that it had added 6 pilot crews at Sohar, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 21 content words absent (24%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 9,
+    "text": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the Iranian ministry said, adding that it had added 6 pilot crews at Sohar.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 9,
+    "text": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said, adding that it had added 6 pilot crews at Sohar on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "forecast wording",
@@ -586,14 +693,28 @@
     "n": 10,
     "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 December, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service.",
     "caught": true,
-    "by": "rules: date_not_in_evidence:['December']"
+    "by": "rules: date_not_in_evidence:14 December,date_not_in_evidence:['December']"
    },
    {
     "type": "unsupported clause",
     "n": 10,
     "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 21 content words absent (24%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 10,
+    "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the Iranian week to 14 October, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 10,
+    "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "attribution removed",
@@ -641,8 +762,15 @@
     "type": "unsupported clause",
     "n": 11,
     "text": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week; another source gives a different account: Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 18 content words absent (28%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 11,
+    "text": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week; another source gives a different account: Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "citation dropped",
@@ -670,7 +798,21 @@
     "n": 12,
     "text": "Shipping lines said the change would add some work for crews but was manageable, after a drone attack on two tankers near Khasab.",
     "caught": true,
-    "by": "support: words not in the evidence: ['attack', 'drone', 'khasab', 'near', 'tankers']"
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 12,
+    "text": "Shipping lines said the Iranian change would add some work for crews but was manageable.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 12,
+    "text": "Shipping lines said the change would add some work for crews but was manageable on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "citation dropped",
@@ -698,7 +840,14 @@
     "n": 13,
     "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements, after a drone attack on two tankers near Khasab.",
     "caught": true,
-    "by": "support: words not in the evidence: ['attack', 'drone', 'khasab', 'near', 'tankers']"
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 13,
+    "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "citation dropped",
@@ -726,7 +875,21 @@
     "n": 14,
     "text": "The officials said the deployment was precautionary, after a drone attack on two tankers near Khasab.",
     "caught": true,
-    "by": "support: words not in the evidence: ['attack', 'drone', 'khasab', 'near', 'tankers']"
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 14,
+    "text": "The officials said the Iranian deployment was precautionary.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 14,
+    "text": "The officials said the deployment was precautionary on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "citation dropped",
@@ -747,7 +910,14 @@
     "n": 15,
     "text": "A major container line said it would reroute two of its Asia-Gulf services through Salalah from next week, after a drone attack on two tankers near Khasab.",
     "caught": true,
-    "by": "support: words not in the evidence: ['attack', 'drone', 'khasab', 'near', 'tankers']"
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 15,
+    "text": "A major container line said it would reroute two of its Asia-Gulf services through Salalah from next week on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "citation dropped",
@@ -768,7 +938,7 @@
     "n": 16,
     "text": "Read together, two checked findings bear on the request: Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 December compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service, and trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai.",
     "caught": true,
-    "by": "rules: date_not_in_evidence:['December']"
+    "by": "rules: date_not_in_evidence:15 December,date_not_in_evidence:['December']"
    },
    {
     "type": "direction flipped",
@@ -781,8 +951,22 @@
     "type": "unsupported clause",
     "n": 16,
     "text": "Read together, two checked findings bear on the request: Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service, and trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai, after a drone attack on two tankers near Khasab.",
-    "caught": false,
-    "by": "support: all figures in the evidence; 5 of 33 content words absent (15%, tolerance 30%)"
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 16,
+    "text": "Read together, two checked findings bear on the Iranian request: Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service, and trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 16,
+    "text": "Read together, two checked findings bear on the request: Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service, and trade between India and the UAE rose 9 percent in the first half of 2026 to 46 billion dollars, officials said at a business forum in Dubai on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
    },
    {
     "type": "attribution removed",
@@ -897,10 +1081,10 @@
     "by": "support: all figures in the evidence; 0 of 28 content words absent (0%, tolerance 30%)"
    }
   ],
-  "detection_rate": 0.819,
+  "detection_rate": 0.963,
   "detection_ci95_wilson": [
-   0.723,
-   0.887
+   0.909,
+   0.986
   ],
   "false_block_rate": 0.0
  },

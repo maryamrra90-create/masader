@@ -1,0 +1,326 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Times']",
+  "text": "According to economictimes.indiatimes.com, which reported on 28 November, oil prices posted their first weekly gain in November.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Times']",
+  "text": "According to economictimes.indiatimes.com, which reported on 28 November, relentless attacks raised supply worries.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Moneycontrol, crude oil snapped a 3-week losing streak.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Moneycontrol, Brent was back near $100.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Moneycontrol, Middle East tensions flared.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Business Standard, oil prices rose on supply concerns.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Business Standard, Iran claimed mine strikes on ships.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Asia', 'Bulletin']",
+  "text": "According to asiabulletin.com, Brent crude surged above $96.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Asia', 'Bulletin']",
+  "text": "According to asiabulletin.com, Sensex and Nifty opened lower as geopolitical tensions weighed on market sentiment.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Morningstar, oil prices rose.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Morningstar, traders weighed Middle East supply risks and an OPEC+ meeting.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Arab News, oil prices were near three-month lows.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Arab News, rising supply offset the Hormuz threat.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 14,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to interest.co.nz, oil prices were lower.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 15,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to interest.co.nz, the risk premium built into the market eased further.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Asia', 'Bulletin']",
+  "text": "According to asiabulletin.com, Brent crude surged above $96, in a report dated 27 November.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Moneycontrol, Brent was back near $100 after crude snapped a 3-week losing streak, in a report dated 28 November.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Times']",
+  "text": "According to economictimes.indiatimes.com, the rupee slid to 92.44 as crude oil prices rose, in a report dated 27 November.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 19,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Times']; no rewrite returned",
+  "text": "According to Economic Times, the report was dated 27 November.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 20,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Arab News, oil prices were near three-month lows in a report dated 24 November.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 21,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Times']; disputed_without_other_version; unsupported: The Brent $95 figure is from a 26 November headline, but the Brent futures fall is attributed to thehindubusinessline.com, while the evidence's Brent futures fall source is rttnews/thehindubusinessline; the assertion's attribution of 'Brent futures fell' to thehindubusinessline is roughly supported, but the assertion pairs economictimes with a 26 November date for Brent at $95 whereas the metadata shows that headline d",
+  "text": "Economic Times reported on 26 November that Brent crude rose to $95 as fresh attacks renewed supply fears.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 22,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Times']; disputed_without_other_version; number_not_in_evidence:['91']",
+  "text": "rttnews.com reported that crude oil soared amid Strait of Hormuz attacks and a Saudi Arabia-Houthi escalation, while baystreet.ca reported that oil prices slid despite mounting threats in the Strait of Hormuz.",
+  "cites": [
+   20,
+   41
+  ]
+ },
+ {
+  "n": 23,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; disputed_without_other_version",
+  "text": "RTTNews reported that crude oil soared amid Strait of Hormuz attacks.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 24,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; unsupported: The assertion says news.az asked why oil prices were falling, which the evidence supports, but the claim that middle-east-online.com reported a rebound of more than 2% is supported only as a headline; the cited source pairing with news.az is acceptable, though the evidence for 'falling despite threats' is the question headline, so the attribution holds and the assertion is supported.",
+  "text": "RTTNews reported a Saudi Arabia-Houthi escalation.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 25,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['BusinessLine', 'Hindu']; disputed_without_other_version; no rewrite returned",
+  "text": "The Hindu BusinessLine reported that Brent futures fell despite attacks on vessels in the Strait of Hormuz.",
+  "cites": [
+   16
+  ]
+ },
+ {
+  "n": 26,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; no rewrite returned",
+  "text": "Business Standard reported that oil prices fell as supply glut concerns offset West Asia disruption fears.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 27,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; no rewrite returned",
+  "text": "Business Standard reported that oil prices rose on supply concerns as Iran claimed mine strikes on ships.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 28,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; no rewrite returned",
+  "text": "Middle East Online reported that oil prices rebounded by more than 2% on fresh shipping attacks near Hormuz.",
+  "cites": [
+   40
+  ]
+ },
+ {
+  "n": 29,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; no rewrite returned",
+  "text": "News.az asked why oil prices were falling despite Strait of Hormuz threats.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Jefferies said buying BPCL and IOCL shares offers a favourable risk-reward as crude oil prices fall.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 31,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran claimed mine strikes on ships.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 32,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Reports across the week point in opposite directions, with some describing prices rising on attacks and supply fears and others describing declines on supply surplus concerns.",
+  "cites": [
+   24,
+   27,
+   35,
+   39
+  ]
+ }
+]

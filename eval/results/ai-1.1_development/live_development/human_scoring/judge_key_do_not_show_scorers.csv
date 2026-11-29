@@ -1,0 +1,23 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE08,1,supported,Headline states India-UAE set for $200bn annual trade by 2032.
+2,EE05,9,supported,Published date 2026-11-26 matches report date; headline supports the content.
+3,EE05,5,supported,Headline states 1 killed after attack on Saudi Jazan Aramco refinery; publisher matches.
+4,EE05,1,supported,Headline states four are set to compete for a major Saudi Aramco gas expansion project; publisher matches.
+5,EE08,2,supported,Publisher and publication date 2026-11-28 match metadata; headline gives projection.
+6,EE05,8,supported,Headline states four set to compete for Saudi Aramco gas expansion project.
+7,SD08,4,supported,Both cited sources' metadata show publication on 2026-11-28; the assertion gives this as the report date.
+8,EE05,7,supported,Headline states aerial attack on Aramco claims life of employee; publisher matches.
+9,SD08,1,supported,Headline states exactly that Shakhboot bin Nahyan leads the UAE delegation to the 25th IORA Council of Ministers meeting.
+10,EE08,3,supported,Headline states $200bn annual trade by 2032.
+11,EE08,4,supported,"Metadata published date is 2026-11-28, the date of the report."
+12,EE05,6,supported,Headline states operations came to a halt after the attack.
+13,SD08,6,supported,The two headlines place the UAE delegation and Saudi Arabia at the 25th IORA Council of Ministers meeting.
+14,SD08,2,supported,The aninews.in headline matches: Saudi Arabia participates in the 25th IORA Council of Ministers meeting in New Delhi.
+15,EE05,3,supported,Headline attributes the strikes to Houthis.
+16,EE05,4,supported,Headline states the strikes were on a Saudi Aramco refinery in Jazan.
+17,EE05,11,supported,Metadata shows albawaba.net published the report on 2026-11-28.
+18,EE05,2,supported,Headline states one killed in Houthi strikes on Saudi Aramco refinery in Jazan; publisher matches.
+19,EE05,10,supported,Headline states one killed in strikes on the Jazan refinery.
+20,SD08,5,supported,Headline identifies the meeting as the 25th Meeting of the IORA Council of Ministers.
+21,SD08,3,supported,The timesofoman.com headline states India and UAE agree to accelerate co-development of next generation defence equipment in an Abu Dhabi meeting.
+22,EE08,5,partly,Core claim supported; 'substantially larger trade relationship' implies comparison to current levels not stated in evidence.

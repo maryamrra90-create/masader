@@ -1,0 +1,113 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Despite the strikes, markets and restaurants in Riyadh remain busy.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Residents express trust in the government to protect them.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "forecast_wording_in_findings; forecast_wording_in_findings",
+  "text": "The BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "BBC News reported on 16 November on the BBC's security correspondent's writing.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 8,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 10,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence says strikes target 'vital resources' of Houthi missile production; it does not say the strikes targeted the resources as a completed fact, and the Pakistan passage adds nothing about strikes. Assertion overstates by stating the targeting as established rather than as video-shown claims by the coalition.",
+  "text": "According to Al Jazeera English, the Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 11,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistani troops were reportedly deployed to Saudi Arabia.",
+  "cites": [
+   3,
+   6
+  ]
+ }
+]

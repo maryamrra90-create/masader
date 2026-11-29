@@ -1,0 +1,267 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin said a proposed \u20ac100B EU Ukraine fund could hurt peace talks.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin's statement about the proposed EU Ukraine fund was reported by latintimes.com.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Peskov said that Europe wants to expand the format of the Ukraine talks.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Peskov's statement was reported by azernews.az.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: Evidence only shows the headline reporting that Russia demands Ukraine cede Donbas; the claim is stated as fact without the attribution the source gives. Passage is essentially the same, so this is a stronger certainty only if the source is a headline; the passage itself states it directly, so this passes on its own terms.; actor_not_in_evidence:['Russia']",
+  "text": "Russia demands that Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Russia has drawn a red line on foreign troops in Ukraine.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['US']",
+  "text": "According to themoscowtimes.com, which cited the FT, plans for business deals with Russia to end the Ukraine war have been shelved.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['US']; no rewrite returned",
+  "text": "The US shelved plans for business deals with Russia to end the Ukraine war, as reported by the FT.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place \"very soon, before the holidays\".",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The US envoy's statement about the prisoner swap was reported by aa.com.tr.",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The proposed EU Ukraine fund that the Kremlin criticised is worth \u20ac100B.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "latintimes.com reported on the proposed EU Ukraine fund on 28 November.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin said a proposed \u20ac100B EU Ukraine fund could hurt peace talks.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Peskov said Europe wants to expand the format of the Ukraine talks.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelenskyy warned of a major Russian attack.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump urged Putin to pull back.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelensky said he will seek more military aid from the new US Congress if peace talks fail.",
+  "cites": [
+   60
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "J\u00f8rgensen told Euronews that the EU will not return to Russian energy regardless of US-led peace talks.",
+  "cites": [
+   51
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump described talks with the NATO chief on the Ukraine war and U.S. defense production as \"very impactful\".",
+  "cites": [
+   57
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Ukraine said a major prisoner swap with Russia could begin as early as late November.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; actor_not_in_evidence:['Russia']",
+  "text": "Russia has made a demand over Donbas.",
+  "cites": [
+   52,
+   59,
+   46
+  ]
+ },
+ {
+  "n": 24,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to thenews.com.pk, Russia has drawn a red line on foreign troops in Ukraine.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The evidence attributes the statement that the fund could hurt peace talks to the Kremlin, but the assertion presents it as the publisher's own statement rather than the Kremlin's position as reported by latintimes.com; the speaker is misattributed.",
+  "text": "The Kremlin criticised a proposed EU fund.",
+  "cites": [
+   52,
+   59,
+   46
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An expected prisoner swap is reported.",
+  "cites": [
+   54,
+   58
+  ]
+ }
+]

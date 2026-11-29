@@ -7,7 +7,7 @@ from masader.rules import RULE_VERSION, check_assertion, label_claim
 
 
 def test_rule_version_is_recorded():
-    assert RULE_VERSION == "rules-1.3.0"
+    assert RULE_VERSION == "rules-1.4.0"
 
 
 @pytest.mark.parametrize("name,claim,evidence,expected", E3.A15, ids=[c[0] for c in E3.A15])
@@ -95,4 +95,40 @@ def test_attribution_to_the_cited_outlet_is_not_a_wrong_speaker():
     ok = Assertion(1, "key_findings", "According to Reuters, Iraq rejected the review.", [1], "Reuters")
     bad = Assertion(2, "key_findings", "According to Reuters, Kuwait rejected the review.", [1], "Kuwait")
     assert check_assertion(ok, claims, labels) == []
-    assert check_assertion(bad, claims, labels) == ["speaker_mismatch"]
+    assert check_assertion(bad, claims, labels) == ["actor_not_in_evidence:['Kuwait']", "speaker_mismatch"]
+
+
+def _one(text, passage, headline="", published=("2026-11-27",), qualifier_attr=False):
+    from masader.rules import Assertion, Claim, Label
+    claims = {1: Claim(1, "claim text with Houthi strikes on 24 November", "fact", passages=[passage],
+                       outlets=["BBC News"], published=list(published), context=[headline])}
+    labels = {1: Label("corroborated", False, False, [10], "2 independent origins")}
+    return check_assertion(Assertion(1, "key_findings", text, [1]), claims, labels, attributed=qualifier_attr)
+
+
+def test_rules_1_4_actor_added_by_the_writer_is_blocked():
+    passage = "Markets and restaurants in Riyadh remain busy despite the strikes."
+    assert _one("Markets and restaurants in Riyadh remain busy despite Houthi strikes.", passage) == \
+        ["actor_not_in_evidence:['Houthi']"]
+    assert _one("Markets and restaurants in Riyadh remain busy despite the strikes.", passage) == []
+    # the headline of the cited item is part of the source; "Houthis" covers "Houthi"
+    assert _one("Markets in Riyadh remain busy despite Houthi strikes.", passage, headline="Houthis strike Saudi capital") == []
+    # the outlet named in the metadata may be named
+    assert _one("According to BBC News, markets in Riyadh remain busy despite the strikes.", passage) == []
+
+
+def test_rules_1_4_date_must_be_in_the_passage_or_the_report_date():
+    passage = "MCX gold rate jumps after a sharp crash."
+    assert _one("MCX gold jumped on 27 November.", passage) == ["date_not_in_evidence:27 November"]
+    assert _one("MCX gold jumped, according to BBC News on 27 November.", passage) == []        # publication date, as report date
+    assert _one("MCX gold jumped, BBC News reported on 27 November 2026.", passage) == []
+    assert _one("MCX gold jumped, BBC News reported on 26 November 2026.", passage) == ["date_not_in_evidence:26 November"]
+    assert _one("MCX gold jumped on November 24.", passage) == ["date_not_in_evidence:24 November"]
+    assert _one("MCX gold jumped on 24 November.", "On 24 November the MCX gold rate jumped.") == []
+
+
+def test_rules_1_4_hedge_in_the_source_must_survive():
+    passage = "The Mossad chief reportedly pushed the US to attack Iran."
+    assert _one("The Mossad chief pushed the US to attack Iran.", passage) == ["qualifier_dropped"]
+    assert _one("The Mossad chief reportedly pushed the US to attack Iran.", passage) == []
+    assert _one("The Mossad chief pushed the US to attack Iran.", passage, qualifier_attr=True) == []

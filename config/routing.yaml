@@ -7,12 +7,15 @@ prices_usd_per_mtok:          # input, output (Anthropic list prices used in the
   claude-haiku-5-5: [0.10, 0.50]
   claude-haiku-4-5: [1.00, 5.00]
   simulated-heuristic-v1: [0.0, 0.0]
-cache_write_factor: 1.25      # reservations price input at the cache-write rate (worst case)
+cache_write_factor: 1.25      # cache writes cost 1.25x input; reservations price all input at this rate (worst case)
+cache_read_factor: 0.10       # cache reads cost 0.1x input unless listed below
+cache_read_usd_per_mtok:       # list prices where the cache-read price is not 0.1x input (Nov 2026)
+  claude-sonnet-5-5: 0.10
 input_margin: 1.10
 roles:
   planner:   {primary: claude-haiku-5-5,  fallback: null,             max_tokens: 1024, effort: low,    prompt: planner.en.v1.0}
-  extractor: {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 4096, effort: medium, prompt: extractor.en.v1.1}
+  extractor: {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 4096, effort: medium, prompt: extractor.en.v1.2}
   verifier:  {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 2048, effort: medium, prompt: verifier.en.v1.0}
-  writer:    {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 8192, effort: medium, prompt: writer.en.v1.1}
+  writer:    {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 8192, effort: medium, prompt: writer.en.v1.2}
   splitter:  {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: splitter.en.v1.1}
-  support:   {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: support.en.v1.0}
+  support:   {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: support.en.v1.1}

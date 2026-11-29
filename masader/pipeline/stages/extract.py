@@ -11,6 +11,7 @@ import numpy as np
 
 from ... import config
 from ...processing.embed import get_embedder
+from ...processing.relevance import off_topic
 from ...processing.text import normalise, passage_in
 from ...simulated.heuristics import COMPANY
 from ..kit import Ctx, StageResult, run_calls
@@ -29,7 +30,7 @@ def run(ctx: Ctx) -> StageResult:
                                                          cfg["retrieval"]["paragraph_chars"])) for i in batch]
         payloads.append({"request": req, "items": blocks})
     results = run_calls(ctx, "extractor", payloads)
-    raw, invented, foreign, company = [], 0, 0, 0
+    raw, invented, foreign, company, off_model, off_rule = [], 0, 0, 0, 0, 0
     official_only = ctx.answers.get("q1") == "official_and_news_only"
     for payload, res in zip(payloads, results, strict=True):
         allowed = {b["id"] for b in payload["items"]}
@@ -43,10 +44,18 @@ def run(ctx: Ctx) -> StageResult:
             if official_only and cl.get("speaker") and COMPANY.search(cl["speaker"]):
                 company += 1
                 continue
+            if cl.get("answers_question") is False:                  # D-31: the extractor says it is off the question
+                off_model += 1
+                continue
+            if off_topic(req, cl["text"], cl["passage"], items[cl["item_id"]]["title"]):
+                off_rule += 1
+                continue
             raw.append(cl)
     merged = merge(raw, cfg["extraction"]["merge_cosine"])
     version = f"{results[0].prompt_version}@{results[0].model}" if results else "none"
-    ctx.stats.update({"claims_extracted": len(raw) + invented + foreign + company, "invented_passages_dropped": invented,
+    ctx.stats.update({"claims_extracted": len(raw) + invented + foreign + company + off_model + off_rule,
+                      "off_question_dropped_by_extractor": off_model, "off_question_dropped_by_rule": off_rule,
+                      "invented_passages_dropped": invented,
                       "claims_for_unknown_items_dropped": foreign, "company_statements_dropped": company,
                       "claims_merged": len(raw) - len(merged), "claims": len(merged)})
     if invented:

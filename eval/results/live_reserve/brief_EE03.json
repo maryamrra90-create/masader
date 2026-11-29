@@ -1,0 +1,146 @@
+{
+ "notes": [],
+ "title": "Qatar's liquefied natural gas exports",
+ "method": {
+  "claims": 1,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 1,
+   "low_reliability": 1
+  },
+  "simulated": false,
+  "assertions": 3,
+  "candidates": 34,
+  "items_kept": 27,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 0,
+  "origin_groups": 23,
+  "items_in_window": 102,
+  "assertions_removed": 0,
+  "duplicates_grouped": 11,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.02796,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "South Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.koreaherald.com/article/10945883",
+     "tier": "C",
+     "outlet": "koreaherald.com",
+     "item_id": 90,
+     "passage": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize",
+     "verdict": "supports",
+     "published": "2026-11-23T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 80
+    }
+   ],
+   "claim_id": 1,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to koreaherald.com, the report was published on 23 November.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about Qatar's LNG deals, output or exports in the last 7 days?"
+ ],
+ "report_id": "rep_cajpkwykuwer",
+ "duration_s": 14,
+ "request_id": "req_k7p9f5yhi5rk",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 161692857142.857,
+   "country": "QAT",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 100.213647199618,
+   "country": "QAT",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 215559615384.615,
+   "country": "QAT",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:40:13.184832+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

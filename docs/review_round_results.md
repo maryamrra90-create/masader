@@ -1,0 +1,108 @@
+# Review round of 29 November 2026: results as measured
+
+This page holds every number of the review round in one place. Historical results (release ai-1.0) and new
+results (candidate ai-1.1) are kept apart, and so are real requests and synthetic cases. Nothing here has been
+checked by a person yet: the judge is a model (Claude Opus 5.5), and the two-person scoring is still to do.
+
+## 1. Corrections to the earlier report (historical, release ai-1.0)
+
+| Item | Earlier wording | Correct reading | File |
+|---|---|---|---|
+| Fully supported sentences, 10 final-test requests | 125 of 166 = 75% | **103 of 138 = 74.6%** (Wilson 95% CI 0.67–0.81). The 125/166 also counted the synthetic Hormuz corpus brief, 22 of 28, which is not a real request | `eval/results/live_eval.json`, run 46238249970 |
+| Seeded errors, main final-test run | not shown | 112 of 112 caught, but **19 of 28 correct sentences wrongly blocked** (the harness did not yet pass the sentence's attribution) | `eval/results/seeded_errors_live.json`, run 46238249970 |
+| Seeded errors, later seeded-only run | 118/120 | 118 of 120 caught, **7 of 27 correct sentences wrongly blocked** | `eval/results/live_seeded_only/`, run 46239964442 |
+| Tests and coverage | 153 tests, 93.5% | True for commit 7dedd5d (`tests_coverage.json`). The code returned now: 173 tests, 173 passed, 0 failed, 0 skipped, 93.5% line coverage, on PostgreSQL 16, Redis and real worker processes | `eval/results/tests_run_4f6c1e2.json` |
+| Relevance (not measured before) | none | Judged afterwards on the same 138 sentences: **54 relevant to the question, 39.1%**; 40 both supported and relevant, 4.0 per brief | `baseline_relevance` in `eval/results/live_eval_reserve.json` |
+| Spend | "cost" | Recorded spend: provider token counts times list prices. It has not been reconciled with the provider invoice | `spend` in every result file |
+
+## 2. Why a tanker crash appeared in the Egypt and IMF brief (request EE09)
+
+The live feeds held Egyptian news but nothing on the IMF programme. Retrieval matched the word "Egypt", the
+extractor was asked for up to 8 claims per document and filled the slots, and no later stage asked whether a
+claim answered the question. The validator checked each sentence against its own passage, which it matched, so
+the sentence passed. Fix (D-31): the extractor must mark each claim `answers_question`, claims marked false
+are dropped, and a rule drops claims whose passage and headline share no topic word with the request. A brief
+with nothing relevant now says so instead of filling the page. Regression test:
+`tests/unit/test_relevance.py::test_tanker_crash_is_off_topic_for_an_economy_brief`.
+
+## 3. New results, candidate ai-1.1 (commit 4f6c1e2, branch `ai-1.1-candidate`)
+
+Tuning used the development and validation sets only. The candidate was then frozen and the six reserved
+requests of the 28 November freeze, never run before, were run once.
+
+| Measure, real requests only | Development (4) | Validation (8) | **Held-out reserve (6), one run** |
+|---|---|---|---|
+| Run | 46254996508 | 46255925367 | **46256994852** |
+| Briefs delivered | 4 | 7, and 1 held for review | 6 |
+| Briefs with no finding | 1 | 3 | **3** |
+| Cited sentences | 22 | 71 | **16** |
+| Fully supported (judge v2) | 21 = 95.5% (Wilson 0.78–0.99) | 70 = 98.6% (0.92–1.00) | **16 = 100% (0.81–1.00)** |
+| Same sentences, old judge v1 | 63.6% | 64.8% | 68.8% |
+| Relevant to the question | 22 = 100% | 68 = 95.8% | **10 = 62.5% (0.39–0.82)** |
+| Useful (supported and relevant) | 21 | 67 | **10** |
+| Useful per brief, empty briefs counted | 5.25 | 8.38 | **1.67** |
+| Invented citations | 0 | 0 | **0** |
+| Removed by the validator | 3 | 16 | 1 |
+| of which judged correct (wrongly blocked) | 1 | **14** | 1 |
+| Recorded spend, whole run | US$0.435 | US$0.918 (both releases, whole gate) | US$0.388 |
+| Calls costing more than their reservation | 0 | 0 | 0 |
+
+Synthetic cases, reported separately:
+
+| Synthetic case | Development | Validation | Reserve |
+|---|---|---|---|
+| Hormuz corpus brief, fully supported | 23 of 24 | 25 of 25 | 23 of 24 |
+| Seeded errors caught, generated set | 150 of 150 | 156 of 156 | 140 of 140 |
+| Correct sentences wrongly blocked, generated set | 3 of 24 | 1 of 25 | 3 of 24 |
+| Seeded errors caught, hand-written set | 20 of 20 | 20 of 20 | 20 of 20 |
+| Correct sentences wrongly blocked, hand-written set | 2 of 10 | 2 of 10 | 2 of 10 |
+
+## 4. What the held-out result does and does not show
+
+* **Accuracy:** no sentence in the six held-out briefs was judged unsupported or partly supported, and no
+  citation was invented. With only 16 sentences the lower bound is 0.81, below the 0.85 the proposal asks
+  for, so **target M5 is still not demonstrated**.
+* **Relevance and volume got worse, not better, on unseen requests.** Three of six briefs were empty because
+  the live sources held nothing on the topic that week (GDELT refused 4 of 6 calls with HTTP 429). The Red
+  Sea shipping brief (SD01) carried three supported sentences about daily life in Riyadh, none relevant: neither
+  the extractor's own mark nor the topic-word rule caught them. Useful sentences per brief fell from 4.0
+  (first final test, other requests) to 1.67. The system is now more careful than it is useful.
+* **Repetition:** some sentences repeat each other or describe the article ("the report was published on 23
+  November"). The judge marks them supported; a reader gains nothing. They are counted as they are.
+* **The two judges disagree.** Judge v2 sees the verified publisher, date and headline; judge v1 saw the
+  passage only. On the same sentences v1 gives 64–69%. Which is right is a question for the two human
+  scorers; the sheets are in `eval/results/live_reserve/human_scoring/`.
+
+## 5. Release gate: not passed
+
+`eval/release_gate.py`, run 46255925367, result in `eval/results/ai-1.1_release_gate/release_gate.json`.
+Ten of twelve checks passed. Two failed:
+
+1. **Change in quality against the current release, same judge (v1) on both: −15.5 points** (95% CI −34.6 to
+   −4.9, 5 paired requests); the limit is −5. Part of this is the new sentences naming publisher and date,
+   which judge v1 cannot see, but that explanation is not proven.
+2. **Replay rehearsal:** 1 of 4 development briefs was held for review instead of delivered.
+
+Also measured: 14 of 16 sentences the validator removed on validation requests were judged correct, mostly
+through `actor_not_in_evidence` on outlet names and `disputed_without_other_version`. p95 report time 42.6 s
+against 42.1 s; mean recorded cost per report US$0.081 against US$0.123; rollback rehearsal passed; 67
+security tests passed. **Decision: ai-1.1 is not promoted.** The repository's current `config/active.yaml` holds the
+unpromoted candidate so that the results can be reproduced; the published release v1.0.0 remains ai-1.0.
+
+## 6. Checks that need a person (not done, left blank)
+
+| Check | Who | Material | Result |
+|---|---|---|---|
+| Two people score the same 16 held-out sentences without seeing the judge | two reviewers | `docs/human_checks/human_scoring_protocol.md` | blank |
+| A classmate starts the system from the README alone | one classmate | `docs/human_checks/readme_trial_form.md` | blank |
+| Six-minute demo in the student's own voice | student | `docs/human_checks/demo_script_6min.md` | blank |
+| Reconcile recorded spend with the provider invoice | student | Anthropic console, usage for 29 Nov | blank |
+| Declaration signature | student | `docs/declaration.md` | blank |
+
+## 7. Found by CI on this branch
+
+The first CI run on the pull request failed at the security step: bandit reported three medium findings
+(B608, SQL text built with an f-string) in the queries that credit GDELT items to their publisher. The
+embedded text is a module constant and no request data enters it, so the three lines are marked
+`# nosec B608` with that reason in the code. The 173 tests of `tests_run_4f6c1e2.json` were run outside CI on
+PostgreSQL, Redis and real workers; the CI test result for the final commit is on the pull request.

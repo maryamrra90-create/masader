@@ -9,7 +9,7 @@ from ...rules import RULE_VERSION, Claim, Evidence, label_claim
 from ...simulated.heuristics import best_sentence
 from ...store.db import pool
 from ..kit import Ctx, StageResult
-from .common import full_text
+from .common import OUTLET_SQL, full_text
 
 
 def figure(claim_text: str, item_text: str) -> str | None:
@@ -27,8 +27,8 @@ def evidence_for(report_id: str) -> tuple[list[dict], dict[int, list[dict]], dic
         claims = c.execute("SELECT id, text, claim_type::text AS type, speaker FROM claims WHERE report_id=%s ORDER BY id",
                            (report_id,)).fetchall()
         ev = c.execute(
-            "SELECT e.claim_id, e.item_id, e.verdict::text AS verdict, e.first_hand, i.published_at, i.title, "
-            "coalesce(i.full_text, i.excerpt) AS text, i.origin_group_id, s.outlet_name, s.tier::text AS tier, s.official "
+            "SELECT e.claim_id, e.item_id, e.verdict::text AS verdict, e.first_hand, i.published_at, i.title, "  # nosec B608
+            f"coalesce(i.full_text, i.excerpt) AS text, i.origin_group_id, {OUTLET_SQL} AS outlet_name, s.tier::text AS tier, s.official "
             "FROM claim_evidence e JOIN claims cl ON cl.id=e.claim_id JOIN items i ON i.id=e.item_id "
             "JOIN sources s ON s.id=i.source_id WHERE cl.report_id=%s", (report_id,)).fetchall()
         passages = c.execute("SELECT p.claim_id, p.passage FROM claim_passages p JOIN claims cl ON cl.id=p.claim_id "

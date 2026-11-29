@@ -6,7 +6,7 @@ from ..kit import Ctx, StageResult, run_calls
 from .brief import labelled_claims
 
 WRITER_FIELDS = ("id", "text", "type", "speaker", "numbers", "label", "low_reliability", "reason",
-                 "attribution_required", "outlet", "versions")
+                 "attribution_required", "outlet", "published", "headlines", "passages", "versions")
 
 
 def run(ctx: Ctx) -> StageResult:

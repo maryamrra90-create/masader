@@ -33,6 +33,7 @@ SCHEMAS: dict[str, dict] = {
         "numbers": _STRS, "dates": _STRS, "entities": _STRS,
         "item_id": {"type": "integer"},
         "passage": _STR,
+        "answers_question": {"type": "boolean"},          # D-31: false = does not help answer the questions
     })}}),
     "verifier": _obj({"results": {"type": "array", "items": _obj({
         "claim_id": {"type": "integer"}, "item_id": {"type": "integer"},

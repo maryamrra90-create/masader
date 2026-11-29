@@ -163,3 +163,38 @@ def test_abandon_books_stuck_calls(db):
         r = cn.execute("SELECT outcome FROM ai_calls WHERE id=%s", (cid,)).fetchone()
         b = cn.execute("SELECT reserved_usd, spent_usd FROM budgets WHERE purpose='live'").fetchone()
     assert r["outcome"] == "cancelled" and float(b["reserved_usd"]) == 0 and float(b["spent_usd"]) == 0.01
+
+
+def test_recorded_cost_is_booked_in_full_even_above_the_reservation(db):
+    """D-30: the booked charge is the recorded cost, not min(cost, reservation); only the cap limits it,
+    and the part the cap refuses is kept in overrun_usd."""
+    def spent():
+        with db.connection() as c:
+            return c.execute("SELECT reserved_usd, spent_usd, cap_usd FROM budgets WHERE purpose='live'").fetchone()
+    before = spent()
+    cid = budget.reserve(None, "live", "writer", "claude-sonnet-5-5", "p", 0.001)
+    assert budget.settle(cid, 1000, 500, 0.004, 10, "ok") == pytest.approx(0.004)
+    after = spent()
+    assert float(after["spent_usd"] - before["spent_usd"]) == pytest.approx(0.004)
+    assert after["reserved_usd"] == before["reserved_usd"]
+    with db.connection() as c:
+        row = c.execute("SELECT cost_usd, booked_usd, overrun_usd FROM ai_calls WHERE id=%s", (cid,)).fetchone()
+    assert float(row["cost_usd"]) == float(row["booked_usd"]) == pytest.approx(0.004) and float(row["overrun_usd"]) == 0
+    # near the cap: the booking stops at the cap and the rest is recorded as overrun
+    with db.connection() as c:
+        c.execute("UPDATE budgets SET spent_usd = cap_usd - 0.002 WHERE purpose='live'")
+    cid = budget.reserve(None, "live", "writer", "claude-sonnet-5-5", "p", 0.001)
+    assert budget.settle(cid, 1000, 500, 0.005, 10, "ok") == pytest.approx(0.002)
+    with db.connection() as c:
+        row = c.execute("SELECT booked_usd, overrun_usd FROM ai_calls WHERE id=%s", (cid,)).fetchone()
+        b = c.execute("SELECT spent_usd, cap_usd FROM budgets WHERE purpose='live'").fetchone()
+    assert float(row["overrun_usd"]) == pytest.approx(0.003) and b["spent_usd"] == b["cap_usd"]
+
+
+def test_cache_reads_and_writes_are_priced_at_their_own_rates():
+    plain = budget.call_cost("claude-sonnet-5-5", 10_000, 0)
+    assert plain == pytest.approx(0.02)                                   # 10k x $2 / M
+    cached = budget.call_cost("claude-sonnet-5-5", 10_000, 0, cache_read=8_000)
+    assert cached == pytest.approx((2_000 * 2.0 + 8_000 * 0.10) / 1e6)  # Sonnet 5.5 cache reads at $0.10 / M
+    written = budget.call_cost("claude-haiku-5-5", 10_000, 0, cache_write=10_000)
+    assert written == pytest.approx(10_000 * 0.10 * 1.25 / 1e6)

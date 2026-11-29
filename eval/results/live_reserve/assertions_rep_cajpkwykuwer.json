@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['South']",
+  "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to koreaherald.com, the report was published on 23 November.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 3,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['South']",
+  "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+  "cites": [
+   1
+  ]
+ }
+]

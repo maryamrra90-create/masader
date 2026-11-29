@@ -1,0 +1,346 @@
+{
+ "notes": [],
+ "title": "Gulf Cooperation Council diplomacy",
+ "method": {
+  "claims": 3,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 3,
+   "low_reliability": 3
+  },
+  "simulated": false,
+  "assertions": 6,
+  "candidates": 72,
+  "items_kept": 40,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 0,
+  "origin_groups": 49,
+  "items_in_window": 190,
+  "assertions_removed": 0,
+  "duplicates_grouped": 23,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 2
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.04775,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Shakhboot bin Nahyan leads the UAE delegation to the 25th Meeting of the IORA Council of Ministers.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279471503/shakhboot-bin-nahyan-leads-uae-delegation-to-25th-meeting-of-iora-council-of-ministers",
+     "tier": "C",
+     "outlet": "bignewsnetwork.com",
+     "item_id": 131,
+     "passage": "Shakhboot bin Nahyan leads UAE delegation to 25th Meeting of IORA Council of Ministers",
+     "verdict": "supports",
+     "published": "2026-11-28T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 114
+    },
+    {
+     "url": "http://www.iraqsun.com/news/279471503/shakhboot-bin-nahyan-leads-uae-delegation-to-25th-meeting-of-iora-council-of-ministers",
+     "tier": "C",
+     "outlet": "iraqsun.com",
+     "item_id": 132,
+     "passage": "Shakhboot bin Nahyan leads UAE delegation to 25th Meeting of IORA Council of Ministers",
+     "verdict": "supports",
+     "published": "2026-11-28T19:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 114
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Saudi Arabia participates in the 25th IORA Council of Ministers meeting in New Delhi.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aninews.in/news/world/asia/saudi-arabia-participates-in-25th-iora-council-of-ministers-meeting-in-new-delhi20261128042133/",
+     "tier": "C",
+     "outlet": "aninews.in",
+     "item_id": 100,
+     "passage": "Saudi Arabia participates in 25th IORA Council of Ministers meeting in New Delhi",
+     "verdict": "supports",
+     "published": "2026-11-28T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 89
+    },
+    {
+     "url": "http://www.kenyastar.com/news/279468797/saudi-arabia-participates-in-25th-iora-council-of-ministers-meeting-in-new-delhi",
+     "tier": "C",
+     "outlet": "kenyastar.com",
+     "item_id": 133,
+     "passage": "Saudi Arabia participates in 25th IORA Council of Ministers meeting in New Delhi",
+     "verdict": "supports",
+     "published": "2026-11-27T23:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 89
+    },
+    {
+     "url": "http://www.heraldglobe.com/news/279468797/saudi-arabia-participates-in-25th-iora-council-of-ministers-meeting-in-new-delhi",
+     "tier": "C",
+     "outlet": "heraldglobe.com",
+     "item_id": 134,
+     "passage": "Saudi Arabia participates in 25th IORA Council of Ministers meeting in New Delhi",
+     "verdict": "supports",
+     "published": "2026-11-28T01:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 89
+    }
+   ],
+   "claim_id": 7,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "India and the UAE agreed to accelerate co-development of next generation defence equipment at a meeting in Abu Dhabi.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://timesofoman.com/article/179676-india-and-uae-agree-to-accelerate-co-development-of-next-generation-defence-equipment-in-abu-dhabi-meeting",
+     "tier": "C",
+     "outlet": "timesofoman.com",
+     "item_id": 92,
+     "passage": "India and UAE agree to accelerate co - development of next generation defence equipment in Abu Dhabi meeting",
+     "verdict": "supports",
+     "published": "2026-11-28T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 82
+    }
+   ],
+   "claim_id": 8,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "The UAE and Saudi Arabia are both reported at the same 25th IORA ministerial meeting.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Shakhboot bin Nahyan leads the UAE delegation to the 25th Meeting of the IORA Council of Ministers.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to aninews.in, Saudi Arabia participates in the 25th IORA Council of Ministers meeting in New Delhi.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to timesofoman.com, India and the UAE agree to accelerate co-development of next generation defence equipment in an Abu Dhabi meeting.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Any joint statement or outcome document from the 25th IORA Council of Ministers meeting could show whether GCC states took positions there.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "Follow-up announcements on the India-UAE defence equipment co-development could indicate how the reported agreement is put into practice.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "The reporting was published on 28 November.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The IORA Council of Ministers meeting attended by the UAE delegation is its 25th.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What meetings, agreements or statements by GCC states were reported in the last 7 days?"
+ ],
+ "report_id": "rep_vgc54rrpegkx",
+ "duration_s": 22,
+ "request_id": "req_f3zdfnhvcw9i",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 68100000000.0,
+   "country": "OMN",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 161692857142.857,
+   "country": "QAT",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 94.7,
+   "country": "OMN",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 100.213647199618,
+   "country": "QAT",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 109604780696.23,
+   "country": "OMN",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 215559615384.615,
+   "country": "QAT",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:05:30.358611+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

@@ -1,0 +1,41 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE04,3,supported,The headline matches the assertion exactly.
+2,SD09,13,supported,The published date of 2026-11-28 matches the stated report date.
+3,EE02,16,supported,asiabulletin.com headline says Brent surges above $96; published 27 November matches report date.
+4,EE01,9,supported,Headline matches assertion exactly.
+5,EE04,6,supported,"The headline supports it, but a defence cooperation agenda is not a trade or investment agreement."
+6,SD09,9,supported,The headline states exactly this.
+7,EE02,18,supported,Economic Times headline states rupee slides to 92.44 as crude rises; published 27 November.
+8,SD10,2,supported,"The headline in the metadata and passage matches exactly, attributed to presstv.co.uk."
+9,EE04,13,supported,"Headlines show UAE trade discussions with South Africa, Canada, Russia and Indonesia; hedged inference of outreach across several regions is reasonable."
+10,EE02,20,supported,Arab News headline says oil near three-month lows; published 24 November.
+11,EE04,2,supported,"The metadata published date is 2026-11-22, and the assertion gives it as the report date."
+12,SD10,1,supported,"Metadata lists presstv.co.uk as publisher with a published date of 2026-11-28; it only states a publication date, not security content."
+13,EE02,9,supported,"Headline says Sensex, Nifty open lower; geopolitical tensions weigh on sentiment."
+14,EE04,10,supported,The headline states India-UAE set for $200bn annual trade by 2032.
+15,EE04,4,supported,"The metadata published date is 2026-11-26, given as the report date."
+16,EE01,3,supported,Headline: Opec+ braces for difficult 2027 oil output talks.
+17,EE02,3,supported,Moneycontrol headline says crude oil snaps 3-week losing streak.
+18,EE02,12,supported,Arab News headline: oil prices near three-month lows.
+19,EE02,11,supported,Headline says traders weigh Middle East supply risks and OPEC+ meeting.
+20,SD09,18,supported,Headline matches the assertion exactly.
+21,SD09,26,supported,Both headlines report an upcoming prisoner swap.
+22,EE02,22,supported,Both headlines match their respective publishers rttnews.com and baystreet.ca.
+23,EE02,6,supported,Business Standard headline: oil prices rise on supply concerns.
+24,SD09,24,supported,Publisher thenews.com.pk; headline says Russia draws red line on foreign troops in Ukraine.
+25,EE04,1,supported,The headline states that UAE Chambers discusses strengthening trade and investment partnerships with South Africa.
+26,SD09,4,supported,The metadata lists azernews.az as the publisher.
+27,EE02,15,supported,Headline states the risk premium built into the market is easing further.
+28,SD09,2,supported,The metadata lists latintimes.com as the publisher of this headline.
+29,SD09,15,supported,Headline states Peskov said Europe wants to expand Ukraine talks format.
+30,SD09,14,supported,The headline states exactly this.
+31,EE02,17,supported,Moneycontrol headline states the streak snap and Brent near $100; published 28 November.
+32,EE02,7,supported,Headline states Iran claims mine strikes on ships.
+33,SD09,3,supported,The headline attributes this statement to Peskov.
+34,SD09,7,supported,The headline from themoscowtimes.com cites the FT on the shelved plans.
+35,EE02,10,supported,Morningstar headline: Oil Prices Rise.
+36,EE02,4,supported,Headline says Brent is back near $100.
+37,EE02,30,supported,Headline attributes buy call and favourable risk-reward to Jefferies as crude falls.
+38,SD09,19,supported,Headline states Jørgensen told Euronews EU won't return to Russian energy regardless of talks.
+39,SD09,6,supported,The headline states that Russia draws a red line on foreign troops in Ukraine.
+40,SD09,20,supported,Headline states Poland warns peace won't end Russian sabotage in Europe.

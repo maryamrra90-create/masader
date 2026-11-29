@@ -1,0 +1,21 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE08,1,supported,Passage and headline state India-UAE set for $200bn annual trade by 2032; publisher is tradearabia.com.
+2,SD08,2,supported,Headline states Saudi participation in 25th IORA meeting in New Delhi.
+3,EE05,4,supported,The headline links the expected lower Indian shares to the attack using the word 'After'.
+4,EE08,6,supported,Publisher and report date match the metadata; the claim matches the passage.
+5,EE08,2,supported,Passage states India-UAE set for $200bn annual trade by 2032.
+6,EE05,1,supported,"The headline and the metadata (publisher rttnews.com, published 2026-11-27) match the assertion, including the report date."
+7,EE08,5,supported,Matches passage and publisher metadata.
+8,EE05,7,not_supported,"rttnews.com does not state this; it is a meta-observation about the evidence, not attributable to the source."
+9,EE08,3,supported,"Publisher, report date 28 November and the $200bn by 2032 claim all match the passage and metadata."
+10,EE08,4,supported,"Metadata shows tradearabia.com published on 2026-11-28, but the assertion carries no trade content."
+11,SD08,8,supported,Headline matches the assertion.
+12,SD08,4,supported,Headline matches the assertion.
+13,EE05,2,supported,The headline explicitly refers to a Houthi attack on a key Saudi refinery.
+14,EE05,3,supported,The headline says 'Indian Shares Seen Lower'.
+15,SD08,6,supported,Headline states agreement to accelerate co-development in Abu Dhabi meeting.
+16,SD08,3,supported,Headline matches the assertion.
+17,EE05,5,supported,"The headline, publisher and report date all match; the paraphrase is faithful."
+18,SD08,1,supported,Headline states exactly this.
+19,SD08,5,supported,Headline matches the assertion.
+20,SD08,7,supported,Headline matches the assertion.
