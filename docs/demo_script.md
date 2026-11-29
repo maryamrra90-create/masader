@@ -1,6 +1,6 @@
 # Demo video script (about 8 minutes)
 
-> Note: this is the script of the earlier video. The submitted video `Masader_Demo.mp4` (5 min 21 s) follows `docs/demo_v2/Masader_Demo_narration.md`.
+> Note: this is the script of the earlier video. The submitted video `Masader_Demo.mp4` (7 min 8 s) follows `docs/demo_v2/Masader_Demo_narration.md`.
 
 Recorded by Mariam Alshamsi (MRA). Screen: a terminal on the left, a browser on the right. Say clearly at the
 start, and leave visible on screen, that model outputs in this demo come from the **heuristic simulator** and

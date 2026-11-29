@@ -1,56 +1,69 @@
 # Masader demo video: narration transcript
 
-Video: `Masader_Demo.mp4`, 5 min 21 s, 1920×1080. The narration is an AI-generated voice (Kokoro text-to-speech, voice `af_heart`) reading the text below. It is not Mariam Alshamsi's voice. Times are minutes:seconds in the video.
+Video: `Masader_Demo.mp4`, 7 min 8 s, 1920×1080. The narration is an AI-generated voice (Kokoro text-to-speech, voice `af_heart`) reading the text below. It is not Mariam Alshamsi's voice. The name is spoken as "muh-SAA-der". Times are minutes:seconds in the video.
 
-## Opening: the problem
+## Opening: the numbers, the problem, the vision and the idea
 
-- **0:00** Ask an AI about this week's news, and you get an answer in seconds.
-- **0:05** But can you check it? In a 2025 study by the European Broadcasting Union, forty-five percent of AI news answers had at least one significant problem.
-- **0:16** Fast answers are easy. Trusting them is the hard part.
-- **0:20** This is Masader. Arabic for sources.
-- **0:23** It writes a short news brief, where every sentence points to the passage it came from. And a sentence with no source does not ship.
+- **0:00** Every fifteen minutes, the world's news is updated, in more than one hundred languages. No one can read it all.
+- **0:07** Knowledge workers spend about twenty percent of their working time searching for information. And fifty-eight percent of people worry about telling real from fake online.
+- **0:18** So we ask an AI, and the answer comes in seconds.
+- **0:21** But where did the answer come from? In a 2025 study by the European Broadcasting Union, forty-five percent of AI answers about the news had at least one significant problem. And thirty-one percent had serious problems with their sources.
+- **0:38** The answer is fast, but you cannot check it.
+- **0:41** Now imagine a report where you can check every sentence.
+- **0:45** This is Masader. In Arabic, the name means sources.
+- **0:49** It is a platform for research and reports. You give it a topic and your questions. It collects information from open sources, and writes a short report, called a brief. Every sentence shows the source it came from. If a sentence has no source, it is removed.
 
-## Who it is for
+## Who it is for, the platform, and what you get
 
-- **0:33** Masader is built for people who brief other people. Analysts. Policy officers. Newsroom researchers.
-- **0:41** Every week, they face more reporting than anyone can read, and one page to write.
-- **0:46** Masader reads the week's coverage and returns that page. Every finding carries a label: corroborated, single source, or disputed.
-- **0:55** And every finding links to the exact passage behind it. So the reader never has to take the brief's word for it.
+- **1:07** The platform is for people who need answers based on evidence. For example, researchers, business analysts, students, and policy analysts.
+- **1:16** The information they need is spread over many sources. Collecting it is slow, and checking it is harder.
+- **1:23** The same steps can serve many topic areas: company research, technology monitoring, economic analysis, product comparisons, and current events. This semester, one topic area was built and tested: current events, with news sources.
+- **1:38** The platform collects the information, and writes the report. Each sentence has a label. Corroborated means two or more sources agree. Single source means only one source said it. Disputed means the sources disagree.
+- **1:53** And each sentence links to the exact words in the article. So the reader can check it with one click.
 
 ## How it works
 
-- **1:03** Under the hood, a request moves through eight small stages, on two pools of workers.
-- **1:08** Four stages need no model at all. The other four reach Claude through one gateway, which holds the budget, the retries, and the fallback.
-- **1:17** The model writes. But fixed rules, and a second, different model, check every sentence before it can appear.
-- **1:24** And failure is planned for. A stage may retry, but only the worker holding the current lease can commit its result.
+- **2:00** How does it work? Every question goes through eight small steps.
+- **2:04** Four steps use no AI. They collect the information, remove copies, add the labels, and build the page. The other four steps use the Claude AI models. They pull out the facts, check each fact, write the sentences, and check the writing.
+- **2:20** The AI writes, but it does not decide alone. Fixed rules, and a second AI model, check every sentence. If a sentence fails, it is removed.
+- **2:29** The system can also recover from a crash. A stage may retry, but only the worker holding the current lease can commit its result.
+- **2:38** In simple words: if a step stops, another worker repeats it, and the result is saved only once.
 
-## Live demo (screen recording of the running system)
+## One investigation (drawings, with two real findings from the recorded demo)
 
-- **1:33** Now the real system, recorded live. Real Claude models. Live news feeds. Nothing is mocked.
-- **1:40** First, it collects today's headlines, from eighteen feeds and a news search. Two requests are refused, and the log says so. Nine hundred and fifty-one new items are stored.
-- **1:55** A requester types a topic and a question. Before any work starts, a planner asks about anything unclear. Which Etihad do you mean, the airline or the railway?
-- **2:08** Then eight stages run. Eighteen seconds later, the brief is delivered, for about seven cents.
-- **2:16** At the top, a notice: no person has reviewed it yet. Below, two findings, each with a reference.
-- **2:25** Publishing needs a reviewer. The requester tries, and is refused. With the reviewer's key, the brief becomes a public page.
-- **2:37** Now the part that matters. Pick a sentence, and click its reference.
-- **2:43** Here is the publisher, the date, and the exact passage that supports it. The label, single source, low reliability, comes from fixed rules, not from the model's opinion.
-- **2:56** One more click opens the original article. And the method section lists every model and version that was used.
-- **3:06** It does not always say yes. This oil brief was held for human review, because a quarter of its statements failed the check. And this request found nothing it could support, so the brief is empty, and says so.
-- **3:20** Last, a crash test. While a request is running, we kill the worker, mid-stage.
-- **3:28** The stage still says running, but its lease is counting down. When it expires, a new worker takes the stage over. Attempt two.
-- **3:38** The request finishes, and is delivered once, not twice.
+- **2:46** Now, follow one investigation. An analyst wants to know what the Gulf airlines announced this week.
+- **2:53** The analyst asks the question. The platform collects the sources, checks every statement, and writes the brief.
+- **3:00** Then the analyst goes deeper. One click on a sentence shows the exact words behind it. Let us watch it happen.
 
-## Results as measured
+## Live demo (screen recording of the real system, topic area: current events)
 
-- **3:51** So, how good is it? Here is what was measured, not what was hoped.
-- **3:55** One hundred and seventy-three automated tests pass, on a real database, real queues, and real workers. Twelve of twelve failure drills pass.
-- **4:05** Then, eight fresh requests with real Claude models. Twenty-five of twenty-six sentences were fully supported, and all twenty-six were relevant. But only three of the eight requests produced any findings.
-- **4:18** The five empty briefs were traced. The checking was not the cause. The sources were. So the sources were widened, from two news feeds to eighteen.
-- **4:27** On eight new requests, seven got an answer. One hundred and two of one hundred and seven sentences were fully supported. And no citation was invented.
-- **4:37** The limits stay on screen. One run. An automated judge, not yet people. Two briefs held for review. The validator still removes some correct sentences. And the release check did not pass: nine of thirteen checks. So both versions remain unpromoted candidates.
-- **4:55** Careful first. Then useful. Human scoring, and fixing those checks, come next.
+- **3:08** Now, the real system, on current events. A screen recording, with real AI models and live news. No part is simulated.
+- **3:17** First, the system collects today's headlines, from eighteen news feeds and a news search. Two requests are refused, and the log shows this. Nine hundred and fifty-one new items are saved.
+- **3:31** Next, the analyst types a topic and a question. Before any work starts, the system asks about anything unclear. Which Etihad do you mean, the airline or the railway?
+- **3:44** Then the eight steps run. Eighteen seconds later, the brief is ready. The cost is about seven cents.
+- **3:52** At the top, a notice says that no person has reviewed this brief yet. Below it are two findings, each with a reference number.
+- **4:01** Only a reviewer can publish a brief. The analyst tries, and the system says no. With the reviewer's key, the brief becomes a public page.
+- **4:13** Now, the investigation. Choose a sentence, and click its reference number.
+- **4:19** Here are the publisher, the date, and the exact words that support the sentence. The label says: single source, low reliability. Fixed rules set this label, not the AI.
+- **4:32** One more click opens the original article. And the method section lists every AI model and version that was used.
+- **4:42** The system is also careful. When the evidence is weak, it does not guess. This oil brief was held for a person to review. And this request found nothing it could support, so the brief says so.
+- **4:56** Last, a crash test. While a request is running, we stop the worker in the middle of a step.
+- **5:04** The step still says running, but its time limit is counting down. When the time ends, a new worker takes over the step. This is attempt two.
+- **5:14** The request finishes, and the result is saved once, not twice.
 
-## Vision and credits
+## Results, and what comes next
 
-- **5:02** The vision is simple. A brief you can trust, on any topic, because you never have to trust it blindly.
-- **5:09** Masader. Every sentence shows its source. Or it doesn't ship.
+- **5:27** So, how well does it work? Here is what the tests measured.
+- **5:31** One hundred and seventy-three automated tests pass. And twelve of twelve failure tests pass.
+- **5:37** Errors were also planted on purpose. The checking caught one hundred and eighteen of one hundred and twenty.
+- **5:43** Then came tests with real news and real AI. A separate AI model scored every sentence against its source. In the first run, twenty-five of twenty-six sentences were fully supported, and all twenty-six were relevant. Three of the eight questions got an answer.
+- **6:01** The reason was simple: too few news sources. So the sources were increased, from two news feeds to eighteen.
+- **6:08** In the second run, seven of eight new questions got an answer. One hundred and two of one hundred and seven sentences were fully supported by their source. And no reference was invented.
+- **6:20** The system is also fast and affordable. A brief takes twelve to fifty-one seconds, and costs about thirteen US cents.
+- **6:28** And it is reliable. In the live demo, a worker was stopped in the middle of a step, and the result was still saved exactly once.
+- **6:36** Today, the platform works for current events. The same eight steps are designed for the next topic areas: company research, technology monitoring, economic analysis, and product comparisons. And for more languages.
+
+## Closing
+
+- **6:52** The idea is simple. You can trust a report when you can check every sentence yourself.
+- **6:58** Masader. Any question. A report you can check.

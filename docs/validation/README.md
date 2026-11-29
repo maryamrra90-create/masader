@@ -19,7 +19,7 @@ The validation was carried out on an earlier archive of the same day (`masader-s
    historical run that the saved file no longer reproduces (the file now holds 105 of 109); and the M9 row now
    says the release gate was run once and did not pass. Section 3.3 of the validation report describes the
    report as it was before these corrections.
-2. **The demo video** is now `Masader_Demo.mp4` (5 min 21 s, remade on 29 November with a recording of the live system) with an AI-generated voice, by the student's
+2. **The demo video** is now `Masader_Demo.mp4` (7 min 8 s, remade on 29 November with a recording of the live system) with an AI-generated voice, by the student's
    choice. Where the validation report lists "demonstration recorded in the student's own voice" as blank,
    read: replaced by a declared AI-narrated video; the live demonstration at the defence is still the
    student's.
