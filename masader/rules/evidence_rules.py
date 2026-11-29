@@ -16,7 +16,7 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 
-RULE_VERSION = "rules-1.4.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
+RULE_VERSION = "rules-1.5.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
 # 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
 # 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker; attribution is
 #      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check and
@@ -171,6 +171,9 @@ def actors_not_in(text: str, evidence: str) -> list[str]:
     "Houthi" matches "Houthis" (same first five letters); US, UN, UK, EU, UAE match their long forms."""
     ev_low = evidence.lower()
     ev_words = set(_words(evidence))
+    # rules-1.5.0: an outlet is often known to the rules only by its domain ("economictimes.indiatimes.com"), while
+    # the brief names it as people do ("Economic Times"); a word found inside a domain label counts as present
+    domain_labels = {lab for d in re.findall(r"\b[\w-]+(?:\.[\w-]+)+\b", ev_low) for lab in re.split(r"[.-]", d)}
     missing = []
     for sent in re.split(r"(?<=[.!?])\s+", text.strip()):
         tokens = re.findall(r"[A-Za-z][\w'\u2019]*", sent)
@@ -184,6 +187,8 @@ def actors_not_in(text: str, evidence: str) -> list[str]:
                 if len(w) >= 5 and any(x[:5] == w[:5] for x in ev_words if len(x) >= 4):
                     continue
                 if any(a in ev_low for a in _ALIASES.get(w, [])):
+                    continue
+                if len(w) >= 4 and any(w in lab for lab in domain_labels):
                     continue
                 missing.append(part)
     return sorted(set(missing))
@@ -227,12 +232,14 @@ def same_speaker(a: str, b: str) -> bool:
 
 
 def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, Label], *,
-                    attributed: bool = False) -> list[str]:
+                    attributed: bool = False, paired: bool = False) -> list[str]:
     """Return the reasons the assertion fails; [] means it passes to the LLM support check.
 
     attributed=True: the brief sentence the assertion was split from carries the attribution (rules-1.3.0);
     the attribution is a property of the published sentence, and the split assertion may restate only its
-    content."""
+    content.
+    paired=True: the brief sentence the assertion was split from cites two or more claims, so the other version of
+    a disputed claim is in the published sentence even though this split assertion cites one of them (rules-1.5.0)."""
     fails = []
     cited = [claims[i] for i in a.cited if i in claims]
     if not cited:                                                    # step 2
@@ -274,7 +281,7 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
             fails.append("cites_insufficient_claim")
         if lab.attribution_required and not attributed and not ATTRIB.search(a.text):
             fails.append("attribution_missing")
-        if lab.label == "disputed" and len(a.cited) < 2:
+        if lab.label == "disputed" and len(a.cited) < 2 and not paired:
             fails.append("disputed_without_other_version")
     if a.section in ("key_findings", "by_the_numbers") and _unattributed_forecast(a.text):
         fails.append("forecast_wording_in_findings")

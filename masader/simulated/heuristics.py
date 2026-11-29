@@ -310,6 +310,7 @@ def support(payload: dict) -> dict:
     words (template framing words excluded), are absent from the cited claims and passages, when it
     negates what the evidence says, or when it states the opposite direction (rose / fell ...)."""
     out = []
+    request = payload.get("request")
     for a in payload["assertions"]:
         ev = " ".join(a.get("evidence", []))
         aw = content_words(a["text"]) - FRAMING
@@ -329,6 +330,9 @@ def support(payload: dict) -> dict:
             out.append({"n": a["n"], "result": "pass",
                         "reason": f"all figures in the evidence; {len(missing)} of {len(aw)} content words absent "
                                   f"({share:.0%}, tolerance 30%)"})
+        if request:                                    # D-33: lexical stand-in for "does it answer the question"
+            from ..processing.relevance import off_topic
+            out[-1]["answers_question"] = not off_topic(request, a["text"], ev)
     return {"results": out}
 
 

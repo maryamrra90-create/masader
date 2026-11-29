@@ -18,4 +18,4 @@ roles:
   verifier:  {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 2048, effort: medium, prompt: verifier.en.v1.0}
   writer:    {primary: claude-sonnet-5-5, fallback: claude-haiku-4-5, max_tokens: 8192, effort: medium, prompt: writer.en.v1.2}
   splitter:  {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: splitter.en.v1.1}
-  support:   {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: support.en.v1.1}
+  support:   {primary: claude-haiku-5-5,  fallback: claude-haiku-4-5, max_tokens: 4096, effort: low,    prompt: support.en.v1.2}

@@ -79,7 +79,8 @@
 <p class="meta">{{ r.method.items_in_window }} items in the date window, {{ r.method.candidates }} matched the request, {{ r.method.items_kept }} were read after grouping
   {{ r.method.duplicates_grouped }} copies into {{ r.method.origin_groups }} origin groups. {{ r.method.claims }} claims were checked
   ({{ r.method.invented_passages_dropped }} dropped for a passage not found in the source, {{ r.method.claims_merged }} merged as duplicates);
-  {{ r.method.assertions }} assertions were validated, {{ r.method.assertions_rewritten }} rewritten and {{ r.method.assertions_removed }} removed.
+  {{ r.method.assertions }} assertions were validated, {{ r.method.assertions_rewritten }} rewritten and {{ r.method.assertions_removed }} removed{% if r.method.assertions_off_question %};
+  {{ r.method.assertions_off_question }} more were left out because they did not answer the request{% endif %}.
   Labels follow the published evidence rules {{ r.method.rule_version }}; configuration {{ r.method.config_hash }}.</p>
 <table><tr><th>Role</th><th>Model / prompt</th></tr>
 {% for role, v in r.versions.items() %}<tr><td>{{ role }}</td><td>{{ v }}</td></tr>{% endfor %}</table>

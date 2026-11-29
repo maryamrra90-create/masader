@@ -38,3 +38,5 @@ The script writes `agreement.json`. It holds:
 Talk through each disagreement and write the final label in a third column if you want a consensus figure.
 Send the two filled sheets to Claude and the report (M5) and slides will be updated with the human numbers
 next to the judge's.
+
+The ready-to-send pack is in `docs/human_checks/scoring_pack/`: one Excel sheet per reviewer (question asked, sentence, source text, separate dropdowns for factual support and for relevance) and a short message to send with it. Each reviewer works alone and the scores are left blank until they return.

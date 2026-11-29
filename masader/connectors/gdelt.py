@@ -1,5 +1,6 @@
 """GDELT DOC 2.0 article list (IF-12): discovery only. GDELT returns links and titles; the finding cites
-the linked article, tiered by its outlet. At most one request per 5 seconds."""
+the linked article, tiered by its outlet. At most one request per 5 seconds; a retry after HTTP 429 waits
+6, 12 and 24 s (the earlier 2 s retry was itself inside the 5 s limit and was refused again, D-33)."""
 from __future__ import annotations
 
 import datetime as dt
@@ -42,9 +43,12 @@ class GDELTConnector:
             if wait > 0:
                 self.sleep(wait)
             _last[0] = time.monotonic()
-        r = get_with_retry(self.client, self.url, sleep=self.sleep,
-                           params={"query": self.query, "mode": "artlist", "format": "json",
-                                   "maxrecords": 250, "timespan": self.timespan})
+        try:
+            r = get_with_retry(self.client, self.url, sleep=self.sleep, backoff_base=MIN_INTERVAL_S + 1,
+                               params={"query": self.query, "mode": "artlist", "format": "json",
+                                       "maxrecords": 250, "timespan": self.timespan})
+        finally:
+            _last[0] = time.monotonic()               # the next query waits 5 s from the last attempt, not the first
         try:
             data = r.json()
         except ValueError as e:                       # GDELT answers errors as plain text with HTTP 200

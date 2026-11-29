@@ -158,8 +158,17 @@ def ingest_real(requests: list[dict]) -> dict:
             run(s["code"], lambda s=s: store_statistics(s["code"], WorldBankConnector(s, ["OMN", "ARE", "IND", "SAU", "QAT"])
                                                          .fetch_statistics()))
     gdelt = next(s for s in live if s["kind"] == "gdelt")
+    again = []
     for r in requests:
+        before = len(report["sources"].get(gdelt["code"], []))
         run(gdelt["code"], GDELTConnector(gdelt, f"{r['gdelt_query']} sourcelang:english", timespan="7d").fetch)
+        if not report["sources"][gdelt["code"]][before:][-1]["ok"]:
+            again.append(r)
+    if again:                                          # D-33: one second pass for the queries GDELT refused
+        time.sleep(30)
+        for r in again:
+            run(gdelt["code"], GDELTConnector(gdelt, f"{r['gdelt_query']} sourcelang:english", timespan="7d").fetch)
+        report["gdelt_second_pass"] = [r["candidate_id"] for r in again]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "source_snapshot.json").write_text(json.dumps(report.pop("snapshot"), indent=1, ensure_ascii=False))
     report["ok_calls"] = sum(x["ok"] for v in report["sources"].values() for x in v)

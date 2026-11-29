@@ -16,6 +16,7 @@ Output: eval/results/release_gate.json (and the live_validation / live_developme
 """
 from __future__ import annotations
 
+import csv
 import datetime as dt
 import json
 import os
@@ -113,6 +114,28 @@ def report_stats(d: dict) -> dict:
     return {"reports": len(reqs), "p95_report_s": p95, "mean_cost_usd": round(sum(costs) / len(costs), 4) if costs else None}
 
 
+def expected_ids(eval_set: str) -> list[str]:
+    with (ROOT / "eval" / "sets" / f"{eval_set}.csv").open(newline="", encoding="utf-8") as f:
+        return [row["candidate_id"] for row in csv.DictReader(f)]
+
+
+def delivery_check(requests: list[dict] | None, expected: list[str], outcome: str = "delivered") -> dict:
+    """Every expected request must appear exactly once with the expected outcome.
+
+    An empty or short result list fails: a request that produced no result is a failed delivery, not a pass.
+    """
+    seen: dict[str, list[str]] = {}
+    for r in requests or []:
+        seen.setdefault(str(r.get("candidate_id")), []).append(str(r.get("status")))
+    missing = [i for i in expected if i not in seen]
+    duplicated = [i for i in expected if len(seen.get(i, [])) > 1]
+    unexpected = sorted(i for i in seen if i not in expected)
+    wrong = {i: seen[i][0] for i in expected if len(seen.get(i, [])) == 1 and seen[i][0] != outcome}
+    passed = bool(expected) and not (missing or duplicated or unexpected or wrong)
+    return {"passed": passed, "expected": len(expected), "missing": missing, "duplicated": duplicated,
+            "unexpected_ids": unexpected, "wrong_outcome": wrong}
+
+
 def main() -> dict:
     started = dt.datetime.now(dt.UTC)
     out: dict = {"what": "AI release gate (proposal Section 9) for change D-29", "started": started.isoformat(timespec="seconds"),
@@ -120,7 +143,9 @@ def main() -> dict:
     cand = run_live("validation")
     out["offline_validation"] = {k: cand.get(k) for k in ("real_requests", "judge", "seeded_errors", "spend") if k in cand}
     dev = run_live("development")
+    delivery = delivery_check(dev.get("real_requests", {}).get("requests"), expected_ids("development"))
     out["replay_rehearsal_development"] = {"statuses": dev.get("real_requests", {}).get("statuses"),
+                                           "delivery_check": delivery,
                                            "note": "deployment rehearsal on recorded development requests, not evidence of "
                                                    "quality for real users (proposal Section 9)"}
     out["rollback_rehearsal"] = rollback_rehearsal()
@@ -145,7 +170,7 @@ def main() -> dict:
         "latency: no more than 15% slower than current": bool(bs["p95_report_s"]) and (cs["p95_report_s"] or 1e9) <= 1.15 * bs["p95_report_s"],
         "cost: mean cost per report <= 20% above current": bool(bs["mean_cost_usd"]) and (cs["mean_cost_usd"] or 1e9) <= 1.2 * bs["mean_cost_usd"],
         "security: injection, syndication, policy and redaction tests pass": out["security_tests"]["passed"],
-        "deployment: replay rehearsal delivered every report": (dev.get("real_requests", {}).get("statuses") or {}).keys() <= {"delivered"},
+        "deployment: replay rehearsal delivered every report": delivery["passed"],
         "deployment: rollback rehearsal passed": out["rollback_rehearsal"]["passed"],
     }
     out["measured"] = {"support_rate": j.get("support_rate"), "ci95": j.get("support_rate_ci95_bootstrap"),

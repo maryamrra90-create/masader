@@ -113,3 +113,18 @@ PostgreSQL, Redis and real workers; the CI test result for the final commit is o
 The validation work (independent re-run of the 173 tests on a fresh machine, recount of 56 reported numbers,
 verdict per requirement) is in `docs/validation/`. Its three reporting points were corrected in the
 Implementation Report; `docs/validation/README.md` lists what changed after it was written.
+
+## 9. After the review: candidate ai-1.2 (not measured live)
+
+Changes made on 29 November after the reserve run, decision D-33 in `docs/deviations.md`:
+
+| Change | Why | Evidence so far |
+|---|---|---|
+| The validator leaves out a final sentence that is true but not an answer (publication date only, a repeat, or `answers_question: false` from the support model, which now receives the request) | 6 of 16 reserve sentences were judged not relevant | Unit tests and one pipeline test on the simulated model. Replaying the two text-only filters on saved sentences: 11 of 96 validation sentences and 4 of 40 reserve sentences would be left out. |
+| rules-1.5.0: outlet named in words matches its domain; a disputed assertion split from a two-version sentence is accepted | 14 of 16 sentences the validator removed in the validation run were judged correct | Unit tests. 8 of the 20 removed validation sentences failed only for these two causes. |
+| GDELT retries wait 6, 12, 24 s; one second pass over refused queries | About half the GDELT queries returned HTTP 429 in every run | Unit test of the wait times. Not yet seen against the live service. |
+| Release check requires every expected request exactly once with status delivered | The old check passed on an empty result list | 9 unit tests, including one missing result. The recorded decision for ai-1.1 is unchanged: 10 of 12 checks passed. |
+
+What is not known: whether ai-1.2 raises relevance or keeps support at the level of the reserve run. No live
+request has been run on it. All 28 frozen requests have been used at least once, so a fair test needs newly
+drawn requests, run once, and scored by two people as well as the judge.
