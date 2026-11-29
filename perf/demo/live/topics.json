@@ -1,0 +1,23 @@
+{
+ "_note": "Demo requests for the recorded live walkthrough. They are demonstration takes, not evaluation results.",
+ "simulated": [
+  {"id": "SIM", "topic": "Commercial shipping through the Strait of Hormuz",
+   "question": "What has happened to commercial shipping in the last 7 days, and how have Gulf and Indian officials responded?",
+   "kill_question": "What did insurers and port authorities report about shipping through the strait this week?",
+   "from": "2026-10-12", "to": "2026-10-19", "geography": "OMN, ARE, IND"}
+ ],
+ "live": [
+  {"id": "AIR", "topic": "Gulf airlines",
+   "question": "What did Emirates, Qatar Airways, Etihad or Saudia announce or report in the last 7 days?",
+   "kill_question": "Which new routes, aircraft orders or results did Gulf airlines report in the last 7 days?",
+   "geography": "ARE, QAT, SAU", "gdelt_query": "(Emirates OR \"Qatar Airways\" OR Etihad OR Saudia) airline"},
+  {"id": "OIL", "topic": "Oil prices and OPEC+ output decisions",
+   "question": "What was reported about oil prices and OPEC+ output decisions in the last 7 days?",
+   "kill_question": "What did OPEC+ ministers say about output in the last 7 days?",
+   "geography": "SAU, ARE, RUS", "gdelt_query": "(OPEC OR \"oil prices\") (output OR production OR Brent)"},
+  {"id": "IND", "topic": "India-Pakistan relations",
+   "question": "What was reported about relations, talks or incidents between India and Pakistan in the last 7 days?",
+   "kill_question": "What did officials in India and Pakistan say about each other in the last 7 days?",
+   "geography": "IND, PAK", "gdelt_query": "India Pakistan (talks OR Kashmir OR border)"}
+ ]
+}

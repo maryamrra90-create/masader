@@ -1,0 +1,103 @@
+# Records the live walkthrough for the demonstration video: the real stack (API, two Celery worker pools, beat,
+# PostgreSQL, Redis) with MODEL_MODE=live, the real news feeds, a real browser and a real terminal on a virtual
+# display, captured with ffmpeg. It uses the repository secret for the Anthropic API; the key is never printed or
+# stored. The whole run is capped at DEMO_MAX_USD by the budget table (the CHECK constraint refuses calls beyond it).
+# It starts only by hand, or when perf/demo/live/trigger.txt changes on the demo-live-recording branch.
+name: demo-recording
+on:
+  workflow_dispatch:
+  push:
+    branches: ['demo-live-recording*']
+    paths: [perf/demo/live/trigger.txt]
+permissions:
+  contents: write          # only to push the capture to the demo-recording-output-<run> branch
+concurrency:
+  group: demo-recording
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: masader, POSTGRES_PASSWORD: masader, POSTGRES_DB: masader }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U masader" --health-interval 5s --health-retries 20
+      redis:
+        image: redis:7.4-alpine
+        ports: ["6379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://masader:masader@localhost:5432/masader
+      REDIS_URL: redis://localhost:6379/0
+      MODEL_MODE: live
+      DEMO_MAX_USD: "1.5"
+      DEMO_DIR: ${{ github.workspace }}/perf/demo/work
+      CONFIG_DIR: ${{ github.workspace }}/perf/demo/work/config
+      OBJECT_DIR: ${{ github.workspace }}/perf/demo/work/objects
+      # Timers shortened in the same order as the defaults, so that a lost lease is taken back within a minute on camera.
+      LLM_TIMEOUT_S: "40"
+      STAGE_DEADLINE_MARGIN_S: "6"
+      STAGE_SOFT_LIMIT_S: "50"
+      CANCEL_WAIT_S: "5"
+      STAGE_HARD_LIMIT_S: "58"
+      STAGE_LEASE_S: "60"
+      VISIBILITY_TIMEOUT_S: "90"
+      REAPER_S: "5"
+      DISPLAY: ":99"
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY26 || secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
+    steps:
+      - name: check that the secret is set (prints nothing of its value)
+        run: test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: tools for the recording
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q xvfb xterm tmux xdotool jq ffmpeg fonts-ibm-plex x11-xserver-utils x11-utils postgresql-client
+          pip install -r requirements.txt
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-save playwright >/dev/null
+          echo "PLAYWRIGHT_PATH=/tmp/pw/node_modules/playwright" >> "$GITHUB_ENV"
+          echo "KEY_PEPPER=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
+      - name: configuration, database, keys, stack
+        run: |
+          export ANTHROPIC_API_KEY="$(printf '%s' "$ANTHROPIC_API_KEY" | tr -d '[:space:]')"
+          export PYTHONPATH="$PWD"
+          mkdir -p "$DEMO_DIR"
+          CONFIG_DIR= python perf/demo/live/prepare.py config "$DEMO_DIR/config"
+          python perf/demo/live/prepare.py init
+          perf/demo/live/stack.sh all
+          for i in $(seq 1 40); do curl -sf localhost:8000/readyz && break; sleep 1; done; echo
+          sleep 6
+      - name: record
+        run: |
+          export ANTHROPIC_API_KEY="$(printf '%s' "$ANTHROPIC_API_KEY" | tr -d '[:space:]')"
+          export PYTHONPATH="$PWD"
+          perf/demo/live/run.sh 2>&1 | tee "$DEMO_DIR/record.log"
+      - name: recorded spend
+        if: always()
+        run: PYTHONPATH="$PWD" python perf/demo/live/prepare.py spend | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: push the output to a branch (capture, event log, briefs, logs; never the key)
+        if: always()
+        run: |
+          mkdir -p /tmp/rec && cp -r perf/demo/work/out perf/demo/work/logs /tmp/rec/ 2>/dev/null || true
+          cp perf/demo/work/spend.json perf/demo/work/ingest.json perf/demo/work/record.log /tmp/rec/ 2>/dev/null || true
+          cd /tmp/rec && find . -type f -size +90M -exec sh -c 'split -b 90m "$1" "$1.part-" && rm "$1"' _ {} \;
+          git init -q -b out && git config user.name "demo-recording workflow" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Output of demo-recording run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "out:demo-recording-output-${{ github.run_id }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-recording
+          retention-days: 14
+          path: |
+            perf/demo/work/out/
+            perf/demo/work/logs/
+            perf/demo/work/spend.json
+            perf/demo/work/ingest.json
+            perf/demo/work/record.log
