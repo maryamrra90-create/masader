@@ -107,6 +107,12 @@ def set_b() -> dict:
         rows = c.execute("SELECT assertion_no AS n, section, text, cited_claim_ids AS cites FROM report_assertions "
                          "WHERE report_id=%s AND result <> 'removed' ORDER BY assertion_no", (rid,)).fetchall()
     import json
+    if not label_out or not label_out["output_ref"]:
+        with pool().connection() as c:
+            st = c.execute("SELECT status::text AS s FROM reports WHERE id=%s", (rid,)).fetchone()
+            sg = c.execute("SELECT stage::text AS stage, status::text AS status, left(error, 200) AS error FROM report_stages "
+                           "WHERE report_id=%s", (rid,)).fetchall()
+        raise RuntimeError(f"report {rid} has no label output (status {st and st['s']}; stages {[dict(x) for x in sg]})")
     claims = labelled_claims(rid, json.loads(label_out["output_ref"]))
     by_id = {c["id"]: c for c in claims}
     cmap, lmap = rule_inputs(claims)

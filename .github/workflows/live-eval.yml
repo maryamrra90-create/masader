@@ -78,7 +78,7 @@ jobs:
           git config user.name "live-eval workflow"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B live-eval-results
-          git add -f eval/results/live_eval.json eval/results/seeded_errors_live.json eval/results/live/ live_eval.log
+          for f in eval/results/live_eval.json eval/results/seeded_errors_live.json eval/results/live live_eval.log; do if [ -e "$f" ]; then git add -f "$f"; fi; done
           git commit -m "Live evaluation results, run ${{ github.run_id }}"
           git push -f origin live-eval-results
       - uses: actions/upload-artifact@v4

@@ -168,6 +168,11 @@ def report_detail(rid: str) -> dict:
         calls = c.execute("SELECT role, model, outcome, input_tokens, output_tokens, cost_usd, latency_ms FROM ai_calls "
                           "WHERE report_id=%s ORDER BY id", (rid,)).fetchall()
         asr = c.execute("SELECT result, count(*) AS n FROM report_assertions WHERE report_id=%s GROUP BY result", (rid,)).fetchall()
+        every = c.execute("SELECT assertion_no AS n, section, result, fail_reason, text, cited_claim_ids AS cites "
+                          "FROM report_assertions WHERE report_id=%s ORDER BY assertion_no", (rid,)).fetchall()
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"assertions_{rid}.json").write_text(json.dumps([dict(a, cites=list(a["cites"])) for a in every], indent=1, default=str))
+    with pool().connection() as c:
         labels = c.execute("SELECT l.label::text AS label, count(*) AS n FROM claim_labels l JOIN claims cl ON cl.id=l.claim_id "
                            "WHERE cl.report_id=%s GROUP BY 1", (rid,)).fetchall()
     return {"report_id": rid, "status": rep["status"] if rep else None, "cost_usd": float(rep["cost_usd"]) if rep else None,
@@ -177,7 +182,8 @@ def report_detail(rid: str) -> dict:
             "calls": len(calls), "calls_by_outcome": _count(c["outcome"] for c in calls),
             "models": sorted({c["model"] for c in calls}),
             "assertions": {a["result"]: a["n"] for a in asr}, "claim_labels": {x["label"]: x["n"] for x in labels},
-            "notes": rep["notes"] if rep else None}
+            "notes": rep["notes"] if rep else None,
+            "fail_reasons": _count((a["fail_reason"] or "").split(":")[0] for a in every if a["result"] != "pass")}
 
 
 def _count(xs) -> dict:
