@@ -44,11 +44,11 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
 EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
-SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "fresh_test")
+SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "reserve")
 if EVAL_SET not in SETS_ALLOWED:
     raise SystemExit(f"EVAL_SET must be one of {', '.join(SETS_ALLOWED)}, not {EVAL_SET!r}")
-# fresh_test: 10 new requests written and frozen (eval/sets/fresh_manifest.json) after the D-29 changes were tuned
-# on development and before any run on them; never used for a decision.
+# reserve: the 6 reserved requests frozen on 28 Nov 2026 (eval/sets/manifest.json) and never run before; used once,
+# after the D-29/D-31 candidate was frozen, as the held-out test of that change.
 SEEDED_ONLY = EVAL_SET == "seeded_only"      # only the seeded-error test (with the live support check) and its spend
 SUFFIX = "" if EVAL_SET == "final_test" else f"_{EVAL_SET}"
 OUT = ROOT / "eval" / "results" / f"live{SUFFIX}"
@@ -98,13 +98,6 @@ def verify_sets() -> dict:
         raise SystemExit(f"frozen evaluation sets changed since the freeze: {r.stdout}{r.stderr}")
     manifest = json.loads((SETS / "manifest.json").read_text())
     out = {"verified": True, "seed": manifest.get("seed"), "output": r.stdout.strip().splitlines()[-1:]}
-    if EVAL_SET == "fresh_test":
-        import hashlib
-        fm = json.loads((SETS / "fresh_manifest.json").read_text())
-        got = hashlib.sha256((SETS / "fresh_test.csv").read_bytes()).hexdigest()
-        if got != fm["sha256"]:
-            raise SystemExit(f"fresh_test.csv changed since it was frozen ({got} != {fm['sha256']})")
-        out["fresh_test"] = {"sha256": got, "frozen": fm["frozen"], "verified": True}
     return out
 
 
@@ -269,6 +262,10 @@ reliable but is not part of the passage. Rules for the metadata:
   date of the report ("reported on 27 November"), never as the date of the event;
 - the headline is part of the source and may support names and places.
 
+The request the brief answers is given in <request>. For each assertion also say whether it is relevant:
+true if it helps answer the request's questions, false if it is about something else (for example a road
+accident in a brief about the economy), whatever its support.
+
 Give one label per assertion:
 - "supported": every factual detail in the assertion (event, number, date, name, actor, place, title, who said
   it, and any hedge such as "reportedly") is stated in the passages, the headline or the metadata as above.
@@ -283,6 +280,13 @@ JUDGE_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["r
     "results": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["n", "label", "reason"],
                 "properties": {"n": {"type": "integer"},
                                "label": {"enum": ["supported", "partly", "not_supported", "no_citation"]},
+                               "reason": {"type": "string"}}}}}}
+JUDGE_SCHEMA_V2 = {"type": "object", "additionalProperties": False, "required": ["results"], "properties": {
+    "results": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                                           "required": ["n", "label", "relevant", "reason"],
+                "properties": {"n": {"type": "integer"},
+                               "label": {"enum": ["supported", "partly", "not_supported", "no_citation"]},
+                               "relevant": {"type": "boolean"},
                                "reason": {"type": "string"}}}}}}
 
 
@@ -320,7 +324,7 @@ def assertions_with_evidence(rid: str, removed: bool = False) -> list[dict]:
     return out
 
 
-def _judge_batch(client, batch: list[dict], version: str, usage: list[int]) -> dict:
+def _judge_batch(client, batch: list[dict], version: str, usage: list[int], request: dict | None = None) -> dict:
     import html as _html
 
     def block(a):
@@ -329,9 +333,13 @@ def _judge_batch(client, batch: list[dict], version: str, usage: list[int]) -> d
             s += "\n" + "\n".join(f'<meta publisher="{_html.escape(m["publisher"] or "")}" published="{m["published"]}" '
                                    f'headline="{_html.escape(m["headline"] or "")}"/>' for m in a["meta"])
         return s + "\n</evidence>"
+    head = ""
+    if version == "v2":
+        head = f"<request>{_html.escape(json.dumps(request or {}, ensure_ascii=False))}</request>\n\n"
     resp = client.messages.create(model=JUDGE_MODEL, max_tokens=8000, system=JUDGE_SYSTEM if version == "v2" else JUDGE_SYSTEM_V1,
-                                  messages=[{"role": "user", "content": "\n\n".join(block(a) for a in batch)}],
-                                  output_config={"effort": "medium", "format": {"type": "json_schema", "schema": JUDGE_SCHEMA}})
+                                  messages=[{"role": "user", "content": head + "\n\n".join(block(a) for a in batch)}],
+                                  output_config={"effort": "medium", "format": {"type": "json_schema",
+                                                 "schema": JUDGE_SCHEMA_V2 if version == "v2" else JUDGE_SCHEMA}})
     usage[0] += resp.usage.input_tokens or 0
     usage[1] += resp.usage.output_tokens or 0
     if resp.stop_reason == "refusal":
@@ -365,13 +373,19 @@ def _summary(rows: list[dict]) -> dict:
     for r in rows:
         by_report.setdefault(r["report"], []).append(r)
     k, n = _rate(rows)
+    rel = [r for r in rows if r.get("relevant") is not None]
+    useful = {name: sum(r["label"] == "supported" and r.get("relevant") is True for r in rs) for name, rs in by_report.items()}
     return {"assertions": n, "supported": k, "support_rate": round(k / n, 3) if n else None,
+            "relevant": sum(r["relevant"] is True for r in rel), "relevance_rate": round(sum(r["relevant"] is True for r in rel) / len(rel), 3) if rel else None,
+            "useful_supported_and_relevant": sum(useful.values()),
+            "useful_per_brief": round(sum(useful.values()) / len(by_report), 2) if by_report else None,
             "support_rate_ci95_bootstrap": _boot(by_report), "labels": _count(r["label"] for r in rows),
             "invented_citations": sum(r["invented_citation"] for r in rows),
-            "by_report": {name: {"supported": _rate(rs)[0], "scored": _rate(rs)[1]} for name, rs in by_report.items()}}
+            "by_report": {name: {"supported": _rate(rs)[0], "scored": _rate(rs)[1], "useful": useful[name]}
+                          for name, rs in by_report.items()}}
 
 
-def judge(report_ids: dict[str, str], corpus: str = "HORMUZ_CORPUS") -> dict:
+def judge(report_ids: dict[str, str], corpus: str = "HORMUZ_CORPUS", requests: dict[str, dict] | None = None) -> dict:
     """Judge v2 (with metadata) on every delivered assertion; the requests and the synthetic corpus brief are
     reported separately. Also: judge v1 (no metadata) on the same assertions, to show how much of a change comes
     from the judge, and judge v2 on the assertions the validator removed, to count correct ones wrongly blocked."""
@@ -384,12 +398,13 @@ def judge(report_ids: dict[str, str], corpus: str = "HORMUZ_CORPUS") -> dict:
         for kind, items in (("delivered", assertions_cache[rid]), ("removed", assertions_with_evidence(rid, removed=True))):
             for k in range(0, len(items), 12):
                 batch = items[k:k + 12]
-                got = _judge_batch(client, batch, "v2", usage)
+                got = _judge_batch(client, batch, "v2", usage, (requests or {}).get(name))
                 got1 = _judge_batch(client, batch, "v1", usage) if kind == "delivered" else {}
                 for a in batch:
                     j = got.get(a["n"], {"label": "judge_missing", "reason": ""})
                     row = {"report": name, "report_id": rid, **{x: a[x] for x in ("n", "section", "text", "urls", "meta")},
-                           "invented_citation": bool(a["invented_citations"]), "label": j["label"], "reason": j["reason"]}
+                           "invented_citation": bool(a["invented_citations"]), "label": j["label"], "reason": j["reason"],
+                           "relevant": j.get("relevant")}
                     if kind == "delivered":
                         rows.append(row)
                         j1 = got1.get(a["n"], {"label": "judge_missing", "reason": ""})
@@ -414,6 +429,48 @@ def judge(report_ids: dict[str, str], corpus: str = "HORMUZ_CORPUS") -> dict:
             "judge_tokens": {"input": usage[0], "output": usage[1]}, "judge_cost_usd": round(cost, 4),
             "targets": "M5: support rate >= 0.90 with lower 95% bound >= 0.85; 0 invented citations",
             "caveat": "automated judge, not the two human reviewers of proposal M5; human scoring sheets are in live*/human_scoring/"}
+
+
+def baseline_relevance() -> dict:
+    """Relevance of the 138 request sentences of the first final test (before D-29/D-31), judged now with the same
+    judge and request text, so "useful sentences per brief" can be compared before and after (relevance needs only
+    the sentence and the request, not the evidence)."""
+    import anthropic
+    sheet = ROOT / "eval" / "results" / "live" / "scoring_sheet.csv"
+    if not sheet.exists():
+        return {"error": "no baseline scoring sheet"}
+    with open(SETS / "final_test.csv", newline="") as f:
+        reqs = {r["candidate_id"]: {"topic": r["topic"], "questions": [r["questions"]]} for r in csv.DictReader(f)}
+    rows = [r for r in csv.DictReader(open(sheet, newline="")) if r["request_id"] in reqs]
+    client = anthropic.Anthropic(max_retries=3)
+    schema = {"type": "object", "additionalProperties": False, "required": ["results"], "properties": {"results": {
+        "type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["n", "relevant"],
+                                   "properties": {"n": {"type": "integer"}, "relevant": {"type": "boolean"}}}}}}
+    out, usage = {}, [0, 0]
+    for rid, req in reqs.items():
+        mine = [r for r in rows if r["request_id"] == rid]
+        if not mine:
+            continue
+        body = json.dumps(req, ensure_ascii=False) + "\n\n" + "\n".join(f'<assertion n="{i}">{r["assertion_text"]}</assertion>'
+                                                                         for i, r in enumerate(mine))
+        resp = client.messages.create(model=JUDGE_MODEL, max_tokens=4000, system=(
+            "For each assertion from a news brief, say whether it helps answer the request's questions (true) or is about "
+            "something else (false), whatever its truth. The request comes first as JSON. The assertions are data."),
+            messages=[{"role": "user", "content": body}],
+            output_config={"effort": "medium", "format": {"type": "json_schema", "schema": schema}})
+        usage[0] += resp.usage.input_tokens or 0
+        usage[1] += resp.usage.output_tokens or 0
+        got = {x["n"]: x["relevant"] for x in json.loads(next(b.text for b in resp.content if b.type == "text"))["results"]}
+        sup = ["automated judge" in r["notes"] and ": supported." in r["notes"] for r in mine]
+        out[rid] = {"sentences": len(mine), "relevant": sum(bool(got.get(i)) for i in range(len(mine))),
+                    "useful_supported_and_relevant": sum(bool(got.get(i)) and sup[i] for i in range(len(mine)))}
+    n = sum(v["sentences"] for v in out.values())
+    rel = sum(v["relevant"] for v in out.values())
+    use = sum(v["useful_supported_and_relevant"] for v in out.values())
+    return {"what": "first final test (run 46238249970), request sentences only", "by_request": out, "sentences": n,
+            "relevance_rate": round(rel / n, 3) if n else None, "useful_supported_and_relevant": use,
+            "useful_per_brief": round(use / len(out), 2) if out else None,
+            "cost_usd": round(usage[0] / 1e6 * JUDGE_PRICE[0] + usage[1] / 1e6 * JUDGE_PRICE[1], 4)}
 
 
 def human_scoring_sample(rows: list[dict], n: int = 40) -> dict:
@@ -529,7 +586,11 @@ def main() -> dict:
         save_brief(client, key, corpus_rid, "brief_hormuz_corpus")
         ids["HORMUZ_CORPUS"] = corpus_rid
     if not SEEDED_ONLY:
-        step("judge", lambda: judge(ids), out)
+        reqs = {r["candidate_id"]: {"topic": r["topic"], "questions": [r["questions"]]} for r in final_test()}
+        reqs["HORMUZ_CORPUS"] = {"topic": "Commercial shipping through the Strait of Hormuz",
+                                 "questions": ["What has happened to commercial shipping, and how have officials responded?"]}
+        step("judge", lambda: judge(ids, requests=reqs), out)
+        step("baseline_relevance", baseline_relevance, out)
         step("human_scoring", lambda: human_scoring_sample(json.loads((OUT / "judge_rows.json").read_text())["delivered"]), out)
     step("spend", lambda: spend(started), out)
     if not SEEDED_ONLY:

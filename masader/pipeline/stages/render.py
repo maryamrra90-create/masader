@@ -81,6 +81,8 @@ def build_body(ctx: Ctx, status: str) -> dict:
                    "items_kept": stats.get("items_kept", 0), "origin_groups": stats.get("origin_groups", 0),
                    "duplicates_grouped": stats.get("duplicates_grouped", 0), "claims": stats.get("claims", 0),
                    "invented_passages_dropped": stats.get("invented_passages_dropped", 0),
+                   "off_question_claims_dropped": stats.get("off_question_dropped_by_extractor", 0)
+                   + stats.get("off_question_dropped_by_rule", 0),
                    "claims_merged": stats.get("claims_merged", 0), "labels": stats.get("labels", {}),
                    "assertions": stats.get("assertions", 0), "assertions_rewritten": stats.get("assertions_rewritten", 0),
                    "assertions_removed": stats.get("assertions_removed", 0)},

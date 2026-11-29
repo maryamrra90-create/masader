@@ -139,7 +139,7 @@ def extractor(payload: dict) -> dict:
                 "text": s, "type": claim_type(s), "speaker": speaker_of(s),
                 "numbers": sorted(_nums(s)), "dates": MONTH_DATE.findall(s),
                 "entities": sorted({e for e in ENTITY.findall(s) if e.lower() not in STOP})[:8],
-                "item_id": item["id"], "passage": s})
+                "item_id": item["id"], "passage": s, "answers_question": True})
     return {"claims": claims[:8]}
 
 

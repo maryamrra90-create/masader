@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
     inputs:
       eval_set:
-        description: "request set: final_test (first reported result), fresh_test (new untouched requests, D-29), development / validation (for tuning), seeded_only (only the seeded-error test), release_gate (the AI release gate)"
+        description: "request set: final_test (first reported result), reserve (the 6 reserved requests: held-out test of D-29/D-31, run once), development / validation (for tuning), seeded_only (only the seeded-error test), release_gate (the AI release gate)"
         default: final_test
         type: choice
-        options: [final_test, fresh_test, development, validation, seeded_only, release_gate]
+        options: [final_test, reserve, development, validation, seeded_only, release_gate]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:
@@ -89,7 +89,7 @@ jobs:
       - name: push the results to the live-eval-results branch (results hold model names and numbers, never the key)
         if: always()
         run: |
-          ls eval/results/live_eval*.json eval/results/release_gate*.json >/dev/null 2>&1 || exit 0
+          compgen -G "eval/results/live_eval*.json" >/dev/null || compgen -G "eval/results/release_gate*.json" >/dev/null || exit 0
           git config user.name "live-eval workflow"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "live-eval-results-${EVAL_SET}"
@@ -101,7 +101,8 @@ jobs:
         with:
           name: live-eval-results
           path: |
-            eval/results/live_eval.json
-            eval/results/seeded_errors_live.json
-            eval/results/live/
+            eval/results/live_eval*.json
+            eval/results/seeded_errors_live*.json
+            eval/results/release_gate*.json
+            eval/results/live*/
             live_eval.log
