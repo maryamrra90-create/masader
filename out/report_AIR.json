@@ -1,0 +1,173 @@
+{
+ "report_id": "rep_kske3uv59ext",
+ "request_id": "req_7823hw9nub4y",
+ "status": "delivered",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Gulf airlines",
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": 1,
+   "text": "Emirates was named world best airline in a Time and Statista ranking.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "gadgetsmagazine.com.ph",
+     "tier": "C",
+     "url": "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING",
+     "first_hand": false,
+     "origin_group": 681,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "claim_id": 2,
+   "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "zawya.com",
+     "tier": "C",
+     "url": "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562",
+     "published": "2026-11-24T00:30:00Z",
+     "passage": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony",
+     "first_hand": false,
+     "origin_group": 674,
+     "verdict": "supports"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to gadgetsmagazine.com.ph, Emirates was named world best airline.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to zawya.com, Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_kske3uv59ext.json",
+  "html": "/v1/reports/rep_kske3uv59ext.html"
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 2,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 2,
+   "low_reliability": 2
+  },
+  "simulated": false,
+  "assertions": 10,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 74,
+  "items_in_window": 867,
+  "assertions_removed": 0,
+  "duplicates_grouped": 6,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 8,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 2
+ },
+ "notes": [],
+ "cost_usd": 0.0662,
+ "duration_s": 18,
+ "supersedes": null,
+ "superseded_by": null
+}

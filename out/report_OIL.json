@@ -1,0 +1,782 @@
+{
+ "report_id": "rep_75qih2quacbw",
+ "request_id": "req_bqb23vdpvsd5",
+ "status": "in_review",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Oil prices and OPEC+ output decisions",
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": 3,
+   "text": "Seven OPEC+ countries (Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman) met virtually on November 29, 2026 to review global market conditions and outlook.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "tier": "C",
+     "url": "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows",
+     "published": "2026-11-29T16:00:17Z",
+     "passage": "The countries—Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman—met virtually on Sunday to review global market conditions and outlook.",
+     "first_hand": false,
+     "origin_group": 518,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "claim_id": 4,
+   "text": "The seven OPEC+ countries highlighted the critical importance of safeguarding international maritime routes to ensure the uninterrupted flow of energy.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "Saudi Gazette",
+     "tier": "C",
+     "url": "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows",
+     "published": "2026-11-29T16:00:17Z",
+     "passage": "The seven OPEC+ countries highlighted the critical importance of safeguarding international maritime routes to ensure the uninterrupted flow of energy.",
+     "first_hand": false,
+     "origin_group": 518,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "claim_id": 26,
+   "text": "Seven OPEC+ members that met online on Sunday made no direct mention of any new oil production targets for 2027 in their statement.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "Daily Sabah - Economy",
+     "tier": "C",
+     "url": "https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting",
+     "published": "2026-11-29T14:33:00Z",
+     "passage": "Seven OPEC+ ​members that gathered for online meeting on ⁠Sunday made no direct mention of any new oil production targets applying ⁠to the ⁠countries in 2027",
+     "first_hand": false,
+     "origin_group": 340,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "claim_id": 17,
+   "text": "OPEC+ will keep oil production quotas unchanged in early 2027, according to delegates.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
+     "published": "2026-11-29T14:30:00Z",
+     "passage": "Opec+ to keep oil production quotas unchanged in early 2027 , say delegates",
+     "first_hand": false,
+     "origin_group": 728,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "claim_id": 25,
+   "text": "OPEC+ is set to keep its oil output unchanged as the Iran war persists.",
+   "label": "single_source",
+   "origin_groups": 2,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "2 independent origins (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "cnbc.com",
+     "tier": "C",
+     "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+     "published": "2026-11-29T14:45:00Z",
+     "passage": "OPEC+ set to keep oil output unchanged as Iran war persists",
+     "first_hand": false,
+     "origin_group": 698,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "arynews.tv",
+     "tier": "C",
+     "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+     "published": "2026-11-29T15:30:00Z",
+     "passage": "OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+     "first_hand": false,
+     "origin_group": 698,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "theadvocate.com.au",
+     "tier": "C",
+     "url": "https://www.theadvocate.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+     "published": "2026-11-29T13:15:00Z",
+     "passage": "Iran war to keep OPEC+ oil output unchanged",
+     "first_hand": false,
+     "origin_group": 707,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "illawarramercury.com.au",
+     "tier": "C",
+     "url": "https://www.illawarramercury.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+     "published": "2026-11-29T12:15:00Z",
+     "passage": "Iran war to keep OPEC+ oil output unchanged",
+     "first_hand": false,
+     "origin_group": 707,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "juneesoutherncross.com.au",
+     "tier": "C",
+     "url": "https://www.juneesoutherncross.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+     "published": "2026-11-29T12:45:00Z",
+     "passage": "Iran war to keep OPEC+ oil output unchanged",
+     "first_hand": false,
+     "origin_group": 707,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "claim_id": 14,
+   "text": "OPEC+ alliance members meet on Nov. 29 to hammer out production quotas for next year, despite little visibility on the U.S. war against Iran, which has roiled oil markets worldwide.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "Hurriyet Daily News - Economy",
+     "tier": "C",
+     "url": "https://www.hurriyetdailynews.com/opec-facing-tricky-talks-on-2027-output-capacity-targets-229903",
+     "published": "2026-11-27T06:27:57Z",
+     "passage": "Members of the OPEC+ alliance meet on Nov. 29 to hammer out production quotas for next year despite little visibility on the U.S. war against Iran, which has roiled oil markets worldwide.",
+     "first_hand": false,
+     "origin_group": 404,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "claim_id": 15,
+   "text": "Iraq is seeking a higher oil output capacity estimate ahead of the 2027 OPEC+ quota debate, according to sources.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/news/international/business/iraq-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-sources-say/articleshow/136146808.cms",
+     "published": "2026-11-25T04:45:00Z",
+     "passage": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate , sources say",
+     "first_hand": false,
+     "origin_group": 718,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f8",
+   "claim_id": 18,
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "hindustantimes.com",
+     "tier": "C",
+     "url": "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day",
+     "first_hand": false,
+     "origin_group": 722,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "claim_id": 5,
+   "text": "Brent crude dropped 2.3% to $94.15 a barrel, trimming its weekly gains ahead of an OPEC+ meeting.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "Anadolu Agency - Economy",
+     "tier": "C",
+     "url": "https://www.aa.com.tr/en/economy/oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/4140823",
+     "published": "2026-11-27T17:31:33Z",
+     "passage": "Brent crude drops 2.3% to $94.15 a barrel, while European natural gas falls 3.3% amid supply concerns and recovering Gulf exports",
+     "first_hand": false,
+     "origin_group": 494,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "claim_id": 6,
+   "text": "Brent crude rose to $95 as fresh attacks renewed supply fears.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-26-brent-crude-rises-to-95-as-fresh-attacks-renew-supply-fears-what-are-experts-saying/articleshow/136176331.cms",
+     "published": "2026-11-26T03:30:00Z",
+     "passage": "Brent crude rises to $95 as fresh attacks renew supply fears",
+     "first_hand": false,
+     "origin_group": 726,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "claim_id": 7,
+   "text": "Brent crude dipped below $91 as traders weighed new attacks and rising supply.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-25-brent-crude-dips-below-91-as-traders-weigh-new-attacks-rising-supply-what-are-experts-saying/articleshow/136145786.cms",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Brent crude dips below $91 as traders weigh new attacks , rising supply",
+     "first_hand": false,
+     "origin_group": 723,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "claim_id": 11,
+   "text": "Oil prices fell, with Brent at US$90.97 per barrel.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "bignewsnetwork.com",
+     "tier": "C",
+     "url": "http://www.bignewsnetwork.com/news/279453117/oil-prices-fall-brent-at-us9097-per-barrel",
+     "published": "2026-11-25T05:15:00Z",
+     "passage": "Oil prices fall , Brent at US$90 . 97 per barrel",
+     "first_hand": false,
+     "origin_group": 765,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "claim_id": 23,
+   "text": "Crude oil snapped a three-week losing streak, with Brent back near $100 as Middle East tensions flared.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "moneycontrol.com",
+     "tier": "C",
+     "url": "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html",
+     "published": "2026-11-28T07:15:00Z",
+     "passage": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare",
+     "first_hand": false,
+     "origin_group": 704,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "claim_id": 21,
+   "text": "Oil prices fell as concerns about a supply glut offset fears of disruption in West Asia.",
+   "label": "disputed",
+   "origin_groups": 2,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "2 supporting and 1 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset West Asia disruption fears",
+     "first_hand": false,
+     "origin_group": 705,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "aol.com",
+     "tier": "C",
+     "url": "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset Middle East disruption fears",
+     "first_hand": false,
+     "origin_group": 706,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+     "published": "2026-11-26T04:30:00Z",
+     "passage": "Oil prices rise on supply concerns as Iran claims mine strikes on ships",
+     "first_hand": false,
+     "origin_group": 702,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "claim_id": 22,
+   "text": "Oil prices rose on supply concerns after Iran claimed mine strikes on ships.",
+   "label": "disputed",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "1 supporting and 2 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+     "published": "2026-11-26T04:30:00Z",
+     "passage": "Oil prices rise on supply concerns as Iran claims mine strikes on ships",
+     "first_hand": false,
+     "origin_group": 702,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "aol.com",
+     "tier": "C",
+     "url": "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset Middle East disruption fears",
+     "first_hand": false,
+     "origin_group": 706,
+     "verdict": "contradicts"
+    },
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset West Asia disruption fears",
+     "first_hand": false,
+     "origin_group": 705,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "claim_id": 9,
+   "text": "Oil prices rose as traders weighed Middle East supply risks and an OPEC+ meeting.",
+   "label": "disputed",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "1 supporting and 3 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "morningstar.com",
+     "tier": "C",
+     "url": "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec",
+     "published": "2026-11-27T06:30:00Z",
+     "passage": "Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting",
+     "first_hand": false,
+     "origin_group": 717,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "aol.com",
+     "tier": "C",
+     "url": "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset Middle East disruption fears",
+     "first_hand": false,
+     "origin_group": 706,
+     "verdict": "contradicts"
+    },
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset West Asia disruption fears",
+     "first_hand": false,
+     "origin_group": 705,
+     "verdict": "contradicts"
+    },
+    {
+     "outlet": "Anadolu Agency - Economy",
+     "tier": "C",
+     "url": "https://www.aa.com.tr/en/economy/oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/4140823",
+     "published": "2026-11-27T17:31:33Z",
+     "passage": "Oil, gas prices fall as Brent trims weekly gains ahead of OPEC+ meeting",
+     "first_hand": false,
+     "origin_group": 494,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "claim_id": 32,
+   "text": "Oil prices were falling despite threats related to the Strait of Hormuz.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "news.az",
+     "tier": "C",
+     "url": "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+     "published": "2026-11-25T02:15:00Z",
+     "passage": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ?",
+     "first_hand": false,
+     "origin_group": 711,
+     "verdict": "supports"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [
+   {
+    "text": "According to business-standard.com, oil prices fell as supply glut concerns offset West Asia disruption fears.",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "According to business-standard.com, oil prices rose on supply concerns as Iran claimed mine strikes on ships, published 25 and 26 November.",
+    "findings": [
+     "f15"
+    ]
+   },
+   {
+    "text": "According to morningstar.com, oil prices rose as traders weighed Middle East supply risks and an OPEC+ meeting.",
+    "findings": [
+     "f16"
+    ]
+   }
+  ],
+  "key_findings": [
+   {
+    "text": "According to Saudi Gazette, seven OPEC+ countries (Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman) met virtually on Sunday.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to Saudi Gazette, the seven OPEC+ countries met virtually to review global market conditions and outlook.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to Saudi Gazette, the seven OPEC+ countries highlighted the critical importance of safeguarding international maritime routes to ensure the uninterrupted flow of energy.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to Daily Sabah - Economy, the seven OPEC+ members that gathered for the online meeting on Sunday made no direct mention of any new oil production targets applying to the countries in 2027.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to business-standard.com, OPEC+ is to keep oil production quotas unchanged in early 2027, say delegates.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "According to cnbc.com, OPEC+ was set to keep oil output unchanged as the Iran war persists.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "According to Hurriyet Daily News - Economy, OPEC+ members meet on Nov. 29 to hammer out production quotas for next year.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "According to Hurriyet Daily News - Economy, there is little visibility on the U.S. war against Iran, which has roiled oil markets worldwide.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "According to economictimes.indiatimes.com, Iraq seeks a higher oil output capacity estimate ahead of the 2027 OPEC+ quota debate, sources say.",
+    "findings": [
+     "f7",
+     "f8"
+    ]
+   },
+   {
+    "text": "According to hindustantimes.com, Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+    "findings": [
+     "f7",
+     "f8"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Any later OPEC+ announcement of 2027 production quotas could show whether the unchanged-output reports hold.",
+    "findings": [
+     "f4",
+     "f3"
+    ]
+   },
+   {
+    "text": "Developments in the dispute over Iraq's oil capacity estimate could affect the 2027 quota debate.",
+    "findings": [
+     "f7",
+     "f8"
+    ]
+   },
+   {
+    "text": "Further attacks and Strait of Hormuz-related threats could keep Brent volatile.",
+    "findings": [
+     "f10",
+     "f17"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Brent crude dropped 2.3% to $94.15 a barrel, trimming weekly gains ahead of the OPEC+ meeting, according to Anadolu Agency - Economy.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Brent crude rose to $95 as fresh attacks renewed supply fears, according to economictimes.indiatimes.com.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Brent crude dipped below $91 as traders weighed new attacks and rising supply, according to economictimes.indiatimes.com.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "Brent was at US$90.97 per barrel, according to bignewsnetwork.com.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Crude oil snapped a 3-week losing streak, with Brent back near $100 as Middle East tensions flared, according to moneycontrol.com.",
+    "findings": [
+     "f13"
+    ]
+   }
+  ]
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_75qih2quacbw.json",
+  "html": "/v1/reports/rep_75qih2quacbw.html"
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 31,
+  "labels": {
+   "disputed": 3,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 28,
+   "low_reliability": 27
+  },
+  "simulated": false,
+  "assertions": 29,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 3,
+  "origin_groups": 59,
+  "items_in_window": 867,
+  "assertions_removed": 6,
+  "duplicates_grouped": 21,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 5,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "notes": [
+  "in review: 6 of 24 assertions (25%) failed validation, more than 20%"
+ ],
+ "cost_usd": 0.2867,
+ "duration_s": 52,
+ "supersedes": null,
+ "superseded_by": null
+}

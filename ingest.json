@@ -1,0 +1,131 @@
+[
+ {
+  "source": "BBC News - Middle East",
+  "ok": true,
+  "fetched": 27,
+  "new": 27
+ },
+ {
+  "source": "Al Jazeera English",
+  "ok": true,
+  "fetched": 25,
+  "new": 25
+ },
+ {
+  "source": "BBC News - World",
+  "ok": true,
+  "fetched": 24,
+  "new": 24
+ },
+ {
+  "source": "BBC News - Business",
+  "ok": true,
+  "fetched": 54,
+  "new": 53
+ },
+ {
+  "source": "The Guardian - Middle East",
+  "ok": true,
+  "fetched": 20,
+  "new": 20
+ },
+ {
+  "source": "The Guardian - Business",
+  "ok": true,
+  "fetched": 40,
+  "new": 40
+ },
+ {
+  "source": "France 24 - Middle East",
+  "ok": true,
+  "fetched": 30,
+  "new": 30
+ },
+ {
+  "source": "NPR - World",
+  "ok": true,
+  "fetched": 10,
+  "new": 10
+ },
+ {
+  "source": "The Hindu - Business",
+  "ok": true,
+  "fetched": 60,
+  "new": 60
+ },
+ {
+  "source": "Dawn",
+  "ok": true,
+  "fetched": 29,
+  "new": 29
+ },
+ {
+  "source": "Middle East Eye",
+  "ok": true,
+  "fetched": 20,
+  "new": 20
+ },
+ {
+  "source": "Al-Monitor",
+  "ok": false,
+  "error": "SourceFailed: HTTP 403"
+ },
+ {
+  "source": "Daily Sabah - Economy",
+  "ok": true,
+  "fetched": 49,
+  "new": 49
+ },
+ {
+  "source": "Hurriyet Daily News - Economy",
+  "ok": true,
+  "fetched": 100,
+  "new": 100
+ },
+ {
+  "source": "Anadolu Agency - Economy",
+  "ok": true,
+  "fetched": 30,
+  "new": 30
+ },
+ {
+  "source": "Saudi Gazette",
+  "ok": true,
+  "fetched": 50,
+  "new": 50
+ },
+ {
+  "source": "Gulf Times",
+  "ok": true,
+  "fetched": 50,
+  "new": 50
+ },
+ {
+  "source": "Africanews",
+  "ok": true,
+  "fetched": 50,
+  "new": 50
+ },
+ {
+  "source": "GDELT: Gulf airlines",
+  "ok": true,
+  "fetched": 35,
+  "new": 35
+ },
+ {
+  "source": "GDELT: Oil prices and OPEC+ output decisions",
+  "ok": true,
+  "fetched": 250,
+  "new": 249
+ },
+ {
+  "source": "GDELT: India-Pakistan relations",
+  "ok": false,
+  "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+ },
+ {
+  "source": "GDELT again: India-Pakistan relations",
+  "ok": false,
+  "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+ }
+]

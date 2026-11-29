@@ -1,0 +1,160 @@
+ 
+ -------------- llm@runnervm0j63q v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-7.0.0-1020-azure-x86_64-with-glibc2.39 2026-11-29 16:53:35
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         masader:0x7fddea921640
+- ** ---------- .> transport:   redis://:**@localhost:6379/0
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 4 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> llm              exchange=llm(direct) key=llm
+                
+
+[tasks]
+  . masader.ingest.fixture
+  . masader.ingest.gdelt
+  . masader.ingest.rss
+  . masader.ingest.worldbank
+  . masader.ops.reaper
+  . masader.ops.retention
+  . masader.stage.collect
+  . masader.stage.dedup
+  . masader.stage.extract
+  . masader.stage.label
+  . masader.stage.render
+  . masader.stage.validate
+  . masader.stage.verify
+  . masader.stage.write
+
+[2026-11-29 16:53:35,498: INFO/MainProcess] Connected to redis://:**@localhost:6379/0
+[2026-11-29 16:53:35,504: INFO/MainProcess] mingle: searching for neighbors
+[2026-11-29 16:53:36,517: INFO/MainProcess] mingle: all alone
+[2026-11-29 16:53:36,530: INFO/MainProcess] llm@runnervm0j63q ready.
+[2026-11-29 16:59:09,527: INFO/MainProcess] Task masader.stage.extract[3f90b39f-65df-4dc2-9694-7eacad44e860] received
+[2026-11-29 16:59:12,458: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:12,936: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:12,970: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,183: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,216: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,276: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,335: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,730: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:13,766: INFO/ForkPoolWorker-1] Task masader.stage.extract[3f90b39f-65df-4dc2-9694-7eacad44e860] succeeded in 4.237251583999978s: 'rep_kske3uv59ext'
+[2026-11-29 16:59:13,766: INFO/MainProcess] Task masader.stage.verify[4eb29756-44fe-49f0-a998-32048db19962] received
+[2026-11-29 16:59:19,466: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:19,490: INFO/ForkPoolWorker-1] Task masader.stage.verify[4eb29756-44fe-49f0-a998-32048db19962] succeeded in 5.7225187129999995s: 'rep_kske3uv59ext'
+[2026-11-29 16:59:19,503: INFO/MainProcess] Task masader.stage.write[9aa6ed95-fe97-4a10-bfa1-9375e8ab9684] received
+[2026-11-29 16:59:22,223: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:22,251: INFO/ForkPoolWorker-1] Task masader.stage.write[9aa6ed95-fe97-4a10-bfa1-9375e8ab9684] succeeded in 2.7474590209999974s: 'rep_kske3uv59ext'
+[2026-11-29 16:59:22,252: INFO/MainProcess] Task masader.stage.validate[a6a8ae48-5bd1-418f-b4dd-d42cc47fe2b7] received
+[2026-11-29 16:59:25,532: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:28,203: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 16:59:28,227: INFO/ForkPoolWorker-1] Task masader.stage.validate[a6a8ae48-5bd1-418f-b4dd-d42cc47fe2b7] succeeded in 5.97434515499998s: 'rep_kske3uv59ext'
+[2026-11-29 17:00:03,899: INFO/MainProcess] Task masader.stage.extract[79642a43-cc9d-4452-9658-809548625465] received
+[2026-11-29 17:00:06,652: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:07,651: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:07,675: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:08,140: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:08,392: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:08,671: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:08,795: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:10,281: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:10,339: INFO/ForkPoolWorker-1] Task masader.stage.extract[79642a43-cc9d-4452-9658-809548625465] succeeded in 6.439334349999967s: 'rep_75qih2quacbw'
+[2026-11-29 17:00:10,339: INFO/MainProcess] Task masader.stage.verify[c7eb1fbb-5640-4573-a187-0c6269d1d046] received
+[2026-11-29 17:00:13,919: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:20,541: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:20,642: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:20,792: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:20,843: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:21,133: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:21,951: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:22,022: INFO/ForkPoolWorker-1] Task masader.stage.verify[c7eb1fbb-5640-4573-a187-0c6269d1d046] succeeded in 11.681499108999958s: 'rep_75qih2quacbw'
+[2026-11-29 17:00:22,058: INFO/MainProcess] Task masader.stage.write[e68fc4be-8de2-45e9-83f4-9de572429d0e] received
+[2026-11-29 17:00:33,015: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:33,038: INFO/ForkPoolWorker-1] Task masader.stage.write[e68fc4be-8de2-45e9-83f4-9de572429d0e] succeeded in 10.97938972999998s: 'rep_75qih2quacbw'
+[2026-11-29 17:00:33,039: INFO/MainProcess] Task masader.stage.validate[316eab32-ee51-4b81-ad7b-cf7459334c89] received
+[2026-11-29 17:00:40,546: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:46,568: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:54,895: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:56,143: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:00:56,172: INFO/ForkPoolWorker-1] Task masader.stage.validate[316eab32-ee51-4b81-ad7b-cf7459334c89] succeeded in 23.132081169000003s: 'rep_75qih2quacbw'
+[2026-11-29 17:01:31,937: INFO/MainProcess] Task masader.stage.extract[a2806a9d-87f3-43b0-96e5-cc1b67e25b47] received
+[2026-11-29 17:01:33,190: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:33,221: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:33,600: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:33,920: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:34,056: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:34,088: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:35,127: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:36,175: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:01:36,196: INFO/ForkPoolWorker-1] Task masader.stage.extract[a2806a9d-87f3-43b0-96e5-cc1b67e25b47] succeeded in 4.259048989000007s: 'rep_gdjb69i7g8sg'
+[2026-11-29 17:01:36,197: INFO/MainProcess] Task masader.stage.verify[8718d75b-b817-4dd3-9923-079ed21fe370] received
+[2026-11-29 17:01:36,206: INFO/ForkPoolWorker-1] Task masader.stage.verify[8718d75b-b817-4dd3-9923-079ed21fe370] succeeded in 0.00867697399996814s: 'rep_gdjb69i7g8sg'
+[2026-11-29 17:01:36,225: INFO/MainProcess] Task masader.stage.write[f4d8ac48-5cf0-426b-b817-31806c142fda] received
+[2026-11-29 17:01:36,234: INFO/ForkPoolWorker-1] Task masader.stage.write[f4d8ac48-5cf0-426b-b817-31806c142fda] succeeded in 0.007978927999943153s: 'rep_gdjb69i7g8sg'
+[2026-11-29 17:01:36,234: INFO/MainProcess] Task masader.stage.validate[2dd92076-e383-4e8c-9db0-77208292b793] received
+[2026-11-29 17:01:36,243: INFO/ForkPoolWorker-1] Task masader.stage.validate[2dd92076-e383-4e8c-9db0-77208292b793] succeeded in 0.00834860200006915s: 'rep_gdjb69i7g8sg'
+[2026-11-29 17:03:15,468: INFO/MainProcess] Task masader.stage.extract[28bdea27-2ff8-4eac-9fde-f03244276704] received
+ 
+ -------------- llm@runnervm0j63q v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-7.0.0-1020-azure-x86_64-with-glibc2.39 2026-11-29 17:03:20
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         masader:0x7fa65241ab70
+- ** ---------- .> transport:   redis://:**@localhost:6379/0
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 4 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> llm              exchange=llm(direct) key=llm
+                
+
+[tasks]
+  . masader.ingest.fixture
+  . masader.ingest.gdelt
+  . masader.ingest.rss
+  . masader.ingest.worldbank
+  . masader.ops.reaper
+  . masader.ops.retention
+  . masader.stage.collect
+  . masader.stage.dedup
+  . masader.stage.extract
+  . masader.stage.label
+  . masader.stage.render
+  . masader.stage.validate
+  . masader.stage.verify
+  . masader.stage.write
+
+[2026-11-29 17:03:20,999: INFO/MainProcess] Connected to redis://:**@localhost:6379/0
+[2026-11-29 17:03:21,001: INFO/MainProcess] mingle: searching for neighbors
+[2026-11-29 17:03:22,016: INFO/MainProcess] mingle: sync with 1 nodes
+[2026-11-29 17:03:22,016: INFO/MainProcess] mingle: sync complete
+[2026-11-29 17:03:22,030: INFO/MainProcess] llm@runnervm0j63q ready.
+[2026-11-29 17:04:20,247: INFO/MainProcess] Task masader.stage.extract[8c61af3b-3ccf-4a74-9092-d767d8b4e00e] received
+[2026-11-29 17:04:20,249: INFO/MainProcess] Task masader.stage.extract[e425e77f-4814-43cc-91ed-8ca421e53797] received
+[2026-11-29 17:04:20,286: INFO/ForkPoolWorker-4] Task masader.stage.extract[e425e77f-4814-43cc-91ed-8ca421e53797] ignored
+[2026-11-29 17:04:23,386: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:23,387: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:23,387: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:23,412: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:23,718: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:24,222: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:24,279: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:24,780: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:24,814: INFO/ForkPoolWorker-1] Task masader.stage.extract[8c61af3b-3ccf-4a74-9092-d767d8b4e00e] succeeded in 4.565104584000096s: 'rep_pirug5fvjw4r'
+[2026-11-29 17:04:24,815: INFO/MainProcess] Task masader.stage.verify[8134ca7a-7f4c-4510-b685-e0c3976ba55b] received
+[2026-11-29 17:04:28,392: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:28,413: INFO/ForkPoolWorker-1] Task masader.stage.verify[8134ca7a-7f4c-4510-b685-e0c3976ba55b] succeeded in 3.596294564999994s: 'rep_pirug5fvjw4r'
+[2026-11-29 17:04:28,424: INFO/MainProcess] Task masader.stage.write[b65ea88d-1646-47a9-a888-4ff8e17be0eb] received
+[2026-11-29 17:04:30,358: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:30,386: INFO/ForkPoolWorker-1] Task masader.stage.write[b65ea88d-1646-47a9-a888-4ff8e17be0eb] succeeded in 1.9613144129999682s: 'rep_pirug5fvjw4r'
+[2026-11-29 17:04:30,387: INFO/MainProcess] Task masader.stage.validate[9db85793-0cde-49af-a238-f2cbaac711a0] received
+[2026-11-29 17:04:32,050: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:33,419: INFO/ForkPoolWorker-1] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[2026-11-29 17:04:33,432: INFO/ForkPoolWorker-1] Task masader.stage.validate[9db85793-0cde-49af-a238-f2cbaac711a0] succeeded in 3.0441328849999536s: 'rep_pirug5fvjw4r'

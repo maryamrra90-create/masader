@@ -1,0 +1,108 @@
+{
+ "report_id": "rep_gdjb69i7g8sg",
+ "request_id": "req_denfcp9tzdub",
+ "status": "delivered",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "India-Pakistan relations",
+ "findings": [],
+ "sections": {
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What was reported about relations, talks or incidents between India and Pakistan in the last 7 days?\""
+  ],
+  "what_to_watch": []
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_gdjb69i7g8sg.json",
+  "html": "/v1/reports/rep_gdjb69i7g8sg.html"
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 0,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 0,
+   "low_reliability": 0
+  },
+  "simulated": false,
+  "assertions": 0,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 73,
+  "items_in_window": 867,
+  "assertions_removed": 0,
+  "duplicates_grouped": 7,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 0,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 5
+ },
+ "notes": [
+  "write: no claim had enough evidence; the brief has no findings"
+ ],
+ "cost_usd": 0.03,
+ "duration_s": 4,
+ "supersedes": null,
+ "superseded_by": null
+}

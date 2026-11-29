@@ -1,0 +1,111 @@
+{
+ "report_id": "rep_pirug5fvjw4r",
+ "request_id": "req_44t88r2uftjy",
+ "status": "delivered",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 2
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Gulf airlines",
+ "findings": [],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"Which new routes, aircraft orders or results did Gulf airlines report in the last 7 days?\""
+  ],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_pirug5fvjw4r.json",
+  "html": "/v1/reports/rep_pirug5fvjw4r.html"
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 1,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 1,
+   "low_reliability": 1
+  },
+  "simulated": false,
+  "assertions": 3,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 80,
+  "items_in_window": 867,
+  "assertions_removed": 0,
+  "duplicates_grouped": 0,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 3,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 3
+ },
+ "notes": [],
+ "cost_usd": 0.0349,
+ "duration_s": 78,
+ "supersedes": null,
+ "superseded_by": null
+}

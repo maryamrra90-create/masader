@@ -1,0 +1,55 @@
+{
+ "total_usd": 0.4186,
+ "by_role": [
+  {
+   "role": "extractor",
+   "model": "claude-sonnet-5-5",
+   "outcome": "lost",
+   "calls": 8,
+   "usd": 0.0
+  },
+  {
+   "role": "extractor",
+   "model": "claude-sonnet-5-5",
+   "outcome": "ok",
+   "calls": 32,
+   "usd": 0.16116
+  },
+  {
+   "role": "planner",
+   "model": "claude-haiku-5-5",
+   "outcome": "ok",
+   "calls": 4,
+   "usd": 0.00079
+  },
+  {
+   "role": "splitter",
+   "model": "claude-haiku-5-5",
+   "outcome": "ok",
+   "calls": 3,
+   "usd": 0.00204
+  },
+  {
+   "role": "support",
+   "model": "claude-haiku-5-5",
+   "outcome": "ok",
+   "calls": 4,
+   "usd": 0.00195
+  },
+  {
+   "role": "verifier",
+   "model": "claude-sonnet-5-5",
+   "outcome": "ok",
+   "calls": 9,
+   "usd": 0.17412
+  },
+  {
+   "role": "writer",
+   "model": "claude-sonnet-5-5",
+   "outcome": "ok",
+   "calls": 4,
+   "usd": 0.07851
+  }
+ ],
+ "note": "recorded spend: token counts times list prices, not the invoice"
+}
