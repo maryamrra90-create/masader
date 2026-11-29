@@ -1,19 +1,19 @@
 {
  "environment": {
-  "at": "2026-11-23T19:40:51+00:00",
-  "git_commit": "957852b",
+  "at": "2026-11-29T05:57:19+00:00",
+  "git_commit": "7dedd5d",
   "python": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v653-x86_64-with-glibc2.39",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
   "cpus": 4,
   "model_mode": "simulated",
   "embedder": "hashing"
  },
  "command": "pytest -q --cov=masader",
- "tests": 144,
+ "tests": 153,
  "failures": 0,
  "errors": 0,
  "skipped": 0,
- "duration_s": 104.5,
+ "duration_s": 107.3,
  "by_suite": {
   "ai": {
    "tests": 3,
@@ -24,16 +24,16 @@
    "passed": 4
   },
   "integration": {
-   "tests": 59,
-   "passed": 59
+   "tests": 60,
+   "passed": 60
   },
   "unit": {
-   "tests": 78,
-   "passed": 78
+   "tests": 86,
+   "passed": 86
   }
  },
- "line_coverage_percent": 93.4,
- "statements": 3036,
- "missed": 199,
- "note": "re-run after OpenTelemetry tracing was added (5 new integration tests in tests/integration/test_tracing.py); coverage counts code run in the pytest process; code that runs only inside the worker subprocesses of the e2e tests is not counted"
+ "line_coverage_percent": 93.5,
+ "statements": 3056,
+ "missed": 198,
+ "note": "re-run on the final code (rules-1.2.0, relevant-evidence count, per-model thinking setting); coverage counts code run in the pytest process; code that runs only inside the worker subprocesses of the e2e tests is not counted"
 }
