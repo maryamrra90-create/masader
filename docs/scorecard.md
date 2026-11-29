@@ -77,7 +77,7 @@ earn it in the room. Every number is traced in `docs/review_round_results.md`.
 | Proposal-to-implementation matrix | yes, `traceability.md` and report Appendix B | |
 | README and setup instructions | yes, `README.md` | |
 | Testing and evaluation evidence | yes, `review_round_results.md` and `eval/results/` in the source | |
-| Demonstration video, about 5 to 10 minutes | yes, `Masader_Demo.mp4`, 5 min 34 s | AI-generated voice at the student's choice, declared. Live part in simulated model mode; real-model briefs shown from saved output |
+| Demonstration video, about 5 to 10 minutes | yes, `Masader_Demo.mp4`, 5 min 21 s | AI-generated voice at the student's choice, declared. Minutes 1:32 to 3:51 are a recording of the system with real Claude models and live feeds; the other scenes are animations |
 | Contribution and AI usage declaration | yes, `declaration.md` | Typed signature entered on the student's instruction |
 
 ## Highest-value remaining actions

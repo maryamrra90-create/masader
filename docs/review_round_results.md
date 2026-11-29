@@ -95,7 +95,7 @@ unpromoted candidate so that the results can be reproduced; the published releas
 |---|---|---|---|
 | Two people score the same 16 held-out sentences without seeing the judge | two reviewers | `docs/human_checks/human_scoring_protocol.md` | blank |
 | A classmate starts the system from the README alone | one classmate | `docs/human_checks/readme_trial_form.md` | blank |
-| Demo video | done differently | The student chose an AI-narrated video; `Masader_Demo.mp4` (5 min 34 s) was captured from the running system with `perf/demo/record_6min.js` | done, AI voice declared |
+| Demo video | done differently | The student chose an AI-narrated video and had it remade on 29 Nov; `Masader_Demo.mp4` (5 min 21 s) includes a screen recording of the system with real Claude models and live feeds (Actions run 46286379475); see `docs/demo_v2/production_notes.md` | done, AI voice declared |
 | Full stack on Docker | done | `python ops/verify_stack.py`; log in `eval/results/verify_stack.log` | 11 of 11 checks passed (simulated model mode) |
 | Reconcile recorded spend with the provider invoice | student | Anthropic console, usage for 29 Nov | blank |
 | Informal feedback (not an evaluation result) | two colleagues, relayed by the author | none: second-hand, no names, durations or specific questions recorded | they told the author informally that Masader saved them time preparing work reports and let them cover a wider range of topics |
