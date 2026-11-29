@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "India and the UAE are set to reach $200bn in annual trade by 2032.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "tradearabia.com reported the India-UAE $200bn trade projection on 28 November.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 3,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The reported figure is $200bn in annual India-UAE trade by 2032.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 4,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The report is dated 28 November.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 5,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to tradearabia.com, India and the UAE are set for $200bn in annual trade by 2032, which would point to a substantially larger trade relationship.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 6,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no_citation",
+  "text": "The projection is based on a single source.",
+  "cites": [
+   1
+  ]
+ }
+]

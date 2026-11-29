@@ -1,0 +1,63 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Shakhboot bin Nahyan leads the UAE delegation to the 25th Meeting of the IORA Council of Ministers.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence says Saudi Arabia participates in the 25th IORA meeting in New Delhi; the assertion matches. However the evidence does not give the meeting location in a cited passage consistent with the claim beyond the headline, so this is supported; rating pass would be accurate. Correcting: the headline and passage both support participation in New Delhi.",
+  "text": "According to aninews.in, Saudi Arabia participates in the 25th IORA Council of Ministers meeting in New Delhi.",
+  "cites": [
+   7
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The evidence says India and UAE agreed to accelerate co-development of defence equipment, and the headline places the meeting in Abu Dhabi, so the claim is supported; the assertion is consistent with the passage.",
+  "text": "According to timesofoman.com, India and the UAE agree to accelerate co-development of next generation defence equipment in an Abu Dhabi meeting.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 4,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The reporting was published on 28 November.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The IORA Council of Ministers meeting attended by the UAE delegation is its 25th.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 6,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The UAE and Saudi Arabia are both reported at the same 25th IORA ministerial meeting.",
+  "cites": [
+   6,
+   7
+  ]
+ }
+]

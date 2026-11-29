@@ -1,0 +1,285 @@
+{
+ "notes": [],
+ "title": "Saudi Aramco",
+ "method": {
+  "claims": 4,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 4,
+   "low_reliability": 4
+  },
+  "simulated": false,
+  "assertions": 13,
+  "candidates": 62,
+  "items_kept": 40,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 0,
+  "origin_groups": 46,
+  "items_in_window": 190,
+  "assertions_removed": 2,
+  "duplicates_grouped": 16,
+  "assertions_rewritten": 1,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 3
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.05238,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099",
+     "tier": "C",
+     "outlet": "upstreamonline.com",
+     "item_id": 197,
+     "passage": "Four set to compete for major Saudi Aramco gas expansion project",
+     "verdict": "supports",
+     "published": "2026-11-26T04:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 148
+    }
+   ],
+   "claim_id": 2,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177",
+     "tier": "C",
+     "outlet": "albawaba.net",
+     "item_id": 221,
+     "passage": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 166
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/",
+     "tier": "C",
+     "outlet": "article.wn.com",
+     "item_id": 198,
+     "passage": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery",
+     "verdict": "supports",
+     "published": "2026-11-26T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 149
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "An aerial attack on Aramco claimed the life of an employee.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.gdnonline.com:443/Details/1414151",
+     "tier": "C",
+     "outlet": "gdnonline.com",
+     "item_id": 201,
+     "passage": "Aerial attack on Aramco claims life of employee",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 152
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to upstreamonline.com, four companies are set to compete for a major Saudi Aramco gas expansion project.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to albawaba.net, one person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to albawaba.net, the strikes were carried out by Houthis.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to albawaba.net, the strikes targeted a Saudi Aramco refinery in Jazan.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to article.wn.com, 1 person was killed after an attack on the Saudi Jazan Aramco refinery.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to article.wn.com, operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to gdnonline.com, an aerial attack on Aramco claimed the life of an employee.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further reporting could clarify whether operations at the Jazan refinery resumed after the attack.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The identities of the four companies competing for the gas expansion project could emerge in later reports.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "According to upstreamonline.com, four companies are set to compete for the Saudi Aramco gas expansion project.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "upstreamonline.com reported on 26 November that four companies are set to compete for a major Saudi Aramco gas expansion project.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to albawaba.net, one person was killed in the Jazan refinery strikes.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to albawaba.net, the report was published on 28 November.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What did Saudi Aramco announce or report in the last 7 days?"
+ ],
+ "report_id": "rep_ikwx8d3wg24s",
+ "duration_s": 25,
+ "request_id": "req_uxirj9twes8z",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:05:02.238788+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

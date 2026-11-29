@@ -1,0 +1,21 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "EE08", "status": "delivered", "assertions": {"pass": 4, "removed": 1, "rewritten": 1}, "cost_usd": 0.0603, "error": null}
+{"candidate_id": "EE05", "status": "delivered", "assertions": {"pass": 10, "removed": 2, "rewritten": 1}, "cost_usd": 0.0524, "error": null}
+{"candidate_id": "SD04", "status": "delivered", "assertions": {}, "cost_usd": 0.0117, "error": null}
+{"candidate_id": "SD08", "status": "delivered", "assertions": {"pass": 4, "rewritten": 2}, "cost_usd": 0.0478, "error": null}
+--- seeded_errors
+wrote eval/results/seeded_errors_live_development.json
+{'set_a_e3_handwritten': (20, 20, 2, 10), 'set_b_generated_from_pipeline_report': (150, 150, 3, 24)}
+{'wrong number': '15/15', 'wrong date': '6/6', 'direction flipped': '10/10', 'unsupported clause': '24/24', 'actor added': '11/11', 'date added': '24/24', 'forecast wording': '17/17', 'citation dropped': '24/24', 'attribution removed': '3/3', 'wrong speaker': '10/10', 'negation': '6/6'}
+--- judge
+--- baseline_relevance
+--- human_scoring
+--- spend
+--- embeddings
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 15.72it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  8.86it/s]
+wrote eval/results/live_eval_development.json
+results in eval/results/live_eval_development.json
