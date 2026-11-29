@@ -27,6 +27,7 @@ ignore = ["S101", "S311", "S608", "B008", "E731"]
 "tests/**" = ["S", "B", "E501"]
 "eval/**" = ["S", "E501"]
 "perf/**" = ["S"]
+"ops/**" = ["S"]          # operator scripts run fixed local commands (docker compose) and a fixed local URL
 "data/**" = ["E501"]
 
 [tool.pytest.ini_options]

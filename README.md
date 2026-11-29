@@ -173,6 +173,9 @@ Scripts in [eval/](eval/) write raw results with the environment and commit id t
 Results and their limits are summarised in the implementation report. The figures from these scripts
 describe the simulator and the synthetic corpus; the live results are below.
 
+An independent re-run and a recount of the report's numbers are in [`docs/validation/`](docs/validation/README.md)
+(validation report, 18 pages, with its raw evidence).
+
 ### Live evaluation
 
 `eval/live_eval.py` runs the system with `MODEL_MODE=live` on real sources and scores it with an independent
@@ -212,6 +215,10 @@ The key is read from the environment only; it is never printed, logged or writte
 judge's labels are a model's opinion: the scoring sheet is in the pilot format so a person can re-score it.
 
 ## Deploy with Docker Compose
+
+To check the whole stack in one step, run `python ops/verify_stack.py`: it starts the Compose stack, waits for
+every service to be healthy, sends one request, checks the delivered brief and its cited passages, publishes it
+with a reviewer key and saves `eval/results/verify_stack.log` (last run: 11 of 11 checks passed).
 
 ```bash
 cp .env.example .env        # set POSTGRES_PASSWORD, KEY_PEPPER (and GRAFANA_ADMIN_PASSWORD for monitoring)

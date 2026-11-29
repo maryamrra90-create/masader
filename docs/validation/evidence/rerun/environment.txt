@@ -1,0 +1,10 @@
+Independent re-run for the Masader Validation Report
+Start (UTC): 2026-11-29T12:55:34Z   End of test suite (UTC): 2026-11-29T12:57:36Z
+Input: masader-source.zip SHA-256 3aa6f00e088b17cc52b425e5e7ad7a9de053ebe4b31f68b4da474e55b92ee500
+OS: Ubuntu 24.04.5 LTS, kernel 6.18.44-fc-v880, 4 CPUs, 15 GiB RAM
+Python: Python 3.13.18
+PostgreSQL: 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+pgvector: 0.6.0
+Redis: v=7.0.15
+Docker daemon: not available
+Run by: AI assistant Claude (Anthropic), not a person

@@ -1,0 +1,24 @@
+[   0.0 s] docker compose up -d
+[  48.0 s] services: {'api': 'healthy', 'postgres': 'healthy', 'redis': 'healthy', 'scheduler': 'running', 'worker-cpu': 'healthy', 'worker-llm': 'healthy'}
+[  48.0 s] GET /readyz -> 200 {'status': 'ready', 'checks': {'postgres': 'ok', 'redis': 'ok'}, 'model_mode': 'simulated'}
+[  50.1 s] created one admin key and one reviewer key inside the api container (not printed)
+[  50.1 s] POST /v1/requests without a key -> 401
+[  50.3 s] POST /v1/requests -> 202 report rep_n5qm548katrg
+[  51.3 s] report delivered after 1.0 s; stages {'collect': 'done', 'dedup': 'done', 'extract': 'done', 'label': 'done', 'render': 'done', 'validate': 'done', 'verify': 'done', 'write': 'done'}
+[  51.3 s] finding f1 [corroborated]: Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previ
+[  51.3 s]   cited passage (Oman Ministry of Transport press office (fixture)): Vessel traffic data reviewed by the ministry show that tanker transits through the Strait of Hormuz fell 18 pe
+[  51.3 s] GET /r/rep_n5qm548katrg before publication -> 404
+[  51.3 s] POST /v1/reports/rep_n5qm548katrg/publish with the reviewer key -> 200 {'report_id': 'rep_n5qm548katrg', 'publication': 'published', 'public_url': '/r/rep_n5qm548katrg'}
+[  51.4 s] GET /r/rep_n5qm548katrg after publication -> 200, 28510 bytes of HTML
+[  51.4 s] checks: 11 of 11 passed; model_mode=simulated
+[  51.4 s]   PASS  compose up exited 0
+[  51.4 s]   PASS  core services healthy
+[  51.4 s]   PASS  /readyz returns 200
+[  51.4 s]   PASS  request without a key is refused (401)
+[  51.4 s]   PASS  request accepted (202)
+[  51.4 s]   PASS  report delivered
+[  51.4 s]   PASS  all eight stages done
+[  51.4 s]   PASS  every finding carries a cited passage
+[  51.4 s]   PASS  brief is private before review (404)
+[  51.4 s]   PASS  reviewer publishes the brief (200)
+[  51.4 s]   PASS  published brief is public (200)
