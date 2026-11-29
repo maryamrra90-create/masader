@@ -3,9 +3,15 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const { execSync, spawn } = require('child_process');
-const S = process.env.DEMO_DIR || '/tmp/demo2', REPO = process.env.REPO_DIR || require('path').resolve(__dirname, '../..'), BASE = 'http://127.0.0.1:8000';
-const KEY = JSON.parse(fs.readFileSync(`${S}/k_admin.txt`, 'utf8')).api_key;
-const REV = JSON.parse(fs.readFileSync(`${S}/k_rev.txt`, 'utf8')).api_key;
+const path = require('path');
+// Work folder for the raw capture and narration clips. Not the shared temp dir: a private folder next to this script by default.
+const S = process.env.DEMO_DIR || path.resolve(__dirname, 'work');
+const REPO = process.env.REPO_DIR || path.resolve(__dirname, '../..');
+const BASE = 'http://127.0.0.1:8000';
+// Keys of the local demo database, passed in the environment (never read from or written to a file here).
+const KEY = process.env.DEMO_ADMIN_KEY;
+const REV = process.env.DEMO_REVIEWER_KEY;
+if (!KEY || !REV) { console.error('set DEMO_ADMIN_KEY and DEMO_REVIEWER_KEY'); process.exit(2); }
 const ARCH = 'data:image/png;base64,' + fs.readFileSync(`${REPO}/docs/architecture.png`).toString('base64');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const css = `body{margin:0;font-family:Carlito,Calibri,Arial,sans-serif;background:#0f2742;color:#fff;display:flex;
@@ -159,7 +165,7 @@ async function api(method, url, body) {
       LOG.push(stamp() + `SIGKILL sent to worker-llm (${pids.length} processes: ${pids.slice(0, 5).join(', ')})`);
       await caption(page, 'The model worker was killed with SIGKILL while extract was running. Lease: 18 s (shortened for the demo).');
       s9 = narrate('s9');
-      setTimeout(() => { spawn(`${S}/stack.sh`, ['llm'], { detached: true, stdio: 'ignore' }).unref(); LOG.push(stamp() + 'a new worker-llm process was started'); }, 2500);
+      setTimeout(() => { spawn(process.env.DEMO_START_LLM || `${S}/stack.sh`, ['llm'], { detached: true, stdio: 'ignore' }).unref(); LOG.push(stamp() + 'a new worker-llm process was started'); }, 2500);
     }
     if (killed && !s10 && by.extract && by.extract.attempts >= 2) {
       LOG.push(stamp() + 'lease expired -> extract claimed again (attempt 2)');
