@@ -1,0 +1,18 @@
+name: source-check
+# Free check of candidate news feeds (no model, no secret). Runs only when the source-check branch is pushed.
+on:
+  push:
+    branches: [source-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install httpx==0.28.1
+      - run: python ops/check_feeds.py
