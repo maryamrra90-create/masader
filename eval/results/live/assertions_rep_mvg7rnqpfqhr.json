@@ -1,0 +1,289 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold prices rebounded on November 24 after a sharp crash.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "24K gold rose to \u20b91.26 lakh.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "22K gold was at \u20b91.16 lakh.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold prices in India crashed by more than \u20b94,000.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A headline was published on 26 November 2026 about the gold price crash in India.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The gold price rebounded 3.9%.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The gold price rebounded after a steep weekly drop as buyers returned.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "MCX gold rate jumped on 27 November 2026.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold held its decline as US tariff plans reinforced rate-hike bets.",
+  "cites": [
+   37
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold soared as Trump's stance on diplomacy in the Iran crisis clouded concerns about a Fed rate hike.",
+  "cites": [
+   40
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold and silver prices recovered.",
+  "cites": [
+   29
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Risks of a Fed rate hike persist.",
+  "cites": [
+   29
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "According to GDELT DOC 2.0, the price of 10g of gold in India has fallen by Rs 51,700 from its January peaks.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "MCX gold remains 31% below its record high.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "MCX gold jumped on 27 November 2026.",
+  "cites": [
+   25
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gold finance stocks such as Manappuram and Muthoot Finance gained up to 4%.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "MCX gold prices recovered.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The gold price in Pakistan fell by Rs2,300 per tola.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited claim attributes the \u20b91.50 lakh forecast to an expert, but the assertion states it without attribution; the wording is close but it is presented as a fact rather than an expert view.",
+  "text": "An expert said gold could reach \u20b91.50 lakh in one year, according to GDELT DOC 2.0.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited claim attributes this view to Theo Iggy Ioppe; the assertion presents it as unattributed fact.",
+  "text": "Theo Iggy Ioppe argued that the gold selloff is sowing the seeds of its next rally, according to GDELT DOC 2.0.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited claim is a headline stating RBI stepped up scrutiny; the assertion turns it into a fact stated with the reason, which the headline supports only as reported, so it adds certainty about the cause.",
+  "text": "According to GDELT DOC 2.0, the Reserve Bank of India stepped up scrutiny of gold loans because a bullion rout signals borrower stress.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited headline attributes the RBI scrutiny reasoning to a report; the assertion states the causal reason as established fact.; no rewrite returned",
+  "text": "The Reserve Bank of India stepped up scrutiny of gold loans because a bullion rout signals borrower stress.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited claims tie gold moves to tariffs and Iran diplomacy, not solely to Fed rate-hike expectations; the assertion adds an unsupported single causal link.",
+  "text": "According to GDELT DOC 2.0, reasons cited for gold's moves over the week included US tariff plans reinforcing rate-hike bets, Trump's stance on Iran diplomacy clouding Fed rate-hike concerns, and awaited US inflation data.",
+  "cites": [
+   37,
+   40,
+   32
+  ]
+ },
+ {
+  "n": 24,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited claims tie gold moves to Fed rate-hike concerns and the Iran crisis; attributing them to US tariff plans alone overstates the cited evidence.",
+  "text": "According to GDELT DOC 2.0, lenders are demanding extra collateral on gold loans as bullion prices fall and repayments slip, which may point to stress in gold-backed lending.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited claims tie gold moves to tariff plans and Fed rate-hike concerns; attributing them to the Iran crisis alone changes the meaning.; no rewrite returned",
+  "text": "Moves in gold over the week are tied to the Iran crisis.",
+  "cites": [
+   37,
+   40,
+   29
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited claims are headlines reporting lender demands and RBI scrutiny; the assertion states them as established facts without the reporting attribution.; no rewrite returned",
+  "text": "Lenders are demanding extra collateral on gold loans as bullion prices fall.",
+  "cites": [
+   31,
+   38
+  ]
+ },
+ {
+  "n": 27,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited headline reports repayments slipping as reported; the assertion states it as an established fact without attribution.; no rewrite returned",
+  "text": "Repayments on gold loans are slipping.",
+  "cites": [
+   31,
+   38
+  ]
+ },
+ {
+  "n": 28,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited claims report RBI scrutiny and borrower stress as reported; the assertion draws the inference about stress as fact, adding certainty.; no rewrite returned",
+  "text": "The Reserve Bank of India's scrutiny suggests stress in gold-backed lending.",
+  "cites": [
+   31,
+   38
+  ]
+ }
+]

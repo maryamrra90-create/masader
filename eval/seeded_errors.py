@@ -41,8 +41,8 @@ def _support(payload: dict) -> dict:
     return support(payload)
 
 
-def validate(a: Assertion, claims, labels, evidence_of) -> tuple[bool, str]:
-    fails = check_assertion(a, claims, labels)
+def validate(a: Assertion, claims, labels, evidence_of, attributed: bool = False) -> tuple[bool, str]:
+    fails = check_assertion(a, claims, labels, attributed=attributed)
     if fails:
         return True, "rules: " + ",".join(fails)
     res = _support({"assertions": [{"n": a.n, "text": a.text, "cites": a.cited, "evidence": evidence_of(a.cited)}]})
@@ -105,6 +105,7 @@ def set_b() -> dict:
     rid = run_report(client, key, dict(HORMUZ, purpose="eval"))
     with pool().connection() as c:
         label_out = c.execute("SELECT output_ref FROM report_stages WHERE report_id=%s AND stage='label'", (rid,)).fetchone()
+        write_out = c.execute("SELECT output_ref FROM report_stages WHERE report_id=%s AND stage='write'", (rid,)).fetchone()
         rows = c.execute("SELECT assertion_no AS n, section, text, cited_claim_ids AS cites FROM report_assertions "
                          "WHERE report_id=%s AND result <> 'removed' ORDER BY assertion_no", (rid,)).fetchall()
     import json
@@ -115,6 +116,9 @@ def set_b() -> dict:
                            "WHERE report_id=%s", (rid,)).fetchall()
         raise RuntimeError(f"report {rid} has no label output (status {st and st['s']}; stages {[dict(x) for x in sg]})")
     claims = labelled_claims(rid, json.loads(label_out["output_ref"]))
+    # as in the pipeline (rules-1.3.0), an assertion inherits the attribution of the brief sentence it was split from
+    from masader.pipeline.stages.validate import _attributed
+    sentences = (json.loads(write_out["output_ref"]) if write_out and write_out["output_ref"] else {}).get("sections") or {}
     by_id = {c["id"]: c for c in claims}
     cmap, lmap = rule_inputs(claims)
 
@@ -130,13 +134,16 @@ def set_b() -> dict:
     for r in rows:
         m = SPEAKER_START.match(r["text"])
         a = {"n": r["n"], "section": r["section"], "text": r["text"], "cites": list(r["cites"]), "speaker": m.group(1) if m else None}
-        blocked, why = validate(Assertion(a["n"], a["section"], a["text"], a["cites"], a["speaker"]), cmap, lmap, ev)
+        inherited = bool(_attributed(a, sentences))
+        blocked, why = validate(Assertion(a["n"], a["section"], a["text"], a["cites"], a["speaker"]), cmap, lmap, ev, inherited)
         good.append({"n": a["n"], "text": a["text"], "blocked": blocked, "by": why})
         for kind, mut in mutate(a, by_id, rng):
             # the pipeline's splitter derives the speaker from the sentence text, so do the same here
             ms = SPEAKER_START.match(mut.text)
             mut = Assertion(mut.n, mut.section, mut.text, mut.cited, ms.group(1) if ms else None)
-            caught, why = validate(mut, cmap, lmap, ev)
+            # a mutation stands for a changed brief sentence: it keeps the sentence's attribution unless the
+            # mutation is the removal of that attribution
+            caught, why = validate(mut, cmap, lmap, ev, inherited and kind != "attribution removed")
             seeded.append({"type": kind, "n": a["n"], "text": mut.text, "caught": caught, "by": why})
     by_type: dict[str, list[int]] = {}
     for s in seeded:

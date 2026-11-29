@@ -1,7 +1,7 @@
 {
  "environment": {
-  "at": "2026-11-28T15:22:51+00:00",
-  "git_commit": "b4f0e20",
+  "at": "2026-11-29T07:50:12+00:00",
+  "git_commit": "b324fdb",
   "python": "3.13.18",
   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
   "cpus": 4,
@@ -198,7 +198,7 @@
   "false_block_rate": 0.3
  },
  "set_b_generated_from_pipeline_report": {
-  "report_id": "rep_yf7a8qsyes47",
+  "report_id": "rep_h3tt7s6rp288",
   "assertions": 16,
   "seeded_total": 83,
   "caught": 68,
@@ -908,7 +908,7 @@
   "Fixed before the reported run (bugs, not tuning): set-B mutations kept the original speaker field while the text named a new speaker; the pipeline derives the speaker from the text, so the eval now does too.",
   "Fixed: the support check's pass reason claimed every word was present even when up to 30% was absent.",
   "Known limitation, not fixed: an added unsupported clause of about 6 content words in a 20+ word sentence stays under the 30% absent-word tolerance of the lexical check.",
-  "Known limitation, not fixed: the forecast-wording rule exempts sentences with attribution ('said', 'according to'), so an unattributed forecast appended to an attributed sentence passes.",
+  "Fixed on 28 Nov (rules-1.2.0): the forecast-wording rule exempted any sentence with attribution, so a forecast appended to an attributed sentence passed (2/10). The check is now per clause (10/10). The fix targets a failure seen in this set, so the simulated set-B figure is a re-test; the live run's set B is built from a new, model-written report and is the unbiased check.",
   "Known limitation, not fixed: the direction check has no deployed/withdrew pair."
  ]
 }

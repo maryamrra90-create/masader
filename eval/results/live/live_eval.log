@@ -1,0 +1,25 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "EE09", "status": "delivered", "assertions": {"pass": 7, "rewritten": 3}, "cost_usd": 0.1095, "error": null}
+{"candidate_id": "EE11", "status": "delivered", "assertions": {"pass": 4}, "cost_usd": 0.0352, "error": null}
+{"candidate_id": "EE06", "status": "delivered", "assertions": {"pass": 9, "rewritten": 1}, "cost_usd": 0.0743, "error": null}
+{"candidate_id": "EE12", "status": "delivered", "assertions": {"pass": 1}, "cost_usd": 0.0453, "error": null}
+{"candidate_id": "EE10", "status": "delivered", "assertions": {"pass": 17, "removed": 5, "rewritten": 6}, "cost_usd": 0.216, "error": null}
+{"candidate_id": "SD06", "status": "delivered", "assertions": {"pass": 11, "removed": 1, "rewritten": 4}, "cost_usd": 0.134, "error": null}
+{"candidate_id": "SD12", "status": "delivered", "assertions": {"pass": 16, "removed": 1, "rewritten": 5}, "cost_usd": 0.1516, "error": null}
+{"candidate_id": "SD03", "status": "delivered", "assertions": {"pass": 21, "removed": 1, "rewritten": 7}, "cost_usd": 0.3261, "error": null}
+{"candidate_id": "SD11", "status": "delivered", "assertions": {"pass": 9, "rewritten": 7}, "cost_usd": 0.1168, "error": null}
+{"candidate_id": "SD13", "status": "delivered", "assertions": {"pass": 10}, "cost_usd": 0.0812, "error": null}
+--- seeded_errors
+wrote eval/results/seeded_errors_live.json
+{'set_a_e3_handwritten': (20, 20, 1, 10), 'set_b_generated_from_pipeline_report': (112, 112, 19, 28)}
+{'wrong number': '13/13', 'wrong date': '3/3', 'direction flipped': '7/7', 'unsupported clause': '28/28', 'forecast wording': '17/17', 'citation dropped': '28/28', 'negation': '12/12', 'wrong speaker': '2/2', 'attribution removed': '2/2'}
+--- judge
+--- spend
+--- embeddings
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  9.33it/s]Fetching 5 files: 100%|██████████| 5/5 [00:01<00:00,  4.29it/s]
+wrote eval/results/live_eval.json
+results in eval/results/live_eval.json

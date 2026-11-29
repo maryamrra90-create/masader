@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Markets and restaurants in Riyadh remain busy despite Houthi strikes.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Residents express trust in the government to protect them.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 4,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi authorities warned people not to film or share real pictures or videos of attacks on the Kingdom.",
+  "cites": [
+   12
+  ]
+ }
+]

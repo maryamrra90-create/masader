@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
     inputs:
       eval_set:
-        description: "request set: final_test (the reported result) or development / validation (for tuning)"
+        description: "request set: final_test (the reported result), development / validation (for tuning), or seeded_only (only the seeded-error test)"
         default: final_test
         type: choice
-        options: [final_test, development, validation]
+        options: [final_test, development, validation, seeded_only]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:

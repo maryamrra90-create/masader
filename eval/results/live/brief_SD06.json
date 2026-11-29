@@ -1,0 +1,534 @@
+{
+ "notes": [],
+ "title": "Syria's political transition and security",
+ "method": {
+  "claims": 12,
+  "labels": {
+   "disputed": 2,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 10,
+   "low_reliability": 7
+  },
+  "simulated": false,
+  "assertions": 16,
+  "candidates": 47,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 46,
+  "items_in_window": 337,
+  "assertions_removed": 1,
+  "duplicates_grouped": 1,
+  "assertions_rewritten": 4,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.13397,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://sana.sy/en/politics/2361605/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 304,
+     "passage": "Jordan , Uzbekistan reaffirm support for Syria unity , sovereignty and stability",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 250
+    }
+   ],
+   "claim_id": 42,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters in an Israeli strike in Gaza City, according to doctors.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 45,
+     "passage": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters, doctors say.",
+     "verdict": "supports",
+     "published": "2026-11-25T14:06:13+00:00",
+     "first_hand": false,
+     "origin_group": 35
+    }
+   ],
+   "claim_id": 43,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 25 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Israel says it killed Hamas's security chief for northern Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279454015/israel-says-killed-hamas-security-chief-for-n-gaza",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 248,
+     "passage": "Israel says killed Hamas security chief for N . Gaza",
+     "verdict": "supports",
+     "published": "2026-11-25T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 217
+    }
+   ],
+   "claim_id": 45,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dominicanrepublicpost.com/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 203,
+     "passage": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
+     "verdict": "supports",
+     "published": "2026-11-28T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 177
+    },
+    {
+     "url": "https://www.news8000.com/news/national-world/msf-outraged-as-two-workers-killed-in-israeli-strike-on-gaza/article_c1f71a38-ddd1-56f5-93af-fa8046514cd8.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 250,
+     "passage": "MSF outraged as two workers killed in Israeli strike on Gaza | National & World News",
+     "verdict": "supports",
+     "published": "2026-11-28T19:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 176
+    }
+   ],
+   "claim_id": 48,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f5",
+   "text": "The US military says it has disabled another ship that was trying to breach its blockade.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.mesabitribune.com/ap/national/us-military-says-it-has-disabled-another-ship-trying-to-breach-its-blockade-and-other/article_210b048b-46a3-5e68-aab5-6f74f1ae2f2e.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 288,
+     "passage": "US military says it has disabled another ship trying to breach its blockade",
+     "verdict": "supports",
+     "published": "2026-11-28T00:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 243
+    }
+   ],
+   "claim_id": 50,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 74,
+     "passage": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+     "verdict": "supports",
+     "published": "2026-11-29T01:47:57+00:00",
+     "first_hand": false,
+     "origin_group": 64
+    }
+   ],
+   "claim_id": 46,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "A police officer was set on fire during protests in Albania.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 74,
+     "passage": "Police officer set on fire during Albania protests",
+     "verdict": "supports",
+     "published": "2026-11-29T01:47:57+00:00",
+     "first_hand": false,
+     "origin_group": 64
+    }
+   ],
+   "claim_id": 47,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://news.antiwar.com/2026/11/24/israeli-attacks-in-gaza-kill-seven-palestinians-including-head-of-internal-security-service/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 182,
+     "passage": "Israeli Attacks in Gaza Kill Seven Palestinians , Including Head of Internal Security Service",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 159
+    }
+   ],
+   "claim_id": 49,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Israeli strikes killed 8 people in Gaza.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.wsbradio.com/news/world/israeli-strikes-kill/2KI2NGIMFY4S5DIRMKR2T6IAPQ/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 213,
+     "passage": "Israeli strikes kill 8 in Gaza , and other Mideast news",
+     "verdict": "supports",
+     "published": "2026-11-26T12:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 187
+    },
+    {
+     "url": "https://www.channel3000.com/news/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_a5139632-05e3-58ac-9a3c-1e4bb454f592.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 267,
+     "passage": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait , and other Mideast news",
+     "verdict": "contradicts",
+     "published": "2026-11-26T22:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 226
+    },
+    {
+     "url": "http://www.thegazette.com/news/national/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_f536c854-9fd0-53fc-a2d2-57448efc309e.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 271,
+     "passage": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait , and other Mideast news",
+     "verdict": "contradicts",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 226
+    }
+   ],
+   "claim_id": 44,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Israeli strikes killed 10 people in Gaza.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.channel3000.com/news/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_a5139632-05e3-58ac-9a3c-1e4bb454f592.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 267,
+     "passage": "Israeli strikes kill 10 in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-26T22:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 226
+    },
+    {
+     "url": "http://www.thegazette.com/news/national/israeli-strikes-kill-10-in-gaza-as-iranian-drones-kill-2-italians-in-kuwait-and/article_f536c854-9fd0-53fc-a2d2-57448efc309e.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 271,
+     "passage": "Israeli strikes kill 10 in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 226
+    },
+    {
+     "url": "https://www.gdnonline.com:443/Details/1414149",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 189,
+     "passage": "World News : Hamas talks tough as minister among 10 killed in Gaza City",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 165
+    },
+    {
+     "url": "https://www.wsbradio.com/news/world/israeli-strikes-kill/2KI2NGIMFY4S5DIRMKR2T6IAPQ/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 213,
+     "passage": "Israeli strikes kill 8 in Gaza , and other Mideast news",
+     "verdict": "contradicts",
+     "published": "2026-11-26T12:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 187
+    }
+   ],
+   "claim_id": 51,
+   "reliability": {
+    "reason": "2 supporting and 1 contradicting independent origins",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f11",
+   "text": "Israel is intensifying targeted killings of Hamas leaders while the US pushes for a Gaza ceasefire.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://canadianinquirer.net/2026/11/28/israel-intensifies-targeted-killings-of-hamas-leaders-as-us-pushes-gaza-ceasefire/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 224,
+     "passage": "Israel intensifies targeted killings of Hamas leaders as US pushes Gaza ceasefire",
+     "verdict": "supports",
+     "published": "2026-11-28T08:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 196
+    }
+   ],
+   "claim_id": 53,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Israel said it killed Hamas's security chief for northern Gaza.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The US military said it has disabled another ship that was trying to breach its blockade.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "Israel is intensifying targeted killings of Hamas leaders while the US pushes for a Gaza ceasefire.",
+    "findings": [
+     "f11"
+    ]
+   }
+  ],
+  "disputed": [
+   {
+    "text": "One version says 8 people were killed by Israeli strikes in Gaza.",
+    "findings": [
+     "f9",
+     "f10"
+    ]
+   },
+   {
+    "text": "Another version says 10 people were killed by Israeli strikes in Gaza.",
+    "findings": [
+     "f9",
+     "f10"
+    ]
+   }
+  ],
+  "key_findings": [
+   {
+    "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Mohammed Abu al-Ouf was head of Hamas's internal security service in northern Gaza.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters in an Israeli strike in Gaza City, according to doctors cited by BBC News.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Israel said it killed Hamas's security chief for northern Gaza, according to GDELT DOC 2.0 (discovery only).",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff, according to GDELT DOC 2.0 (discovery only).",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "The US military said it has disabled another ship that was trying to breach its blockade.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "A police officer was set on fire during protests in Albania.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further targeted strikes on Hamas leaders in Gaza could occur alongside any US ceasefire push.",
+    "findings": [
+     "f11",
+     "f2"
+    ]
+   },
+   {
+    "text": "Additional US military interdictions of ships attempting to breach its blockade might be reported.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service, according to GDELT DOC 2.0 (discovery only).",
+    "findings": [
+     "f8"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What did the Syrian government and foreign governments do or say in the last 7 days?"
+ ],
+ "report_id": "rep_qncwhuzkgut2",
+ "duration_s": 33,
+ "request_id": "req_bbgc229rpssy",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:42:37.866999+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

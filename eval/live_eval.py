@@ -44,8 +44,9 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
 EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
-if EVAL_SET not in ("final_test", "development", "validation"):
-    raise SystemExit(f"EVAL_SET must be final_test, development or validation, not {EVAL_SET!r}")
+if EVAL_SET not in ("final_test", "development", "validation", "seeded_only"):
+    raise SystemExit(f"EVAL_SET must be final_test, development, validation or seeded_only, not {EVAL_SET!r}")
+SEEDED_ONLY = EVAL_SET == "seeded_only"      # only the seeded-error test (with the live support check) and its spend
 SUFFIX = "" if EVAL_SET == "final_test" else f"_{EVAL_SET}"
 OUT = ROOT / "eval" / "results" / f"live{SUFFIX}"
 JUDGE_MODEL = "claude-opus-5-5"
@@ -382,11 +383,12 @@ def main() -> dict:
                  "eval_set": EVAL_SET}
     step("frozen_sets", verify_sets, out)
     step("preflight", preflight, out)
-    requests = final_test()
     prepare()
     client, key = client_and_key()
-    step("real_sources", lambda: ingest_real(requests), out)
-    step("real_requests", lambda: real_requests(requests, client, key), out)
+    if not SEEDED_ONLY:
+        requests = final_test()
+        step("real_sources", lambda: ingest_real(requests), out)
+        step("real_requests", lambda: real_requests(requests, client, key), out)
     import seeded_errors
     step("seeded_errors", lambda: {k: {x: v[x] for x in ("caught", "seeded_total", "detection_rate", "detection_ci95_wilson",
                                                            "good_blocked", "good_total", "false_block_rate", "by_type", "report_id")
@@ -397,9 +399,11 @@ def main() -> dict:
         out["corpus_report"] = report_detail(corpus_rid)
         save_brief(client, key, corpus_rid, "brief_hormuz_corpus")
         ids["HORMUZ_CORPUS"] = corpus_rid
-    step("judge", lambda: judge(ids), out)
+    if not SEEDED_ONLY:
+        step("judge", lambda: judge(ids), out)
     step("spend", lambda: spend(started), out)
-    step("embeddings", embeddings, out)
+    if not SEEDED_ONLY:
+        step("embeddings", embeddings, out)
     save(f"live_eval{SUFFIX}", out)
     return out
 

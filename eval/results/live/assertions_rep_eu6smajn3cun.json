@@ -1,0 +1,162 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli attacks in Gaza killed seven Palestinians.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli attacks in Gaza killed the head of the internal security service.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Two Italians were killed in a strike in Kuwait.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran denied responsibility for the strike in Kuwait.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claim attributes the Rheinmetall technician identification to Italy's foreign ministry, but the assertion is consistent with that attribution; the claim is attributed, so this is accurate. (Reconsidered: the attribution is preserved, so this should pass.)",
+  "text": "Italy's foreign ministry said the two Italians killed in the strike were technicians for the German company Rheinmetall.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Six armed individuals reportedly boarded a merchant vessel off Somalia in the Gulf of Aden.",
+  "cites": [
+   108
+  ]
+ },
+ {
+  "n": 7,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "Two Italians were killed in a strike in Kuwait, according to BBC News - Middle East.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']",
+  "text": "Six armed individuals reportedly boarded a merchant vessel off Somalia in the Gulf of Aden, according to GDELT DOC 2.0.",
+  "cites": [
+   108
+  ]
+ },
+ {
+  "n": 10,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar said diplomacy is the only viable path and urged restraint and dialogue amid US-Iran tensions.",
+  "cites": [
+   109
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran denied responsibility for the strike in Kuwait that killed two Italians.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 12,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Italy's foreign ministry said the two Italians killed in the strike were Rheinmetall technicians.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Mossad chief pushed the US to attack Iran despite objections from his own analysts.",
+  "cites": [
+   106
+  ]
+ },
+ {
+  "n": 14,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, a strike in Kuwait killed two Italians.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, Iran denied responsibility for the Kuwait strike.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 16,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Qatar said diplomacy is the only viable path and urged restraint and dialogue amid US-Iran tensions, according to GDELT DOC 2.0.",
+  "cites": [
+   109
+  ]
+ }
+]
