@@ -1,0 +1,7 @@
+{
+ "frozen": "2026-11-29T10:37:59+00:00",
+ "file": "fresh_test.csv",
+ "sha256": "59bdc3c35a73c1d5a21d087a64a86f8c3f7f46a66d2fce7a2ba7c942d524b10d",
+ "requests": 10,
+ "note": "Ten new requests written on 29 Nov 2026 after the D-29 changes were coded and before any tuning result was seen; not in candidates.csv; used once, for the reported fresh-test result, never for a decision."
+}

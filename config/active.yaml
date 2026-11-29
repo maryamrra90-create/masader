@@ -1,9 +1,9 @@
 # The active AI configuration: a pointer to versioned prompts, routing, rules and template. Rolling back
 # an AI change means pointing this file at the previous versions (architecture G.3). Its hash, together
 # with the files it names, is stored with every report as versions.config.
-release: ai-1.0
+release: ai-1.1
 routing: routing.yaml
-rules_version: rules-1.3.0
+rules_version: rules-1.4.0
 thresholds: rules.yaml
 sources: sources.yaml
 template: brief.en.html.j2@1.0

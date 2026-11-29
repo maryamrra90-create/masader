@@ -36,8 +36,10 @@ SIM_MINUTES = {"planner": 0.1, "extractor": 1.5, "verifier": 1.5, "writer": 1.5,
 @dataclass
 class ProviderResult:
     text: str
-    input_tokens: int
+    input_tokens: int             # all input tokens, cached ones included
     output_tokens: int
+    cache_read_tokens: int = 0    # part of input_tokens served from the prompt cache
+    cache_write_tokens: int = 0   # part of input_tokens written to the prompt cache
 
 
 class Provider(Protocol):
@@ -178,12 +180,13 @@ class AnthropicProvider:
                 raise CallCancelled() from e
             raise CallFailed("error", type(e).__name__) from e
         usage = resp.usage
-        tin = (usage.input_tokens or 0) + (getattr(usage, "cache_read_input_tokens", 0) or 0) \
-            + (getattr(usage, "cache_creation_input_tokens", 0) or 0)
+        c_read = getattr(usage, "cache_read_input_tokens", 0) or 0
+        c_write = getattr(usage, "cache_creation_input_tokens", 0) or 0
+        tin = (usage.input_tokens or 0) + c_read + c_write
         if resp.stop_reason == "refusal":
             raise Refused(f"{role}: {model} declined the request")
         text = next((b.text for b in resp.content if getattr(b, "type", "") == "text"), "")
-        return ProviderResult(text, tin, usage.output_tokens or 0)
+        return ProviderResult(text, tin, usage.output_tokens or 0, c_read, c_write)
 
 
 # ---------------------------------------------------------------- simulated provider

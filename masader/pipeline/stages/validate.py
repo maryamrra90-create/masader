@@ -26,8 +26,11 @@ def _evidence(cites: list[int], by_id: dict[int, dict]) -> list[str]:
         if i in by_id:
             out.append(by_id[i]["text"])
             out += by_id[i]["passages"]
-            if by_id[i].get("outlet"):
-                out.append(f"Source: {by_id[i]['outlet']}")
+            meta = [f"publisher: {o}" for o in by_id[i].get("outlets") or ([by_id[i]["outlet"]] if by_id[i].get("outlet") else [])]
+            meta += [f"published: {d}" for d in by_id[i].get("published") or []]
+            meta += [f"headline: {h}" for h in by_id[i].get("headlines") or []]
+            if meta:                                   # verified metadata, kept apart from the passage text (D-29)
+                out.append("[metadata] " + "; ".join(meta))
     return out
 
 

@@ -133,7 +133,7 @@ def _attempt(calls: StageCalls, report_id, purpose, role, model, prompt, user, p
             with calls.lock:
                 calls.inflight.pop(call_id, None)
         ms = int((time.perf_counter() - t0) * 1000)
-        cost = min(budget.call_cost(model, res.input_tokens, res.output_tokens), reserved)
+        cost = budget.call_cost(model, res.input_tokens, res.output_tokens, res.cache_read_tokens, res.cache_write_tokens)
         span.set_attributes({"gen_ai.response.model": model, "gen_ai.usage.input_tokens": res.input_tokens,
                              "gen_ai.usage.output_tokens": res.output_tokens, "masader.cost_usd": float(cost)})
         _span_outcome(span, "returned")
@@ -196,7 +196,8 @@ def _complete(role: str, payload: dict, *, calls: StageCalls, report_id: str | N
                 out = json.loads(res.text)
                 jsonschema.validate(out, schema)
             except (json.JSONDecodeError, jsonschema.ValidationError) as e:
-                budget.settle(call_id, res.input_tokens, res.output_tokens, cost, ms, "invalid_json")
+                budget.settle(call_id, res.input_tokens, res.output_tokens, cost, ms, "invalid_json",
+                              cache_read=res.cache_read_tokens, cache_write=res.cache_write_tokens)
                 if invalid_seen:
                     raise InvalidOutput(f"{role}: invalid output twice from {model}") from e
                 invalid_seen = True                        # one repair attempt with the error message
@@ -206,7 +207,8 @@ def _complete(role: str, payload: dict, *, calls: StageCalls, report_id: str | N
                 continue
             circuit.record_success(model)
             fallback = model != chain[0]
-            budget.settle(call_id, res.input_tokens, res.output_tokens, cost, ms, "fallback" if fallback else "ok")
+            budget.settle(call_id, res.input_tokens, res.output_tokens, cost, ms, "fallback" if fallback else "ok",
+                          cache_read=res.cache_read_tokens, cache_write=res.cache_write_tokens)
             return Completion(out, recorded_name(model), prompt.version, res.input_tokens, res.output_tokens,
                               cost, ms, fallback)
     if len(allowed) < len(chain):

@@ -16,11 +16,17 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 
-RULE_VERSION = "rules-1.3.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
+RULE_VERSION = "rules-1.4.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
 # 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
 # 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker; attribution is
 #      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check and
 #      an attribution to it is not a wrong speaker; "Iran" and "Iran's security chief" are one speaker
+# 1.4: the details of the source are kept (D-29): every name, group, place or title in an assertion must be in the
+#      cited passages or the outlet name ("actor_not_in_evidence"); a day and month must be in the passages, or be
+#      the publication date in a "reported on" phrase ("date_not_in_evidence"); a hedge in the passage
+#      ("reportedly", "allegedly") must survive ("qualifier_dropped"). These three read the passages and the
+#      headline of the cited items, not the extractor's claim sentence, because that sentence is where added
+#      details came from (where no headline is recorded, as in the E3 fixtures, the claim sentence stands in).
 #                               1.1.1: reason wording only (no stray comma without an official source); labels unchanged
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
 MONTHS = ("January February March April May June July August September October November December").split()
@@ -49,6 +55,8 @@ class Claim:
     party_to_dispute: bool = False   # figure given by a party about the other side
     passages: list[str] = field(default_factory=list)
     outlets: list[str] = field(default_factory=list)   # naming a source is not a number "not in the evidence"
+    published: list[str] = field(default_factory=list)  # ISO dates the cited items were published (metadata)
+    context: list[str] | None = None   # headlines of the cited items; None = not recorded (the claim text stands in)
 
 
 @dataclass
@@ -121,6 +129,66 @@ HEDGE = re.compile(r"\b(may|might|could|likely|expected to|is set to|would|will)
 CLAUSE = re.compile(r";|\s[-\u2013\u2014]\s|,\s*(?:and|but|while|whereas|with|which)\b|\s(?:and|but)\s(?=(?:it|this|they)\b)", re.I)
 
 
+QUALIFIER = re.compile(r"\b(reportedly|allegedly|purportedly|unconfirmed|unverified|apparently|claimed|claims|"
+                       r"said to|believed to|appears? to|suspected)\b", re.I)
+REPORTED_ON = re.compile(r"\b(reported|published|announced|said|stated|according to|as of|released)\b", re.I)
+_DAY_MONTH = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(" + "|".join(MONTHS) + r")\b|\b(" + "|".join(MONTHS) +
+                        r")\s+(\d{1,2})(?:st|nd|rd|th)?\b")
+_NOT_ACTORS = set("""a an the and but or of in on at to for from by with as after before during while since until over under
+this that these those it its they their he she his her we our there here today yesterday tomorrow according
+monday tuesday wednesday thursday friday saturday sunday i""".split()) | {m.lower() for m in MONTHS}
+_ALIASES = {"us": ["united states", "u.s.", "american", "washington"], "un": ["united nations"],
+            "uk": ["united kingdom", "britain", "british"], "eu": ["european union"],
+            "uae": ["united arab emirates", "emirati"], "gcc": ["gulf cooperation council"]}
+
+
+def _day_months(s: str) -> set[tuple[str, int]]:
+    out = set()
+    for m in _DAY_MONTH.finditer(s):
+        day, month = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+        out.add((month, int(day)))
+    return out
+
+
+def _published_day_months(dates: list[str]) -> set[tuple[str, int]]:
+    out = set()
+    for d in dates:
+        try:
+            x = datetime.fromisoformat(d[:10])
+        except ValueError:
+            continue
+        out.add((MONTHS[x.month - 1], x.day))
+    return out
+
+
+def _words(s: str) -> list[str]:
+    return [w.lower() for w in re.findall(r"[A-Za-z][\w]*", re.sub(r"['\u2019]s\b", "", s))]
+
+
+def actors_not_in(text: str, evidence: str) -> list[str]:
+    """Capitalised words of the assertion (names, groups, places, titles) that the evidence does not contain.
+    The first word of each sentence is skipped (it is capitalised anyway); "Israeli" matches "Israel" and
+    "Houthi" matches "Houthis" (same first five letters); US, UN, UK, EU, UAE match their long forms."""
+    ev_low = evidence.lower()
+    ev_words = set(_words(evidence))
+    missing = []
+    for sent in re.split(r"(?<=[.!?])\s+", text.strip()):
+        tokens = re.findall(r"[A-Za-z][\w'\u2019]*", sent)
+        for i, tok in enumerate(tokens):
+            for part in re.split(r"[-]", re.sub(r"['\u2019]s$", "", tok)):
+                if not part or not part[0].isupper() or (i == 0 and not part.isupper()):
+                    continue
+                w = part.lower()
+                if w in _NOT_ACTORS or w in ev_words:
+                    continue
+                if len(w) >= 5 and any(x[:5] == w[:5] for x in ev_words if len(x) >= 4):
+                    continue
+                if any(a in ev_low for a in _ALIASES.get(w, [])):
+                    continue
+                missing.append(part)
+    return sorted(set(missing))
+
+
 def _unattributed_forecast(text: str) -> bool:
     """True when some clause has forecast wording and no reporting verb of its own (rules-1.2.0)."""
     return any(HEDGE.search(c) and not ATTRIB.search(c) for c in CLAUSE.split(text))
@@ -170,12 +238,30 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
     if not cited:                                                    # step 2
         return ["no_citation"]
     support_text = " ".join([c.text for c in cited] + [p for c in cited for p in c.passages] + [o for c in cited for o in c.outlets])
-    extra_nums = _numbers(a.text) - _numbers(support_text)          # step 3
+    reported = attributed or bool(REPORTED_ON.search(a.text))
+    if reported:                                     # a publication date may be named as the date of the report
+        support_text += " " + " ".join(f"{d[1]} {d[0]} {iso[:4]}" for c in cited for iso in c.published
+                                       for d in _published_day_months([iso]))
+    extra_nums = _numbers(_DAY_MONTH.sub(" ", a.text)) - _numbers(support_text)   # step 3 (day + month: date rule below)
     if extra_nums:
         fails.append(f"number_not_in_evidence:{sorted(extra_nums)}")
     extra_months = _months(a.text) - _months(support_text)
     if extra_months:
         fails.append(f"date_not_in_evidence:{sorted(extra_months)}")
+    # rules-1.4.0: the source's own details (actor, date, qualifier), read from the passages and the metadata
+    passages = [p for c in cited for p in c.passages] or [c.text for c in cited]
+    context = [x for c in cited for x in (c.context if c.context is not None else [c.text])]
+    detail_text = " ".join(passages + context + [o for c in cited for o in c.outlets])
+    actors = actors_not_in(a.text, detail_text)
+    if actors:
+        fails.append(f"actor_not_in_evidence:{actors}")
+    published = _published_day_months([d for c in cited for d in c.published])
+    for dm in _day_months(a.text) - _day_months(" ".join(passages + context)):
+        if not (dm in published and reported):
+            fails.append(f"date_not_in_evidence:{dm[1]} {dm[0]}")
+    if any(QUALIFIER.search(p) for p in passages) and not (
+            attributed or QUALIFIER.search(a.text) or ATTRIB.search(a.text) or HEDGE.search(a.text)):
+        fails.append("qualifier_dropped")
     speakers = {c.speaker for c in cited if c.speaker}
     outlets = {o for c in cited for o in c.outlets}
     if a.speaker and speakers and not any(same_speaker(a.speaker, s) for s in speakers | outlets):
