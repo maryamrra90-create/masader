@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Public Investment Fund (PIF) announced that S&P Global Ratings has assigned it an inaugural A+ long-term foreign and local currency issuer credit rating.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "S&P Global Ratings assigned the PIF a stable outlook.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Canada and Qatar signed an agreement to boost investment.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Shaheen project is Aramco's largest investment in the country.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette reported on 25 November.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 6,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "S&P Global Ratings assigned the Public Investment Fund (PIF) an inaugural A+ rating.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 7,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "S&P Global Ratings assigned the Public Investment Fund (PIF) a rating with a stable outlook.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 8,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "The Public Investment Fund (PIF) announced that S&P Global Ratings has assigned its inaugural A+ long-term foreign and local currency issuer credit ratings.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "S&P Global Ratings assigned the PIF a stable outlook.",
+  "cites": [
+   1
+  ]
+ }
+]

@@ -1,0 +1,41 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE14,7,supported,"Passage states the rating carries a stable outlook. Relevance: a credit rating, not an investment by the fund."
+2,EE02,10,supported,Passage states Brent crude drops 2.3% to $94.15 a barrel.
+3,EE02,28,supported,Passage states the Iranian army claim and Press TV report; Middle East Eye is the listed publisher.
+4,EE01,22,supported,Both headlines and publishers match the attributed claims.
+5,EE01,8,supported,Headline states this verbatim.
+6,EE04,1,supported,"The passage and headline match the assertion word for word. It concerns UAE trade ties, though these are discussions rather than a formal agreement."
+7,EE02,8,partly,"The passage says prices reversed their easing trend, but it does not attribute this to forex traders."
+8,EE02,1,supported,Headline from arabnews.com states oil prices near three-month lows as rising supply offsets Hormuz threat.
+9,SD09,7,supported,Headline states Trump called talks with NATO chief on Ukraine war and US defense production very impactful.
+10,SD10,6,supported,Headline states Iran warns Iraq against becoming tool of Donald Trump.
+11,EE01,11,supported,Passage says they meet to hammer out production quotas for next year.
+12,EE02,24,supported,The Business Standard headline uses the 'West Asia' wording.
+13,SD05,2,supported,Headline states home destruction surges alongside strikes across southern Lebanon; publisher matches.
+14,EE01,3,supported,Passage says they met to review global market conditions and outlook.
+15,EE02,13,supported,Passage states relentless attacks raise supply worries.
+16,EE01,7,supported,"Headline states quotas unchanged in early 2027, attributed to delegates."
+17,EE01,1,supported,Passage states these seven countries met virtually on Sunday to review market conditions and outlook.
+18,EE01,16,supported,Headline states oil prices rise as traders weigh Middle East supply risks and OPEC+ meeting.
+19,EE02,7,supported,Passage states fresh attacks renew supply fears.
+20,EE02,16,supported,"The headline says Brent surged above $96, and the publication date is 27 November."
+21,EE02,15,supported,"The passage and headline state Brent at US$90.97, reported on 25 November."
+22,EE02,30,partly,Evidence attributes the favourable risk-reward view to Jefferies; the assertion presents it as fact without attribution.
+23,SD05,1,supported,Headline from news.antiwar.com states Israel steps up strikes across southern Lebanon.
+24,EE14,6,supported,Passage states S&P assigned PIF inaugural A+ ratings. Relevance: a credit rating is not an investment by the fund.
+25,EE02,25,partly,"The 'West Asia' fall headline is from Business Standard itself, not other outlets; aol.com said Middle East."
+26,SD09,20,supported,"Headline says Russia claims 1,017 drones downed overnight amid peace talks; 'large numbers' is a fair paraphrase."
+27,EE02,11,supported,Headline states Brent trims weekly gains ahead of OPEC+ meeting.
+28,EE02,17,supported,"The Moneycontrol headline, published 28 November, states the 3-week losing streak was snapped with Brent back near $100."
+29,EE01,5,supported,Passage states this nearly verbatim.
+30,EE02,20,supported,Both headlines match their attributed publishers.
+31,EE02,5,supported,"Passage states oil prices fall, Brent at US$90.97 per barrel."
+32,SD09,13,supported,"Headline and metadata match publisher, date of report, and Kremlin's claim about the €100B fund."
+33,EE02,31,partly,"The virtual meeting on Nov 29 to review markets is supported, and the headline names OPEC+, but 'seven' countries is not stated."
+34,SD10,11,supported,Publisher and headline match the assertion.
+35,SD10,7,supported,Headline says the warning came as a security delegation visits.
+36,EE01,13,supported,Headline states tricky talks on 2027 output and capacity targets.
+37,EE01,17,supported,Headline states oil slips 1.52% before OPEC+ meeting as Petrobras gains.
+38,EE02,22,supported,The aol.com headline uses the exact 'Middle East' wording; the passage says West Asia.
+39,EE02,14,supported,"The passage gives the 2.3% drop to $94.15, and the published date of 27 November matches the report date."
+40,EE01,18,supported,"Headline matches exactly, including attribution to sources."

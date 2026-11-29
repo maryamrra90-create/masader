@@ -206,3 +206,33 @@ result; a passed release gate (not run for ai-1.3, so it stays an unpromoted can
 (one run, and the two fresh sets have different topics, so the two columns are not a controlled comparison).
 Open weaknesses seen in this run: two briefs were held for review, the validator wrongly blocked 25% of correct
 sentences in the seeded test, and the cost per run rose with the number of sources.
+
+## 13. Release gate for ai-1.3: not passed (run 46286401046, 29 November)
+
+The corrected gate read the candidate from `config/` ("ai-1.3 (writer v1.2, extractor v1.2, support v1.2,
+rules-1.5.0, judge v2)") and used only results written by this run. Saved in `eval/results/ai-1.3_release_gate/`.
+
+**9 of 13 checks passed. Decision: ai-1.3 is not promoted; release v1.0.0 remains ai-1.0.**
+
+| Check | Result |
+|---|---|
+| Both evaluations produced new results in this run | passed |
+| Support rate at least 0.90 (judge v2, validation set) | **failed**: 52 of 58 = 0.897 |
+| Lower 95% bound at least 0.85 | **failed**: 0.806 |
+| Change from the current release above -5 points (paired, judge v1 on both) | **failed**: -19.9 points on six paired requests (interval -36.4 to +8.8) |
+| Invented citations = 0 | passed |
+| Seeded-error detection at least 95% | passed: 100%, 8.7% of correct sentences wrongly blocked |
+| Reliability-rule tests | passed |
+| p95 report time under 10 minutes | passed: 51.8 s |
+| No more than 15% slower than the current release | **failed**: 51.8 s against 42.1 s (23% slower, more sources to read) |
+| Mean cost per report no more than 20% above current | passed: US$0.102 against US$0.123 |
+| Security tests | passed |
+| Replay rehearsal delivered every expected request exactly once | passed: 4 of 4 development requests |
+| Rollback rehearsal | passed |
+
+On the validation set 5 of 8 briefs were delivered and 3 were held for review; 6 of 8 requests got at least one
+supported, relevant sentence, and 1 brief was empty (no usable source). On the development set all 4 requests
+were delivered and answered (36 of 39 sentences supported). Recorded spend for the gate: US$3.12.
+
+Read together with section 12: the second fresh set gave 95.3% support, the validation set 89.7%. The honest
+summary is "close to the target, not reliably above it", measured by an automated judge on small sets.

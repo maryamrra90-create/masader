@@ -217,7 +217,9 @@ refused by GDELT, none was emptied by the validator. The current configuration, 
 for that reason. It was run once on eight further new requests (run 46283886217): 7 of 8 requests got at least one
 supported, relevant sentence, 102 of 107 cited sentences were fully supported (interval 0.93 to 0.98), 103 of 107
 were relevant, 2 briefs were held for review and 1 was empty. These are the automated judge's labels on one run;
-no release gate has been passed, so ai-1.3 is **an unpromoted candidate** (sections 11 and 12). Recorded spend is token counts times list prices and has not been reconciled with the provider
+The release gate was then run for ai-1.3 (run 46286401046) and **did not pass: 9 of 13 checks** (support
+52 of 58 = 89.7% on the validation set with a lower bound of 0.81, a paired fall against ai-1.0, and 23% slower
+reports). ai-1.3 is therefore **an unpromoted candidate** and the release remains ai-1.0 (sections 11 to 13). Recorded spend is token counts times list prices and has not been reconciled with the provider
 invoice. Every number, the Egypt/IMF trace and the open human checks are in
 [`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
 `eval/results/live_test_run1/`.

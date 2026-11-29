@@ -1,0 +1,142 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to tradearabia.com, India and the UAE are set for $200bn annual trade by 2032.",
+  "cites": [
+   100
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "According to tradearabia.com, the report is dated 28 November.",
+  "cites": [
+   100
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "According to Saudi Gazette, the Public Investment Fund (PIF) announced on Wednesday that S&P Global Ratings has assigned it inaugural A+ long-term foreign and local currency issuer credit ratings.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF a stable outlook.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to economictimes.indiatimes.com, in a report dated 29 November, the proposed India - West Asia - Europe trade route remains difficult to realise.",
+  "cites": [
+   102
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "According to economictimes.indiatimes.com, the report is dated 29 November.",
+  "cites": [
+   102
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to economictimes.indiatimes.com, the proposed India - Middle East - Europe Economic Corridor remains difficult to realise.",
+  "cites": [
+   102
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "According to tradearabia.com, India and the UAE are set for $200bn in annual trade by 2032.",
+  "cites": [
+   100
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "According to tradearabia.com, the report is dated 28 November.",
+  "cites": [
+   100
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF an inaugural A+ rating.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF a stable outlook.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "According to Saudi Gazette, the report is dated 25 November.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "The Public Investment Fund (PIF) announced that S&P Global Ratings has assigned it inaugural A+ long-term foreign and local currency issuer credit ratings, with a stable outlook, according to Saudi Gazette.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 14,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The reported $200bn annual trade projection for India and the UAE by 2032 comes from a single report.",
+  "cites": [
+   100
+  ]
+ }
+]

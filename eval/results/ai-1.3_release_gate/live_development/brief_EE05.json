@@ -1,0 +1,341 @@
+{
+ "notes": [],
+ "title": "Saudi Aramco",
+ "method": {
+  "claims": 6,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 6,
+   "low_reliability": 6
+  },
+  "simulated": false,
+  "assertions": 15,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 73,
+  "items_in_window": 1857,
+  "assertions_removed": 1,
+  "duplicates_grouped": 7,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 5,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.07589,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project at a ceremony held in Seoul, capital of the Republic of Korea, on Wednesday.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 592,
+     "passage": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project at a ceremony held in Seoul, capital of the Republic of Korea, on Wednesday.",
+     "verdict": "supports",
+     "published": "2026-11-25T14:43:31+00:00",
+     "first_hand": false,
+     "origin_group": 581
+    }
+   ],
+   "claim_id": 103,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The Shaheen Project is Aramco's largest investment in Korea.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 592,
+     "passage": "The project is Aramco’s largest investment in the country",
+     "verdict": "supports",
+     "published": "2026-11-25T14:43:31+00:00",
+     "first_hand": false,
+     "origin_group": 581
+    }
+   ],
+   "claim_id": 104,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Four parties are set to compete for a major Saudi Aramco gas expansion project.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099",
+     "tier": "C",
+     "outlet": "upstreamonline.com",
+     "item_id": 2725,
+     "passage": "Four set to compete for major Saudi Aramco gas expansion project",
+     "verdict": "supports",
+     "published": "2026-11-26T04:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1395
+    }
+   ],
+   "claim_id": 105,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177",
+     "tier": "C",
+     "outlet": "albawaba.net",
+     "item_id": 2752,
+     "passage": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 1408
+    }
+   ],
+   "claim_id": 106,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/",
+     "tier": "C",
+     "outlet": "article.wn.com",
+     "item_id": 2726,
+     "passage": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery",
+     "verdict": "supports",
+     "published": "2026-11-26T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1396
+    }
+   ],
+   "claim_id": 107,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "An aerial attack on Aramco claimed the life of an employee.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.gdnonline.com:443/Details/1414151",
+     "tier": "C",
+     "outlet": "gdnonline.com",
+     "item_id": 2729,
+     "passage": "Aerial attack on Aramco claims life of employee",
+     "verdict": "supports",
+     "published": "2026-11-27T06:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1399
+    },
+    {
+     "url": "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/",
+     "tier": "C",
+     "outlet": "article.wn.com",
+     "item_id": 2726,
+     "passage": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery",
+     "verdict": "supports",
+     "published": "2026-11-26T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1396
+    }
+   ],
+   "claim_id": 108,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "According to Saudi Gazette, Saudi Aramco and S-OIL inaugurated the Shaheen Project, while albawaba.net reported one person killed in strikes on the Aramco refinery in Jazan, and upstreamonline.com reported that four are set to compete for a major Saudi Aramco gas expansion project.",
+    "findings": [
+     "f1",
+     "f3",
+     "f4"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Shaheen Project inauguration took place at a ceremony in Seoul.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Shaheen Project inauguration ceremony was held on Wednesday.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Shaheen Project is Aramco's largest investment in the country.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "An aerial attack on Aramco claimed the life of an employee.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What did Saudi Aramco announce or report in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Further reporting could clarify the extent of the disruption to operations at the Jazan refinery after the attack.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Developments in the contest among the four parties for the gas expansion project may be worth monitoring.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What did Saudi Aramco announce or report in the last 7 days?"
+ ],
+ "report_id": "rep_xns5vqwysa4c",
+ "duration_s": 29,
+ "request_id": "req_a44izvn2cjnu",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T17:23:51.755622+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

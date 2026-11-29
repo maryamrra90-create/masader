@@ -1,0 +1,246 @@
+{
+ "notes": [],
+ "title": "India-Gulf trade and investment",
+ "method": {
+  "claims": 3,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 3,
+   "low_reliability": 3
+  },
+  "simulated": false,
+  "assertions": 14,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 72,
+  "items_in_window": 1857,
+  "assertions_removed": 0,
+  "duplicates_grouped": 8,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 11,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 1
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.08185,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "India and the UAE are set for $200bn annual trade by 2032.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032",
+     "tier": "C",
+     "outlet": "tradearabia.com",
+     "item_id": 776,
+     "passage": "India - UAE set for $200bn annual trade by 2032",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 755
+    },
+    {
+     "url": "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+     "tier": "C",
+     "outlet": "tradearabia.com",
+     "item_id": 777,
+     "passage": "India - UAE set for $200bn annual trade by 2032",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 755
+    }
+   ],
+   "claim_id": 100,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The proposed India-West Asia-Europe trade route, the India-Middle East-Europe Economic Corridor, remains difficult to realise.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
+     "tier": "C",
+     "outlet": "economictimes.indiatimes.com",
+     "item_id": 712,
+     "passage": "Why the proposed India - West Asia - Europe trade route remains difficult to realise",
+     "verdict": "supports",
+     "published": "2026-11-29T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 698
+    }
+   ],
+   "claim_id": 102,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to tradearabia.com, India and the UAE are set for $200bn annual trade by 2032.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to economictimes.indiatimes.com, in a report dated 29 November, the proposed India - West Asia - Europe trade route remains difficult to realise.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to economictimes.indiatimes.com, the proposed India - Middle East - Europe Economic Corridor remains difficult to realise.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What trade or investment news between India and Gulf states was reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Further coverage of the India - Middle East - Europe Economic Corridor could indicate whether the obstacles to realising the route, as reported by economictimes.indiatimes.com, are being addressed.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What trade or investment news between India and Gulf states was reported in the last 7 days?"
+ ],
+ "report_id": "rep_xtdi5tjd947q",
+ "duration_s": 20,
+ "request_id": "req_4qb3brsfi6az",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 880740846621.545,
+   "country": "IND",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 46.2682006859907,
+   "country": "IND",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 3956067115771.63,
+   "country": "IND",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T17:23:20.650071+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

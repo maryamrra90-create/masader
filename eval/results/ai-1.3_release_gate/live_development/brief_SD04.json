@@ -1,0 +1,425 @@
+{
+ "notes": [],
+ "title": "The war in Sudan",
+ "method": {
+  "claims": 9,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 3,
+   "insufficient": 0,
+   "single_source": 6,
+   "low_reliability": 4
+  },
+  "simulated": false,
+  "assertions": 20,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 66,
+  "items_in_window": 1813,
+  "assertions_removed": 2,
+  "duplicates_grouped": 14,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 7,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 7
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-11-22"
+ },
+ "version": 1,
+ "cost_usd": 0.10281,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Three years of war have left millions of children in Sudan displaced, hungry and fighting for survival instead of learning in a classroom.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+     "tier": "B",
+     "outlet": "NPR - World",
+     "item_id": 264,
+     "passage": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+     "verdict": "supports",
+     "published": "2026-11-27T22:54:53+00:00",
+     "first_hand": false,
+     "origin_group": 253
+    },
+    {
+     "url": "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "capeandislands.org",
+     "item_id": 2781,
+     "passage": "Sudan lost generation : War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    }
+   ],
+   "claim_id": 111,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 28 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "War in Sudan is stealing the childhood of millions, described as a lost generation.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+     "tier": "B",
+     "outlet": "NPR - World",
+     "item_id": 264,
+     "passage": "Sudan's lost generation: War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-27T22:54:53+00:00",
+     "first_hand": true,
+     "origin_group": 253
+    },
+    {
+     "url": "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "capeandislands.org",
+     "item_id": 2781,
+     "passage": "Sudan lost generation : War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    },
+    {
+     "url": "https://www.kedm.org/npr-news/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "kedm.org",
+     "item_id": 2784,
+     "passage": "Sudan lost generation : War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T08:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    },
+    {
+     "url": "https://www.wvik.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "wvik.org",
+     "item_id": 2785,
+     "passage": "Sudan lost generation : War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T08:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    }
+   ],
+   "claim_id": 116,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 28 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f3",
+   "text": "War in Sudan is stealing the childhood of millions of children.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+     "tier": "B",
+     "outlet": "NPR - World",
+     "item_id": 264,
+     "passage": "War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-27T22:54:53+00:00",
+     "first_hand": true,
+     "origin_group": 253
+    },
+    {
+     "url": "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "capeandislands.org",
+     "item_id": 2781,
+     "passage": "War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    },
+    {
+     "url": "https://www.wvik.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "wvik.org",
+     "item_id": 2785,
+     "passage": "War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T08:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    },
+    {
+     "url": "https://www.kedm.org/npr-news/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+     "tier": "C",
+     "outlet": "kedm.org",
+     "item_id": 2784,
+     "passage": "War is stealing the childhood of millions",
+     "verdict": "supports",
+     "published": "2026-11-28T08:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1427
+    }
+   ],
+   "claim_id": 117,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 28 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f4",
+   "text": "Thousands of Sudanese have gone missing in a war that has divided the country, with displacement and detentions tearing families apart.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 80,
+     "passage": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+     "verdict": "supports",
+     "published": "2026-11-29T13:14:03+00:00",
+     "first_hand": false,
+     "origin_group": 70
+    }
+   ],
+   "claim_id": 110,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+     "tier": "C",
+     "outlet": "garoweonline.com",
+     "item_id": 2805,
+     "passage": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan",
+     "verdict": "supports",
+     "published": "2026-11-28T05:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 1440
+    }
+   ],
+   "claim_id": 109,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Fighting in Sudan is pushing families over the border.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.riotimesonline.com/sudan-blue-nile-kordofan-displaced-flee-south-sudan-2026/",
+     "tier": "C",
+     "outlet": "riotimesonline.com",
+     "item_id": 2776,
+     "passage": "Sudan Fighting Pushes Families Over Border",
+     "verdict": "supports",
+     "published": "2026-11-28T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 1422
+    }
+   ],
+   "claim_id": 113,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Saudi Foreign Minister Prince Faisal bin Farhan and US Secretary of State Marco Rubio discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region during a phone call.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 602,
+     "passage": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region",
+     "verdict": "supports",
+     "published": "2026-11-25T07:28:10+00:00",
+     "first_hand": false,
+     "origin_group": 591
+    }
+   ],
+   "claim_id": 114,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "The Sudanese Army reportedly rejected the Ethiopian proposal.",
+    "findings": [
+     "f5",
+     "f7"
+    ]
+   },
+   {
+    "text": "A phone call between Rubio and Prince Faisal focused on peace efforts in Sudan and the wider region.",
+    "findings": [
+     "f5",
+     "f7"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Three years of war have stolen childhood from millions of children in Sudan.",
+    "findings": [
+     "f1",
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "Millions of children in Sudan are displaced.",
+    "findings": [
+     "f1",
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "Millions of children in Sudan are hungry.",
+    "findings": [
+     "f1",
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "Millions of children in Sudan are fighting for survival instead of learning in a classroom.",
+    "findings": [
+     "f1",
+     "f2",
+     "f3"
+    ]
+   },
+   {
+    "text": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Fighting in Sudan is pushing families over the border.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further responses to the Ethiopian proposal, and any follow-up to the Saudi–US discussion on peace in Sudan, could be worth monitoring.",
+    "findings": [
+     "f5",
+     "f7"
+    ]
+   },
+   {
+    "text": "Reports of families crossing the border could signal continued displacement pressure if fighting persists.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Three years of war in Sudan have affected millions of children.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What fighting, displacement or peace efforts in Sudan were reported in the last 7 days?"
+ ],
+ "report_id": "rep_vk5eapvytesh",
+ "duration_s": 30,
+ "request_id": "req_h425z55cip6b",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T17:24:24.055472+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

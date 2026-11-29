@@ -1,0 +1,156 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.",
+  "cites": [
+   103
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Shaheen Project inauguration took place at a ceremony in Seoul.",
+  "cites": [
+   103
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Seoul is the capital of the Republic of Korea.",
+  "cites": [
+   103
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Shaheen Project inauguration ceremony was held on Wednesday.",
+  "cites": [
+   103
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Shaheen Project is Aramco's largest investment in the country.",
+  "cites": [
+   104
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+  "cites": [
+   105
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+  "cites": [
+   106
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An aerial attack on Aramco claimed the life of an employee.",
+  "cites": [
+   108
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The upstreamonline.com report is dated 26 November.",
+  "cites": [
+   105
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+  "cites": [
+   105
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The albawaba.net report is dated 28 November.",
+  "cites": [
+   106
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+  "cites": [
+   106
+  ]
+ },
+ {
+  "n": 14,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Saudi Gazette, Saudi Aramco and S-OIL inaugurated the Shaheen Project, while albawaba.net reported one person killed in strikes on the Aramco refinery in Jazan, and upstreamonline.com reported that four are set to compete for a major Saudi Aramco gas expansion project.",
+  "cites": [
+   103,
+   105,
+   106
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request",
+  "text": "The coverage shows Aramco's operations in both a security and a commercial context.",
+  "cites": [
+   103,
+   105,
+   106
+  ]
+ }
+]

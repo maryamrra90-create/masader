@@ -1,0 +1,402 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+  "cites": [
+   72,
+   85,
+   93
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Vessel-tracking data was compiled by Gulf Wire Service.",
+  "cites": [
+   72,
+   85,
+   93
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A total of 212 tankers crossed the strait during the week.",
+  "cites": [
+   73,
+   86
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker crossings were down from 259 a week earlier.",
+  "cites": [
+   73,
+   86
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits fell 18 percent in the week to 15 October.",
+  "cites": [
+   78
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Satellite position reports were analysed by Maritime Insight.",
+  "cites": [
+   78
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Very large crude carriers accounted for most of the decline in transits.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "LPG carriers kept sailing at close to normal rates.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Shipping agents in Fujairah said several owners had delayed sailings.",
+  "cites": [
+   74,
+   94
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Owners delayed sailings while they reviewed security arrangements.",
+  "cites": [
+   74,
+   94
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The 18 percent fall is attributed to the Omani ministry's review of vessel data, which the passage supports, but the ministry's data claim is stated as fact here; the passage is consistent, so this is a pass on support.; actor_not_in_evidence:['Omani']",
+  "text": "Tanker transits through the strait fell 18 percent over the past week.",
+  "cites": [
+   75,
+   77
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+  "cites": [
+   75,
+   77
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Indian-flagged vessels transiting the strait must now report their position every 4 hours.",
+  "cites": [
+   80,
+   81,
+   90
+  ]
+ },
+ {
+  "n": 14,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The position-reporting requirement tightens an advisory issued three days earlier.",
+  "cites": [
+   80,
+   81,
+   90
+  ]
+ },
+ {
+  "n": 15,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman.",
+  "cites": [
+   80,
+   81,
+   90
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Tanker transits through the strait fell 18 percent in the week to 15 October.",
+  "cites": [
+   72,
+   85
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "212 tankers crossed the strait in the week, against 259 the week before.",
+  "cites": [
+   73,
+   86
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oman's Ministry of Transport has added 6 pilot crews at Sohar to shorten waiting times.",
+  "cites": [
+   76,
+   88
+  ]
+ },
+ {
+  "n": 19,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Oman Ministry of Transport press office statement was dated 15 October.",
+  "cites": [
+   76,
+   88
+  ]
+ },
+ {
+  "n": 20,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+  "cites": [
+   96,
+   97
+  ]
+ },
+ {
+  "n": 21,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar's LNG loadings were in line with its normal schedule.",
+  "cites": [
+   96,
+   97
+  ]
+ },
+ {
+  "n": 22,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "India's Directorate General of Shipping advises position reports every 4 hours for Indian-flagged vessels in the strait.",
+  "cites": [
+   80,
+   81
+  ]
+ },
+ {
+  "n": 23,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited passages give premiums of 0.7 percent from one source and 0.5 percent from another; the assertion picks one figure without attribution conflict resolution, so the figure is not uniquely supported.",
+  "text": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week, while brokers said they rose to 0.5 percent of hull value.",
+  "cites": [
+   87,
+   95
+  ]
+ },
+ {
+  "n": 24,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "unsupported: Cited passages conflict (0.5 vs 0.7 percent); the 0.5 percent figure is given by brokers but the assertion does not reflect the conflicting report.; no rewrite returned",
+  "text": "War-risk insurance premiums for Hormuz voyages rose to 0.5 percent of hull value this week.",
+  "cites": [
+   87,
+   95
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+  "cites": [
+   77,
+   88
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oman Ministry of Transport added 6 pilot crews at Sohar.",
+  "cites": [
+   77,
+   88
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Masters should keep the Automatic Identification System switched on at all times.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 28,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Masters should maintain a continuous watch on VHF channel 16.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 29,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The deployment of the 2 Indian ships was precautionary.",
+  "cites": [
+   91,
+   92
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The 4-hour reporting change would add some work for crews but was manageable.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 31,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gulf Shipping Association members are maintaining their published schedules.",
+  "cites": [
+   98,
+   99
+  ]
+ },
+ {
+  "n": 32,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gulf Shipping Association members are monitoring the situation closely around the clock.",
+  "cites": [
+   98,
+   99
+  ]
+ },
+ {
+  "n": 33,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+  "cites": [
+   98,
+   99
+  ]
+ },
+ {
+  "n": 34,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; attribution_missing",
+  "text": "Gulf Wire Service, Oman's ministry and Maritime Insight report the same 18 percent drop in tanker transits.",
+  "cites": [
+   72,
+   75,
+   78,
+   79
+  ]
+ },
+ {
+  "n": 35,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; duplicate",
+  "text": "Very large crude carriers drove most of the decline in tanker transits.",
+  "cites": [
+   72,
+   75,
+   78,
+   79
+  ]
+ },
+ {
+  "n": 36,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar's LNG loadings were reported as normal.",
+  "cites": [
+   74,
+   76,
+   80,
+   96
+  ]
+ }
+]
