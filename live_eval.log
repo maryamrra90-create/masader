@@ -1,0 +1,27 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "GE02", "status": "delivered", "assertions": {"pass": 17, "removed": 5, "rewritten": 1}, "cost_usd": 0.1786, "error": null}
+{"candidate_id": "GE01", "status": "in_review", "assertions": {"pass": 12, "removed": 13, "rewritten": 8}, "cost_usd": 0.1362, "error": null}
+{"candidate_id": "GE03", "status": "delivered", "assertions": {"pass": 5, "removed": 4}, "cost_usd": 0.0412, "error": null}
+{"candidate_id": "GE04", "status": "in_review", "assertions": {"pass": 18, "removed": 15, "rewritten": 1}, "cost_usd": 0.1657, "error": null}
+{"candidate_id": "GS03", "status": "delivered", "assertions": {}, "cost_usd": 0.0201, "error": null}
+{"candidate_id": "GS04", "status": "delivered", "assertions": {"pass": 5, "removed": 5, "rewritten": 1}, "cost_usd": 0.073, "error": null}
+{"candidate_id": "GS02", "status": "delivered", "assertions": {"pass": 19, "removed": 11}, "cost_usd": 0.3427, "error": null}
+{"candidate_id": "GS01", "status": "delivered", "assertions": {"pass": 19, "removed": 5, "rewritten": 1}, "cost_usd": 0.3155, "error": null}
+--- seeded_errors
+wrote eval/results/seeded_errors_live_fresh2.json
+{'set_a_e3_handwritten': (20, 20, 5, 10), 'set_b_generated_from_pipeline_report': (61, 61, 3, 12)}
+{'wrong speaker': '1/1', 'unsupported clause': '12/12', 'date added': '12/12', 'forecast wording': '10/10', 'citation dropped': '12/12', 'wrong number': '5/5', 'actor added': '4/4', 'direction flipped': '3/3', 'negation': '2/2'}
+--- judge
+--- baseline_relevance
+--- human_scoring
+--- empty_brief_causes
+--- spend
+--- embeddings
+[0;93m2026-11-29 16:47:49.649561139 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00, 11.06it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  8.02it/s]
+wrote eval/results/live_eval_fresh2.json
+results in eval/results/live_eval_fresh2.json

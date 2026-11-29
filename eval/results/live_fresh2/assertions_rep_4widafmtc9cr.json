@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia expressed its deepest condolences to Egypt and the families of the victims following a fuel tanker explosion.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "A fuel tanker explosion killed 31 people.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "A fuel tanker explosion injured 21 others.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Passage says Badawi was attending as Egyptian House Speaker Counselor; the assertion's wording is supported, but it omits Abdelatty and is a partial restatement, which is acceptable. Re-evaluated: the assertion adds no unsupported fact.",
+  "text": "According to Saudi Gazette, a meeting between El-Sisi and the Arab Parliament speaker was attended by Egyptian House of Representatives Speaker Counselor Hisham Badawi.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A meeting between El-Sisi and the Arab Parliament speaker was attended by Minister of Foreign Affairs, International Cooperation and Egyptian Expatriates Affairs Badr Abdelatty.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The headline and passage attribute the condemnation to the foreign ministers of Egypt and Bahrain in a call with the Saudi foreign minister; the US foreign minister (Rubio) was on the call but the headline says the condemnation came from all three, which the evidence states only in the headline. Assertion is consistent with the headline, but the passage shows Rubio only held a call, so the claim that the US condemned is not confirmed by the passage text.; unsupported: Evidence says ",
+  "text": "The foreign ministers of the US, Egypt and Bahrain condemned Houthi attacks in a call with the Saudi foreign minister.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette's headline of 25 November reported the condemnation of Houthi attacks by the foreign ministers of the US, Egypt and Bahrain.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "A fuel tanker explosion killed 31 people and injured 21 others, in a report published on 26 November.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia expressed its deepest condolences to Egypt and the families of the victims.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 10,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egyptian official Hisham Badawi attended the meeting with the Arab Parliament speaker.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egyptian official Badr Abdelatty attended the meeting with the Arab Parliament speaker.",
+  "cites": [
+   42
+  ]
+ }
+]

@@ -1,0 +1,471 @@
+{
+ "notes": [
+  "in review: 7 of 27 assertions (26%) failed validation, more than 20%"
+ ],
+ "title": "European energy prices and gas supply",
+ "method": {
+  "claims": 13,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 13,
+   "low_reliability": 8
+  },
+  "simulated": false,
+  "assertions": 33,
+  "candidates": 80,
+  "items_kept": 21,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 3,
+  "origin_groups": 15,
+  "items_in_window": 1610,
+  "assertions_removed": 7,
+  "duplicates_grouped": 65,
+  "assertions_rewritten": 8,
+  "assertions_off_question": 6,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 1
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-11-22"
+ },
+ "version": 1,
+ "cost_usd": 0.13621,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Brent crude dropped 2.3% to $94.15 a barrel, while European natural gas fell 3.3% amid supply concerns and recovering Gulf exports.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aa.com.tr/en/economy/oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/4140823",
+     "tier": "C",
+     "outlet": "Anadolu Agency - Economy",
+     "item_id": 532,
+     "passage": "Brent crude drops 2.3% to $94.15 a barrel, while European natural gas falls 3.3% amid supply concerns and recovering Gulf exports",
+     "verdict": "supports",
+     "published": "2026-11-27T17:31:33+00:00",
+     "first_hand": false,
+     "origin_group": 521
+    }
+   ],
+   "claim_id": 14,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Europe gas prices surged to a one-week high as the Gulf conflict accelerated.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.hellenicshippingnews.com/europe-gas-surges-to-1-week-high-as-gulf-conflict-accelerates/",
+     "tier": "C",
+     "outlet": "hellenicshippingnews.com",
+     "item_id": 813,
+     "passage": "Europe gas surges to 1 - week high as Gulf conflict accelerates",
+     "verdict": "supports",
+     "published": "2026-11-23T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 729
+    }
+   ],
+   "claim_id": 22,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Energy bills will rise by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Business",
+     "item_id": 166,
+     "passage": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+     "verdict": "supports",
+     "published": "2026-11-27T16:05:32+00:00",
+     "first_hand": false,
+     "origin_group": 155
+    }
+   ],
+   "claim_id": 21,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "A 26% rise in the energy price cap in January was announced last week as a cold snap swept Britain.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+     "tier": "B",
+     "outlet": "The Guardian - Business",
+     "item_id": 195,
+     "passage": "Last week’s bleak news of a 26% rise in the energy price cap in January, announced as a cold snap swept Britain",
+     "verdict": "supports",
+     "published": "2026-11-29T11:26:44+00:00",
+     "first_hand": false,
+     "origin_group": 184
+    }
+   ],
+   "claim_id": 17,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Iran war prices drove most of the surge in Europe's purchases of American energy.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dailycaller.com/2026/11/24/europe-american-energy-exports-iran-war-prices-crude-lng-chris-wright/",
+     "tier": "C",
+     "outlet": "dailycaller.com",
+     "item_id": 788,
+     "passage": "Iran War Prices Drove Most Of Europe Surge In American Energy Buying",
+     "verdict": "supports",
+     "published": "2026-11-25T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 706
+    }
+   ],
+   "claim_id": 20,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Rising gas prices are putting Irish electricity costs under pressure.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.irishexaminer.com/business/economy/arid-41943246.html",
+     "tier": "C",
+     "outlet": "irishexaminer.com",
+     "item_id": 706,
+     "passage": "Rising gas prices put Irish electricity costs under pressure",
+     "verdict": "supports",
+     "published": "2026-11-28T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 693
+    }
+   ],
+   "claim_id": 15,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Europe cannot afford another harsh winter as gas prices surge 200 %, storage plunges and factories close.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://peakoil.com/consumption/europe-cant-afford-another-harsh-winter-as-gas-prices-surge-200-storage-plunges-and-factories-close",
+     "tier": "C",
+     "outlet": "peakoil.com",
+     "item_id": 732,
+     "passage": "Europe cant afford another harsh winter as gas prices surge 200 %, storage plunges and factories close",
+     "verdict": "supports",
+     "published": "2026-11-25T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 703
+    }
+   ],
+   "claim_id": 13,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Make UK modelling suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would cut £350 from the average household bill and save a medium-sized manufacturer £500,000 a year.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+     "tier": "B",
+     "outlet": "The Guardian - Business",
+     "item_id": 189,
+     "passage": "Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock £350 off the average household bill and save £500,000 a year for a medium-sized manufacturer.",
+     "verdict": "supports",
+     "published": "2026-11-29T14:00:12+00:00",
+     "first_hand": false,
+     "origin_group": 178
+    }
+   ],
+   "claim_id": 23,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "The International Energy Agency's Dr Fatih Birol warned that a harsh winter in Europe could drive energy prices 'even higher'.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Business",
+     "item_id": 114,
+     "passage": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+     "verdict": "supports",
+     "published": "2026-11-29T08:54:20+00:00",
+     "first_hand": false,
+     "origin_group": 104
+    }
+   ],
+   "claim_id": 18,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Dr Fatih Birol said it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Business",
+     "item_id": 114,
+     "passage": "it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+     "verdict": "supports",
+     "published": "2026-11-29T08:54:20+00:00",
+     "first_hand": false,
+     "origin_group": 104
+    }
+   ],
+   "claim_id": 19,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "The BBC News headline said the agency boss warned that a harsh winter in Europe could drive energy prices 'even higher'.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "It is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Make UK said that shifting policy costs onto general taxation would cut household bills.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Make UK, a lobby group, said through commissioned modelling that shifting policy costs onto general taxation would knock £350 off the average household bill and save £500,000 a year for a medium-sized manufacturer, according to The Guardian - Business.",
+    "findings": [
+     "f8"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Brent crude dropped 2.3% to $94.15 a barrel.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "European natural gas fell 3.3%.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "European natural gas fell amid supply concerns and recovering Gulf exports.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to hellenicshippingnews.com, Europe gas surged to a 1-week high as the Gulf conflict accelerated.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "BBC News reported on 27 November that energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to The Guardian - Business, last week's news of a 26% rise in the energy price cap in January was announced as a cold snap swept Britain.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "According to dailycaller.com, Iran war prices drove most of the surge in Europe's buying of American energy.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "The 26% rise in the energy price cap was announced as a cold snap swept Britain.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Rising gas prices put Irish electricity costs under pressure.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Europe cannot afford another harsh winter.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Gas prices surge 200%.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Storage plunges and factories close in Europe.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Whether a harsh winter in Europe pushes energy prices higher, as Dr Fatih Birol warned, might be an indicator to monitor.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Further moves in European gas prices and recovery of Gulf exports could signal the direction of supply conditions.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Brent crude fell 2.3% to $94.15 a barrel.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "BBC News reported on 27 November that energy bills will soar by 26% for millions of households in January.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock £350 off the average household bill, according to The Guardian - Business.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "The modelling was commissioned by Make UK.",
+    "findings": [
+     "f8"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about gas and electricity prices and supply in Europe in the last 7 days?"
+ ],
+ "report_id": "rep_p6vrzk4nwp5y",
+ "duration_s": 43,
+ "request_id": "req_akbriiknwwck",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:38:44.879177+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

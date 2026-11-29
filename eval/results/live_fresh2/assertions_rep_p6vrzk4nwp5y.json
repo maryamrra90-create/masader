@@ -1,0 +1,335 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude dropped 2.3% to $94.15 a barrel.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "European natural gas fell 3.3%.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "European natural gas fell amid supply concerns and recovering Gulf exports.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence says gas prices surged to a one-week high; the assertion drops nothing material but the passage describes the Gulf conflict accelerating, consistent with the headline. Assertion is supported.",
+  "text": "According to hellenicshippingnews.com, Europe gas surged to a 1-week high as the Gulf conflict accelerated.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "BBC News reported on 27 November that energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 27 November.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Passage attributes the gas price surge to the Iran war as a fact, but the assertion's phrasing is acceptable; however the cited source is a BBC piece on energy bills and the claim concerns the surge sparking bill rises, which the passage states. Supported.",
+  "text": "According to The Guardian - Business, last week's news of a 26% rise in the energy price cap in January was announced as a cold snap swept Britain.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "According to dailycaller.com, Iran war prices drove most of the surge in Europe's buying of American energy.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The passage says the rise was announced last week, not reported on 29 November; the date 29 November is only the publication date of the Guardian piece and the event date is not given.; no rewrite returned",
+  "text": "The 26% rise in the energy price cap was reported on 29 November.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The 26% rise in the energy price cap was announced as a cold snap swept Britain.",
+  "cites": [
+   17
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Rising gas prices put Irish electricity costs under pressure.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: Passage says Iran war prices drove most of the surge in Europe's purchases of American energy; the assertion's wording matches, so it is supported.; no rewrite returned",
+  "text": "Iran war prices drove most of Europe's surge in American energy buying.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Europe cannot afford another harsh winter.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 14,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gas prices surge 200%.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 15,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Storage plunges and factories close in Europe.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude fell 2.3% to $94.15 a barrel.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "European natural gas fell 3.3%.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Anadolu Agency - Economy report was published 27 November.",
+  "cites": [
+   14
+  ]
+ },
+ {
+  "n": 19,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "BBC News reported on 27 November that energy bills will soar by 26% for millions of households in January.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 20,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The BBC News - Business report was published 27 November.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 21,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock \u00a3350 off the average household bill, according to The Guardian - Business.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 22,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "forecast_wording_in_findings; forecast_wording_in_findings",
+  "text": "Moving policy costs off bills and on to general taxation would save \u00a3500,000 a year for a medium-sized manufacturer.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 23,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The modelling was commissioned by Make UK.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 24,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Gas prices have surged 200%.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 25,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The peakoil.com report was published 25 November.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Birol', 'Fatih']; attribution_missing",
+  "text": "The BBC News headline said the agency boss warned that a harsh winter in Europe could drive energy prices 'even higher'.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; actor_not_in_evidence:['Birol', 'Dr', 'Fatih']",
+  "text": "A harsh winter in Europe could drive energy prices 'even higher'.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 28,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "It is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 29,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Make UK said that shifting policy costs onto general taxation would cut household bills.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Passage says the modelling suggests cuts to bills and savings for manufacturers; saying Make UK said it would save manufacturers money is a modest paraphrase of the cited modelling and is supported.",
+  "text": "Make UK, a lobby group, said through commissioned modelling that shifting policy costs onto general taxation would knock \u00a3350 off the average household bill and save \u00a3500,000 a year for a medium-sized manufacturer, according to The Guardian - Business.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 31,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:27 November; date_not_in_evidence:['November']; attribution_missing; date_not_in_evidence:28 November; date_not_in_evidence:['November']; number_not_in_evidence:['23']",
+  "text": "Oil and gas prices fell on 27 November.",
+  "cites": [
+   14,
+   22
+  ]
+ },
+ {
+  "n": 32,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "Gas prices jumped to a one-week high earlier.",
+  "cites": [
+   14,
+   22
+  ]
+ },
+ {
+  "n": 33,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The 26% January rise in household energy bills is linked to the Iran war.",
+  "cites": [
+   21,
+   17
+  ]
+ }
+]

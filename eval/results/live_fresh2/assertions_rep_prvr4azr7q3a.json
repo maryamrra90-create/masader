@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "samaa.tv reported that Pakistan's economy faces risks from global tensions.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "samaa.tv reported that Pakistan's economy faces financial pressures.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "dunyanews.tv reported that the Finance Ministry said Middle East tensions pose risks to the Pakistan economy.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "dunyanews.tv reported that the Finance Ministry said climate change poses risks to the Pakistan economy.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "dunyanews.tv reported this on 29 November.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "pakobserver.net reported that Gilani said Pakistan needs skilled professionals to boost its economy.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 7,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "dunyanews.tv reported that the Finance Ministry said Middle East tensions pose risks to the Pakistan economy.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 8,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "dunyanews.tv reported that the Finance Ministry said climate change poses risks to the Pakistan economy.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "pakobserver.net reported that Gilani said Pakistan needs skilled professionals to boost its economy.",
+  "cites": [
+   28
+  ]
+ }
+]

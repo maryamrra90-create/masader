@@ -1,0 +1,234 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The 30-share BSE Sensex fell 989.33 points, or 1.17%, to settle at 83,339.26.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sensex snapped a two-day rally amid profit booking.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee settled at 92.98 against the U.S. dollar (provisional).",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee lost 60 paise from its previous close.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee opened at 92.44 and touched a day's low of 93.01.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Foreign Institutional Investors bought equities worth \u20b94,479.08 crore on November 25.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Forex traders said foreign fund inflows favoured the Indian currency.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude oil prices reversed an easing trend and were hovering near the $95-per-barrel level.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "UNCTAD reported that diversions have strengthened the position of Indian ports in long-haul container networks.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sensex closed at 83,339.26 after a fall of 989.33 points, or 1.17%, in the report of 27 November.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee settled at 92.98 per U.S. dollar (provisional), down 60 paise, with a day's low of 93.01.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Foreign Institutional Investors bought equities worth \u20b94,479.08 crore on November 25.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude oil prices were hovering near the $95-per-barrel level.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 14,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Infosys, Tata Consultancy Services, HCL Tech, Tech Mahindra, HDFC Bank and Tata Steel were among the major Sensex winners in early trade.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 15,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tata Consultancy Services, HCL Tech, Infosys, HDFC Bank, Reliance Industries and Bajaj Finserv were among the major Sensex laggards in early trade.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 16,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee weakened 24 paise to settle at 92.44 against the U.S. dollar.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 17,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "unsupported: Passage says the rupee fell 24 paise to 92.62 on 27 November context, but the assertion's 'plunged' is a stronger word than the source wording 'fell'; the figures are supported, though the headline uses 'plunges', so this is acceptable and passes.; unsupported: Assertion mislabels the two reports: the evidence says the winners list was from one report (rally on foreign inflows and IT buying) and the laggards list from a separate report after the two-day rally, but the assertion attr",
+  "text": "The rupee plunged 24 paise to 92.62.",
+  "cites": [
+   7
+  ]
+ },
+ {
+  "n": 18,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "disputed_without_other_version; unsupported: The 92.44 settlement is reported on 2026-11-26 and the 92.62 fall on 2026-11-27, but the assertion attributes the 92.44 figure to The Hindu - Business and the 92.62 figure to 'another report' without changing meaning; however it omits that both are rupee moves on different dates and the 24-paise move applies to each, which is supported. On closer reading the assertion is supported, so this should be a pass.",
+  "text": "The U.S. proposed 25% tariffs on imports from India, with a provision to cap them at 17% if a bilateral trade deal is agreed.",
+  "cites": [
+   10
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A sustained inflow of foreign funds and a softening dollar capped the fall in the Indian currency.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude oil was hovering near $95 per barrel.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 21,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "The Sensex decline came after a two-day rally and was attributed to profit booking, according to The Hindu - Business.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 22,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The rupee slid to 92.98 despite reported foreign inflows.",
+  "cites": [
+   4,
+   12
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: Assertion adds a causal link between crude prices and rupee weakness that the passages do not state; it is speculation not in the evidence.; unsupported: Assertion says the rupee's moves were 'reported alongside' foreign inflows favouring the currency, but the evidence says forex traders said inflows capped the fall, and the second passage says inflows favoured the currency even as crude was near $95; the claim is an attributed opinion presented loosely and the 'favoured' framing is",
+  "text": "Crude oil prices near $95 per barrel may have been weighing on the rupee.",
+  "cites": [
+   4,
+   12
+  ]
+ }
+]
