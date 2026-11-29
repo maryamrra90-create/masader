@@ -54,5 +54,6 @@ SCHEMAS: dict[str, dict] = {
     })}}),
     "support": _obj({"results": {"type": "array", "items": _obj({
         "n": {"type": "integer"}, "result": {"enum": ["pass", "fail"]}, "reason": _STR,
-    })}}),
+        "answers_question": {"type": "boolean"},          # D-33: false = true to its evidence but off the question
+    }, required=["n", "result", "reason"])}}),
 }

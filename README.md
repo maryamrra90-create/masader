@@ -139,7 +139,7 @@ make security      # bandit (static analysis) and pip-audit (known-vulnerable de
 Tests create and drop their own database `masader_test` and use Redis database 15, so they do not touch
 development data. The end-to-end tests (`tests/e2e`) start real Uvicorn, Celery worker and beat processes,
 kill a worker with SIGKILL mid-stage, hang a call thread that ignores cancellation, and hang a stage past its
-soft limit, and check that the report is still delivered exactly once.
+soft limit, and check that the report is still delivered once (a stage may retry, but only the worker holding the current lease can commit its result).
 
 ### Quality gates in CI and on GitHub
 
@@ -206,7 +206,11 @@ The synthetic Hormuz corpus brief is scored separately (22 of 28, then 23 of 24)
 the Claude support check: 118 of 120 with 7 of 27 correct sentences wrongly blocked (ai-1.0), 140 of 140
 with 3 of 24 wrongly blocked (ai-1.1). The release gate for ai-1.1 (`python eval/release_gate.py`) **did not
 pass**, so ai-1.1 is not promoted as a release: the published release v1.0.0 remains ai-1.0, and the
-repository's current configuration is the unpromoted candidate, kept so the runs can be reproduced. Recorded spend is token counts times list prices and has not been reconciled with the provider
+repository's current configuration is an unpromoted candidate. After these runs the candidate was changed
+again (ai-1.2, decision D-33: sentences that do not answer the question are left out, two validator rules were
+corrected, GDELT retries wait longer). **ai-1.2 has been tested only with unit and pipeline tests on the simulated
+model; no live run has measured it**, and the numbers in the table are for ai-1.0 and ai-1.1 (branch
+`ai-1.1-candidate` reproduces the latter). Recorded spend is token counts times list prices and has not been reconciled with the provider
 invoice. Every number, the Egypt/IMF trace and the open human checks are in
 [`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
 `eval/results/live_test_run1/`.

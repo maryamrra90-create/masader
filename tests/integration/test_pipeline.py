@@ -160,3 +160,34 @@ def test_official_only_answer_drops_company_statements(client, keys, db):
     r = report(db, rid)
     assert r["stats"]["company_statements_dropped"] >= 1
     assert "container line" not in json.dumps(r["body"]["sections"])
+
+
+def test_sentence_that_does_not_answer_the_request_is_left_out(client, keys, db, monkeypatch):
+    """D-33: the support model marks one supported sentence as off the question. It is removed with its own
+    reason, it is not rewritten, and it does not count towards the 20% review limit."""
+    from masader.pipeline.stages import validate
+    rid = request_report(client, keys["requester"])
+    for s in STAGES[:6]:
+        kit.execute_stage(s, rid, tasks.FUNCS[s])
+    real, marked = validate.run_calls, []
+
+    def run_calls(ctx, role, payloads, **kw):
+        out = real(ctx, role, payloads, **kw)
+        if role == "support" and not marked:
+            assert payloads[0]["request"]["topic"]                    # the request reaches the support check
+            first = next(r for r in out[0].output["results"] if r["result"] == "pass")
+            first["answers_question"] = False
+            marked.append(first["n"])
+        return out
+
+    monkeypatch.setattr(validate, "run_calls", run_calls)
+    assert kit.execute_stage("validate", rid, tasks.FUNCS["validate"]) == "done"
+    assert kit.execute_stage("render", rid, tasks.FUNCS["render"]) == "done"
+    with db.connection() as c:
+        row = c.execute("SELECT text, result::text AS result, fail_reason FROM report_assertions "
+                        "WHERE report_id=%s AND assertion_no=%s", (rid, marked[0])).fetchone()
+    assert row["result"] == "removed" and row["fail_reason"].startswith("off_question")
+    r = report(db, rid)
+    assert r["stats"]["assertions_off_question"] == 1 and r["body"]["method"]["assertions_off_question"] == 1
+    assert r["status"] == "delivered"
+    assert row["text"] not in json.dumps(r["body"]["sections"])

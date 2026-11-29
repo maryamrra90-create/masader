@@ -85,7 +85,8 @@ def build_body(ctx: Ctx, status: str) -> dict:
                    + stats.get("off_question_dropped_by_rule", 0),
                    "claims_merged": stats.get("claims_merged", 0), "labels": stats.get("labels", {}),
                    "assertions": stats.get("assertions", 0), "assertions_rewritten": stats.get("assertions_rewritten", 0),
-                   "assertions_removed": stats.get("assertions_removed", 0)},
+                   "assertions_removed": stats.get("assertions_removed", 0),
+                   "assertions_off_question": stats.get("assertions_off_question", 0)},
         "notes": list(dict.fromkeys(rep["notes"] or [])), "change_note": rep["change_note"],
     }
 

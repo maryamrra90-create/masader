@@ -7,7 +7,7 @@ from masader.rules import RULE_VERSION, check_assertion, label_claim
 
 
 def test_rule_version_is_recorded():
-    assert RULE_VERSION == "rules-1.4.0"
+    assert RULE_VERSION == "rules-1.5.0"
 
 
 @pytest.mark.parametrize("name,claim,evidence,expected", E3.A15, ids=[c[0] for c in E3.A15])
