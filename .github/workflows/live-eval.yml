@@ -28,7 +28,7 @@ jobs:
       DATABASE_URL: postgresql://masader:masader@localhost:5432/masader
       REDIS_URL: redis://localhost:6379/0
       MODEL_MODE: live
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY26 || secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
     steps:
       - name: check that the secret is set
         run: test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
