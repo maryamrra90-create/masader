@@ -2,6 +2,7 @@
 allows full text. Conditional GET (ETag / Last-Modified) avoids re-downloading an unchanged feed."""
 from __future__ import annotations
 
+import dataclasses
 import datetime as dt
 import html
 import re
@@ -69,6 +70,9 @@ def parse_feed(code: str, body: bytes) -> tuple[list[RawItem], int]:
 class RSSConnector:
     def __init__(self, source: dict, client: httpx.Client | None = None, sleep=None):
         self.code, self.url = source["code"], source["endpoint"]
+        # some feeds carry the whole article in <description>; without recorded full-text permission only the
+        # first 600 characters (the summary) are kept, here and in the raw store
+        self.max_text = None if source.get("allow_fulltext") else 600
         self.client = client or httpx.Client(follow_redirects=True)
         self.sleep = sleep
         self.etag: str | None = None
@@ -82,4 +86,6 @@ class RSSConnector:
             return []
         self.etag = r.headers.get("ETag")
         items, self.skipped = parse_feed(self.code, r.content)
+        if self.max_text:
+            items = [dataclasses.replace(i, text=i.text[:self.max_text]) for i in items]
         return items

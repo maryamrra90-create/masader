@@ -1,0 +1,3842 @@
+{
+ "delivered": [
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to tradearabia.com, India and the UAE are set for $200bn annual trade by 2032.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline and passage state India-UAE set for $200bn annual trade by 2032; publisher matches.",
+   "relevant": true
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 5,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, in a report dated 29 November, the proposed India - West Asia - Europe trade route remains difficult to realise.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-29",
+     "headline": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states the route remains difficult to realise; report date 29 November matches metadata.",
+   "relevant": true
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, the proposed India - Middle East - Europe Economic Corridor remains difficult to realise.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-29",
+     "headline": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline names the India-Middle East-Europe Economic Corridor and says it remains difficult to realise.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states that Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Shaheen Project inauguration took place at a ceremony in Seoul.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the inauguration was at a ceremony held in Seoul.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The Shaheen Project inauguration ceremony was held on Wednesday.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the ceremony was held on Wednesday.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Shaheen Project is Aramco's largest investment in the country.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the project is Aramco's largest investment in the country; the headline identifies it as Shaheen.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+   "urls": [
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The source says 'Four set to compete' but does not specify that the four are companies.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 7,
+   "section": "key_findings",
+   "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+   "urls": [
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177"
+   ],
+   "meta": [
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states one was killed in Houthi strikes on the Aramco refinery in Jazan.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 8,
+   "section": "key_findings",
+   "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+   "urls": [
+    "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/"
+   ],
+   "meta": [
+    {
+     "publisher": "article.wn.com",
+     "published": "2026-11-26",
+     "headline": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states one was killed and operations came to a halt after the attack on the Jazan refinery.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 9,
+   "section": "key_findings",
+   "text": "An aerial attack on Aramco claimed the life of an employee.",
+   "urls": [
+    "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/",
+    "https://www.gdnonline.com:443/Details/1414151"
+   ],
+   "meta": [
+    {
+     "publisher": "gdnonline.com",
+     "published": "2026-11-27",
+     "headline": "World News : Aerial attack on Aramco claims life of employee"
+    },
+    {
+     "publisher": "article.wn.com",
+     "published": "2026-11-26",
+     "headline": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states an aerial attack on Aramco claimed the life of an employee.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 14,
+   "section": "analysis",
+   "text": "According to Saudi Gazette, Saudi Aramco and S-OIL inaugurated the Shaheen Project, while albawaba.net reported one person killed in strikes on the Aramco refinery in Jazan, and upstreamonline.com reported that four are set to compete for a major Saudi Aramco gas expansion project.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea",
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177",
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    },
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    },
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "All three reports are present in the passages and attributed to the correct publishers.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Three years of war have stolen childhood from millions of children in Sudan.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are displaced.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says the war left millions of children displaced.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are hungry.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says the children were left hungry.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are fighting for survival instead of learning in a classroom.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states children are fighting for survival instead of learning in a classroom.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+   "urls": [
+    "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Sudan’s disappeared: Displacement and detentions tear families apart"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 7,
+   "section": "key_findings",
+   "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states the army rejected the Ethiopian proposal to end the war.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Fighting in Sudan is pushing families over the border.",
+   "urls": [
+    "https://www.riotimesonline.com/sudan-blue-nile-kordofan-displaced-flee-south-sudan-2026/"
+   ],
+   "meta": [
+    {
+     "publisher": "riotimesonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudan Fighting Pushes Families Over Border"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states fighting pushes families over the border.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 11,
+   "section": "key_findings",
+   "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Three years of war in Sudan have affected millions of children.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says three years of war stole childhood from millions of children.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 19,
+   "section": "analysis",
+   "text": "The Sudanese Army reportedly rejected the Ethiopian proposal.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The rejection is stated, but the hedge 'reportedly' does not appear in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 20,
+   "section": "analysis",
+   "text": "A phone call between Rubio and Prince Faisal focused on peace efforts in Sudan and the wider region.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The discussion of Sudan peace is supported; 'focused on' stretches it, since the headline says the call was about Houthi attacks.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to Saudi Gazette, Saudi Arabia, Pakistan and Türkiye held the second meeting of the committee in Islamabad on Friday.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security",
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this exactly, and Saudi Gazette is the listed publisher.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Political and Defense Strategic Committee of the Makkah Defense Alliance reaffirmed its determination to continue and accelerate joint efforts to support Saudi Arabia in safeguarding its security.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the committee's reaffirmation verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 3,
+   "section": "key_findings",
+   "text": "The committee's reaffirmation was made in accordance with the collective defense provisions stipulated in the alliance's agreement.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the reaffirmation was in accordance with the collective defense provisions.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Saudi Minister of Defense Prince Khalid bin Salman met with Türkish Minister of National Defense Yaşar Güler in Islamabad.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the meeting in Islamabad between the two ministers.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The meeting between Prince Khalid bin Salman and Yaşar Güler took place on the sidelines of the second meeting of the Makkah Defense Alliance committee.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states it was on the sidelines of the committee's second meeting; the committee name is a fair paraphrase.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Pakistan's troop deployment to Saudi Arabia is under agreed commitments and the established framework of defense cooperation between the two countries.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the deployment was under agreed commitments and the established defense cooperation framework.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to Middle East Eye, Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements, adding that the deployment would strengthen the kingdom's defensive capabilities amid \"emerging security concerns\".",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim, and Middle East Eye is the listed publisher.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 10,
+   "section": "key_findings",
+   "text": "A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Defense Minister Khawaja Muhammad Asif.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage lists Defense Minister Khawaja Muhammad Asif as attending.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 11,
+   "section": "key_findings",
+   "text": "A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Saudi Ambassador to Pakistan Rajeh Albugamy.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage lists Saudi Ambassador Rajeh Albugamy as attending.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The troop deployment came days after Pakistan, Saudi Arabia and Turkey reaffirmed their commitment to the Makkah Joint Defence Agreement.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage and the troop-deployment headline support that it came days after the reaffirmation.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "According to Saudi Gazette, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman met virtually on November 29, 2026, to review global market conditions and outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the virtual meeting and its date; Saudi Gazette is the listed publisher.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "The virtual meeting took place on November 29, 2026.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the countries met virtually on November 29, 2026.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "The virtual meeting was held to review global market conditions and outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the meeting was to review global market conditions and outlook.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 17,
+   "section": "actors",
+   "text": "Islamabad says its forces will operate inside Saudi territory as Riyadh faces attacks.",
+   "urls": [
+    "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 18,
+   "section": "actors",
+   "text": "Saudi Arabia, Turkey and Pakistan are moving to implement their collective defence agreement.",
+   "urls": [
+    "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states Saudi Arabia, Turkey and Pakistan move to implement their collective defence agreement.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the 18 percent weekly fall in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Tanker transits fell 18 percent in the week to 15 October, according to vessel-tracking data compiled by Gulf Wire Service.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The figure, the week and the Gulf Wire Service vessel-tracking attribution all match the passage.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 3,
+   "section": "key_findings",
+   "text": "A total of 212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage says 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 4,
+   "section": "key_findings",
+   "text": "A total of 259 tankers crossed the strait the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage gives 259 tankers for the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysis of satellite position reports shows tanker transits fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states Maritime Insight's satellite analysis showed the 18 percent fall.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Very large crude carriers accounted for most of the decline.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says very large crude carriers accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 7,
+   "section": "key_findings",
+   "text": "LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The assertion repeats the passage verbatim, including the attribution to Fujairah agents.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the Indian Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the 18 percent fall in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "212 tankers crossed the strait in the week to 15 October, against 259 the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage gives 212 versus 259; the same report places the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar to shorten waiting times.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says 'the ministry' added 6 pilot crews; the publisher identifies it as Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the Indian Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 18,
+   "section": "disputed",
+   "text": "Underwriters said premiums for Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 20,
+   "section": "disputed",
+   "text": "Indian-flagged vessels are now advised to report their position every 4 hours, revising the advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The revised advisory of 14 October requires 4-hourly position reporting by Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 21,
+   "section": "disputed",
+   "text": "The Indian reporting rule tightens an advisory issued three days earlier.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the rule tightens an advisory issued three days earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 22,
+   "section": "actors",
+   "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry statement quotes this wording exactly.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 23,
+   "section": "actors",
+   "text": "Tanker transits through the strait fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Data reviewed by the ministry show tanker transits fell 18 percent over the past week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 24,
+   "section": "actors",
+   "text": "Masters should keep the Automatic Identification System switched on at all times and maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The advisory text matches the assertion verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 26,
+   "section": "actors",
+   "text": "Members of the Gulf Shipping Association are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The association statement says members are maintaining published schedules; the headline names the association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules while monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The quote is attributed to the association, which the headline identifies.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 28,
+   "section": "analysis",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements, and Gulf Wire Service separately reported that tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both the Fujairah agents' claim and Gulf Wire Service's 18 percent figure for the week to 15 October appear.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 29,
+   "section": "analysis",
+   "text": "The ministry said it added 6 pilot crews at Sohar to shorten waiting times, and India's Directorate General of Shipping said the Indian Navy had deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Oman ministry added 6 pilot crews at Sohar; the DG Shipping press note reports the Navy deployment.",
+   "relevant": true
+  }
+ ],
+ "removed": [
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to tradearabia.com, the report is dated 28 November.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows tradearabia.com published on 2026-11-28, given as the report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to Saudi Gazette, the Public Investment Fund (PIF) announced on Wednesday that S&P Global Ratings has assigned it inaugural A+ long-term foreign and local currency issuer credit ratings.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states PIF announced on Wednesday the S&P inaugural A+ ratings; this concerns Saudi PIF, not India-Gulf trade.",
+   "relevant": false,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 4,
+   "section": "key_findings",
+   "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF a stable outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states a stable outlook; this is not India-Gulf trade news.",
+   "relevant": false,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 6,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, the report is dated 29 November.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-29",
+     "headline": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows economictimes published on 2026-11-29; the article is about the India-West Asia-Europe trade route.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 8,
+   "section": "by_the_numbers",
+   "text": "According to tradearabia.com, India and the UAE are set for $200bn in annual trade by 2032.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states India-UAE are set for $200bn annual trade by 2032.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 9,
+   "section": "by_the_numbers",
+   "text": "According to tradearabia.com, the report is dated 28 November.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows a published date of 2026-11-28.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF an inaugural A+ rating.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states an inaugural A+ rating; this is not about India-Gulf trade.",
+   "relevant": false,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 11,
+   "section": "by_the_numbers",
+   "text": "According to Saudi Gazette, S&P Global Ratings assigned the PIF a stable outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states a stable outlook; this is not about India-Gulf trade.",
+   "relevant": false,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 12,
+   "section": "by_the_numbers",
+   "text": "According to Saudi Gazette, the report is dated 25 November.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows Saudi Gazette published on 2026-11-25; the PIF story is not India-related.",
+   "relevant": false,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 13,
+   "section": "actors",
+   "text": "The Public Investment Fund (PIF) announced that S&P Global Ratings has assigned it inaugural A+ long-term foreign and local currency issuer credit ratings, with a stable outlook, according to Saudi Gazette.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666539/saudi-arabia/pif-secures-inaugural-sp-a-credit-rating-with-stable-outlook"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "PIF secures inaugural S&P A+ credit rating with stable outlook"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Matches the passage; the PIF rating is unrelated to India-Gulf trade.",
+   "relevant": false,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 14,
+   "section": "analysis",
+   "text": "The reported $200bn annual trade projection for India and the UAE by 2032 comes from a single report.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The projection appears in a tradearabia report, but the evidence cannot confirm that it comes from only a single report.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Seoul is the capital of the Republic of Korea.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states Seoul is capital of the Republic of Korea; background fact not about Aramco's announcements.",
+   "relevant": false,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "The upstreamonline.com report is dated 26 November.",
+   "urls": [
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date 2026-11-26 supports report date of 26 November.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 11,
+   "section": "by_the_numbers",
+   "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+   "urls": [
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline says 'Four set to compete'; 'companies' is not stated, though it is implied.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 12,
+   "section": "by_the_numbers",
+   "text": "The albawaba.net report is dated 28 November.",
+   "urls": [
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177"
+   ],
+   "meta": [
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date 2026-11-28 supports report date.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+   "urls": [
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177"
+   ],
+   "meta": [
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states one killed in Houthi strikes on Aramco refinery in Jazan.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 15,
+   "section": "analysis",
+   "text": "The coverage shows Aramco's operations in both a security and a commercial context.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea",
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177",
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    },
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    },
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence covers Houthi strikes (security) and project inauguration and bidding (commercial); a reasonable synthesis.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Al Jazeera English reported on 29 November on displacement and detentions tearing families apart.",
+   "urls": [
+    "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Sudan’s disappeared: Displacement and detentions tear families apart"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata confirms Al Jazeera English published on 29 November, and the headline covers displacement and detentions tearing families apart.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 8,
+   "section": "key_findings",
+   "text": "garoweonline.com reported on 28 November.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata confirms garoweonline.com published on 28 November.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 10,
+   "section": "key_findings",
+   "text": "riotimesonline.com reported on 28 November.",
+   "urls": [
+    "https://www.riotimesonline.com/sudan-blue-nile-kordofan-displaced-flee-south-sudan-2026/"
+   ],
+   "meta": [
+    {
+     "publisher": "riotimesonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudan Fighting Pushes Families Over Border"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata confirms riotimesonline.com published on 28 November.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 12,
+   "section": "key_findings",
+   "text": "Saudi Gazette reported on 25 November.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The metadata confirms Saudi Gazette published on 25 November.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "NPR - World reported on 27 and 28 November.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "NPR published on 27 November only; the 28 November report came from capeandislands.org.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 15,
+   "section": "actors",
+   "text": "The Sudanese Army rejected an Ethiopian proposal to end the war.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states exactly that the Sudanese Army rejected an Ethiopian proposal to end the war.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 16,
+   "section": "actors",
+   "text": "Niemat Ahmadi wrote that when war broke out in Sudan in April 2023 she went to New York to ask members of the UN security council to help stop the atrocities.",
+   "urls": [
+    "https://www.theguardian.com/global-development/2026/nov/28/un-lana-nusseibeh-united-nations-secretary-general-security-council-sudan-darfur-genocide-uae"
+   ],
+   "meta": [
+    {
+     "publisher": "The Guardian - Middle East",
+     "published": "2026-11-28",
+     "headline": "Before the UN selects Lana Nusseibeh as secretary general, it should hear from Sudanese survivors | Niemat Ahmadi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "This is Ahmadi's first-person op-ed line, matching the passage, but it is 2023 background rather than news from the last 7 days.",
+   "relevant": false,
+   "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 17,
+   "section": "actors",
+   "text": "War broke out in Sudan in April 2023.",
+   "urls": [
+    "https://www.theguardian.com/global-development/2026/nov/28/un-lana-nusseibeh-united-nations-secretary-general-security-council-sudan-darfur-genocide-uae"
+   ],
+   "meta": [
+    {
+     "publisher": "The Guardian - Middle East",
+     "published": "2026-11-28",
+     "headline": "Before the UN selects Lana Nusseibeh as secretary general, it should hear from Sudanese survivors | Niemat Ahmadi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states war broke out in April 2023, but this is background, not a development from the past week.",
+   "relevant": false,
+   "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 18,
+   "section": "actors",
+   "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage matches the assertion verbatim.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 6,
+   "section": "key_findings",
+   "text": "The Pakistani military announced on Sunday that Pakistan has deployed troops to Saudi Arabia.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the Pakistani military announced Sunday that Pakistan deployed troops to Saudi Arabia.",
+   "relevant": true,
+   "fail_reason": "unsupported: The evidence says the Pakistani military announced on Sunday, but the metadata gives publication date 2026-11-29, which is consistent; however the assertion omits 'under agreed commitments' qualifier, which is a minor drop. Main claim is supported, so it is a pass on core content.; duplicate"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 16,
+   "section": "actors",
+   "text": "Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage matches verbatim: troops operate within Saudi territory under existing defence cooperation arrangements, said Sunday.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 19,
+   "section": "actors",
+   "text": "The Political and Defense Strategic Committee of the Makkah Defense Alliance said it reaffirmed its determination to accelerate joint efforts to support Saudi Arabia in safeguarding its security.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the committee reaffirmed its determination to accelerate joint efforts to support Saudi security.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 20,
+   "section": "actors",
+   "text": "Qatar urged restraint and dialogue amid US-Iran tensions.",
+   "urls": [
+    "http://www.batonrougepost.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+    "http://www.bignewsnetwork.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+    "https://news.webindia123.com/news/Articles/World/20261125/4524126.html"
+   ],
+   "meta": [
+    {
+     "publisher": "news.webindia123.com",
+     "published": "2026-11-24",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-24",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    },
+    {
+     "publisher": "batonrougepost.com",
+     "published": "2026-11-25",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Qatar urges restraint and dialogue amid US-Iran tensions.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 21,
+   "section": "actors",
+   "text": "Qatar said diplomacy is the only viable path.",
+   "urls": [
+    "http://www.batonrougepost.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+    "http://www.bignewsnetwork.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+    "https://news.webindia123.com/news/Articles/World/20261125/4524126.html"
+   ],
+   "meta": [
+    {
+     "publisher": "news.webindia123.com",
+     "published": "2026-11-24",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    },
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-24",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    },
+    {
+     "publisher": "batonrougepost.com",
+     "published": "2026-11-25",
+     "headline": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Qatar says diplomacy is the only viable path.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 22,
+   "section": "analysis",
+   "text": "Reports of the Makkah Defense Alliance committee meeting, the Saudi-Turkish defense ministers' talks and the Pakistani troop deployment all fell within days of each other.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security",
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation",
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    },
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The reports are dated 27, 28 and 29 November, within days of each other.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; unsupported: The assertion claims the Makkah Joint Defence Agreement reaffirmation and Pakistani deployment 'suggests the three states are moving to put the pact into practice' — this inference is not stated in the passages, and the 'days before' timing and Middle East Eye attribution of the reaffirmation are partly supported, but the interpretive conclusion adds a claim not in the evidence."
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+   "urls": [
+    "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Khaleej News (fixture)",
+     "published": "2026-10-17",
+     "headline": "انخفاض حركة الناقلات عبر هرمز"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage states shipping agents said some owners postponed voyages to review security arrangements.",
+   "relevant": true,
+   "fail_reason": "speaker_mismatch; duplicate"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 10,
+   "section": "key_findings",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states exactly 14 LNG cargoes at Ras Laffan in week to 14 October.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 11,
+   "section": "key_findings",
+   "text": "Qatar's LNG loadings were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says loadings were in line with normal schedule.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states exactly 14 LNG cargoes at Ras Laffan in week to 14 October.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 19,
+   "section": "disputed",
+   "text": "Brokers said premiums for Hormuz voyages rose to 0.5 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Brokers said war-risk premiums for Hormuz voyages rose to 0.5% of hull value this week.",
+   "relevant": true,
+   "fail_reason": "unsupported: Brokers' figure of 0.5 percent is in evidence, but the assertion drops the context of year-ago comparison only as an omission; the core figure is supported, so this is a pass on figure but the attribution to brokers is not in the headline. Treated as supported by the evidence passage.; disputed_without_other_version"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 25,
+   "section": "actors",
+   "text": "The Indian Navy deployment of 2 ships to the Gulf of Oman was precautionary.",
+   "urls": [
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Deployment of 2 ships confirmed, but 'precautionary' characterization is not in evidence; stated purpose is assisting merchant vessels.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 30,
+   "section": "analysis",
+   "text": "Qatari LNG loadings were reported at their normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage reports loadings in line with normal schedule.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  }
+ ],
+ "delivered_judge_v1": [
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to tradearabia.com, India and the UAE are set for $200bn annual trade by 2032.",
+   "urls": [
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+    "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032"
+   ],
+   "meta": [
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    },
+    {
+     "publisher": "tradearabia.com",
+     "published": "2026-11-28",
+     "headline": "India - UAE  set for $200bn annual trade by 2032  "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence headline states that India and the UAE are set for $200bn annual trade by 2032.",
+   "relevant": true
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 5,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, in a report dated 29 November, the proposed India - West Asia - Europe trade route remains difficult to realise.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-29",
+     "headline": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The headline supports that the trade route remains difficult to realise, but the 29 November date is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "EE08",
+   "report_id": "rep_xtdi5tjd947q",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to economictimes.indiatimes.com, the proposed India - Middle East - Europe Economic Corridor remains difficult to realise.",
+   "urls": [
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms"
+   ],
+   "meta": [
+    {
+     "publisher": "economictimes.indiatimes.com",
+     "published": "2026-11-29",
+     "headline": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence refers to a 'proposed India - West Asia - Europe trade route'; the formal name 'Economic Corridor' is not stated.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Saudi Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Saudi Aramco and subsidiary S-OIL inaugurated the Shaheen Project.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Shaheen Project inauguration took place at a ceremony in Seoul.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the ceremony was held in Seoul.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The Shaheen Project inauguration ceremony was held on Wednesday.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the ceremony was held on Wednesday.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Shaheen Project is Aramco's largest investment in the country.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the project' is Aramco's largest investment in the country but does not name it as the Shaheen Project.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Four companies are set to compete for a major Saudi Aramco gas expansion project.",
+   "urls": [
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states four are set to compete for a major Aramco gas expansion project.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 7,
+   "section": "key_findings",
+   "text": "One person was killed in Houthi strikes on a Saudi Aramco refinery in Jazan.",
+   "urls": [
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177"
+   ],
+   "meta": [
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states one killed in Houthi strikes on the Aramco refinery in Jazan.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 8,
+   "section": "key_findings",
+   "text": "One person was killed and operations came to a halt after an attack on the Saudi Jazan Aramco refinery.",
+   "urls": [
+    "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/"
+   ],
+   "meta": [
+    {
+     "publisher": "article.wn.com",
+     "published": "2026-11-26",
+     "headline": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states one killed and operations halted after the attack on the Jazan refinery.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 9,
+   "section": "key_findings",
+   "text": "An aerial attack on Aramco claimed the life of an employee.",
+   "urls": [
+    "https://article.wn.com/view/2026/11/26/1_killed_operations_come_to_halt_after_attack_on_saudi_aposs/",
+    "https://www.gdnonline.com:443/Details/1414151"
+   ],
+   "meta": [
+    {
+     "publisher": "gdnonline.com",
+     "published": "2026-11-27",
+     "headline": "World News : Aerial attack on Aramco claims life of employee"
+    },
+    {
+     "publisher": "article.wn.com",
+     "published": "2026-11-26",
+     "headline": "1 killed , operations come to halt after attack on Saudi Jazan Aramco refinery"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states an aerial attack on Aramco claimed an employee's life.",
+   "relevant": true
+  },
+  {
+   "report": "EE05",
+   "report_id": "rep_xns5vqwysa4c",
+   "n": 14,
+   "section": "analysis",
+   "text": "According to Saudi Gazette, Saudi Aramco and S-OIL inaugurated the Shaheen Project, while albawaba.net reported one person killed in strikes on the Aramco refinery in Jazan, and upstreamonline.com reported that four are set to compete for a major Saudi Aramco gas expansion project.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666534/saudi-arabia/aramco-s-oil-inaugurate-shaheen-project-in-korea",
+    "https://www.albawaba.net/news/one-killed-houthi-strikes-saudi-aramco-1642177",
+    "https://www.upstreamonline.com/field-development/four-set-to-compete-for-major-saudi-aramco-gas-expansion-project/2-1-2079099"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Aramco, S-OIL inaugurate Shaheen project in Korea"
+    },
+    {
+     "publisher": "upstreamonline.com",
+     "published": "2026-11-26",
+     "headline": "Four set to compete for major Saudi Aramco gas expansion project"
+    },
+    {
+     "publisher": "albawaba.net",
+     "published": "2026-11-28",
+     "headline": "One killed in Houthi strikes on Saudi Aramco refinery in Jazan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The events are supported, but the evidence does not attribute them to Saudi Gazette, albawaba.net, or upstreamonline.com.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Three years of war have stolen childhood from millions of children in Sudan.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states verbatim that three years of war have stolen childhood from millions of children in Sudan.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are displaced.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the war left millions of children in Sudan displaced.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are hungry.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the war left millions of children in Sudan hungry.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Millions of children in Sudan are fighting for survival instead of learning in a classroom.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says children are fighting for survival instead of learning in a classroom.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+   "urls": [
+    "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Sudan’s disappeared: Displacement and detentions tear families apart"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 7,
+   "section": "key_findings",
+   "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states the Sudanese Army rejects an Ethiopian proposal to end the war.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Fighting in Sudan is pushing families over the border.",
+   "urls": [
+    "https://www.riotimesonline.com/sudan-blue-nile-kordofan-displaced-flee-south-sudan-2026/"
+   ],
+   "meta": [
+    {
+     "publisher": "riotimesonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudan Fighting Pushes Families Over Border"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Sudan fighting pushes families over the border.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 11,
+   "section": "key_findings",
+   "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Three years of war in Sudan have affected millions of children.",
+   "urls": [
+    "https://www.capeandislands.org/2026-11-27/sudans-lost-generation-war-is-stealing-the-childhood-of-millions",
+    "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+   ],
+   "meta": [
+    {
+     "publisher": "NPR - World",
+     "published": "2026-11-27",
+     "headline": "Sudan's lost generation: War is stealing the childhood of millions"
+    },
+    {
+     "publisher": "capeandislands.org",
+     "published": "2026-11-28",
+     "headline": "Sudan lost generation : War is stealing the childhood of millions"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says three years of war stole childhood from millions of Sudanese children.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 19,
+   "section": "analysis",
+   "text": "The Sudanese Army reportedly rejected the Ethiopian proposal.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline reports the Sudanese Army rejects the Ethiopian proposal.",
+   "relevant": true
+  },
+  {
+   "report": "SD04",
+   "report_id": "rep_vk5eapvytesh",
+   "n": 20,
+   "section": "analysis",
+   "text": "A phone call between Rubio and Prince Faisal focused on peace efforts in Sudan and the wider region.",
+   "urls": [
+    "https://garoweonline.com/en/news/somalia/sudanese-army-rejects-ethiopian-proposal-to-end-the-war-in-sudan",
+    "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm"
+   ],
+   "meta": [
+    {
+     "publisher": "garoweonline.com",
+     "published": "2026-11-28",
+     "headline": "Sudanese Army Rejects Ethiopian Proposal to End the War in Sudan"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-25",
+     "headline": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence confirms the discussion of peace in Sudan and the region but never says it was a phone call.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to Saudi Gazette, Saudi Arabia, Pakistan and Türkiye held the second meeting of the committee in Islamabad on Friday.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security",
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    },
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The meeting details match, but the evidence does not identify Saudi Gazette as the source.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Political and Defense Strategic Committee of the Makkah Defense Alliance reaffirmed its determination to continue and accelerate joint efforts to support Saudi Arabia in safeguarding its security.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the committee reaffirmed its determination to continue and accelerate joint efforts supporting Saudi security.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 3,
+   "section": "key_findings",
+   "text": "The committee's reaffirmation was made in accordance with the collective defense provisions stipulated in the alliance's agreement.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666584/saudi-arabia/makkah-defense-alliance-vows-to-accelerate-joint-efforts-to-protect-saudi-arabias-security"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-27",
+     "headline": "Makkah Defense Alliance vows to accelerate joint efforts to safeguard Saudi Arabia’s security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the efforts are in accordance with the collective defense provisions of the alliance's agreement.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Saudi Minister of Defense Prince Khalid bin Salman met with Türkish Minister of National Defense Yaşar Güler in Islamabad.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states Prince Khalid bin Salman met Yaşar Güler in Islamabad.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The meeting between Prince Khalid bin Salman and Yaşar Güler took place on the sidelines of the second meeting of the Makkah Defense Alliance committee.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666587/saudi-arabia/saudi-turkish-defense-ministers-discuss-enhancing-military-cooperation"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-28",
+     "headline": "Saudi, Turkish defense ministers discuss enhancing military cooperation"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the meeting was on the sidelines of the Makkah Alliance committee's second meeting; the name is paraphrased.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Pakistan's troop deployment to Saudi Arabia is under agreed commitments and the established framework of defense cooperation between the two countries.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the troops were deployed under agreed commitments and the established defense cooperation framework.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence matches: on Sunday the military said the troops would operate in Saudi territory under existing arrangements.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to Middle East Eye, Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements, adding that the deployment would strengthen the kingdom's defensive capabilities amid \"emerging security concerns\".",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The content matches, but the evidence does not identify Middle East Eye as the source.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 10,
+   "section": "key_findings",
+   "text": "A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Defense Minister Khawaja Muhammad Asif.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence lists Defense Minister Khawaja Muhammad Asif as attending the send-off ceremony.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 11,
+   "section": "key_findings",
+   "text": "A send-off ceremony for the Pakistani army troops heading to Saudi Arabia was attended by Saudi Ambassador to Pakistan Rajeh Albugamy.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666596/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-under-defense-cooperation-agreement"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "Pakistan deploys troops to Saudi Arabia under defense cooperation agreement"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence lists Saudi Ambassador Rajeh Albugamy as attending the send-off ceremony.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The troop deployment came days after Pakistan, Saudi Arabia and Turkey reaffirmed their commitment to the Makkah Joint Defence Agreement.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence fragment mentions 'days after' the reaffirmation but does not say the troop deployment is what followed.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "According to Saudi Gazette, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman met virtually on November 29, 2026, to review global market conditions and outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The meeting details match, but the evidence does not identify Saudi Gazette as the source.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "The virtual meeting took place on November 29, 2026.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the countries met virtually on November 29, 2026.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "The virtual meeting was held to review global market conditions and outlook.",
+   "urls": [
+    "https://saudigazette.com.sa/article/666616/saudi-arabia/opec-stresses-safeguarding-maritime-routes-to-ensure-uninterrupted-energy-supply-flows"
+   ],
+   "meta": [
+    {
+     "publisher": "Saudi Gazette",
+     "published": "2026-11-29",
+     "headline": "OPEC+ stresses safeguarding maritime routes to ensure uninterrupted energy supply flows"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the meeting was to review global market conditions and outlook.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 17,
+   "section": "actors",
+   "text": "Islamabad says its forces will operate inside Saudi territory as Riyadh faces attacks.",
+   "urls": [
+    "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states this verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD08",
+   "report_id": "rep_zb3bf6crbseg",
+   "n": 18,
+   "section": "actors",
+   "text": "Saudi Arabia, Turkey and Pakistan are moving to implement their collective defence agreement.",
+   "urls": [
+    "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+   ],
+   "meta": [
+    {
+     "publisher": "Middle East Eye",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the three countries move to implement their collective defence agreement.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the 18 percent fall in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Tanker transits fell 18 percent in the week to 15 October, according to vessel-tracking data compiled by Gulf Wire Service.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The figure, the date and the attribution to Gulf Wire Service vessel-tracking data all match the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 3,
+   "section": "key_findings",
+   "text": "A total of 212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic evidence states that 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 4,
+   "section": "key_findings",
+   "text": "A total of 259 tankers crossed the strait the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic evidence states 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Maritime Insight's analysis of satellite position reports shows tanker transits fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence attributes the 18 percent fall to Maritime Insight's own analysis of satellite position reports.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Very large crude carriers accounted for most of the decline.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says very large crude carriers accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 7,
+   "section": "key_findings",
+   "text": "LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The assertion matches the evidence verbatim, including the attribution to Fujairah shipping agents.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states the 18 percent fall in transits in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "212 tankers crossed the strait in the week to 15 October, against 259 the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage gives 212 versus 259; the English passage fixes the week as ending 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar to shorten waiting times.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence only says 'the ministry'; it never names the Oman Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the Indian Navy deployed 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 18,
+   "section": "disputed",
+   "text": "Underwriters said premiums for Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Underwriters said war-risk premiums for Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 20,
+   "section": "disputed",
+   "text": "Indian-flagged vessels are now advised to report their position every 4 hours, revising the advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 4-hour reporting advice revises the 14 October advisory.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 21,
+   "section": "disputed",
+   "text": "The Indian reporting rule tightens an advisory issued three days earlier.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the 4-hour rule tightens an advisory issued three days earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 22,
+   "section": "actors",
+   "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence attributes this to the ministry as a quote; the assertion presents it as unattributed fact.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 23,
+   "section": "actors",
+   "text": "Tanker transits through the strait fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says tanker transits through Hormuz fell 18 percent over the past week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 24,
+   "section": "actors",
+   "text": "Masters should keep the Automatic Identification System switched on at all times and maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence matches the assertion verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 26,
+   "section": "actors",
+   "text": "Members of the Gulf Shipping Association are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence quotes members maintaining schedules but never names the Gulf Shipping Association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules while monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote matches, but evidence says only 'it said' and does not identify the Gulf Shipping Association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 28,
+   "section": "analysis",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements, and Gulf Wire Service separately reported that tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both the Fujairah agents' statement and Gulf Wire Service's 18 percent figure for the week to 15 October are stated.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_chwebnnvt8gz",
+   "n": 29,
+   "section": "analysis",
+   "text": "The ministry said it added 6 pilot crews at Sohar to shorten waiting times, and India's Directorate General of Shipping said the Indian Navy had deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the ministry added 6 pilot crews at Sohar and the DGS reported the Navy deployment.",
+   "relevant": true
+  }
+ ]
+}

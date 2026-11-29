@@ -1,0 +1,258 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Neither Netanyahu's nor Eisenkot's political bloc won a clear majority in the October parliamentary elections.",
+  "cites": [
+   80
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Netanyahu and Eisenkot met on Sunday morning to discuss forming a unity government.",
+  "cites": [
+   81
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sunday meeting was three weeks to the day after Israel's president tasked Eisenkot with trying to form a government.",
+  "cites": [
+   81
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Netanyahu and Eisenkot held talks in a push for a unity government to break a deadlock.",
+  "cites": [
+   113,
+   100
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Netanyahu offered a rotation deal as the talks intensified.",
+  "cites": [
+   113,
+   100
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to France 24, Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to France 24, Eisenkot instead focused on trying to form a government with parties of his own bloc.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Dawn, Eisenkot appeared to play down the prospects of forming a unity government with Netanyahu.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to Dawn, Netanyahu and Eisenkot held two-hour talks on Sunday in Tel Aviv.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to France 24, Eisenkot on Thursday struck a coalition deal with Yair Golan's left-leaning Democrats.",
+  "cites": [
+   95
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to France 24, the coalition deal brought the opposition closer to forming a government after no single bloc secured a majority in the October elections.",
+  "cites": [
+   95
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Earlier talks between the parties of Netanyahu and Eisenkot ended without a deal on forming an Israeli government.",
+  "cites": [
+   88
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Netanyahu and Eisenkot held two-hour talks on Sunday in Tel Aviv.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sunday meeting took place three weeks to the day after Israel's president tasked Eisenkot with forming a government.",
+  "cites": [
+   81
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Yashar party said on Saturday 21 November that Eisenkot had invited Likud for coalition talks.",
+  "cites": [
+   86,
+   87
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Yashar party said a \"marathon series of talks\" starting Sunday reflected a commitment to form \"the broadest possible government\".",
+  "cites": [
+   86,
+   87
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to The Guardian, Netanyahu, who is fighting for political survival, had offered to rotate the top job with Eisenkot.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to The Guardian, Eisenkot appears to have distanced himself from a unity government following Sunday's talks.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to naharnet.com, Eisenkot accused Netanyahu's party of stalling Israeli coalition talks.",
+  "cites": [
+   91
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "According to the Times of India, Eisenkot gave Netanyahu 24 hours for coalition talks after the Israeli PM proposed a unity government.",
+  "cites": [
+   99
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "According to the Times of India, Eisenkot said the question is whether Likud is ready for genuine unity.",
+  "cites": [
+   99
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Political analysts have said Eisenkot seems more likely to form a governing coalition with parties seeking to oust Netanyahu than to ally with him.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "According to Dawn, political analysts have said Eisenkot seems more likely to form a governing coalition with parties seeking to oust Netanyahu than to ally with him.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 24,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; duplicate",
+  "text": "The reports describe a deadlock after the October election.",
+  "cites": [
+   80,
+   79,
+   82
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to France 24 - Middle East, Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu, instead focusing on trying to form a government with parties of his own bloc.",
+  "cites": [
+   79
+  ]
+ }
+]

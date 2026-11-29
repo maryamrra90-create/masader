@@ -20,7 +20,8 @@
     "final_test.csv": "663982db6a3d87f67df4ac109587cee215d1e8fcdc8a7b30d80556829c77f2e4",
     "reserve.csv": "2466e4db97486c07ba7d559144c970970a53a80a8791429aa60cb0f03ad1c401",
     "ineligible.csv": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc",
-    "fresh.csv": "8d524f3ef2609810fe3627283ec0c26a665ab6b81134a476552ae27977d823b7"
+    "fresh.csv": "8d524f3ef2609810fe3627283ec0c26a665ab6b81134a476552ae27977d823b7",
+    "fresh2.csv": "e7e17caa682df65c534800241f2dd8b911c237b3da0040033a8b3e2d24fe373a"
   },
   "requests": {
     "EE08": {
@@ -166,8 +167,41 @@
     "FS03": {
       "set": "fresh",
       "sha256": "c9ee5e1adb790c8e39e05af07b23664218257e55b2a26473b1fb223e53f2b832"
+    },
+    "GE02": {
+      "set": "fresh2",
+      "sha256": "b54c94bf1acd6626cbf5e1493ff4e734eefc75c757b9d080e5c2a20b3cf80f8b"
+    },
+    "GE01": {
+      "set": "fresh2",
+      "sha256": "bf0dcf91ad21682512a0c954c3885a8f4b6a3da9316d2e343205bcf9aa487e51"
+    },
+    "GE03": {
+      "set": "fresh2",
+      "sha256": "b8b1e3db092a558ff3d39684e2acaddd909f41e8603a58b39265282eadbbac2f"
+    },
+    "GE04": {
+      "set": "fresh2",
+      "sha256": "4f391d8c0f408ce365ee0bc04c2c33cc52f5b66ef65d9964c0750a0ea39abaa9"
+    },
+    "GS03": {
+      "set": "fresh2",
+      "sha256": "eca6a5dcf4be97d9cee024a8ff562a15cbf280f3453d935f772909d07e36aeb6"
+    },
+    "GS04": {
+      "set": "fresh2",
+      "sha256": "e3a40a6c2ef4324e6fd5a10bda1dca70fe80047ad15b8e06e23012a197a6e5b8"
+    },
+    "GS02": {
+      "set": "fresh2",
+      "sha256": "402b91fdeb1fd5a158cc72cdd94f5f51550c5dbda3d837877397af574e10cd9f"
+    },
+    "GS01": {
+      "set": "fresh2",
+      "sha256": "07e37a5479c36a7d93853d3a236863e148cf77f42dc37e52cab3f1204f5af811"
     }
   },
   "snapshots": {},
-  "fresh_set_note": "fresh.csv was added on 2026-11-29 (order seed 20261129). Its 8 requests were written, not drawn from candidates.csv, after all 28 drawn requests had been used; they were frozen here before any run of candidate ai-1.2."
+  "fresh_set_note": "fresh.csv was added on 2026-11-29 (order seed 20261129). Its 8 requests were written, not drawn from candidates.csv, after all 28 drawn requests had been used; they were frozen here before any run of candidate ai-1.2.",
+  "fresh2_set_note": "fresh2.csv was added on 2026-11-29 (order seed 20261129b): 8 requests written, not drawn, after fresh.csv had been used once; frozen here before any run of candidate ai-1.3. The feeds added in D-34 were chosen after seeing which topics came back empty in the first fresh run, so these topics were written afterwards and are different ones."
 }

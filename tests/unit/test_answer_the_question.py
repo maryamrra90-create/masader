@@ -96,3 +96,29 @@ def test_rate_limited_source_waits_longer():
     with pytest.raises(SourceFailed):
         get_with_retry(client, "https://example.org/x", sleep=sleeps.append, backoff_base=6)
     assert sleeps == [20, 20, 24]
+
+
+def test_gdelt_query_quotes_dashed_words():
+    from masader.connectors.gdelt import safe_query
+    assert safe_query("Somalia (al-Shabaab OR Mogadishu)") == 'Somalia ("al-Shabaab" OR Mogadishu)'
+    assert safe_query('("Red Sea" OR "Bab el-Mandeb") shipping') == '("Red Sea" OR "Bab el-Mandeb") shipping'
+    assert safe_query("Qatar LNG sourcelang:english") == "Qatar LNG sourcelang:english"
+
+
+def test_empty_brief_causes():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "eval"))
+    from empty_briefs import answered, classify, from_saved, gdelt_final
+    assert classify({"assertions": {"pass": 2}}, {"claims": 3}, True) is None
+    assert classify({"assertions": {"removed": 4}}, {"claims": 3}, True) == "validation_removed"
+    assert classify({"assertions": {}}, {"claims": 0}, False) == "feed_refused"
+    assert classify({"assertions": {}}, {"claims": 0}, True) == "no_usable_source"
+    assert classify({"assertions": {}}, {"claims": 2}, True) == "evidence_insufficient"
+    last = gdelt_final([{"ok": False}, {"ok": True}, {"ok": True}], ["A", "B"], ["A"])
+    assert last["A"]["ok"] is True and last["B"]["ok"] is True
+    assert answered({"A": {"useful": 2}, "B": {"useful": 0}, "HORMUZ_CORPUS": {"useful": 9}}) == {
+        "requests": 2, "with_supported_relevant_answer": 1, "which": ["A"]}
+    saved = from_saved(Path(__file__).resolve().parents[2] / "eval" / "results" / "ai-1.2_fresh")
+    assert saved["empty_briefs"] == 5 and saved["causes"]["no_usable_source"] == 3 and saved["causes"]["feed_refused"] == 2
+    assert saved["answered"]["with_supported_relevant_answer"] == 3

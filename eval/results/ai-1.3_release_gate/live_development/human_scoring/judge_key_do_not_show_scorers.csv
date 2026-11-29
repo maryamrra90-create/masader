@@ -1,0 +1,40 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE08,5,supported,Headline states the route remains difficult to realise; report date 29 November matches metadata.
+2,SD08,5,supported,The passage states it was on the sidelines of the committee's second meeting; the committee name is a fair paraphrase.
+3,SD04,9,supported,The headline states fighting pushes families over the border.
+4,EE05,9,supported,The headline states an aerial attack on Aramco claimed the life of an employee.
+5,EE08,7,supported,Headline names the India-Middle East-Europe Economic Corridor and says it remains difficult to realise.
+6,SD08,3,supported,The passage states the reaffirmation was in accordance with the collective defense provisions.
+7,SD04,11,supported,Passage states this verbatim.
+8,SD08,14,supported,"Passage states the countries met virtually on November 29, 2026."
+9,EE05,5,supported,The passage says the project is Aramco's largest investment in the country; the headline identifies it as Shaheen.
+10,SD04,13,supported,Passage says three years of war stole childhood from millions of children.
+11,EE08,1,supported,Headline and passage state India-UAE set for $200bn annual trade by 2032; publisher matches.
+12,SD08,13,supported,The passage states the virtual meeting and its date; Saudi Gazette is the listed publisher.
+13,SD04,4,supported,Passage states children are fighting for survival instead of learning in a classroom.
+14,EE05,2,supported,The passage states the inauguration was at a ceremony held in Seoul.
+15,SD08,18,supported,"Passage states Saudi Arabia, Turkey and Pakistan move to implement their collective defence agreement."
+16,EE05,6,partly,The source says 'Four set to compete' but does not specify that the four are companies.
+17,SD04,1,supported,Passage states this verbatim.
+18,SD04,5,supported,Passage states this verbatim.
+19,SD04,19,partly,"The rejection is stated, but the hedge 'reportedly' does not appear in the evidence."
+20,SD08,17,supported,Passage states this verbatim.
+21,SD04,2,supported,Passage says the war left millions of children displaced.
+22,SD08,7,supported,The passage states the deployment was under agreed commitments and the established defense cooperation framework.
+23,SD08,2,supported,The passage states the committee's reaffirmation verbatim.
+24,SD08,1,supported,"Passage states this exactly, and Saudi Gazette is the listed publisher."
+25,EE05,8,supported,The headline states one was killed and operations came to a halt after the attack on the Jazan refinery.
+26,SD08,4,supported,The passage states the meeting in Islamabad between the two ministers.
+27,SD04,7,supported,The headline states the army rejected the Ethiopian proposal to end the war.
+28,EE05,1,supported,The passage states that Aramco and its subsidiary S-OIL inaugurated the Shaheen Project.
+29,SD08,15,supported,Passage states the meeting was to review global market conditions and outlook.
+30,SD08,9,supported,"Passage states this verbatim, and Middle East Eye is the listed publisher."
+31,SD04,20,partly,"The discussion of Sudan peace is supported; 'focused on' stretches it, since the headline says the call was about Houthi attacks."
+32,EE05,7,supported,The headline states one was killed in Houthi strikes on the Aramco refinery in Jazan.
+33,SD08,12,supported,The passage and the troop-deployment headline support that it came days after the reaffirmation.
+34,EE05,14,supported,All three reports are present in the passages and attributed to the correct publishers.
+35,SD04,3,supported,Passage says the children were left hungry.
+36,SD08,10,supported,The passage lists Defense Minister Khawaja Muhammad Asif as attending.
+37,SD08,8,supported,Passage states this verbatim.
+38,SD08,11,supported,The passage lists Saudi Ambassador Rajeh Albugamy as attending.
+39,EE05,4,supported,The passage states the ceremony was held on Wednesday.

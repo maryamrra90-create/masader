@@ -1,0 +1,118 @@
+{
+ "run": "fresh",
+ "empty_briefs": 5,
+ "causes": {
+  "validation_removed": 0,
+  "feed_refused": 2,
+  "no_usable_source": 3,
+  "evidence_insufficient": 0
+ },
+ "answered": {
+  "requests": 8,
+  "with_supported_relevant_answer": 3,
+  "which": [
+   "FE01",
+   "FS01",
+   "FS03"
+  ]
+ },
+ "requests": [
+  {
+   "request": "FE02",
+   "topic": "Gulf stock markets and share listings",
+   "cause": "feed_refused",
+   "feed_ok": false,
+   "feed_items": null,
+   "feed_error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429",
+   "candidates": 30,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "FE03",
+   "topic": "Solar and renewable power projects in the Gulf",
+   "cause": "no_usable_source",
+   "feed_ok": true,
+   "feed_items": 13,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "FE01",
+   "topic": "Gulf airlines",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 34,
+   "feed_error": null,
+   "candidates": 77,
+   "claims": 4,
+   "assertions": {
+    "pass": 4,
+    "removed": 4
+   }
+  },
+  {
+   "request": "FE04",
+   "topic": "Turkey's economy, inflation and central bank",
+   "cause": "no_usable_source",
+   "feed_ok": true,
+   "feed_items": 158,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "FS02",
+   "topic": "Turkey's regional diplomacy",
+   "cause": "no_usable_source",
+   "feed_ok": true,
+   "feed_items": 13,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "FS04",
+   "topic": "Security and politics in Somalia",
+   "cause": "feed_refused",
+   "feed_ok": false,
+   "feed_items": null,
+   "feed_error": "SourceFailed: non-JSON answer: One or more of your keywords contained an illegal character. To use a dash in a word, place it in quotes like \"f-16\".\n",
+   "candidates": 80,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "FS01",
+   "topic": "Israeli military operations and settler violence in the West Bank",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 147,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 28,
+   "assertions": {
+    "pass": 17,
+    "removed": 5,
+    "rewritten": 2
+   }
+  },
+  {
+   "request": "FS03",
+   "topic": "India-Pakistan relations",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 102,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 1,
+   "assertions": {
+    "pass": 3
+   }
+  }
+ ]
+}

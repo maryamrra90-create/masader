@@ -1,0 +1,224 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Zelenskyy warned of a major Russian attack as Trump urged Putin to pull back.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report is dated 27 November.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump detailed talks held at Mar-a-Lago with the NATO chief.",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The talks covered the Ukraine war, a short-term ceasefire, the Iran nuclear threat and Greenland.",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Straits Times report is dated 26 November.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump described his talks with the NATO chief on the Ukraine war and U.S. defense production as \"very impactful\".",
+  "cites": [
+   60
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The Kremlin said a proposed \u20ac100B EU Ukraine fund could hurt peace talks.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "A proposed \u20ac100B EU Ukraine fund is a figure cited in the Latin Times report.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Financial']; speaker_mismatch; speaker_mismatch",
+  "text": "The Financial Times reported that the U.S. has shelved plans for business deals with Russia intended to end the Ukraine war.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; no rewrite returned",
+  "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place \"very soon, before the holidays\".",
+  "cites": [
+   64
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Russia claims 1,017 Ukrainian drones were downed overnight amid peace talks.",
+  "cites": [
+   57
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "actor_not_in_evidence:['Fox']",
+  "text": "According to latintimes.com, the Kremlin said a proposed \u20ac100B EU Ukraine fund could hurt peace talks (report dated 28 November).",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; no rewrite returned",
+  "text": "A proposed EU Ukraine fund of \u20ac100B was said by the Kremlin to be a possible threat to peace talks.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The Latin Times report is dated 28 November.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Zelenskyy warned of a major Russian attack.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "J\u00f8rgensen told Euronews that the EU will not return to Russian energy regardless of the US-led peace talks.",
+  "cites": [
+   62
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Russia demands that Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 20,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to foxnews.com, Russia claims it downed large numbers of Ukrainian drones overnight amid peace talks.",
+  "cites": [
+   57
+  ]
+ },
+ {
+  "n": 21,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Zelenskyy warned of a major attack.",
+  "cites": [
+   53,
+   57
+  ]
+ },
+ {
+  "n": 22,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The evidence says the Kremlin said the proposed fund could hurt peace talks, not that it objected to the fund; the Donbas passage is unrelated to the fund, so combining them adds a connection the sources do not make.; no rewrite returned",
+  "text": "The Kremlin objected to the proposed EU fund.",
+  "cites": [
+   65,
+   58
+  ]
+ }
+]

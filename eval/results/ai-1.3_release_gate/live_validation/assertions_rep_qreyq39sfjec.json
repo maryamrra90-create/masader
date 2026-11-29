@@ -1,0 +1,126 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran urged Iraq to strengthen border security during a visit to Tehran.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was dated 29 November.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran's security chief warned against foreign interference in economic ties with Iraq.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iranian and Iraqi officials discussed bilateral security cooperation.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The bilateral security cooperation discussion was attributed to media.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran warned Iraq against becoming a tool of Donald Trump.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A security delegation visits as Iran issues this warning.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 8,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The evidence says a Press TV headline asserts this; the assertion states it as a plain claim without attribution, dropping the headline-attribution qualifier.; actor_not_in_evidence:['TV']; attribution_missing",
+  "text": "A headline asserts that the US push to disarm the PMU puts Iraq national security and sovereignty on the line.",
+  "cites": [
+   70
+  ]
+ },
+ {
+  "n": 9,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Iran's security chief warned against foreign interference in economic ties with Iraq.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 10,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:29 November; date_not_in_evidence:['November']; number_not_in_evidence:['28']; attribution_missing",
+  "text": "The reports from 28-29 November center on Iran-Iraq security contacts.",
+  "cites": [
+   66,
+   67,
+   69
+  ]
+ },
+ {
+  "n": 11,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to timesofindia.indiatimes.com, Iran urged Iraq to strengthen border security during a visit to Tehran.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 12,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; duplicate",
+  "text": "Iran cautioned against outside influence in Iraq.",
+  "cites": [
+   66,
+   67,
+   69
+  ]
+ }
+]

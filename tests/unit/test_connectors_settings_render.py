@@ -124,3 +124,15 @@ def test_html_render_escapes_source_text():
     assert "<script>alert" not in html and "&lt;img" in html and "&lt;b&gt;p" in html
     assert "Simulated model output" in html
     json.dumps(body)
+
+
+def test_feed_text_is_cut_to_a_summary_without_fulltext_permission():
+    import httpx
+
+    from masader.connectors.rss import RSSConnector
+    body = ("<rss><channel><item><title>T</title><link>https://example.org/a</link>"
+            "<description>" + "word " * 500 + "</description><pubDate>Sun, 29 Nov 2026 10:00:00 GMT</pubDate></item></channel></rss>")
+    client = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, content=body.encode())))
+    short = RSSConnector({"code": "x", "endpoint": "https://example.org/rss", "allow_fulltext": False}, client=client).fetch()
+    full = RSSConnector({"code": "x", "endpoint": "https://example.org/rss", "allow_fulltext": True}, client=client).fetch()
+    assert len(short[0].text) == 600 and len(full[0].text) > 2000

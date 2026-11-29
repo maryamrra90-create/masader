@@ -1,0 +1,212 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Three years of war have stolen childhood from millions of children in Sudan.",
+  "cites": [
+   111,
+   116,
+   117
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Millions of children in Sudan are displaced.",
+  "cites": [
+   111,
+   116,
+   117
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Millions of children in Sudan are hungry.",
+  "cites": [
+   111,
+   116,
+   117
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Millions of children in Sudan are fighting for survival instead of learning in a classroom.",
+  "cites": [
+   111,
+   116,
+   117
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+  "cites": [
+   110
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Al Jazeera English reported on 29 November on displacement and detentions tearing families apart.",
+  "cites": [
+   110
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sudanese Army rejected an Ethiopian proposal to end the war in Sudan.",
+  "cites": [
+   109
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "garoweonline.com reported on 28 November.",
+  "cites": [
+   109
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Fighting in Sudan is pushing families over the border.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "riotimesonline.com reported on 28 November.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette reported on 25 November.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Three years of war in Sudan have affected millions of children.",
+  "cites": [
+   111
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "NPR - World reported on 27 and 28 November.",
+  "cites": [
+   111
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "The Sudanese Army rejected an Ethiopian proposal to end the war.",
+  "cites": [
+   109
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request",
+  "text": "Niemat Ahmadi wrote that when war broke out in Sudan in April 2023 she went to New York to ask members of the UN security council to help stop the atrocities.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "attribution_missing; off_question: the support model says this does not help answer the request",
+  "text": "War broke out in Sudan in April 2023.",
+  "cites": [
+   115
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Rubio and Prince Faisal discussed efforts to establish security and peace in Sudan, Lebanon, and the wider region.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 19,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Sudanese Army reportedly rejected the Ethiopian proposal.",
+  "cites": [
+   109,
+   114
+  ]
+ },
+ {
+  "n": 20,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A phone call between Rubio and Prince Faisal focused on peace efforts in Sudan and the wider region.",
+  "cites": [
+   109,
+   114
+  ]
+ }
+]

@@ -1,0 +1,314 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence says 'reported to be near three-month lows' on a 24 November publication, but the assertion states it as fact; the hedge is dropped.",
+  "text": "Oil prices were reported to be near three-month lows, according to Arab News, as rising supply offsets a Hormuz threat.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: Evidence says rising supply offsets a Hormuz threat as reported; assertion states it as established fact, dropping the attribution to a report.; unsupported: Assertion says Arab News reported on 24 November; metadata gives publication date 2026-11-24 but the wording implies the date of the report, which the metadata supports only as publication date, and the rising supply claim is supported. The date attribution is acceptable as report date, so it is supported.",
+  "text": "Rising supply offset a Hormuz threat on 24 November.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude dipped below $91 on 25 November.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Traders weighed new attacks and rising supply on 25 November.",
+  "cites": [
+   23
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent was at US$90.97 per barrel as oil prices fell.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude rose to $95 on November 26.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Fresh attacks renewed supply fears.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Forex traders said crude oil prices reversed their easing trend.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude oil prices were hovering near the $95-per-barrel level on 26 November.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude dropped 2.3% to $94.15 a barrel.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude trimmed weekly gains ahead of an OPEC+ meeting.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices posted their first weekly gain in November.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Relentless attacks raised supply worries.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude fell 2.3% to $94.15 a barrel in a report dated 27 November.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent was at US$90.97 per barrel in a report dated 25 November.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent crude surged above $96 in a report dated 27 November.",
+  "cites": [
+   37
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence is a moneycontrol headline and passage stating the snap of the losing streak; the assertion is consistent, but the date 28 November matches publication only, and the evidence supports it, so the claim is supported.",
+  "text": "Moneycontrol reported on 28 November that crude oil snapped a 3-week losing streak, with Brent back near $100.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent was back near $100 on 28 November.",
+  "cites": [
+   38
+  ]
+ },
+ {
+  "n": 19,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent futures fell despite attacks on vessels in the Strait of Hormuz.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 20,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence headline says crude soared amid Hormuz attacks and Saudi-Houthi escalation, but it conflicts with a same-period headline; the assertion presents the headline claim without attribution, which is acceptable, so it is supported.",
+  "text": "One headline from rttnews.com says crude oil soared amid Strait of Hormuz attacks and a Saudi Arabia-Houthi escalation, while The Hindu BusinessLine headlined that Brent futures fell despite attacks on vessels in the Strait of Hormuz.",
+  "cites": [
+   30,
+   24
+  ]
+ },
+ {
+  "n": 21,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices rose as traders weighed Middle East supply risks and an OPEC+ meeting.",
+  "cites": [
+   29
+  ]
+ },
+ {
+  "n": 22,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices fell as supply glut concerns offset Middle East disruption fears.",
+  "cites": [
+   44
+  ]
+ },
+ {
+  "n": 23,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Brent trimmed weekly gains ahead of the OPEC+ meeting.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 24,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices fell as supply glut concerns offset West Asia disruption fears.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 25,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Passage says prices rose after Iran claimed mine strikes on ships; the assertion states it as fact, dropping the 'claimed' attribution.",
+  "text": "Business Standard reported that oil prices rose on supply concerns as Iran claims mine strikes on ships, while other outlets reported that oil prices fell as supply glut concerns offset West Asia disruption fears.",
+  "cites": [
+   50,
+   44
+  ]
+ },
+ {
+  "n": 26,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "unsupported: Evidence says the risk premium is easing and prices are lower as an assertion from an interest.co.nz article; the assertion's stronger certainty and 'further' framing is not clearly supported by the dated sources.; unsupported: The KITV passage says oil prices are rising again, which is supported, but the Interest.co.nz claim that the risk premium is easing further is only partially supported by its headline and passage; the framing as two outlets' reports is acceptable. Treating th",
+  "text": "The risk premium eased further and oil prices were lower.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 27,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices were rising again.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 28,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Evidence attributes the naval mine and fire claim to the Iranian army as reported by Press TV; the assertion drops the attribution and states it as fact.",
+  "text": "The Iranian army said that an oil tanker, which had entered the \"prohibited area\" east of the Strait of Hormuz, caught fire after hitting a naval mine, Press TV reported, according to Middle East Eye.",
+  "cites": [
+   40
+  ]
+ },
+ {
+  "n": 29,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Yemen's Houthis claimed an attack on Saudi Arabia's Rabigh oil refinery.",
+  "cites": [
+   41
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The risk-reward is favourable for buying BPCL and IOCL shares as crude oil prices fall.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 31,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The seven OPEC+ countries met virtually on November 29, 2026, to review global market conditions and outlook.",
+  "cites": [
+   26
+  ]
+ }
+]

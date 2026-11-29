@@ -1,0 +1,471 @@
+{
+ "notes": [],
+ "title": "India's economy and markets",
+ "method": {
+  "claims": 12,
+  "labels": {
+   "disputed": 4,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 8,
+   "low_reliability": 0
+  },
+  "simulated": false,
+  "assertions": 23,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 80,
+  "items_in_window": 1654,
+  "assertions_removed": 3,
+  "duplicates_grouped": 0,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 2,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 2
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.17858,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "The 30-share BSE Sensex fell 989.33 points, or 1.17%, to settle at 83,339.26, snapping a two-day rally amid profit booking.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-snap-two-day-rally-sensex-tanks-989-points-amid-profit-booking/article71750358.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 293,
+     "passage": "The 30-share BSE Sensex tanked 989.33 points, or 1.17%, to settle at 83,339.26",
+     "verdict": "supports",
+     "published": "2026-11-27T11:35:47+00:00",
+     "first_hand": false,
+     "origin_group": 282
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The rupee settled at 92.98 against the U.S. dollar (provisional), a loss of 60 paise from its previous close, after opening at 92.44 and touching a day's low of 93.01.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/Industry/rupee-nosedives-60-paise-to-settle-at-9298-against-us-dollar/article71750458.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 290,
+     "passage": "the rupee opened at 92.44 and touched the day's low of 93.01 before settling at 92.98 (provisional) against the greenback, logging a steep loss of 60 paise from its previous close.",
+     "verdict": "supports",
+     "published": "2026-11-27T11:58:57+00:00",
+     "first_hand": false,
+     "origin_group": 279
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Foreign Institutional Investors bought equities worth ₹4,479.08 crore on November 25, according to exchange data.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-rally-for-2nd-day-on-foreign-fund-inflows-buying-in-it-shares/article71746150.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 311,
+     "passage": "Foreign Institutional Investors bought equities worth ₹4,479.08 crore on November 25, according to exchange data",
+     "verdict": "supports",
+     "published": "2026-11-26T11:26:43+00:00",
+     "first_hand": false,
+     "origin_group": 300
+    }
+   ],
+   "claim_id": 1,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Forex traders said foreign fund inflows favoured the Indian currency, even though crude oil prices reversed an easing trend and were hovering near the $95-per-barrel level.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/rupee-weakens-24-paise-to-settle-at-9244-against-us-dollar/article71746086.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 312,
+     "passage": "Forex traders said foreign fund inflows favoured the Indian currency, even though crude oil prices reversed easing trend, hovering near the $95-per-barrel level",
+     "verdict": "supports",
+     "published": "2026-11-26T10:46:08+00:00",
+     "first_hand": false,
+     "origin_group": 301
+    }
+   ],
+   "claim_id": 12,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Infosys, Tata Consultancy Services, HCL Tech, Tech Mahindra, HDFC Bank and Tata Steel were among the major winners from the Sensex pack in early trade, as stock markets climbed on foreign fund inflows and buying in IT shares.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-bse-nse-november-26-2026/article71745257.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 318,
+     "passage": "From the Sensex pack, Infosys, Tata Consultancy Services, HCL Tech, Tech Mahindra, HDFC Bank and Tata Steel were among the major winners",
+     "verdict": "supports",
+     "published": "2026-11-26T05:18:46+00:00",
+     "first_hand": false,
+     "origin_group": 307
+    },
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-decline-in-early-trade-after-two-day-rally/article71749425.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 298,
+     "passage": "From the Sensex pack, Tata Consultancy Services, HCL Tech, Infosys, HDFC Bank, Reliance Industries and Bajaj Finserv were among the major laggards",
+     "verdict": "contradicts",
+     "published": "2026-11-27T04:47:38+00:00",
+     "first_hand": false,
+     "origin_group": 287
+    }
+   ],
+   "claim_id": 2,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Tata Consultancy Services, HCL Tech, Infosys, HDFC Bank, Reliance Industries and Bajaj Finserv were among the major laggards from the Sensex pack as stock markets declined in early trade after a two-day rally.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-decline-in-early-trade-after-two-day-rally/article71749425.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 298,
+     "passage": "From the Sensex pack, Tata Consultancy Services, HCL Tech, Infosys, HDFC Bank, Reliance Industries and Bajaj Finserv were among the major laggards",
+     "verdict": "supports",
+     "published": "2026-11-27T04:47:38+00:00",
+     "first_hand": false,
+     "origin_group": 287
+    },
+    {
+     "url": "https://www.thehindu.com/business/markets/stock-markets-bse-nse-november-26-2026/article71745257.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 318,
+     "passage": "From the Sensex pack, Infosys, Tata Consultancy Services, HCL Tech, Tech Mahindra, HDFC Bank and Tata Steel were among the major winners",
+     "verdict": "contradicts",
+     "published": "2026-11-26T05:18:46+00:00",
+     "first_hand": false,
+     "origin_group": 307
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "The Indian rupee weakened 24 paise to settle at 92.44 against the U.S. dollar.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/rupee-weakens-24-paise-to-settle-at-9244-against-us-dollar/article71746086.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 312,
+     "passage": "Rupee weakens 24 paise to settle at 92.44 against U.S. dollar",
+     "verdict": "supports",
+     "published": "2026-11-26T10:46:08+00:00",
+     "first_hand": false,
+     "origin_group": 301
+    },
+    {
+     "url": "https://www.thehindu.com/business/markets/rupee-plunges-24-paise-to-9262-against-us-dollar/article71749383.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 299,
+     "passage": "Rupee plunges 24 paise to 92.62 against U.S. dollar",
+     "verdict": "contradicts",
+     "published": "2026-11-27T04:23:18+00:00",
+     "first_hand": false,
+     "origin_group": 288
+    }
+   ],
+   "claim_id": 11,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Forex traders said a sustained inflow of foreign funds and a softening dollar capped the fall in the Indian currency.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thehindu.com/business/markets/rupee-plunges-24-paise-to-9262-against-us-dollar/article71749383.ece",
+     "tier": "B",
+     "outlet": "The Hindu - Business",
+     "item_id": 299,
+     "passage": "Sustained inflow of foreign funds and a softening dollar capped the fall in the Indian currency, forex traders said",
+     "verdict": "supports",
+     "published": "2026-11-27T04:23:18+00:00",
+     "first_hand": false,
+     "origin_group": 288
+    }
+   ],
+   "claim_id": 8,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "A sustained inflow of foreign funds and a softening dollar capped the fall in the Indian currency.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Crude oil was hovering near $95 per barrel.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "The Sensex decline came after a two-day rally and was attributed to profit booking, according to The Hindu - Business.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The rupee slid to 92.98 despite reported foreign inflows.",
+    "findings": [
+     "f2",
+     "f4"
+    ]
+   }
+  ],
+  "disputed": [
+   {
+    "text": "Infosys, Tata Consultancy Services, HCL Tech, Tech Mahindra, HDFC Bank and Tata Steel were among the major Sensex winners in early trade.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Tata Consultancy Services, HCL Tech, Infosys, HDFC Bank, Reliance Industries and Bajaj Finserv were among the major Sensex laggards in early trade.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "The rupee weakened 24 paise to settle at 92.44 against the U.S. dollar.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "key_findings": [
+   {
+    "text": "The 30-share BSE Sensex fell 989.33 points, or 1.17%, to settle at 83,339.26.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Sensex snapped a two-day rally amid profit booking.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The rupee settled at 92.98 against the U.S. dollar (provisional).",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The rupee lost 60 paise from its previous close.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The rupee opened at 92.44 and touched a day's low of 93.01.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Foreign Institutional Investors bought equities worth ₹4,479.08 crore on November 25.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Forex traders said foreign fund inflows favoured the Indian currency.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Crude oil prices reversed an easing trend and were hovering near the $95-per-barrel level.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further foreign institutional investor buying or selling in equities could be an indicator for the Sensex's direction.",
+    "findings": [
+     "f3",
+     "f1"
+    ]
+   },
+   {
+    "text": "The rupee's trading around the 93 level against the U.S. dollar, and whether crude oil stays near $95 per barrel, may be worth monitoring.",
+    "findings": [
+     "f2",
+     "f4"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "The Sensex closed at 83,339.26 after a fall of 989.33 points, or 1.17%, in the report of 27 November.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The rupee settled at 92.98 per U.S. dollar (provisional), down 60 paise, with a day's low of 93.01.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Crude oil prices were hovering near the $95-per-barrel level.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about India's growth, inflation, rupee or stock market in the last 7 days?"
+ ],
+ "report_id": "rep_uwbtkpj8ybzh",
+ "duration_s": 48,
+ "request_id": "req_g7rg45ckb7gy",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 880740846621.545,
+   "country": "IND",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 46.2682006859907,
+   "country": "IND",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 3956067115771.63,
+   "country": "IND",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:37:58.957836+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

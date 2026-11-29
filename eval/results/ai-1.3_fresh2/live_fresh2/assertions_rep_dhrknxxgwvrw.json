@@ -1,0 +1,343 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia approved its 2027 budget on Nov. 24.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The 2027 budget has spending of 1.392 trillion riyals ($371.2 billion).",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The budget supports public services, infrastructure and economic diversification.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Minister of Investment Fahad Al-Saif said the state budget for fiscal year 2027 reflects the leadership's commitment to advancing the development goals of Saudi Vision 2030.",
+  "cites": [
+   29
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Minister', 'Mohammed']; no rewrite returned",
+  "text": "Finance Minister Mohammed Al-Jadaan stated that non-oil revenues currently cover around 37 percent of total government spending.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: Evidence says non-oil revenues cover 16 percent in previous years, not that they previously covered 16 percent of spending; the assertion is roughly consistent but the wording is a reasonable paraphrase, so this passes on closer reading.; no rewrite returned",
+  "text": "Non-oil revenues previously covered 16 percent of total government spending in previous years.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil exports increased by 25.6 percent.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil's share of total merchandise exports rose from 68.6 percent in September 2025 to 75.4 percent in September 2026.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Non-oil exports, including re-exports, declined by 10.8 percent.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia has identified infrastructure investment opportunities worth approximately $1 trillion over the next eight to 10 years.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The infrastructure investment opportunities were identified through a two-year study.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "There is growing international interest in the Kingdom's infrastructure sector.",
+  "cites": [
+   35
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Arabia AI business registrations surged 31 %.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "The 2027 budget sets spending at 1.392 trillion riyals ($371.2 billion).",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Hurriyet Daily News - Economy reported on 25 November.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Non-oil revenues cover around 37 percent of total government spending.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Non-oil revenues covered 16 percent of total government spending in previous years.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette's report on non-oil revenues was published on 25 November.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 19,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil exports rose 25.6 percent.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 20,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Non-oil exports, including re-exports, fell 10.8 percent.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 21,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil accounted for 75.4 percent of merchandise exports in September 2026.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 22,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "forecast_wording_in_findings; actor_not_in_evidence:['Mohammed']; speaker_mismatch",
+  "text": "New investment commitments in the transport and logistics sector are expected to reach SR45 billion in 2026.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 23,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "forecast_wording_in_findings; actor_not_in_evidence:['Al', 'Jasser', 'Saleh']",
+  "text": "New investment commitments in the transport and logistics sector are expected to continue despite regional challenges.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 24,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Infrastructure investment opportunities worth approximately $1 trillion over the next eight to 10 years were identified.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Minister of Investment Fahad Al-Saif said the 2027 budget reflects the leadership's commitment to advancing the development goals of Saudi Vision 2030.",
+  "cites": [
+   29
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Finance Minister Mohammed Al-Jadaan said non-oil revenues currently cover around 37 percent of total government spending.",
+  "cites": [
+   32
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Al', 'Jasser', 'Saleh']; duplicate",
+  "text": "Minister of Transport and Logistics Saleh Al-Jasser said new investment commitments in the sector are expected to reach SR45 billion in 2026.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 28,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Minister of Economy and Planning Faisal Alibrahim said Saudi Arabia has identified about $1 trillion in infrastructure investment opportunities over the next eight to 10 years.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 29,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Affairs', 'Foreign', 'Ministry']; actor_not_in_evidence:['Affairs', 'Foreign', 'Kuwait', 'Ministry']",
+  "text": "Kuwait's Ministry of Foreign Affairs condemned the attack on the Jazan oil refinery.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The attack on the Jazan oil refinery killed one worker.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 31,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The attack on the Jazan oil refinery injured several others.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 32,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Affairs', 'Foreign', 'Ministry']; no rewrite returned",
+  "text": "Kuwait's Ministry of Foreign Affairs condemned the attack on Jazan Port.",
+  "cites": [
+   39
+  ]
+ },
+ {
+  "n": 33,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to Saudi Gazette, oil exports rose as a share of total merchandise exports to 75.4 percent in September 2026 while non-oil exports, including re-exports, declined by 10.8 percent.",
+  "cites": [
+   30
+  ]
+ },
+ {
+  "n": 34,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The finance minister stated that non-oil revenues cover about 37 percent of government spending.",
+  "cites": [
+   30,
+   32
+  ]
+ }
+]
