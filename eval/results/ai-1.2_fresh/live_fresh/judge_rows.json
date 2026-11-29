@@ -1,0 +1,3082 @@
+{
+ "delivered": [
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Emirates was named world best airline in a TIME and Statista ranking.",
+   "urls": [
+    "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline"
+   ],
+   "meta": [
+    {
+     "publisher": "gadgetsmagazine.com.ph",
+     "published": "2026-11-25",
+     "headline": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Emirates named world best airline in TIME and Statista ranking.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "urls": [
+    "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562"
+   ],
+   "meta": [
+    {
+     "publisher": "zawya.com",
+     "published": "2026-11-24",
+     "headline": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Etihad Miles is offering a bonus of up to 60%.",
+   "urls": [
+    "https://www.indiablooms.com/travel/want-more-etihad-miles-heres-how-to-grab-up-to-60-bonus/details"
+   ],
+   "meta": [
+    {
+     "publisher": "indiablooms.com",
+     "published": "2026-11-22",
+     "headline": "Want more Etihad Miles ? Here how to grab up to 60 % bonus | Indiablooms - First Portal on Digital News Management"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline mentions grabbing up to 60% bonus on Etihad Miles, but doesn't state Etihad Miles itself is offering it.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The ROX African Grand Tour arrives in Nigeria with Etihad.",
+   "urls": [
+    "https://punchng.com/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/"
+   ],
+   "meta": [
+    {
+     "publisher": "punchng.com",
+     "published": "2026-11-28",
+     "headline": "ROX African Grand Tour arrives in Nigeria with Etihad"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states ROX African Grand Tour arrives in Nigeria with Etihad.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 1,
+   "section": "key_findings",
+   "text": "The Israeli military killed a Palestinian man in the West Bank.",
+   "urls": [
+    "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+    "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+    "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/"
+   ],
+   "meta": [
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli Military Kills Palestinian Man in the West Bank"
+    },
+    {
+     "publisher": "wsbradio.com",
+     "published": "2026-11-29",
+     "headline": "Israeli troops kill a Palestinian in the occupied West Bank"
+    },
+    {
+     "publisher": "ksat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "newsday.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "clickondetroit.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states the Israeli military killed a Palestinian man in the West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Israeli military killed a Palestinian in the occupied West Bank.",
+   "urls": [
+    "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+    "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+    "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/"
+   ],
+   "meta": [
+    {
+     "publisher": "newsday.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "wsbradio.com",
+     "published": "2026-11-29",
+     "headline": "Israeli troops kill a Palestinian in the occupied West Bank"
+    },
+    {
+     "publisher": "ksat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "clickondetroit.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli Military Kills Palestinian Man in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches exactly: the Israeli military kills a Palestinian in the occupied West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Israeli attacks killed a Palestinian and injured 2 others in the occupied West Bank.",
+   "urls": [
+    "https://aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-injure-2-in-occupied-west-bank/4141693"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-28",
+     "headline": "Israeli attacks kill Palestinian , injure 2 in occupied West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Israeli attacks killed a Palestinian and injured two in the occupied West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Israeli settlers killed a Palestinian woman, 72, in the West Bank.",
+   "urls": [
+    "https://dunyanews.tv/en/World/985050-israeli-settlers-kill-palestinian-woman-72-in-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "dunyanews.tv",
+     "published": "2026-11-26",
+     "headline": "Israeli settlers kill Palestinian woman , 72 , in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Israeli settlers killed a 72-year-old Palestinian woman in the West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while she was reporting on settler violence in the West Bank.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Spanish journalist assaulted by Israeli settlers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states this verbatim, including the journalist's name and nationality.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Israeli settlers damaged Palestinian family homes in a West Bank attack.",
+   "urls": [
+    "https://dominicanrepublicpost.com/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack/",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Israeli settlers damage Palestinian family homes in West Bank attack - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    },
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Settlers smash foundations of Palestinian family homes in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states settlers damaged Palestinian family homes in a West Bank attack.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Settlers smashed the foundations of Palestinian family homes.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Settlers smash foundations of Palestinian family homes in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states settlers smashed the foundations of Palestinian family homes.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Masked settlers attacked electricity workers near a West Bank village.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279471339/masked-settlers-attack-electricity-workers-near-west-bank-village",
+    "https://english.news.cn/20261129/e7fe5e53dd274ff7b5e4db2cf590b1ed/c.html"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-28",
+     "headline": "Masked settlers attack electricity workers near West Bank village"
+    },
+    {
+     "publisher": "english.news.cn",
+     "published": "2026-11-28",
+     "headline": "Masked settlers attack electricity workers near West Bank village - Xinhua"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches: masked settlers attacked electricity workers near a West Bank village.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 9,
+   "section": "by_the_numbers",
+   "text": "Israeli forces injured a Palestinian man in the West Bank.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Israeli forces injure Palestinian man , arrest 27 others in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Israeli forces injured a Palestinian man in the West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "Israeli forces arrested 27 others in the West Bank.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Israeli forces injure Palestinian man , arrest 27 others in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states Israeli forces arrested 27 others in the West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "Police raided an outpost in a West Bank closed military zone.",
+   "urls": [
+    "http://www.jpost.com/middle-east/article-915896",
+    "https://www.jpost.com/middle-east/article-915896"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    },
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states police raided an outpost in a West Bank closed military zone.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "Police arrested seven teenagers at the outpost in a West Bank closed military zone.",
+   "urls": [
+    "http://www.jpost.com/middle-east/article-915896",
+    "https://www.jpost.com/middle-east/article-915896"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    },
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that in the outpost raid police arrested seven teenagers.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Three Israelis were arrested after a shooting in the West Bank.",
+   "urls": [
+    "http://www.jpost.com/israel-news/article-916394"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-28",
+     "headline": "Three Israelis arrested after shooting in West Bank , IDF officer injured"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states three Israelis arrested after shooting in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "An IDF officer was injured in the West Bank shooting.",
+   "urls": [
+    "http://www.jpost.com/israel-news/article-916394"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-28",
+     "headline": "Three Israelis arrested after shooting in West Bank , IDF officer injured"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states IDF officer injured in the shooting incident.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 20,
+   "section": "actors",
+   "text": "Gadi Eisenkot is an Israeli opposition leader, according to abc.net.au.",
+   "urls": [
+    "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+    "https://www.dailymail.com/news/article-16313465/Israeli-PM-waiting-blasts-Jewish-terrorism-claims.html",
+    "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/"
+   ],
+   "meta": [
+    {
+     "publisher": "abc.net.au",
+     "published": "2026-11-22",
+     "headline": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks  Jewish terrorism  "
+    },
+    {
+     "publisher": "inquisitr.com",
+     "published": "2026-11-22",
+     "headline": "Gadi Eisenkot calls West Bank arson  Jewish terrorism  "
+    },
+    {
+     "publisher": "dailymail.com",
+     "published": "2026-11-22",
+     "headline": "Israeli PM - in - waiting blasts  Jewish terrorism  after claims settlers torched four Palestinian villages in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "abc.net.au headline calls Gadi Eisenkot Israeli opposition leader.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 21,
+   "section": "actors",
+   "text": "Gadi Eisenkot called West Bank arson attacks \"Jewish terrorism\", according to abc.net.au and inquisitr.com.",
+   "urls": [
+    "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+    "https://www.dailymail.com/news/article-16313465/Israeli-PM-waiting-blasts-Jewish-terrorism-claims.html",
+    "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/"
+   ],
+   "meta": [
+    {
+     "publisher": "abc.net.au",
+     "published": "2026-11-22",
+     "headline": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks  Jewish terrorism  "
+    },
+    {
+     "publisher": "inquisitr.com",
+     "published": "2026-11-22",
+     "headline": "Gadi Eisenkot calls West Bank arson  Jewish terrorism  "
+    },
+    {
+     "publisher": "dailymail.com",
+     "published": "2026-11-22",
+     "headline": "Israeli PM - in - waiting blasts  Jewish terrorism  after claims settlers torched four Palestinian villages in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both abc.net.au and inquisitr.com headlines report Eisenkot calling arson Jewish terrorism.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 22,
+   "section": "actors",
+   "text": "France condemns Israeli occupation settler attacks in the West Bank.",
+   "urls": [
+    "https://sana.sy/en/middle-east/2361610/"
+   ],
+   "meta": [
+    {
+     "publisher": "sana.sy",
+     "published": "2026-11-24",
+     "headline": "France condemns Israeli occupation settler attacks in West Bank , demands accountability"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states France condemns Israeli occupation settler attacks in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 23,
+   "section": "actors",
+   "text": "France demands accountability for Israeli occupation settler attacks in the West Bank.",
+   "urls": [
+    "https://sana.sy/en/middle-east/2361610/"
+   ],
+   "meta": [
+    {
+     "publisher": "sana.sy",
+     "published": "2026-11-24",
+     "headline": "France condemns Israeli occupation settler attacks in West Bank , demands accountability"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states France demands accountability regarding settler attacks.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 24,
+   "section": "actors",
+   "text": "Israel is probing West Bank fires allegedly set by settlers.",
+   "urls": [
+    "https://jowhar.com/israel-probes-west-bank-fires-allegedly-set-by-settlers/"
+   ],
+   "meta": [
+    {
+     "publisher": "jowhar.com",
+     "published": "2026-11-22",
+     "headline": "Israel Probes West Bank Fires Allegedly Set by Settlers - Jowhar News Leader"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Israel probes West Bank fires allegedly set by settlers.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be exposed again on Indian soil.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline from heraldglobe.com states Malik was exposed again on Indian soil.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be dodging terror accountability.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says he was exposed for dodging terror accountability.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be begging for talks with New Delhi.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline says he begs for talks with New Delhi.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the 18 percent weekly fall in tanker transits to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said vessel traffic data it reviewed show tanker transits through the Strait of Hormuz fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Ministry press office statement says data it reviewed show an 18 percent fall over the past week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Very large crude carriers accounted for most of the decline in tanker transits.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says very large crude carriers accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 5,
+   "section": "key_findings",
+   "text": "LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+   "urls": [
+    "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Al Khaleej News (fixture)",
+     "published": "2026-10-17",
+     "headline": "انخفاض حركة الناقلات عبر هرمز"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage says shipping agents said some owners postponed voyages to review security arrangements.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Al Khaleej News (fixture)",
+     "published": "2026-10-17",
+     "headline": "انخفاض حركة الناقلات عبر هرمز"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage matches the assertion verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Ministry statement quotes exactly this wording about Omani ports.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Ministry statement adds it had added 6 pilot crews at Sohar.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 10,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Press note states the Indian Navy deployed 2 ships to the Gulf of Oman for Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 11,
+   "section": "key_findings",
+   "text": "Indian officials told Khaleej Daily the deployment was precautionary.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Passage says 'the officials' called it precautionary; not explicit they were Indian or spoke to Khaleej Daily.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Directorate General of Shipping issued a press note on the Indian Navy deployment.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage says the Directorate General of Shipping said this in a press note.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 13,
+   "section": "key_findings",
+   "text": "The Directorate General of Shipping issued an advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage refers to the Directorate's advisory of 14 October, which it revised.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 14,
+   "section": "key_findings",
+   "text": "The revised advisory requires all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The source says the directorate 'advises' vessels to report; the assertion overstates this as 'requires'.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "A total of 212 tankers crossed the Strait of Hormuz during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage gives 212 tankers for the week, and the headline places the crossings in Hormuz.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "A total of 259 tankers crossed the Strait of Hormuz in the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the count was down from 259 a week earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Tanker transits fell 18 percent in the week to 15 October versus the prior week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states an 18 percent fall in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the loadings were in line with Qatar's normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "Maritime Insight's analysis of satellite position reports shows tanker transits fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage matches exactly: Maritime Insight's satellite analysis shows an 18 percent fall.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 23,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The association is quoted saying members are maintaining their published schedules; the headline names it.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 24,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The same quote says members are monitoring the situation closely around the clock.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 25,
+   "section": "actors",
+   "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The association is quoted urging customers to book early and keep in close contact with agents.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 26,
+   "section": "actors",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry is quoted, and the metadata identifies it as Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 28,
+   "section": "actors",
+   "text": "The Directorate General of Shipping's advisory told masters to keep the Automatic Identification System switched on at all times.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The 14 October advisory from the directorate tells masters to keep AIS switched on at all times.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 29,
+   "section": "actors",
+   "text": "The Directorate General of Shipping's advisory told masters to maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage gives the VHF channel 16 watch instruction, and the headline identifies it as a Directorate General of Shipping advisory.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 30,
+   "section": "actors",
+   "text": "Shipping lines said the change to 4-hourly reporting would add some work for crews but was manageable.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Shipping lines' comment is supported, but the passage does not say the change was to 4-hourly reporting.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 32,
+   "section": "analysis",
+   "text": "Shipping agents reported delayed sailings.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2",
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Shipping agents in Fujairah said several owners had delayed sailings.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 33,
+   "section": "analysis",
+   "text": "India announced reporting and escort measures.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2",
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The 4-hourly reporting advisory is supported; the navy deployed ships to 'assist', and escorting is not stated.",
+   "relevant": true
+  }
+ ],
+ "removed": [
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 5,
+   "section": "by_the_numbers",
+   "text": "115 Emirati cadet pilots and engineers were celebrated at Etihad's 2026 graduation ceremony.",
+   "urls": [
+    "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562"
+   ],
+   "meta": [
+    {
+     "publisher": "zawya.com",
+     "published": "2026-11-24",
+     "headline": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 6,
+   "section": "by_the_numbers",
+   "text": "The report was published on 24 November.",
+   "urls": [
+    "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562"
+   ],
+   "meta": [
+    {
+     "publisher": "zawya.com",
+     "published": "2026-11-24",
+     "headline": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date is 2026-11-24, given as report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 7,
+   "section": "by_the_numbers",
+   "text": "The Etihad Miles bonus offer is up to 60%.",
+   "urls": [
+    "https://www.indiablooms.com/travel/want-more-etihad-miles-heres-how-to-grab-up-to-60-bonus/details"
+   ],
+   "meta": [
+    {
+     "publisher": "indiablooms.com",
+     "published": "2026-11-22",
+     "headline": "Want more Etihad Miles ? Here how to grab up to 60 % bonus | Indiablooms - First Portal on Digital News Management"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline mentions grabbing up to 60% bonus on Etihad Miles.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 8,
+   "section": "by_the_numbers",
+   "text": "The report was published on 22 November.",
+   "urls": [
+    "https://www.indiablooms.com/travel/want-more-etihad-miles-heres-how-to-grab-up-to-60-bonus/details"
+   ],
+   "meta": [
+    {
+     "publisher": "indiablooms.com",
+     "published": "2026-11-22",
+     "headline": "Want more Etihad Miles ? Here how to grab up to 60 % bonus | Indiablooms - First Portal on Digital News Management"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date is 2026-11-22, given as report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 11,
+   "section": "by_the_numbers",
+   "text": "The report was published 27 November.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Israeli forces injure Palestinian man , arrest 27 others in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows publication date 2026-11-27, matching the stated report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 12,
+   "section": "by_the_numbers",
+   "text": "Israeli attacks on occupied West Bank medics surged by 350 %.",
+   "urls": [
+    "https://morningstaronline.co.uk/article/israeli-attacks-occupied-west-bank-medics-surge-350"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstaronline.co.uk",
+     "published": "2026-11-23",
+     "headline": "Israeli attacks on occupied West Bank medics surge by 350 % "
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline states the 350% surge, but no timeframe or baseline is given; the past-tense 'surged' is fine, so the core claim is supported with no added detail.",
+   "relevant": true,
+   "fail_reason": "unsupported: The cited passage says attacks on medics surged by 350 %, but the assertion says 'occupied West Bank medics' in a way that is consistent; however the source is dated 2026-11-23, outside the request window of 2026-11-22 to 2026-11-29 only marginally, and the figure matches. Treated as a pass on support; see note.; no rewrite returned"
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "The report was published 23 November.",
+   "urls": [
+    "https://morningstaronline.co.uk/article/israeli-attacks-occupied-west-bank-medics-surge-350"
+   ],
+   "meta": [
+    {
+     "publisher": "morningstaronline.co.uk",
+     "published": "2026-11-23",
+     "headline": "Israeli attacks on occupied West Bank medics surge by 350 % "
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date 2026-11-23 matches the stated report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "The report was published 24 November.",
+   "urls": [
+    "http://www.jpost.com/middle-east/article-915896",
+    "https://www.jpost.com/middle-east/article-915896"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    },
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date 2026-11-24 matches the stated report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "The report was published 28 November.",
+   "urls": [
+    "http://www.jpost.com/israel-news/article-916394"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-28",
+     "headline": "Three Israelis arrested after shooting in West Bank , IDF officer injured"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata published date 2026-11-28 matches the stated report date.",
+   "relevant": true,
+   "fail_reason": "publication_only"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Vessel-tracking data was compiled by Gulf Wire Service.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states vessel-tracking data compiled by Gulf Wire Service.",
+   "relevant": true,
+   "fail_reason": "off_question: the support model says this does not help answer the request"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 21,
+   "section": "disputed",
+   "text": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "First passage states underwriters said premiums rose to 0.7 percent of hull value this week; conflicting broker figure is separately attributed.",
+   "relevant": true,
+   "fail_reason": "unsupported: The 0.7 percent premium is attributed to underwriters in the evidence, but the 0.5 percent figure from brokers is a conflicting source; the assertion drops the disagreement.; unsupported: Evidence says underwriters reported the 0.7 percent premium and brokers reported 0.5 percent; the assertion's pairing is consistent with sources, but it states brokers' figure as 'this week' while sources give the same, so the assertion is supported. However it omits the dates and attribution preci"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 22,
+   "section": "disputed",
+   "text": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Second passage states brokers said premiums rose to 0.5 percent of hull value this week.",
+   "relevant": true,
+   "fail_reason": "unsupported: Brokers' 0.5 percent figure is stated in the evidence, but the other cited source gives 0.7 percent from underwriters; the assertion presents the 0.5 figure without the conflict.; no rewrite returned"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 27,
+   "section": "actors",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Press note states the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "relevant": true,
+   "fail_reason": "duplicate"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 31,
+   "section": "analysis",
+   "text": "Gulf Wire Service, the Omani ministry and Maritime Insight all reported an 18 percent fall in tanker transits.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent",
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Gulf Wire Service, the Oman ministry statement and Maritime Insight each report an 18 percent fall in tanker transits.",
+   "relevant": true,
+   "fail_reason": "actor_not_in_evidence:['Omani']; unsupported: The Oman Ministry passage is attributed to vessel traffic data reviewed by the ministry and the Maritime Insight passage to its own satellite analysis, but the assertion says the Oman Ministry 'reported an 18 percent fall' and that the decline is 'consistently measured'; the claim of consistent measurement across compilations is an inference the evidence does not state, and the sources are not independent confirmations of one method."
+  }
+ ],
+ "delivered_judge_v1": [
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Emirates was named world best airline in a TIME and Statista ranking.",
+   "urls": [
+    "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline"
+   ],
+   "meta": [
+    {
+     "publisher": "gadgetsmagazine.com.ph",
+     "published": "2026-11-25",
+     "headline": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that Emirates was named world best airline in a TIME and Statista ranking.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "urls": [
+    "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562"
+   ],
+   "meta": [
+    {
+     "publisher": "zawya.com",
+     "published": "2026-11-24",
+     "headline": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline matches: Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Etihad Miles is offering a bonus of up to 60%.",
+   "urls": [
+    "https://www.indiablooms.com/travel/want-more-etihad-miles-heres-how-to-grab-up-to-60-bonus/details"
+   ],
+   "meta": [
+    {
+     "publisher": "indiablooms.com",
+     "published": "2026-11-22",
+     "headline": "Want more Etihad Miles ? Here how to grab up to 60 % bonus | Indiablooms - First Portal on Digital News Management"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline describes how to grab a bonus of up to 60% on Etihad Miles.",
+   "relevant": true
+  },
+  {
+   "report": "FE01",
+   "report_id": "rep_kdsdvfti85jg",
+   "n": 4,
+   "section": "key_findings",
+   "text": "The ROX African Grand Tour arrives in Nigeria with Etihad.",
+   "urls": [
+    "https://punchng.com/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/"
+   ],
+   "meta": [
+    {
+     "publisher": "punchng.com",
+     "published": "2026-11-28",
+     "headline": "ROX African Grand Tour arrives in Nigeria with Etihad"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The headline states that the ROX African Grand Tour arrives in Nigeria with Etihad.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 1,
+   "section": "key_findings",
+   "text": "The Israeli military killed a Palestinian man in the West Bank.",
+   "urls": [
+    "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+    "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+    "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/"
+   ],
+   "meta": [
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli Military Kills Palestinian Man in the West Bank"
+    },
+    {
+     "publisher": "wsbradio.com",
+     "published": "2026-11-29",
+     "headline": "Israeli troops kill a Palestinian in the occupied West Bank"
+    },
+    {
+     "publisher": "ksat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "newsday.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "clickondetroit.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Israeli military killed a Palestinian man in the West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 2,
+   "section": "key_findings",
+   "text": "The Israeli military killed a Palestinian in the occupied West Bank.",
+   "urls": [
+    "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+    "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+    "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+    "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/"
+   ],
+   "meta": [
+    {
+     "publisher": "newsday.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "wsbradio.com",
+     "published": "2026-11-29",
+     "headline": "Israeli troops kill a Palestinian in the occupied West Bank"
+    },
+    {
+     "publisher": "ksat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "clickondetroit.com",
+     "published": "2026-11-29",
+     "headline": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news"
+    },
+    {
+     "publisher": "english.aawsat.com",
+     "published": "2026-11-29",
+     "headline": "Israeli Military Kills Palestinian Man in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches exactly.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Israeli attacks killed a Palestinian and injured 2 others in the occupied West Bank.",
+   "urls": [
+    "https://aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-injure-2-in-occupied-west-bank/4141693"
+   ],
+   "meta": [
+    {
+     "publisher": "aa.com.tr",
+     "published": "2026-11-28",
+     "headline": "Israeli attacks kill Palestinian , injure 2 in occupied West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states attacks killed a Palestinian and injured 2 in occupied West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Israeli settlers killed a Palestinian woman, 72, in the West Bank.",
+   "urls": [
+    "https://dunyanews.tv/en/World/985050-israeli-settlers-kill-palestinian-woman-72-in-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "dunyanews.tv",
+     "published": "2026-11-26",
+     "headline": "Israeli settlers kill Palestinian woman , 72 , in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states settlers killed a 72-year-old Palestinian woman in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 5,
+   "section": "key_findings",
+   "text": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while she was reporting on settler violence in the West Bank.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Spanish journalist assaulted by Israeli settlers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the assault on Laura de Chiclana while reporting on settler violence.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Israeli settlers damaged Palestinian family homes in a West Bank attack.",
+   "urls": [
+    "https://dominicanrepublicpost.com/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack/",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "dominicanrepublicpost.com",
+     "published": "2026-11-27",
+     "headline": "Israeli settlers damage Palestinian family homes in West Bank attack - Dominican Republic Post – Caribbean News , Business , Travel & Culture"
+    },
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Settlers smash foundations of Palestinian family homes in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches exactly.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Settlers smashed the foundations of Palestinian family homes.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Settlers smash foundations of Palestinian family homes in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states settlers smashed foundations of Palestinian family homes.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Masked settlers attacked electricity workers near a West Bank village.",
+   "urls": [
+    "http://www.bignewsnetwork.com/news/279471339/masked-settlers-attack-electricity-workers-near-west-bank-village",
+    "https://english.news.cn/20261129/e7fe5e53dd274ff7b5e4db2cf590b1ed/c.html"
+   ],
+   "meta": [
+    {
+     "publisher": "bignewsnetwork.com",
+     "published": "2026-11-28",
+     "headline": "Masked settlers attack electricity workers near West Bank village"
+    },
+    {
+     "publisher": "english.news.cn",
+     "published": "2026-11-28",
+     "headline": "Masked settlers attack electricity workers near West Bank village - Xinhua"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline matches exactly.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 9,
+   "section": "by_the_numbers",
+   "text": "Israeli forces injured a Palestinian man in the West Bank.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Israeli forces injure Palestinian man , arrest 27 others in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Israeli forces injured a Palestinian man in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 10,
+   "section": "by_the_numbers",
+   "text": "Israeli forces arrested 27 others in the West Bank.",
+   "urls": [
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank"
+   ],
+   "meta": [
+    {
+     "publisher": "middleeasteye.net",
+     "published": "2026-11-27",
+     "headline": "Israeli forces injure Palestinian man , arrest 27 others in West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states Israeli forces arrested 27 others in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "Police raided an outpost in a West Bank closed military zone.",
+   "urls": [
+    "http://www.jpost.com/middle-east/article-915896",
+    "https://www.jpost.com/middle-east/article-915896"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    },
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline states police raided outpost in West Bank closed military zone.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "Police arrested seven teenagers at the outpost in a West Bank closed military zone.",
+   "urls": [
+    "http://www.jpost.com/middle-east/article-915896",
+    "https://www.jpost.com/middle-east/article-915896"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    },
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-24",
+     "headline": "Police raid outpost in West Bank closed military zone , arrest seven teenagers"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Headline says seven teenagers were arrested in the raid, but does not explicitly state the arrests occurred at the outpost.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Three Israelis were arrested after a shooting in the West Bank.",
+   "urls": [
+    "http://www.jpost.com/israel-news/article-916394"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-28",
+     "headline": "Three Israelis arrested after shooting in West Bank , IDF officer injured"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states three Israelis arrested after shooting in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "An IDF officer was injured in the West Bank shooting.",
+   "urls": [
+    "http://www.jpost.com/israel-news/article-916394"
+   ],
+   "meta": [
+    {
+     "publisher": "jpost.com",
+     "published": "2026-11-28",
+     "headline": "Three Israelis arrested after shooting in West Bank , IDF officer injured"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states an IDF officer was injured in connection with the West Bank shooting.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 20,
+   "section": "actors",
+   "text": "Gadi Eisenkot is an Israeli opposition leader, according to abc.net.au.",
+   "urls": [
+    "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+    "https://www.dailymail.com/news/article-16313465/Israeli-PM-waiting-blasts-Jewish-terrorism-claims.html",
+    "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/"
+   ],
+   "meta": [
+    {
+     "publisher": "abc.net.au",
+     "published": "2026-11-22",
+     "headline": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks  Jewish terrorism  "
+    },
+    {
+     "publisher": "inquisitr.com",
+     "published": "2026-11-22",
+     "headline": "Gadi Eisenkot calls West Bank arson  Jewish terrorism  "
+    },
+    {
+     "publisher": "dailymail.com",
+     "published": "2026-11-22",
+     "headline": "Israeli PM - in - waiting blasts  Jewish terrorism  after claims settlers torched four Palestinian villages in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence describes Gadi Eisenkot as Israeli opposition leader; source attribution cannot be verified but content matches.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 21,
+   "section": "actors",
+   "text": "Gadi Eisenkot called West Bank arson attacks \"Jewish terrorism\", according to abc.net.au and inquisitr.com.",
+   "urls": [
+    "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+    "https://www.dailymail.com/news/article-16313465/Israeli-PM-waiting-blasts-Jewish-terrorism-claims.html",
+    "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/"
+   ],
+   "meta": [
+    {
+     "publisher": "abc.net.au",
+     "published": "2026-11-22",
+     "headline": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks  Jewish terrorism  "
+    },
+    {
+     "publisher": "inquisitr.com",
+     "published": "2026-11-22",
+     "headline": "Gadi Eisenkot calls West Bank arson  Jewish terrorism  "
+    },
+    {
+     "publisher": "dailymail.com",
+     "published": "2026-11-22",
+     "headline": "Israeli PM - in - waiting blasts  Jewish terrorism  after claims settlers torched four Palestinian villages in the West Bank"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both passages state Eisenkot called West Bank arson attacks Jewish terrorism.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 22,
+   "section": "actors",
+   "text": "France condemns Israeli occupation settler attacks in the West Bank.",
+   "urls": [
+    "https://sana.sy/en/middle-east/2361610/"
+   ],
+   "meta": [
+    {
+     "publisher": "sana.sy",
+     "published": "2026-11-24",
+     "headline": "France condemns Israeli occupation settler attacks in West Bank , demands accountability"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states France condemns Israeli occupation settler attacks in West Bank.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 23,
+   "section": "actors",
+   "text": "France demands accountability for Israeli occupation settler attacks in the West Bank.",
+   "urls": [
+    "https://sana.sy/en/middle-east/2361610/"
+   ],
+   "meta": [
+    {
+     "publisher": "sana.sy",
+     "published": "2026-11-24",
+     "headline": "France condemns Israeli occupation settler attacks in West Bank , demands accountability"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states France condemns the attacks and demands accountability.",
+   "relevant": true
+  },
+  {
+   "report": "FS01",
+   "report_id": "rep_gjpb38rkykb8",
+   "n": 24,
+   "section": "actors",
+   "text": "Israel is probing West Bank fires allegedly set by settlers.",
+   "urls": [
+    "https://jowhar.com/israel-probes-west-bank-fires-allegedly-set-by-settlers/"
+   ],
+   "meta": [
+    {
+     "publisher": "jowhar.com",
+     "published": "2026-11-22",
+     "headline": "Israel Probes West Bank Fires Allegedly Set by Settlers - Jowhar News Leader"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Israel probes West Bank fires allegedly set by settlers.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be exposed again on Indian soil.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states Musadik Malik was exposed again on Indian soil; attribution to heraldglobe.com is not verifiable but the content matches.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be dodging terror accountability.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states he was exposed for dodging terror accountability.",
+   "relevant": true
+  },
+  {
+   "report": "FS03",
+   "report_id": "rep_pae8pvvfn2kq",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be begging for talks with New Delhi.",
+   "urls": [
+    "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi"
+   ],
+   "meta": [
+    {
+     "publisher": "heraldglobe.com",
+     "published": "2026-11-22",
+     "headline": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states he begs for talks with New Delhi.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 18 percent fall in tanker transits in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport said vessel traffic data it reviewed show tanker transits through the Strait of Hormuz fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the ministry' reviewed data showing an 18% fall, but does not identify it as Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Very large crude carriers accounted for most of the decline in tanker transits.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says very large crude carriers accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 5,
+   "section": "key_findings",
+   "text": "LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 6,
+   "section": "key_findings",
+   "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+   "urls": [
+    "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Al Khaleej News (fixture)",
+     "published": "2026-10-17",
+     "headline": "انخفاض حركة الناقلات عبر هرمز"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage says shipping agents said some owners postponed voyages to review security arrangements.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 7,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Al Khaleej News (fixture)",
+     "published": "2026-10-17",
+     "headline": "انخفاض حركة الناقلات عبر هرمز"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The assertion matches the evidence verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence quotes the ministry saying exactly this.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 9,
+   "section": "key_findings",
+   "text": "Oman's Ministry of Transport had added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the ministry' added 6 pilot crews at Sohar but does not name it as Oman's Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 10,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the Indian Navy deployed 2 ships to the Gulf of Oman to assist Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 11,
+   "section": "key_findings",
+   "text": "Indian officials told Khaleej Daily the deployment was precautionary.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Officials said the deployment was precautionary, but neither 'Indian' nor 'told Khaleej Daily' appears in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 12,
+   "section": "key_findings",
+   "text": "The Directorate General of Shipping issued a press note on the Indian Navy deployment.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the Directorate General of Shipping said this in a press note.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 13,
+   "section": "key_findings",
+   "text": "The Directorate General of Shipping issued an advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence refers to the Directorate General of Shipping revising its advisory of 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 14,
+   "section": "key_findings",
+   "text": "The revised advisory requires all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says the revised advisory 'advises' reporting every 4 hours; 'requires' overstates it.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "A total of 212 tankers crossed the Strait of Hormuz during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "A total of 259 tankers crossed the Strait of Hormuz in the week before.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the count was down from 259 a week earlier.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "Tanker transits fell 18 percent in the week to 15 October versus the prior week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states transits fell 18 percent in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the loadings were in line with its normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "Maritime Insight's analysis of satellite position reports shows tanker transits fell 18 percent in the week to 15 October.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence matches: Maritime Insight's satellite analysis shows an 18 percent fall in the week to 15 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 23,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote matches, but the evidence attributes it to 'it' or 'the association'; the Gulf Shipping Association is never named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 24,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote matches, but the speaker is not named as the Gulf Shipping Association in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 25,
+   "section": "actors",
+   "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht",
+    "https://maritimeinsight.example/news/2026/association-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-18",
+     "headline": "Association: schedules maintained"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote matches 'the association', but the evidence never names it as the Gulf Shipping Association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 26,
+   "section": "actors",
+   "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Quote matches, but the evidence says only 'the ministry'; Oman's Ministry of Transport is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 28,
+   "section": "actors",
+   "text": "The Directorate General of Shipping's advisory told masters to keep the Automatic Identification System switched on at all times.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The AIS instruction appears, but the evidence does not explicitly link it to the Directorate General of Shipping's advisory.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 29,
+   "section": "actors",
+   "text": "The Directorate General of Shipping's advisory told masters to maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1",
+    "https://dgs-in.example/news/2026/navy-dgs"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The VHF channel 16 instruction appears, but the evidence does not explicitly attribute it to the Directorate General of Shipping's advisory.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 30,
+   "section": "actors",
+   "text": "Shipping lines said the change to 4-hourly reporting would add some work for crews but was manageable.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The evidence mentions 'the change' but does not specify it was the change to 4-hourly reporting.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 32,
+   "section": "analysis",
+   "text": "Shipping agents reported delayed sailings.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2",
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Shipping agents in Fujairah said several owners had delayed sailings.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_7zciwkzziebt",
+   "n": 33,
+   "section": "analysis",
+   "text": "India announced reporting and escort measures.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2",
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://harbourtimes.example/news/2026/tanker-ht-copy"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    },
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The reporting advisory is stated; the navy ships were deployed to 'assist' vessels, not explicitly to escort them.",
+   "relevant": true
+  }
+ ]
+}

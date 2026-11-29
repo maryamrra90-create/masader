@@ -208,9 +208,11 @@ with 3 of 24 wrongly blocked (ai-1.1). The release gate for ai-1.1 (`python eval
 pass**, so ai-1.1 is not promoted as a release: the published release v1.0.0 remains ai-1.0, and the
 repository's current configuration is an unpromoted candidate. After these runs the candidate was changed
 again (ai-1.2, decision D-33: sentences that do not answer the question are left out, two validator rules were
-corrected, GDELT retries wait longer). **ai-1.2 has been tested only with unit and pipeline tests on the simulated
-model; no live run has measured it**, and the numbers in the table are for ai-1.0 and ai-1.1 (branch
-`ai-1.1-candidate` reproduces the latter). Recorded spend is token counts times list prices and has not been reconciled with the provider
+corrected, GDELT retries wait longer). The numbers in the table are for ai-1.0 and ai-1.1 (branch `ai-1.1-candidate` reproduces the latter). ai-1.2 was
+run once on eight fresh requests (run 46273754587): 25 of 26 cited sentences fully supported (interval 0.75 to
+1.00), 26 of 26 relevant, 0 invented citations, but **5 of 8 briefs had no finding**. That is too few sentences to
+show the 90% target, the release gate was not rerun, and no person has scored the sentences, so ai-1.2 is not
+promoted either (section 10 of the results page). Recorded spend is token counts times list prices and has not been reconciled with the provider
 invoice. Every number, the Egypt/IMF trace and the open human checks are in
 [`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
 `eval/results/live_test_run1/`.

@@ -128,3 +128,27 @@ Changes made on 29 November after the reserve run, decision D-33 in `docs/deviat
 What is not known: whether ai-1.2 raises relevance or keeps support at the level of the reserve run. No live
 request has been run on it. All 28 frozen requests have been used at least once, so a fair test needs newly
 drawn requests, run once, and scored by two people as well as the judge.
+
+## 10. One live run of ai-1.2 on eight fresh requests (run 46273754587, 29 November)
+
+The eight requests are in `eval/sets/fresh.csv`. They were written (not drawn at random from a pool, because all 28
+drawn requests had been used) and frozen in the manifest before the run. The run was made once. All labels are the
+automated judge's (Claude Opus 5.5); no person has scored these sentences.
+
+| Measure | Result |
+|---|---|
+| Briefs delivered | 8 of 8, **5 of them with no finding** (each names the unanswered question under "Evidence gaps") |
+| Cited sentences fully supported | 25 of 26 = 96.2% (bootstrap 95% interval 0.75 to 1.00) |
+| Relevant to the question | 26 of 26 |
+| Useful sentences per brief | 3.12 (19 of the 26 sentences come from one brief, FS01) |
+| Invented citations | 0 |
+| Sentences left out as not an answer | 8 (6 publication date only, 2 repeats); 1 more removed as unsupported, which the judge labels partly supported |
+| Seeded errors caught | 160 of 160, 7.1% of correct sentences wrongly blocked |
+| GDELT | 7 of 14 calls still refused after the longer waits and the second pass |
+| Recorded spend | US$1.08 (pipeline and seeded test 0.66, judge 0.32, baseline relevance 0.11); not reconciled with the invoice |
+
+What it shows: on these requests the sentences that reached a brief were on the question, and support stayed high.
+What it does not show: the 90% target with a lower bound of 85% (26 sentences, three briefs, interval down to 0.75);
+that briefs are usually non-empty (5 of 8 were empty: the feeds held little on those topics and GDELT refused half
+the queries); or what human scorers would say. The release gate was not rerun, so ai-1.2 is still not promoted.
+The empty briefs are the main open weakness: coverage of sources, not the checking, now limits usefulness.
