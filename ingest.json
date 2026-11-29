@@ -1,0 +1,32 @@
+[
+ {
+  "source": "BBC News - Middle East",
+  "ok": true,
+  "fetched": 27,
+  "new": 27
+ },
+ {
+  "source": "Al Jazeera English",
+  "ok": true,
+  "fetched": 25,
+  "new": 25
+ },
+ {
+  "source": "GDELT: Gulf airlines",
+  "ok": true,
+  "fetched": 35,
+  "new": 35
+ },
+ {
+  "source": "GDELT: Oil prices and OPEC+ output decisions",
+  "ok": true,
+  "fetched": 250,
+  "new": 249
+ },
+ {
+  "source": "GDELT: India-Pakistan relations",
+  "ok": true,
+  "fetched": 104,
+  "new": 103
+ }
+]

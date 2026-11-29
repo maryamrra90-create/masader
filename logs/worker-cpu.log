@@ -1,0 +1,277 @@
+ 
+ -------------- cpu@runnervm0j63q v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-7.0.0-1020-azure-x86_64-with-glibc2.39 2026-11-29 16:40:19
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         masader:0x7f84a65a6270
+- ** ---------- .> transport:   redis://:**@localhost:6379/0
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 3 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> cpu              exchange=cpu(direct) key=cpu
+                .> ingest           exchange=ingest(direct) key=ingest
+
+[tasks]
+  . masader.ingest.fixture
+  . masader.ingest.gdelt
+  . masader.ingest.rss
+  . masader.ingest.worldbank
+  . masader.ops.reaper
+  . masader.ops.retention
+  . masader.stage.collect
+  . masader.stage.dedup
+  . masader.stage.extract
+  . masader.stage.label
+  . masader.stage.render
+  . masader.stage.validate
+  . masader.stage.verify
+  . masader.stage.write
+
+[2026-11-29 16:40:19,520: INFO/MainProcess] Connected to redis://:**@localhost:6379/0
+[2026-11-29 16:40:19,529: INFO/MainProcess] mingle: searching for neighbors
+[2026-11-29 16:40:20,548: INFO/MainProcess] mingle: all alone
+[2026-11-29 16:40:20,566: INFO/MainProcess] cpu@runnervm0j63q ready.
+[2026-11-29 16:40:24,207: INFO/MainProcess] Task masader.ops.reaper[350b918b-64fa-44db-bfb6-36c4f53bac05] received
+[2026-11-29 16:40:24,227: INFO/ForkPoolWorker-1] Task masader.ops.reaper[350b918b-64fa-44db-bfb6-36c4f53bac05] succeeded in 0.018668430000005287s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:29,198: INFO/MainProcess] Task masader.ops.reaper[2c7424b5-9933-4ffe-ae14-628b89a7cabb] received
+[2026-11-29 16:40:29,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[2c7424b5-9933-4ffe-ae14-628b89a7cabb] succeeded in 0.004050853999999049s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:34,201: INFO/MainProcess] Task masader.ops.reaper[fc1680df-56c4-4112-a3a7-61f59c3ea25e] received
+[2026-11-29 16:40:34,206: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fc1680df-56c4-4112-a3a7-61f59c3ea25e] succeeded in 0.0035560449999962884s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:39,198: INFO/MainProcess] Task masader.ops.reaper[3733afae-7b24-41a5-9310-79ca45ecb1f0] received
+[2026-11-29 16:40:39,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[3733afae-7b24-41a5-9310-79ca45ecb1f0] succeeded in 0.002259148999996796s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:44,198: INFO/MainProcess] Task masader.ops.reaper[fcc2a235-ac62-49eb-b222-5d38e6948929] received
+[2026-11-29 16:40:44,200: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fcc2a235-ac62-49eb-b222-5d38e6948929] succeeded in 0.0017915640000012445s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:49,198: INFO/MainProcess] Task masader.ops.reaper[36b50fe6-c811-43ec-b2ef-96e35c2e5f89] received
+[2026-11-29 16:40:49,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[36b50fe6-c811-43ec-b2ef-96e35c2e5f89] succeeded in 0.0018075969999955532s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:54,198: INFO/MainProcess] Task masader.ops.reaper[aa36bf83-da0a-41ec-8d38-5552ca64fa50] received
+[2026-11-29 16:40:54,200: INFO/ForkPoolWorker-1] Task masader.ops.reaper[aa36bf83-da0a-41ec-8d38-5552ca64fa50] succeeded in 0.0017560990000049514s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:40:59,198: INFO/MainProcess] Task masader.ops.reaper[210f16cf-dbd0-435c-9473-abef168b9d90] received
+[2026-11-29 16:40:59,200: INFO/ForkPoolWorker-1] Task masader.ops.reaper[210f16cf-dbd0-435c-9473-abef168b9d90] succeeded in 0.0017737820000007787s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:04,198: INFO/MainProcess] Task masader.ops.reaper[c659f742-52e5-4122-bf31-13023310494e] received
+[2026-11-29 16:41:04,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[c659f742-52e5-4122-bf31-13023310494e] succeeded in 0.0018507049999954006s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:09,198: INFO/MainProcess] Task masader.ops.reaper[e706f0f7-61a5-4040-871f-d28edc1892b6] received
+[2026-11-29 16:41:09,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[e706f0f7-61a5-4040-871f-d28edc1892b6] succeeded in 0.00181928599999992s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:14,198: INFO/MainProcess] Task masader.ops.reaper[164c141b-940d-471a-9706-270142257ef9] received
+[2026-11-29 16:41:14,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[164c141b-940d-471a-9706-270142257ef9] succeeded in 0.002307611999981418s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:19,198: INFO/MainProcess] Task masader.ops.reaper[e068d980-047b-4513-9d70-647b55ed7715] received
+[2026-11-29 16:41:19,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[e068d980-047b-4513-9d70-647b55ed7715] succeeded in 0.0023666419999983646s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:24,198: INFO/MainProcess] Task masader.ops.reaper[a00b1410-e6d9-460b-b14b-fe6d723f94b9] received
+[2026-11-29 16:41:24,200: INFO/ForkPoolWorker-1] Task masader.ops.reaper[a00b1410-e6d9-460b-b14b-fe6d723f94b9] succeeded in 0.0015592299999980241s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:29,198: INFO/MainProcess] Task masader.ops.reaper[4f2598f5-7bc9-484e-a58e-aafcb8f360bb] received
+[2026-11-29 16:41:29,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[4f2598f5-7bc9-484e-a58e-aafcb8f360bb] succeeded in 0.0016593870000178867s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:34,198: INFO/MainProcess] Task masader.ops.reaper[6a8f6ba7-1d3a-4343-a937-d9e71bb884dd] received
+[2026-11-29 16:41:34,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[6a8f6ba7-1d3a-4343-a937-d9e71bb884dd] succeeded in 0.0016402720000030513s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:39,198: INFO/MainProcess] Task masader.ops.reaper[2b0d5a31-24b6-44ef-a3c5-556a81ab307d] received
+[2026-11-29 16:41:39,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[2b0d5a31-24b6-44ef-a3c5-556a81ab307d] succeeded in 0.0015489409999815962s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:44,199: INFO/MainProcess] Task masader.ops.reaper[d41e64a0-d825-4dc0-8e08-a16fefb027f9] received
+[2026-11-29 16:41:44,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[d41e64a0-d825-4dc0-8e08-a16fefb027f9] succeeded in 0.0015883630000246285s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:49,198: INFO/MainProcess] Task masader.ops.reaper[2793601e-cf7a-4599-96a8-961803f9aa36] received
+[2026-11-29 16:41:49,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[2793601e-cf7a-4599-96a8-961803f9aa36] succeeded in 0.001548310000003994s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:54,198: INFO/MainProcess] Task masader.ops.reaper[87e5d6ed-51e7-43af-8abd-b4f0d00f9f00] received
+[2026-11-29 16:41:54,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[87e5d6ed-51e7-43af-8abd-b4f0d00f9f00] succeeded in 0.0015356639999879462s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:41:59,199: INFO/MainProcess] Task masader.ops.reaper[5377e246-d10a-46ee-bc2c-7fc470dc495b] received
+[2026-11-29 16:41:59,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[5377e246-d10a-46ee-bc2c-7fc470dc495b] succeeded in 0.0015408360000037646s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:04,199: INFO/MainProcess] Task masader.ops.reaper[dcbc1a79-d211-4b7b-ad40-d137c0a3f014] received
+[2026-11-29 16:42:04,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[dcbc1a79-d211-4b7b-ad40-d137c0a3f014] succeeded in 0.0015770619999955215s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:09,199: INFO/MainProcess] Task masader.ops.reaper[9b2b4750-5004-43f5-8c0a-3a2a19868a95] received
+[2026-11-29 16:42:09,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[9b2b4750-5004-43f5-8c0a-3a2a19868a95] succeeded in 0.0016051560000107656s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:14,199: INFO/MainProcess] Task masader.ops.reaper[6abe11c2-607f-41f8-8c89-05c69dbb09a5] received
+[2026-11-29 16:42:14,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[6abe11c2-607f-41f8-8c89-05c69dbb09a5] succeeded in 0.0011243980000017473s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:19,199: INFO/MainProcess] Task masader.ops.reaper[6cb2c40d-1f79-433d-b89a-772e7a59e0f6] received
+[2026-11-29 16:42:19,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[6cb2c40d-1f79-433d-b89a-772e7a59e0f6] succeeded in 0.0010539740000012898s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:24,199: INFO/MainProcess] Task masader.ops.reaper[4bd4c64b-25ad-4ae9-be10-b40fdd7f158d] received
+[2026-11-29 16:42:24,200: INFO/ForkPoolWorker-1] Task masader.ops.reaper[4bd4c64b-25ad-4ae9-be10-b40fdd7f158d] succeeded in 0.0010189790000083576s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:29,200: INFO/MainProcess] Task masader.ops.reaper[263d5890-a095-4975-971a-e278da9201c2] received
+[2026-11-29 16:42:29,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[263d5890-a095-4975-971a-e278da9201c2] succeeded in 0.001047532999990608s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:34,199: INFO/MainProcess] Task masader.ops.reaper[f5a2a6cc-7ff0-4248-9b13-533e144d85bd] received
+[2026-11-29 16:42:34,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[f5a2a6cc-7ff0-4248-9b13-533e144d85bd] succeeded in 0.0011492170000053648s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:39,199: INFO/MainProcess] Task masader.ops.reaper[6ecb589f-5031-4365-9f91-31a3fea2695b] received
+[2026-11-29 16:42:39,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[6ecb589f-5031-4365-9f91-31a3fea2695b] succeeded in 0.0011543219999907706s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:44,199: INFO/MainProcess] Task masader.ops.reaper[162b5db6-9682-4263-a2a7-bceeba8d9b00] received
+[2026-11-29 16:42:44,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[162b5db6-9682-4263-a2a7-bceeba8d9b00] succeeded in 0.0013090710000085437s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:49,200: INFO/MainProcess] Task masader.ops.reaper[f20cffc0-04dc-4ac2-9cd8-30bb058b8a10] received
+[2026-11-29 16:42:49,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[f20cffc0-04dc-4ac2-9cd8-30bb058b8a10] succeeded in 0.0015044470000020738s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:49,233: INFO/MainProcess] Task masader.stage.collect[d0cd8b49-fb4f-4385-b892-03f25c854edc] received
+[2026-11-29 16:42:49,277: INFO/ForkPoolWorker-1] Task masader.stage.collect[d0cd8b49-fb4f-4385-b892-03f25c854edc] succeeded in 0.042837757999990345s: 'rep_g9zm3fv5zyeu'
+[2026-11-29 16:42:49,277: INFO/MainProcess] Task masader.stage.dedup[1cab9e7b-552a-480e-8a7c-4291c1aec72d] received
+[2026-11-29 16:42:49,291: INFO/ForkPoolWorker-1] Task masader.stage.dedup[1cab9e7b-552a-480e-8a7c-4291c1aec72d] succeeded in 0.013078726999992796s: 'rep_g9zm3fv5zyeu'
+[2026-11-29 16:42:54,199: INFO/MainProcess] Task masader.ops.reaper[5ba4cef9-9065-41b0-a54b-1daabc1882b9] received
+[2026-11-29 16:42:54,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[5ba4cef9-9065-41b0-a54b-1daabc1882b9] succeeded in 0.0011509659999831001s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:42:59,199: INFO/MainProcess] Task masader.ops.reaper[fa755f01-4747-4912-bc7f-55e7fc930a53] received
+[2026-11-29 16:42:59,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fa755f01-4747-4912-bc7f-55e7fc930a53] succeeded in 0.0012173290000134784s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:00,933: INFO/MainProcess] Task masader.stage.label[cbfa0f7b-77f9-41b8-b134-25d940ccb3f8] received
+[2026-11-29 16:43:00,945: INFO/ForkPoolWorker-1] Task masader.stage.label[cbfa0f7b-77f9-41b8-b134-25d940ccb3f8] succeeded in 0.011301946999992651s: 'rep_g9zm3fv5zyeu'
+[2026-11-29 16:43:04,199: INFO/MainProcess] Task masader.ops.reaper[0150fb9c-54f4-42b3-9be2-09bfba16ecfc] received
+[2026-11-29 16:43:04,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[0150fb9c-54f4-42b3-9be2-09bfba16ecfc] succeeded in 0.0012124600000049668s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:09,199: INFO/MainProcess] Task masader.ops.reaper[fccc8aaa-9716-42ab-96fd-da7e024e6e83] received
+[2026-11-29 16:43:09,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fccc8aaa-9716-42ab-96fd-da7e024e6e83] succeeded in 0.0010768369999993865s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:10,293: INFO/MainProcess] Task masader.stage.render[12368bc0-229e-4d16-ac42-a19dba76f966] received
+[2026-11-29 16:43:10,337: INFO/ForkPoolWorker-1] Task masader.stage.render[12368bc0-229e-4d16-ac42-a19dba76f966] succeeded in 0.043141652999992175s: 'rep_g9zm3fv5zyeu'
+[2026-11-29 16:43:14,199: INFO/MainProcess] Task masader.ops.reaper[a5394219-909c-43b0-b1e1-d1f4c1e7ee49] received
+[2026-11-29 16:43:14,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[a5394219-909c-43b0-b1e1-d1f4c1e7ee49] succeeded in 0.0013764230000106181s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:19,200: INFO/MainProcess] Task masader.ops.reaper[adebb6c2-3d6d-4afd-8c0e-65d78616de7b] received
+[2026-11-29 16:43:19,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[adebb6c2-3d6d-4afd-8c0e-65d78616de7b] succeeded in 0.00127145900000869s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:24,200: INFO/MainProcess] Task masader.ops.reaper[30d1d435-5361-4538-a43c-fb5a7f99d21c] received
+[2026-11-29 16:43:24,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[30d1d435-5361-4538-a43c-fb5a7f99d21c] succeeded in 0.0012794169999779115s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:29,199: INFO/MainProcess] Task masader.ops.reaper[14872e39-7dfc-43d3-97ba-01a7e0295e4a] received
+[2026-11-29 16:43:29,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[14872e39-7dfc-43d3-97ba-01a7e0295e4a] succeeded in 0.00118219399996633s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:34,200: INFO/MainProcess] Task masader.ops.reaper[22ed3219-9259-4f17-9e9e-c8877a527485] received
+[2026-11-29 16:43:34,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[22ed3219-9259-4f17-9e9e-c8877a527485] succeeded in 0.0012131519999911689s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:39,199: INFO/MainProcess] Task masader.ops.reaper[ad4031a7-0f78-49c6-83f5-79bd258332fa] received
+[2026-11-29 16:43:39,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[ad4031a7-0f78-49c6-83f5-79bd258332fa] succeeded in 0.0010928859999808083s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:44,200: INFO/MainProcess] Task masader.ops.reaper[c82f0d1f-d4df-4780-8a9b-18c13d20b9dc] received
+[2026-11-29 16:43:44,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[c82f0d1f-d4df-4780-8a9b-18c13d20b9dc] succeeded in 0.0011179029999652812s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:46,092: INFO/MainProcess] Task masader.stage.collect[f67252cf-b78c-439c-9aa8-9970f3d4c2b5] received
+[2026-11-29 16:43:46,115: INFO/ForkPoolWorker-1] Task masader.stage.collect[f67252cf-b78c-439c-9aa8-9970f3d4c2b5] succeeded in 0.0219822970000223s: 'rep_bsa6dbrmaq5y'
+[2026-11-29 16:43:46,120: INFO/MainProcess] Task masader.stage.dedup[87a061a2-d0fd-46d9-bf53-59f5c12249cd] received
+[2026-11-29 16:43:46,129: INFO/ForkPoolWorker-1] Task masader.stage.dedup[87a061a2-d0fd-46d9-bf53-59f5c12249cd] succeeded in 0.008398747999990519s: 'rep_bsa6dbrmaq5y'
+[2026-11-29 16:43:49,200: INFO/MainProcess] Task masader.ops.reaper[11b5c111-6e71-4542-8240-0abce6d906bc] received
+[2026-11-29 16:43:49,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[11b5c111-6e71-4542-8240-0abce6d906bc] succeeded in 0.0012260449999530465s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:54,200: INFO/MainProcess] Task masader.ops.reaper[e7fd36fb-ed78-42f3-a30e-4d0d6cc4d179] received
+[2026-11-29 16:43:54,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[e7fd36fb-ed78-42f3-a30e-4d0d6cc4d179] succeeded in 0.0011010009999949943s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:43:59,200: INFO/MainProcess] Task masader.ops.reaper[fa96a964-11a9-442e-9288-fb0552364aa1] received
+[2026-11-29 16:43:59,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fa96a964-11a9-442e-9288-fb0552364aa1] succeeded in 0.0010900399999513866s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:01,145: INFO/MainProcess] Task masader.stage.label[6a5f54a6-104d-404f-bc7b-8921c8f1f2ad] received
+[2026-11-29 16:44:01,174: INFO/ForkPoolWorker-1] Task masader.stage.label[6a5f54a6-104d-404f-bc7b-8921c8f1f2ad] succeeded in 0.028289180999991004s: 'rep_bsa6dbrmaq5y'
+[2026-11-29 16:44:04,200: INFO/MainProcess] Task masader.ops.reaper[b8b9caa9-805a-4899-8a04-2b39872137ec] received
+[2026-11-29 16:44:04,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[b8b9caa9-805a-4899-8a04-2b39872137ec] succeeded in 0.0014381230000140022s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:09,200: INFO/MainProcess] Task masader.ops.reaper[33b67bb9-8214-414f-907c-2f814c7345a6] received
+[2026-11-29 16:44:09,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[33b67bb9-8214-414f-907c-2f814c7345a6] succeeded in 0.0014696719999847119s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:14,200: INFO/MainProcess] Task masader.ops.reaper[4c27381b-5da5-472c-bcdb-bed38f635ea9] received
+[2026-11-29 16:44:14,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[4c27381b-5da5-472c-bcdb-bed38f635ea9] succeeded in 0.0011160499999505191s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:19,200: INFO/MainProcess] Task masader.ops.reaper[55edbb9f-27e8-41ed-968c-e0d8f177256c] received
+[2026-11-29 16:44:19,201: INFO/ForkPoolWorker-1] Task masader.ops.reaper[55edbb9f-27e8-41ed-968c-e0d8f177256c] succeeded in 0.0011129939999818816s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:24,200: INFO/MainProcess] Task masader.ops.reaper[931f0ce3-c393-431b-b4c0-9da985f66ec6] received
+[2026-11-29 16:44:24,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[931f0ce3-c393-431b-b4c0-9da985f66ec6] succeeded in 0.0011493519999703494s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:29,200: INFO/MainProcess] Task masader.ops.reaper[a86dae7d-5093-43a3-b8f0-d4fa85127182] received
+[2026-11-29 16:44:29,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[a86dae7d-5093-43a3-b8f0-d4fa85127182] succeeded in 0.0011612339999942378s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:34,200: INFO/MainProcess] Task masader.ops.reaper[05df7a6c-1910-4290-bb1b-933849d87760] received
+[2026-11-29 16:44:34,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[05df7a6c-1910-4290-bb1b-933849d87760] succeeded in 0.0013572909999766125s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:39,176: INFO/MainProcess] Task masader.stage.render[7a59126b-bdfc-406e-a98c-fe73624cad96] received
+[2026-11-29 16:44:39,200: INFO/ForkPoolWorker-1] Task masader.stage.render[7a59126b-bdfc-406e-a98c-fe73624cad96] succeeded in 0.02378640599999926s: 'rep_bsa6dbrmaq5y'
+[2026-11-29 16:44:39,200: INFO/MainProcess] Task masader.ops.reaper[cc9236b5-50cd-4931-b90f-548c1d0deebb] received
+[2026-11-29 16:44:39,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[cc9236b5-50cd-4931-b90f-548c1d0deebb] succeeded in 0.0010378599999967264s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:44,200: INFO/MainProcess] Task masader.ops.reaper[effbb2a0-4bbe-487e-9e1d-5d2df253ce76] received
+[2026-11-29 16:44:44,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[effbb2a0-4bbe-487e-9e1d-5d2df253ce76] succeeded in 0.0011499680000497392s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:49,200: INFO/MainProcess] Task masader.ops.reaper[90e2ae85-4285-4daa-b3e3-38331fabee9a] received
+[2026-11-29 16:44:49,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[90e2ae85-4285-4daa-b3e3-38331fabee9a] succeeded in 0.001101573000028111s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:54,200: INFO/MainProcess] Task masader.ops.reaper[f041a7bc-15b3-4d9c-b882-af8a09a6b881] received
+[2026-11-29 16:44:54,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[f041a7bc-15b3-4d9c-b882-af8a09a6b881] succeeded in 0.0010798819999990883s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:44:59,200: INFO/MainProcess] Task masader.ops.reaper[9008d8ad-00ea-4ea2-a2ea-7d7791d09c30] received
+[2026-11-29 16:44:59,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[9008d8ad-00ea-4ea2-a2ea-7d7791d09c30] succeeded in 0.0011561759999949572s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:04,200: INFO/MainProcess] Task masader.ops.reaper[7230a4f0-0a96-4d48-a9e8-369d10a0ef2a] received
+[2026-11-29 16:45:04,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[7230a4f0-0a96-4d48-a9e8-369d10a0ef2a] succeeded in 0.0011050390000377774s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:09,200: INFO/MainProcess] Task masader.ops.reaper[d98a9d96-85c9-4b07-b1b2-2ccba75b0227] received
+[2026-11-29 16:45:09,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[d98a9d96-85c9-4b07-b1b2-2ccba75b0227] succeeded in 0.0011253769999939323s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:13,960: INFO/MainProcess] Task masader.stage.collect[32836f8e-e1bc-457a-8fa8-84b14c533c07] received
+[2026-11-29 16:45:13,986: INFO/ForkPoolWorker-1] Task masader.stage.collect[32836f8e-e1bc-457a-8fa8-84b14c533c07] succeeded in 0.024790547000009155s: 'rep_z4r32in8qini'
+[2026-11-29 16:45:13,989: INFO/MainProcess] Task masader.stage.dedup[8a3e7761-a9c6-4d4e-a291-a670fe405f49] received
+[2026-11-29 16:45:13,998: INFO/ForkPoolWorker-1] Task masader.stage.dedup[8a3e7761-a9c6-4d4e-a291-a670fe405f49] succeeded in 0.007760140000016236s: 'rep_z4r32in8qini'
+[2026-11-29 16:45:14,201: INFO/MainProcess] Task masader.ops.reaper[986bde4b-5ed6-462a-a4c8-c62071dc1ef7] received
+[2026-11-29 16:45:14,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[986bde4b-5ed6-462a-a4c8-c62071dc1ef7] succeeded in 0.0013048829999888767s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:19,200: INFO/MainProcess] Task masader.ops.reaper[64d27c5b-7c2f-40fd-8801-d9337a78ad8d] received
+[2026-11-29 16:45:19,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[64d27c5b-7c2f-40fd-8801-d9337a78ad8d] succeeded in 0.0011758119999853989s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:20,812: INFO/MainProcess] Task masader.stage.label[959e99ad-9645-4b94-a3dd-81867294c9c3] received
+[2026-11-29 16:45:20,826: INFO/ForkPoolWorker-1] Task masader.stage.label[959e99ad-9645-4b94-a3dd-81867294c9c3] succeeded in 0.013478319000000738s: 'rep_z4r32in8qini'
+[2026-11-29 16:45:24,200: INFO/MainProcess] Task masader.ops.reaper[29b25f9a-da0c-4f7c-b1ac-1262e24e2207] received
+[2026-11-29 16:45:24,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[29b25f9a-da0c-4f7c-b1ac-1262e24e2207] succeeded in 0.0011451440000200819s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:27,510: INFO/MainProcess] Task masader.stage.render[ab85d303-79e5-490d-b97c-22362b380d5f] received
+[2026-11-29 16:45:27,529: INFO/ForkPoolWorker-1] Task masader.stage.render[ab85d303-79e5-490d-b97c-22362b380d5f] succeeded in 0.018972331999975722s: 'rep_z4r32in8qini'
+[2026-11-29 16:45:29,200: INFO/MainProcess] Task masader.ops.reaper[222b1430-0dfb-472e-a91a-439b81047e17] received
+[2026-11-29 16:45:29,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[222b1430-0dfb-472e-a91a-439b81047e17] succeeded in 0.001101512999980514s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:34,200: INFO/MainProcess] Task masader.ops.reaper[57435b35-5e21-4ab9-b09f-902162ea0944] received
+[2026-11-29 16:45:34,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[57435b35-5e21-4ab9-b09f-902162ea0944] succeeded in 0.0010920240000018566s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:39,201: INFO/MainProcess] Task masader.ops.reaper[253532e7-bd51-4b36-8bbd-3569ff917f87] received
+[2026-11-29 16:45:39,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[253532e7-bd51-4b36-8bbd-3569ff917f87] succeeded in 0.0011575470000479982s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:44,200: INFO/MainProcess] Task masader.ops.reaper[ba13e576-01e3-4a0a-8511-59bdf42afe42] received
+[2026-11-29 16:45:44,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[ba13e576-01e3-4a0a-8511-59bdf42afe42] succeeded in 0.0011179440000432805s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:49,200: INFO/MainProcess] Task masader.ops.reaper[89c94e86-0f6d-4d36-9b20-79e49d314eaa] received
+[2026-11-29 16:45:49,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[89c94e86-0f6d-4d36-9b20-79e49d314eaa] succeeded in 0.0010691919999885613s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:54,201: INFO/MainProcess] Task masader.ops.reaper[3c99e8c9-581a-4874-a82f-5b6867134a0d] received
+[2026-11-29 16:45:54,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[3c99e8c9-581a-4874-a82f-5b6867134a0d] succeeded in 0.0013970659999813506s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:45:59,200: INFO/MainProcess] Task masader.ops.reaper[2de9d0c5-cd91-4962-a829-5c5dd426e26a] received
+[2026-11-29 16:45:59,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[2de9d0c5-cd91-4962-a829-5c5dd426e26a] succeeded in 0.001172725999992963s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:04,201: INFO/MainProcess] Task masader.ops.reaper[78f8c77a-7376-4172-ae57-1f2f74dec21c] received
+[2026-11-29 16:46:04,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[78f8c77a-7376-4172-ae57-1f2f74dec21c] succeeded in 0.002170954999996866s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:09,200: INFO/MainProcess] Task masader.ops.reaper[c3c0dad0-3d18-4f74-8e53-1d79bd916c63] received
+[2026-11-29 16:46:09,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[c3c0dad0-3d18-4f74-8e53-1d79bd916c63] succeeded in 0.0021183069999892723s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:14,201: INFO/MainProcess] Task masader.ops.reaper[306bc92e-0c6f-4c24-a373-87a9cf29a695] received
+[2026-11-29 16:46:14,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[306bc92e-0c6f-4c24-a373-87a9cf29a695] succeeded in 0.0011184950000142635s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:19,201: INFO/MainProcess] Task masader.ops.reaper[fdb45bf9-f99d-4bef-acc9-e8f3c65c58b6] received
+[2026-11-29 16:46:19,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[fdb45bf9-f99d-4bef-acc9-e8f3c65c58b6] succeeded in 0.0012068809999732366s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:24,201: INFO/MainProcess] Task masader.ops.reaper[35a9eefc-e886-4501-aaf6-2f6fc419758c] received
+[2026-11-29 16:46:24,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[35a9eefc-e886-4501-aaf6-2f6fc419758c] succeeded in 0.0012165979999849696s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:29,201: INFO/MainProcess] Task masader.ops.reaper[35699ab5-1115-4748-aef1-c261df7e93f2] received
+[2026-11-29 16:46:29,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[35699ab5-1115-4748-aef1-c261df7e93f2] succeeded in 0.0011402490000023136s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:34,201: INFO/MainProcess] Task masader.ops.reaper[d616d44c-79c8-4f94-82fa-9e303c42af85] received
+[2026-11-29 16:46:34,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[d616d44c-79c8-4f94-82fa-9e303c42af85] succeeded in 0.0011408560000063517s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:39,201: INFO/MainProcess] Task masader.ops.reaper[3c093a2d-0726-42af-9be2-2908e060943d] received
+[2026-11-29 16:46:39,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[3c093a2d-0726-42af-9be2-2908e060943d] succeeded in 0.0011130440000215458s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:44,201: INFO/MainProcess] Task masader.ops.reaper[77ea6f60-df5b-4cbc-8ce7-eac0aaa80000] received
+[2026-11-29 16:46:44,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[77ea6f60-df5b-4cbc-8ce7-eac0aaa80000] succeeded in 0.0011108699999908822s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:49,201: INFO/MainProcess] Task masader.ops.reaper[5a5d4dae-e1d1-4007-91f6-c7db6697c695] received
+[2026-11-29 16:46:49,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[5a5d4dae-e1d1-4007-91f6-c7db6697c695] succeeded in 0.0010707149999689136s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:54,201: INFO/MainProcess] Task masader.ops.reaper[72e8f317-ca26-4327-859c-fdfd61689243] received
+[2026-11-29 16:46:54,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[72e8f317-ca26-4327-859c-fdfd61689243] succeeded in 0.0011204380000435776s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:46:59,201: INFO/MainProcess] Task masader.ops.reaper[d3a974be-03c6-40e2-912e-1365b024f695] received
+[2026-11-29 16:46:59,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[d3a974be-03c6-40e2-912e-1365b024f695] succeeded in 0.0011553140000160056s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:04,201: INFO/MainProcess] Task masader.ops.reaper[10564e98-def4-469a-9cfe-5bfbc441b8a6] received
+[2026-11-29 16:47:04,202: INFO/ForkPoolWorker-1] Task masader.ops.reaper[10564e98-def4-469a-9cfe-5bfbc441b8a6] succeeded in 0.0010957420000181628s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:05,102: INFO/MainProcess] Task masader.stage.collect[58665225-2857-46ea-9777-5648d30b7d52] received
+[2026-11-29 16:47:05,129: INFO/ForkPoolWorker-1] Task masader.stage.collect[58665225-2857-46ea-9777-5648d30b7d52] succeeded in 0.02559430999997403s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:47:05,130: INFO/MainProcess] Task masader.stage.dedup[d37a474c-6625-45a3-a46c-1ef25545e313] received
+[2026-11-29 16:47:05,137: INFO/ForkPoolWorker-1] Task masader.stage.dedup[d37a474c-6625-45a3-a46c-1ef25545e313] succeeded in 0.006588218999979745s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:47:09,201: INFO/MainProcess] Task masader.ops.reaper[b24a9f48-4739-4216-832d-448c5dc4e65a] received
+[2026-11-29 16:47:09,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[b24a9f48-4739-4216-832d-448c5dc4e65a] succeeded in 0.0012211270000079821s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:10,648: INFO/MainProcess] missed heartbeat from llm@runnervm0j63q
+[2026-11-29 16:47:10,786: INFO/MainProcess] sync with llm@runnervm0j63q
+[2026-11-29 16:47:14,201: INFO/MainProcess] Task masader.ops.reaper[2a1136a6-d6ae-4858-b368-3f0bf742eb57] received
+[2026-11-29 16:47:14,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[2a1136a6-d6ae-4858-b368-3f0bf742eb57] succeeded in 0.0012127420000069833s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:19,201: INFO/MainProcess] Task masader.ops.reaper[17bc3305-370c-4823-8dc1-fce9a3587827] received
+[2026-11-29 16:47:19,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[17bc3305-370c-4823-8dc1-fce9a3587827] succeeded in 0.0011556640000094376s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:24,201: INFO/MainProcess] Task masader.ops.reaper[e37ce698-481f-4a51-aa0e-5b9163d42a4d] received
+[2026-11-29 16:47:24,203: INFO/ForkPoolWorker-1] Task masader.ops.reaper[e37ce698-481f-4a51-aa0e-5b9163d42a4d] succeeded in 0.0011882460000265382s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:29,201: INFO/MainProcess] Task masader.ops.reaper[ece03396-e18d-4abf-bf8e-e777018a4307] received
+[2026-11-29 16:47:29,204: INFO/ForkPoolWorker-1] Task masader.ops.reaper[ece03396-e18d-4abf-bf8e-e777018a4307] succeeded in 0.0017124269999726494s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:34,201: INFO/MainProcess] Task masader.ops.reaper[28606445-9acd-48e8-8fa2-124965ffcb76] received
+[2026-11-29 16:47:34,227: INFO/ForkPoolWorker-4] Task masader.ops.reaper[28606445-9acd-48e8-8fa2-124965ffcb76] succeeded in 0.024039094000045225s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:39,201: INFO/MainProcess] Task masader.ops.reaper[33439828-6b8b-412b-81b9-71d8429a95ed] received
+[2026-11-29 16:47:39,206: INFO/ForkPoolWorker-4] Task masader.ops.reaper[33439828-6b8b-412b-81b9-71d8429a95ed] succeeded in 0.004287409999960801s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:44,201: INFO/MainProcess] Task masader.ops.reaper[81507aaa-5084-4c9b-a278-d0cb7161aca0] received
+[2026-11-29 16:47:44,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[81507aaa-5084-4c9b-a278-d0cb7161aca0] succeeded in 0.001851477999935014s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:49,201: INFO/MainProcess] Task masader.ops.reaper[273febba-9056-4b96-a1f4-6c9297dcd508] received
+[2026-11-29 16:47:49,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[273febba-9056-4b96-a1f4-6c9297dcd508] succeeded in 0.0019151170000668571s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:54,201: INFO/MainProcess] Task masader.ops.reaper[a3551e6b-46d1-4edd-a8f8-342c3a7a64b4] received
+[2026-11-29 16:47:54,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[a3551e6b-46d1-4edd-a8f8-342c3a7a64b4] succeeded in 0.0018033170000535392s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:47:59,201: INFO/MainProcess] Task masader.ops.reaper[acfa23b5-386f-422b-8a3d-df8131b30eb3] received
+[2026-11-29 16:47:59,203: INFO/ForkPoolWorker-4] Task masader.ops.reaper[acfa23b5-386f-422b-8a3d-df8131b30eb3] succeeded in 0.001757522000048084s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:04,202: INFO/MainProcess] Task masader.ops.reaper[236af8cd-6d09-4057-ae5b-9dceb5c39f99] received
+[2026-11-29 16:48:04,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[236af8cd-6d09-4057-ae5b-9dceb5c39f99] succeeded in 0.001908830000047601s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:09,201: INFO/MainProcess] Task masader.ops.reaper[be63b41e-939b-45fd-afcf-aec40dd9c87a] received
+[2026-11-29 16:48:09,238: WARNING/ForkPoolWorker-4] reaper: {'lost_calls': 8, 'expired': 1, 'stuck': 1, 'restart': [('rep_bbhzkxbqd4qp', 'extract'), ('rep_bbhzkxbqd4qp', 'extract')]}
+[2026-11-29 16:48:09,238: INFO/ForkPoolWorker-4] Task masader.ops.reaper[be63b41e-939b-45fd-afcf-aec40dd9c87a] succeeded in 0.03636061800000334s: {'lost_calls': 8, 'expired': 1, 'stuck': 1, 'restarted': 2}
+[2026-11-29 16:48:14,201: INFO/MainProcess] Task masader.ops.reaper[9b7e4a8b-8d06-49b7-b12d-f77b39ab7083] received
+[2026-11-29 16:48:14,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[9b7e4a8b-8d06-49b7-b12d-f77b39ab7083] succeeded in 0.0018757740000410195s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:19,038: INFO/MainProcess] Task masader.stage.label[d1642331-c18b-4fbb-a7bb-40aec3108998] received
+[2026-11-29 16:48:19,059: INFO/ForkPoolWorker-4] Task masader.stage.label[d1642331-c18b-4fbb-a7bb-40aec3108998] succeeded in 0.021169450999991568s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:48:19,201: INFO/MainProcess] Task masader.ops.reaper[38ffec1e-c935-4923-887b-9a6691e4108a] received
+[2026-11-29 16:48:19,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[38ffec1e-c935-4923-887b-9a6691e4108a] succeeded in 0.002385337999953663s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:24,201: INFO/MainProcess] Task masader.ops.reaper[fd6cd6f1-f4d7-41ac-ab0e-8a0fc2f9c977] received
+[2026-11-29 16:48:24,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[fd6cd6f1-f4d7-41ac-ab0e-8a0fc2f9c977] succeeded in 0.0019208689999459239s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:29,201: INFO/MainProcess] Task masader.ops.reaper[9f209e9b-7fda-4cb7-8032-cde274ad9bf8] received
+[2026-11-29 16:48:29,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[9f209e9b-7fda-4cb7-8032-cde274ad9bf8] succeeded in 0.001644690999910381s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:31,911: INFO/MainProcess] Task masader.stage.render[22613f61-99d6-4d57-9a11-bf930b703244] received
+[2026-11-29 16:48:31,965: INFO/ForkPoolWorker-4] Task masader.stage.render[22613f61-99d6-4d57-9a11-bf930b703244] succeeded in 0.05028621299993574s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:48:34,201: INFO/MainProcess] Task masader.ops.reaper[3eb9120c-d4c8-4ef5-a15e-07473b105beb] received
+[2026-11-29 16:48:34,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[3eb9120c-d4c8-4ef5-a15e-07473b105beb] succeeded in 0.0016388610000603876s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:39,202: INFO/MainProcess] Task masader.ops.reaper[ba03b366-7e5c-413a-ae65-60d28600db4c] received
+[2026-11-29 16:48:39,204: INFO/ForkPoolWorker-4] Task masader.ops.reaper[ba03b366-7e5c-413a-ae65-60d28600db4c] succeeded in 0.0023085709999577375s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}
+[2026-11-29 16:48:40,797: INFO/MainProcess] Task masader.stage.label[237bc902-cede-44fc-95cd-578d5675d7e6] received
+[2026-11-29 16:48:40,800: INFO/ForkPoolWorker-4] Task masader.stage.label[237bc902-cede-44fc-95cd-578d5675d7e6] succeeded in 0.0021675399999594447s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:48:40,806: INFO/MainProcess] Task masader.stage.render[9274ca92-a2d2-4357-915a-f89bc1357de8] received
+[2026-11-29 16:48:40,808: INFO/ForkPoolWorker-4] Task masader.stage.render[9274ca92-a2d2-4357-915a-f89bc1357de8] succeeded in 0.0009734540000181369s: 'rep_bbhzkxbqd4qp'
+[2026-11-29 16:48:44,202: INFO/MainProcess] Task masader.ops.reaper[e3de8a3e-a30f-4e90-9a0a-ced4bec8b083] received
+[2026-11-29 16:48:44,205: INFO/ForkPoolWorker-4] Task masader.ops.reaper[e3de8a3e-a30f-4e90-9a0a-ced4bec8b083] succeeded in 0.001887033999992127s: {'lost_calls': 0, 'expired': 0, 'stuck': 0, 'restarted': 0}

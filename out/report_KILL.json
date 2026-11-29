@@ -1,0 +1,182 @@
+{
+ "report_id": "rep_bbhzkxbqd4qp",
+ "request_id": "req_fffutgfyabn7",
+ "status": "in_review",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 2
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Gulf airlines",
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": 36,
+   "text": "Emirates was named world best airline in a ranking by Time and Statista.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "gadgetsmagazine.com.ph",
+     "tier": "C",
+     "url": "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING",
+     "first_hand": false,
+     "origin_group": 68,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "claim_id": 37,
+   "text": "A Gulf News headline states that airport upgrades and new routes are strengthening global connectivity in the UAE aviation sector.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": true,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "gulfnews.com",
+     "tier": "C",
+     "url": "https://gulfnews.com/business/aviation/uae-aviation-sector-expands-global-reach-with-airport-upgrades-and-new-routes-1.500763841",
+     "published": "2026-11-28T05:15:00Z",
+     "passage": "UAE Aviation Sector Soars : Airport Upgrades and New Routes Strengthen Global Connectivity",
+     "first_hand": true,
+     "origin_group": 60,
+     "verdict": "supports"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to gadgetsmagazine.com.ph, Emirates was named world best airline.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to gulfnews.com, a headline published on 28 November states that airport upgrades and new routes strengthen global connectivity in the UAE aviation sector.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further announcements of specific new routes, aircraft orders or earnings from Gulf carriers might clarify the headline claim about UAE aviation growth.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_bbhzkxbqd4qp.json",
+  "html": "/v1/reports/rep_bbhzkxbqd4qp.html"
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 2,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 2,
+   "low_reliability": 2
+  },
+  "simulated": false,
+  "assertions": 8,
+  "candidates": 55,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 48,
+  "items_in_window": 432,
+  "assertions_removed": 3,
+  "duplicates_grouped": 7,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 3,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 4
+ },
+ "notes": [
+  "in review: 3 of 5 assertions (60%) failed validation, more than 20%"
+ ],
+ "cost_usd": 0.0409,
+ "duration_s": 86,
+ "supersedes": null,
+ "superseded_by": null
+}

@@ -1,0 +1,242 @@
+{
+ "report_id": "rep_g9zm3fv5zyeu",
+ "request_id": "req_wbqe6mx2m2rd",
+ "status": "delivered",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Gulf airlines",
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": 1,
+   "text": "Emirates was named world best airline in the Time and Statista ranking.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "gadgetsmagazine.com.ph",
+     "tier": "C",
+     "url": "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING",
+     "first_hand": false,
+     "origin_group": 68,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "claim_id": 2,
+   "text": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "zawya.com",
+     "tier": "C",
+     "url": "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562",
+     "published": "2026-11-24T00:30:00Z",
+     "passage": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony",
+     "first_hand": false,
+     "origin_group": 61,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "claim_id": 3,
+   "text": "Qatar Airways' 25% Black Friday business class sale in the US ends today.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "rustourismnews.com",
+     "tier": "C",
+     "url": "https://www.rustourismnews.com/2026/11/29/qatar-airways-25-black-friday-business-class-sale-ends-today-in-the-us/",
+     "published": "2026-11-29T16:15:00Z",
+     "passage": "Qatar Airway 25 % Black Friday Business Class Sale Ends Today in the US",
+     "first_hand": false,
+     "origin_group": 59,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "claim_id": 4,
+   "text": "The ROX African Grand Tour has arrived in Nigeria with Etihad.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "punchng.com",
+     "tier": "C",
+     "url": "https://punchng.com/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/",
+     "published": "2026-11-28T19:15:00Z",
+     "passage": "ROX African Grand Tour arrives in Nigeria with Etihad",
+     "first_hand": false,
+     "origin_group": 65,
+     "verdict": "supports"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Emirates was named world best airline in the Time and Statista ranking.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Qatar Airways' 25% Black Friday business class sale in the US ended on the day of the report.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The ROX African Grand Tour arrived in Nigeria with Etihad.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": [
+   {
+    "text": "Qatar Airways' Black Friday business class sale in the US offered 25% off.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ]
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_g9zm3fv5zyeu.json",
+  "html": "/v1/reports/rep_g9zm3fv5zyeu.html"
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 4,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 4,
+   "low_reliability": 4
+  },
+  "simulated": false,
+  "assertions": 12,
+  "candidates": 55,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 47,
+  "items_in_window": 432,
+  "assertions_removed": 0,
+  "duplicates_grouped": 8,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 7,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 2
+ },
+ "notes": [],
+ "cost_usd": 0.0453,
+ "duration_s": 21,
+ "supersedes": null,
+ "superseded_by": null
+}

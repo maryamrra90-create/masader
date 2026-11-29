@@ -1,0 +1,705 @@
+{
+ "report_id": "rep_bsa6dbrmaq5y",
+ "request_id": "req_zdnaw637f2b9",
+ "status": "in_review",
+ "publication": "private",
+ "version": 1,
+ "ai_generated": true,
+ "review_status": "not_reviewed",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "dedup",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "extract",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "label",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "render",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "validate",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "verify",
+   "status": "done",
+   "attempts": 1
+  },
+  {
+   "stage": "write",
+   "status": "done",
+   "attempts": 1
+  }
+ ],
+ "title": "Oil prices and OPEC+ output decisions",
+ "findings": [
+  {
+   "id": "f1",
+   "claim_id": 5,
+   "text": "Opec+ is set to keep oil production quotas unchanged in early 2027, according to delegates.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
+     "published": "2026-11-29T14:30:00Z",
+     "passage": "Opec+ to keep oil production quotas unchanged in early 2027 , say delegates",
+     "first_hand": false,
+     "origin_group": 115,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "claim_id": 16,
+   "text": "OPEC+ was set to keep oil output unchanged as the Iran war and capacity rifts persist.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "arynews.tv",
+     "tier": "C",
+     "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+     "published": "2026-11-29T15:30:00Z",
+     "passage": "OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+     "first_hand": false,
+     "origin_group": 85,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "claim_id": 6,
+   "text": "Iraq is seeking a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate, according to sources.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/news/international/business/iraq-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate-sources-say/articleshow/136146808.cms",
+     "published": "2026-11-25T04:45:00Z",
+     "passage": "Iraq seeks higher oil output capacity estimate ahead of 2027 OPEC+ quota debate , sources say",
+     "first_hand": false,
+     "origin_group": 105,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "claim_id": 10,
+   "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "hindustantimes.com",
+     "tier": "C",
+     "url": "https://www.hindustantimes.com/world-news/iraq-rejects-opec-review-that-puts-oil-production-capacity-below-5-million-barrels-a-day-101795568526957.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Iraq rejects OPEC review that puts oil production capacity below 5 million barrels a day",
+     "first_hand": false,
+     "origin_group": 109,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "claim_id": 21,
+   "text": "Opec+ is facing tricky talks on 2027 output and capacity targets.",
+   "label": "single_source",
+   "origin_groups": 2,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "2 independent origins (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "freemalaysiatoday.com",
+     "tier": "C",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/opec-facing-tricky-talks-on-2027-output-capacity-targets",
+     "published": "2026-11-27T00:45:00Z",
+     "passage": "Opec+ facing tricky talks on 2027 output , capacity targets",
+     "first_hand": false,
+     "origin_group": 97,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "freemalaysiatoday.com",
+     "tier": "C",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
+     "published": "2026-11-29T05:15:00Z",
+     "passage": "Opec+ braces for difficult 2027 oil output talks",
+     "first_hand": false,
+     "origin_group": 108,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "claim_id": 17,
+   "text": "Oil prices posted their first weekly gain in November as relentless attacks raised supply worries.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms",
+     "published": "2026-11-28T06:30:00Z",
+     "passage": "Oil prices post first weekly gain in November as relentless attacks raise supply worries",
+     "first_hand": false,
+     "origin_group": 114,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "claim_id": 12,
+   "text": "Brent crude dipped below $91 as traders weighed new attacks and rising supply.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-25-brent-crude-dips-below-91-as-traders-weigh-new-attacks-rising-supply-what-are-experts-saying/articleshow/136145786.cms",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Brent crude dips below $91 as traders weigh new attacks , rising supply",
+     "first_hand": false,
+     "origin_group": 110,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f8",
+   "claim_id": 18,
+   "text": "Brent crude rose to $95 as fresh attacks renewed supply fears.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-november-26-brent-crude-rises-to-95-as-fresh-attacks-renew-supply-fears-what-are-experts-saying/articleshow/136176331.cms",
+     "published": "2026-11-26T03:30:00Z",
+     "passage": "Brent crude rises to $95 as fresh attacks renew supply fears",
+     "first_hand": false,
+     "origin_group": 113,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "claim_id": 23,
+   "text": "Crude oil snapped a 3-week losing streak, with Brent back near $100 as Middle East tensions flare.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "moneycontrol.com",
+     "tier": "C",
+     "url": "https://www.moneycontrol.com/news/business/commodities/crude-oil-snaps-3-week-losing-streak-why-brent-is-back-near-100-as-middle-east-tensions-flare-14090641.html",
+     "published": "2026-11-28T07:15:00Z",
+     "passage": "Crude oil snaps 3 - week losing streak : Why Brent is back near $100 as Middle East tensions flare",
+     "first_hand": false,
+     "origin_group": 91,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "claim_id": 22,
+   "text": "Oil slipped 1.52% before an OPEC+ meeting, while Petrobras gained.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "riotimesonline.com",
+     "tier": "C",
+     "url": "https://www.riotimesonline.com/oil-markets-latam-friday-november-27-2026/",
+     "published": "2026-11-28T01:45:00Z",
+     "passage": "Oil Slips 1 . 52 % Before OPEC+ Meeting as Petrobras Gains",
+     "first_hand": false,
+     "origin_group": 118,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "claim_id": 26,
+   "text": "Nigeria has fallen short of its 1.84m oil production target, putting oil revenue at risk.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "thesun.ng",
+     "tier": "C",
+     "url": "https://thesun.ng/oil-revenue-at-risk-as-nigeria-falls-short-of-1-84m-production-target/",
+     "published": "2026-11-24T02:15:00Z",
+     "passage": "Oil revenue at risk as Nigeria falls short of 1 . 84m production target",
+     "first_hand": false,
+     "origin_group": 90,
+     "verdict": "supports"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "claim_id": 27,
+   "text": "Oil prices are falling despite threats related to the Strait of Hormuz.",
+   "label": "disputed",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "1 supporting and 1 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "news.az",
+     "tier": "C",
+     "url": "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+     "published": "2026-11-25T02:15:00Z",
+     "passage": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ?",
+     "first_hand": false,
+     "origin_group": 98,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "middle-east-online.com",
+     "tier": "C",
+     "url": "https://www.middle-east-online.com/en/oil-prices-rebound-more-2-fresh-shipping-attacks-near-hormuz",
+     "published": "2026-11-24T23:45:00Z",
+     "passage": "Oil prices rebound more than 2 % on fresh shipping attacks near Hormuz",
+     "first_hand": false,
+     "origin_group": 136,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "claim_id": 33,
+   "text": "Oil prices rebounded by more than 2% on fresh shipping attacks near Hormuz.",
+   "label": "disputed",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "1 supporting and 1 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "middle-east-online.com",
+     "tier": "C",
+     "url": "https://www.middle-east-online.com/en/oil-prices-rebound-more-2-fresh-shipping-attacks-near-hormuz",
+     "published": "2026-11-24T23:45:00Z",
+     "passage": "Oil prices rebound more than 2 % on fresh shipping attacks near Hormuz",
+     "first_hand": false,
+     "origin_group": 136,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "news.az",
+     "tier": "C",
+     "url": "https://news.az/news/why-are-oil-prices-falling-despite-strait-of-hormuz-threats-and-what-could-happen-next",
+     "published": "2026-11-25T02:15:00Z",
+     "passage": "Why are oil prices falling despite Strait of Hormuz threats , and what could happen next ?",
+     "first_hand": false,
+     "origin_group": 98,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "claim_id": 20,
+   "text": "Oil prices fell as supply glut concerns offset West Asia disruption fears.",
+   "label": "disputed",
+   "origin_groups": 2,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "2 supporting and 1 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-supply-glut-concerns-offset-west-asia-disruption-fears-126112500071_1.html",
+     "published": "2026-11-25T03:30:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset West Asia disruption fears",
+     "first_hand": false,
+     "origin_group": 92,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "aol.com",
+     "tier": "C",
+     "url": "https://www.aol.com/articles/oil-prices-fall-supply-glut-014621000.html",
+     "published": "2026-11-25T03:45:00Z",
+     "passage": "Oil prices fall as supply glut concerns offset Middle East disruption fears",
+     "first_hand": false,
+     "origin_group": 93,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "business-standard.com",
+     "tier": "C",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
+     "published": "2026-11-26T04:30:00Z",
+     "passage": "Oil prices rise on supply concerns as Iran claims mine strikes on ships",
+     "first_hand": false,
+     "origin_group": 89,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "claim_id": 32,
+   "text": "Oil prices are lower, with the risk premium built into the market easing further.",
+   "label": "disputed",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": false,
+    "reason": "1 supporting and 2 contradicting independent origins"
+   },
+   "sources": [
+    {
+     "outlet": "interest.co.nz",
+     "tier": "C",
+     "url": "https://www.interest.co.nz/currencies/141202/reinstatement-jensen-huang-ceo-nvidia-triggered-sharp-recovery-us-equities",
+     "published": "2026-11-23T22:30:00Z",
+     "passage": "Oil prices are lower , with the risk premium built into the market easing further",
+     "first_hand": false,
+     "origin_group": 211,
+     "verdict": "supports"
+    },
+    {
+     "outlet": "kitv.com",
+     "tier": "C",
+     "url": "https://www.kitv.com/news/business/oil-prices-are-again-rising-here-s-why/article_45e7e0f8-e990-5b75-8fb9-4c2cfcd7c15e.html",
+     "published": "2026-11-28T04:30:00Z",
+     "passage": "Oil prices are again rising – here why | Business",
+     "first_hand": false,
+     "origin_group": 102,
+     "verdict": "contradicts"
+    },
+    {
+     "outlet": "economictimes.indiatimes.com",
+     "tier": "C",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-post-first-weekly-gain-in-november-as-relentless-attacks-raise-supply-worries-will-liquid-gold-rise-further/articleshow/136239035.cms",
+     "published": "2026-11-28T06:30:00Z",
+     "passage": "Oil prices post first weekly gain in November as relentless attacks raise supply worries .",
+     "first_hand": false,
+     "origin_group": 114,
+     "verdict": "contradicts"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "claim_id": 7,
+   "text": "OPEC+ ministers are to discuss oil production plans for 2027.",
+   "label": "single_source",
+   "origin_groups": 1,
+   "reliability": {
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true,
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources"
+   },
+   "sources": [
+    {
+     "outlet": "en.apa.az",
+     "tier": "C",
+     "url": "https://en.apa.az/energy-and-industry/opec-ministers-to-discuss-oil-production-plans-for-2027-539175",
+     "published": "2026-11-29T07:15:00Z",
+     "passage": "OPEC+ ministers to discuss oil production plans for 2027",
+     "first_hand": false,
+     "origin_group": 146,
+     "verdict": "supports"
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [
+   {
+    "text": "News.az asked why oil prices are falling despite Strait of Hormuz threats, while middle-east-online.com reported that oil prices rebounded by more than 2% on fresh shipping attacks near Hormuz.",
+    "findings": [
+     "f12",
+     "f13"
+    ]
+   },
+   {
+    "text": "Oil prices fell as supply glut concerns offset West Asia disruption fears.",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "Oil prices rebounded more than 2% on fresh shipping attacks near Hormuz.",
+    "findings": [
+     "f13"
+    ]
+   },
+   {
+    "text": "Oil prices are falling despite Strait of Hormuz threats.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Oil prices are lower with the risk premium easing further.",
+    "findings": [
+     "f15"
+    ]
+   }
+  ],
+  "key_findings": [
+   {
+    "text": "According to business-standard.com, delegates said Opec+ is set to keep oil production quotas unchanged in early 2027.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "OPEC+ was set to keep oil output unchanged as the Iran war and capacity rifts persist.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Iraq seeks a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Opec+ is facing tricky talks on 2027 output and capacity targets.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Oil prices posted their first weekly gain in November as relentless attacks raised supply worries.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "The outcome of the OPEC+ ministers' discussion of 2027 production plans may show whether quotas stay unchanged.",
+    "findings": [
+     "f16",
+     "f1"
+    ]
+   },
+   {
+    "text": "Any change in how Iraq's output capacity is assessed could be a sign of how the capacity rift develops.",
+    "findings": [
+     "f3",
+     "f4"
+    ]
+   },
+   {
+    "text": "Further attacks near Hormuz could be an indicator of renewed price swings.",
+    "findings": [
+     "f13",
+     "f6"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Brent crude dipped below $91 as traders weighed new attacks and rising supply.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Brent crude rose to $95 as fresh attacks renewed supply fears.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Crude oil snapped a 3-week losing streak, with Brent back near $100 as Middle East tensions flare.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Oil slipped 1.52% before an OPEC+ meeting.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Nigeria fell short of its 1.84m production target.",
+    "findings": [
+     "f11"
+    ]
+   }
+  ]
+ },
+ "statistics": [],
+ "exports": {
+  "json": "/v1/reports/rep_bsa6dbrmaq5y.json",
+  "html": "/v1/reports/rep_bsa6dbrmaq5y.html"
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "method": {
+  "claims": 30,
+  "labels": {
+   "disputed": 9,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 21,
+   "low_reliability": 21
+  },
+  "simulated": false,
+  "assertions": 32,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 57,
+  "items_in_window": 432,
+  "assertions_removed": 8,
+  "duplicates_grouped": 23,
+  "assertions_rewritten": 2,
+  "assertions_off_question": 8,
+  "invented_passages_dropped": 2,
+  "off_question_claims_dropped": 0
+ },
+ "notes": [
+  "extract: 2 claim(s) dropped because their passage was not in the source",
+  "in review: 8 of 24 assertions (33%) failed validation, more than 20%"
+ ],
+ "cost_usd": 0.2628,
+ "duration_s": 53,
+ "supersedes": null,
+ "superseded_by": null
+}
