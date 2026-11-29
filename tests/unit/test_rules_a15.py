@@ -66,3 +66,20 @@ def test_forecast_check_is_per_clause(text, blocked):
 def test_speaker_named_two_ways_is_the_same_speaker(a, b, same):
     from masader.rules.evidence_rules import same_speaker
     assert same_speaker(a, b) is same
+
+
+def test_attribution_is_checked_on_the_brief_sentence_and_outlet_names_are_evidence():
+    from masader.pipeline.stages.validate import _attributed
+    from masader.rules import Assertion, Claim, Label
+    claims = {1: Claim(1, "Seven people died in the collision.", "fact", passages=["Seven people died in the collision."],
+                       outlets=["GDELT DOC 2.0 (discovery only)"])}
+    labels = {1: Label("single_source", False, True, [10], "1 independent origin")}
+    bare = Assertion(1, "key_findings", "Seven people died in the collision.", [1])
+    assert check_assertion(bare, claims, labels) == ["attribution_missing"]
+    assert check_assertion(bare, claims, labels, attributed=True) == []
+    named = Assertion(2, "key_findings", "According to GDELT DOC 2.0 (discovery only), seven people died.", [1])
+    assert check_assertion(named, claims, labels) == []                  # "2.0" is the outlet's name, not a figure
+    sentences = {"key_findings": [{"text": "According to BBC News, seven people died in the collision.", "cites": [1]}]}
+    assert _attributed({"section": "key_findings", "cites": [1]}, sentences)
+    assert not _attributed({"section": "analysis", "cites": [1]}, sentences)
+    assert not _attributed({"section": "key_findings", "cites": [2]}, sentences)

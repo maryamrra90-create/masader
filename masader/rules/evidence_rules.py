@@ -18,7 +18,8 @@ from datetime import datetime
 
 RULE_VERSION = "rules-1.3.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
 # 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
-# 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker
+# 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker; attribution is
+#      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check
 #                               1.1.1: reason wording only (no stray comma without an official source); labels unchanged
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
 MONTHS = ("January February March April May June July August September October November December").split()
@@ -46,6 +47,7 @@ class Claim:
     speaker: str | None = None
     party_to_dispute: bool = False   # figure given by a party about the other side
     passages: list[str] = field(default_factory=list)
+    outlets: list[str] = field(default_factory=list)   # naming a source is not a number "not in the evidence"
 
 
 @dataclass
@@ -155,13 +157,18 @@ def same_speaker(a: str, b: str) -> bool:
     return wa <= wb or wb <= wa
 
 
-def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, Label]) -> list[str]:
-    """Return the reasons the assertion fails; [] means it passes to the LLM support check."""
+def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, Label], *,
+                    attributed: bool = False) -> list[str]:
+    """Return the reasons the assertion fails; [] means it passes to the LLM support check.
+
+    attributed=True: the brief sentence the assertion was split from carries the attribution (rules-1.3.0);
+    the attribution is a property of the published sentence, and the split assertion may restate only its
+    content."""
     fails = []
     cited = [claims[i] for i in a.cited if i in claims]
     if not cited:                                                    # step 2
         return ["no_citation"]
-    support_text = " ".join([c.text for c in cited] + [p for c in cited for p in c.passages])
+    support_text = " ".join([c.text for c in cited] + [p for c in cited for p in c.passages] + [o for c in cited for o in c.outlets])
     extra_nums = _numbers(a.text) - _numbers(support_text)          # step 3
     if extra_nums:
         fails.append(f"number_not_in_evidence:{sorted(extra_nums)}")
@@ -177,7 +184,7 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
             continue
         if lab.label == "insufficient":
             fails.append("cites_insufficient_claim")
-        if lab.attribution_required and not ATTRIB.search(a.text):
+        if lab.attribution_required and not attributed and not ATTRIB.search(a.text):
             fails.append("attribution_missing")
         if lab.label == "disputed" and len(a.cited) < 2:
             fails.append("disputed_without_other_version")
