@@ -10,7 +10,7 @@ on:
         description: "request set: final_test (first reported result), reserve (the 6 reserved requests: held-out test of D-29/D-31, run once), development / validation (for tuning), seeded_only (only the seeded-error test), release_gate (the AI release gate)"
         default: final_test
         type: choice
-        options: [final_test, reserve, development, validation, seeded_only, release_gate]
+        options: [final_test, reserve, development, validation, seeded_only, release_gate, fresh]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:

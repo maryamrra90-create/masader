@@ -19,7 +19,8 @@
     "validation.csv": "ceae14cfda35c3ea8b6b8728117605217252f53f018edcc1a16f53fa8541f3d4",
     "final_test.csv": "663982db6a3d87f67df4ac109587cee215d1e8fcdc8a7b30d80556829c77f2e4",
     "reserve.csv": "2466e4db97486c07ba7d559144c970970a53a80a8791429aa60cb0f03ad1c401",
-    "ineligible.csv": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc"
+    "ineligible.csv": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc",
+    "fresh.csv": "8d524f3ef2609810fe3627283ec0c26a665ab6b81134a476552ae27977d823b7"
   },
   "requests": {
     "EE08": {
@@ -133,7 +134,40 @@
     "SD02": {
       "set": "reserve",
       "sha256": "cabe6134cb2a83191024b8a0f6a7abee93b8d4c8a0c4ab9b6a74c3d9a1199510"
+    },
+    "FE02": {
+      "set": "fresh",
+      "sha256": "03bd2a8a32566715b4a4ebed34b55308361f2eda41fece878f29b292b144ab87"
+    },
+    "FE03": {
+      "set": "fresh",
+      "sha256": "56ba5d9aa6a3551d500577965f2a0e3ccae1e3a4c3d5e776e044a9a0aaec898e"
+    },
+    "FE01": {
+      "set": "fresh",
+      "sha256": "3638349d6b591a4224c9edb9976fdc430a63c2fb696c24ac8f8b1eabe6136094"
+    },
+    "FE04": {
+      "set": "fresh",
+      "sha256": "b35a0e9fdf5a9de210a714dc1b9051ea8e9c19bf853409c18508c6c063efca8b"
+    },
+    "FS02": {
+      "set": "fresh",
+      "sha256": "39003933859c1e5cedb7bdca3ac5dd57f40384f36dec8df8c5d259f8006bc1a0"
+    },
+    "FS04": {
+      "set": "fresh",
+      "sha256": "dbd2b8c384057160b5e13cb4531ff07a9afb77af0376bd83efb553951992782b"
+    },
+    "FS01": {
+      "set": "fresh",
+      "sha256": "ec562150669311d38fb03dbcfd424b5d3d01876952c6e8a518ba6e83b969666a"
+    },
+    "FS03": {
+      "set": "fresh",
+      "sha256": "c9ee5e1adb790c8e39e05af07b23664218257e55b2a26473b1fb223e53f2b832"
     }
   },
-  "snapshots": {}
+  "snapshots": {},
+  "fresh_set_note": "fresh.csv was added on 2026-11-29 (order seed 20261129). Its 8 requests were written, not drawn from candidates.csv, after all 28 drawn requests had been used; they were frozen here before any run of candidate ai-1.2."
 }
