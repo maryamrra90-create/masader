@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistan has sent troops to Saudi Arabia to strengthen the kingdom's defences against attacks by Yemen's Houthi movement.",
+  "cites": [
+   44
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistan's military said the deployment would strengthen the kingdom's defensive capabilities amid \"emerging security concerns\".",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Middle East Eye reported that Pakistan's military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Middle East Eye reported that Pakistan's military said the deployment would strengthen the kingdom's defensive capabilities amid \"emerging security concerns\".",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Inter-Services Public Relations (ISPR) said on Sunday that a send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "ISPR said the troops were heading to Saudi Arabia to bolster the kingdom's defence capabilities.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "ISPR said the send-off ceremony took place on Saturday.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "ISPR said the ceremony took place a day after the Makkah Defence Alliance's top decision-making body met in Islamabad.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Dawn reported that the Makkah Defence Alliance's top decision-making body met in Islamabad.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistani, Saudi and Turkish leaders denounced \"persistent and heinous\" Houthi attacks at that meeting.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The passage attributes the description of 'persistent and heinous' attacks to leaders at the meeting; the assertion turns this into a direct factual claim without attribution.; actor_not_in_evidence:['Islamabad']",
+  "text": "Saudi Arabia has been facing \"persistent and heinous\" Houthi attacks recently.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Pakistan, Saudi Arabia and Turkey reaffirmed their commitment to the Makkah Joint Defence Agreement days before the deployment.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 14,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Political and Defense Strategic Committee of the Makkah Defense Alliance reaffirmed its determination to continue and accelerate joint efforts to support Saudi Arabia in safeguarding its security.",
+  "cites": [
+   64
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia, Pakistan and T\u00fcrkiye held the second meeting of the committee in Islamabad on Friday.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette reported the second committee meeting on 27 November.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Arabia and Turkey signed two defence cooperation agreements.",
+  "cites": [
+   51
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "middleeasteye.net reported the signing of two defence cooperation agreements on 27 November.",
+  "cites": [
+   51
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Pakistani military announced on Sunday that Pakistan has deployed troops to Saudi Arabia under agreed commitments and the established framework of defense cooperation between the two countries.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Saudi Gazette reported the Pakistani military's announcement of the troop deployment.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Pakistan army said its soldiers proceeding to Saudi Arabia will discharge \"their assigned responsibilities under agreed commitments and the established framework of defence cooperation\".",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "Middle East Eye reported the Pakistan army's statement on its soldiers' assigned responsibilities.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The send-off ceremony was attended by Federal Minister for Defence Khawaja Muhammad Asif.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The send-off ceremony was attended by Saudi Arabia's ambassador to Pakistan Rajeh Tami Albugamy.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The send-off ceremony was attended by Chief of General Staff Lieutenant General Omer Ahmed Bokhari.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Middle East Eye reported the attendees of the send-off ceremony according to an army statement.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Yemen's Houthis threatened to strike Red Sea ports in response to what they said was Riyadh's attack on a port under their control.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 28,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "France 24 reported the Houthis' threat to strike Red Sea ports.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 29,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Saudi Minister of Defense Prince Khalid bin Salman held separate phone calls with senior officials from Bahrain and the Netherlands.",
+  "cites": [
+   70
+  ]
+ },
+ {
+  "n": 30,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The phone calls discussed defense cooperation, regional developments and security and stability.",
+  "cites": [
+   70
+  ]
+ }
+]

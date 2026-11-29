@@ -179,3 +179,30 @@ has unit tests only. Whether it produces fewer empty briefs is not known until i
 The release check was also corrected: it reads the candidate's name and versions from `config/`, and it uses a
 result file only if the evaluation exited 0 and wrote the file during this run. No release decision has been saved
 for ai-1.2 or ai-1.3 yet; the last saved decision is ai-1.1, 10 of 12 checks, not promoted.
+
+## 12. One live run of ai-1.3 on eight further new requests (run 46283886217, 29 November)
+
+The requests are in `eval/sets/fresh2.csv`: written (not drawn) after the first fresh set was used, on topics
+different from the ones that came back empty, and frozen before the run. One run. Labels are the automated
+judge's (Claude Opus 5.5); no person has scored these sentences.
+
+| Measure | ai-1.2, first fresh set | ai-1.3, second fresh set |
+|---|---|---|
+| Requests with at least one supported, relevant sentence | 3 of 8 | **7 of 8** |
+| Empty briefs and their cause | 5 (3 no usable source, 2 refused) | 1 (GS03 Jordan: no usable source) |
+| Brief status | 8 delivered | 6 delivered, **2 held for review** (GE01, GE04: more than 20% of sentences failed validation) |
+| Cited sentences fully supported | 25 of 26 = 96.2% (0.75 to 1.00) | 102 of 107 = 95.3% (bootstrap 95% interval 0.929 to 0.982) |
+| Relevant to the question | 26 of 26 | 103 of 107 = 96.3% |
+| Useful sentences per brief | 3.12 | 12.25 |
+| Invented citations | 0 | 0 |
+| Removed by the validator | 9 | 58 (27 as not an answer: repeats, publication-only, off the question). The judge labels 46 of the 58 supported, so the validator still removes correct sentences |
+| Seeded errors caught; correct sentences wrongly blocked | 160 of 160; 7.1% | all caught; **25%** wrongly blocked |
+| Sources | 2 RSS feeds; GDELT refused 7 of 14 calls | 17 of 18 RSS feeds answered (Al-Monitor refused, HTTP 403); GDELT refused 4 of 11 calls |
+| Recorded spend | US$1.08 | US$2.47 (pipeline and seeded test 1.54, judge 0.83, baseline relevance 0.11) |
+
+What it shows: with wider sources most requests got an answer, and on this run the support rate and its lower
+bound are above the 90% and 85% targets by the automated judge. What it does not show: a human-confirmed
+result; a passed release gate (not run for ai-1.3, so it stays an unpromoted candidate); or stability across runs
+(one run, and the two fresh sets have different topics, so the two columns are not a controlled comparison).
+Open weaknesses seen in this run: two briefs were held for review, the validator wrongly blocked 25% of correct
+sentences in the seeded test, and the cost per run rose with the number of sources.

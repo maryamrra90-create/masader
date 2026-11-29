@@ -1,0 +1,198 @@
+{
+ "notes": [],
+ "title": "Egypt's foreign policy",
+ "method": {
+  "claims": 3,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 3,
+   "low_reliability": 3
+  },
+  "simulated": false,
+  "assertions": 11,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 76,
+  "items_in_window": 1654,
+  "assertions_removed": 1,
+  "duplicates_grouped": 4,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 4,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 5
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.07298,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Saudi Arabia's Ministry of Foreign Affairs expressed its deepest condolences to Egypt and the families of the victims of a fuel tanker explosion on the Ring Road in Giza Governorate that killed 31 people and injured 21 others.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666553/saudi-arabia/saudi-arabia-extends-condolences-to-egypt-over-deadly-fuel-tanker-explosion-in-giza",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 583,
+     "passage": "Saudi Arabia expressed its deepest condolences to Egypt and the families of the victims following a fuel tanker explosion that killed 31 people and injured 21 others.",
+     "verdict": "supports",
+     "published": "2026-11-26T09:18:42+00:00",
+     "first_hand": false,
+     "origin_group": 572
+    }
+   ],
+   "claim_id": 41,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The meeting between El-Sisi and the Arab Parliament speaker was attended by Egyptian House of Representatives Speaker Counselor Hisham Badawi and Minister of Foreign Affairs, International Cooperation and Egyptian Expatriates Affairs Badr Abdelatty.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666597/saudi-arabia/arab-parliament-speaker-meets-el-sisi-to-discuss-arab-unity-regional-security-and-parliamentary-cooperation",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 562,
+     "passage": "The meeting was attended by Egyptian House of Representatives Speaker Counselor Hisham Badawi and Minister of Foreign Affairs, International Cooperation and Egyptian Expatriates Affairs Badr Abdelatty.",
+     "verdict": "supports",
+     "published": "2026-11-29T12:22:17+00:00",
+     "first_hand": false,
+     "origin_group": 551
+    }
+   ],
+   "claim_id": 42,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Saudi Foreign Minister Prince Faisal bin Farhan held a phone call with US Secretary of State Marco Rubio, and the headline reports that the foreign ministers of Egypt and Bahrain also condemned Houthi attacks in a call with the Saudi foreign minister.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666519/saudi-arabia/foreign-ministers-of-us-egypt-and-bahrain-condemn-houthi-attacks-in-call-with-saudi-fm",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 602,
+     "passage": "Foreign ministers of US, Egypt and Bahrain condemn Houthi attacks in call with Saudi FM",
+     "verdict": "supports",
+     "published": "2026-11-25T07:28:10+00:00",
+     "first_hand": false,
+     "origin_group": 591
+    }
+   ],
+   "claim_id": 43,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Saudi Arabia expressed its deepest condolences to Egypt and the families of the victims.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Egyptian official Hisham Badawi attended the meeting with the Arab Parliament speaker.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Egyptian official Badr Abdelatty attended the meeting with the Arab Parliament speaker.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Saudi Arabia expressed its deepest condolences to Egypt and the families of the victims following a fuel tanker explosion.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to Saudi Gazette, a meeting between El-Sisi and the Arab Parliament speaker was attended by Egyptian House of Representatives Speaker Counselor Hisham Badawi.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "A meeting between El-Sisi and the Arab Parliament speaker was attended by Minister of Foreign Affairs, International Cooperation and Egyptian Expatriates Affairs Badr Abdelatty.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What did Egypt's government say or do in its relations with other states in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Further coordination among the Egyptian, Saudi, Bahraini and US foreign ministers on the Houthi attacks could be a development to monitor.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What did Egypt's government say or do in its relations with other states in the last 7 days?"
+ ],
+ "report_id": "rep_4widafmtc9cr",
+ "duration_s": 30,
+ "request_id": "req_d6vkqyd93u2f",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:40:27.053321+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

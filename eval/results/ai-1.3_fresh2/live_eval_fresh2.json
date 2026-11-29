@@ -1,0 +1,1195 @@
+{
+ "environment": {
+  "at": "2026-11-29T16:47:53+00:00",
+  "git_commit": "e32b62d",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "live evaluation: real Claude calls, real sources, independent judge",
+ "config_dir": "config/ with live sources on",
+ "eval_set": "fresh2",
+ "frozen_sets": {
+  "verified": true,
+  "seed": 20261128,
+  "output": [
+   "All 7 set files and 0 snapshots match the manifest."
+  ],
+  "seconds": 0.0
+ },
+ "preflight": {
+  "models": {
+   "claude-haiku-4-5": "Claude Haiku 4.5",
+   "claude-haiku-5-5": "Claude Haiku 5.5",
+   "claude-opus-5-5": "Claude Opus 5.5",
+   "claude-sonnet-5-5": "Claude Sonnet 5.5"
+  },
+  "seconds": 1.9
+ },
+ "real_sources": {
+  "sources": {
+   "worldbank.api": [
+    {
+     "ok": true,
+     "fetched": null,
+     "stored_new": 77,
+     "seconds": 0.4
+    }
+   ],
+   "rss.bbc.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 27,
+     "stored_new": 27,
+     "seconds": 0.4
+    }
+   ],
+   "rss.aljazeera.all.en": [
+    {
+     "ok": true,
+     "fetched": 25,
+     "stored_new": 25,
+     "seconds": 0.2
+    }
+   ],
+   "rss.bbc.world.en": [
+    {
+     "ok": true,
+     "fetched": 24,
+     "stored_new": 24,
+     "seconds": 0.2
+    }
+   ],
+   "rss.bbc.business.en": [
+    {
+     "ok": true,
+     "fetched": 54,
+     "stored_new": 53,
+     "seconds": 0.3
+    }
+   ],
+   "rss.guardian.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 20,
+     "stored_new": 20,
+     "seconds": 0.2
+    }
+   ],
+   "rss.guardian.business.en": [
+    {
+     "ok": true,
+     "fetched": 40,
+     "stored_new": 40,
+     "seconds": 0.3
+    }
+   ],
+   "rss.france24.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 30,
+     "stored_new": 30,
+     "seconds": 0.3
+    }
+   ],
+   "rss.npr.world.en": [
+    {
+     "ok": true,
+     "fetched": 10,
+     "stored_new": 10,
+     "seconds": 0.4
+    }
+   ],
+   "rss.thehindu.business.en": [
+    {
+     "ok": true,
+     "fetched": 60,
+     "stored_new": 60,
+     "seconds": 0.4
+    }
+   ],
+   "rss.dawn.en": [
+    {
+     "ok": true,
+     "fetched": 29,
+     "stored_new": 29,
+     "seconds": 0.4
+    }
+   ],
+   "rss.middleeasteye.en": [
+    {
+     "ok": true,
+     "fetched": 20,
+     "stored_new": 20,
+     "seconds": 0.4
+    }
+   ],
+   "rss.almonitor.en": [
+    {
+     "ok": false,
+     "error": "SourceFailed: HTTP 403"
+    }
+   ],
+   "rss.dailysabah.economy.en": [
+    {
+     "ok": true,
+     "fetched": 49,
+     "stored_new": 49,
+     "seconds": 1.6
+    }
+   ],
+   "rss.hurriyet.economy.en": [
+    {
+     "ok": true,
+     "fetched": 100,
+     "stored_new": 100,
+     "seconds": 1.2
+    }
+   ],
+   "rss.aa.economy.en": [
+    {
+     "ok": true,
+     "fetched": 30,
+     "stored_new": 30,
+     "seconds": 3.1
+    }
+   ],
+   "rss.saudigazette.en": [
+    {
+     "ok": true,
+     "fetched": 50,
+     "stored_new": 50,
+     "seconds": 1.1
+    }
+   ],
+   "rss.gulftimes.en": [
+    {
+     "ok": true,
+     "fetched": 50,
+     "stored_new": 50,
+     "seconds": 1.0
+    }
+   ],
+   "rss.africanews.en": [
+    {
+     "ok": true,
+     "fetched": 50,
+     "stored_new": 50,
+     "seconds": 1.0
+    }
+   ],
+   "gdelt.doc": [
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 154,
+     "stored_new": 154,
+     "seconds": 20.4
+    },
+    {
+     "ok": true,
+     "fetched": 79,
+     "stored_new": 77,
+     "seconds": 35.8
+    },
+    {
+     "ok": true,
+     "fetched": 105,
+     "stored_new": 84,
+     "seconds": 57.1
+    },
+    {
+     "ok": true,
+     "fetched": 250,
+     "stored_new": 248,
+     "seconds": 20.6
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 250,
+     "stored_new": 249,
+     "seconds": 20.7
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 30,
+     "stored_new": 25,
+     "seconds": 22.0
+    },
+    {
+     "ok": true,
+     "fetched": 250,
+     "stored_new": 234,
+     "seconds": 60.2
+    }
+   ]
+  },
+  "gdelt_second_pass": [
+   "GE02",
+   "GS04",
+   "GS02"
+  ],
+  "ok_calls": 25,
+  "failed_calls": 5,
+  "note": "raw headlines and links saved in eval/results/live/source_snapshot.json",
+  "seconds": 667.8
+ },
+ "real_requests": {
+  "requests": [
+   {
+    "report_id": "rep_uwbtkpj8ybzh",
+    "status": "delivered",
+    "cost_usd": 0.1786,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 5.6,
+     "verify": 9.3,
+     "label": 0.0,
+     "write": 10.5,
+     "validate": 23.1,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 48.6,
+    "calls": 16,
+    "calls_by_outcome": {
+     "ok": 16
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 17,
+     "removed": 5,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "disputed": 4,
+     "single_source": 8
+    },
+    "notes": [],
+    "fail_reasons": {
+     "off_question": 1,
+     "duplicate": 1,
+     "unsupported": 2,
+     "disputed_without_other_version; unsupported": 1,
+     "attribution_missing": 1
+    },
+    "candidate_id": "GE02",
+    "stratum": "economy, trade and energy",
+    "topic": "India's economy and markets",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 51.6
+   },
+   {
+    "report_id": "rep_p6vrzk4nwp5y",
+    "status": "in_review",
+    "cost_usd": 0.1362,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 5.3,
+     "verify": 10.4,
+     "render": 0.0,
+     "label": 0.0,
+     "write": 7.9,
+     "validate": 20.2
+    },
+    "stage_errors": {},
+    "report_seconds": 43.9,
+    "calls": 13,
+    "calls_by_outcome": {
+     "ok": 13
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 12,
+     "removed": 13,
+     "rewritten": 8
+    },
+    "claim_labels": {
+     "single_source": 13
+    },
+    "notes": [
+     "in review: 7 of 27 assertions (26%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "unsupported": 5,
+     "forecast_wording_in_findings": 4,
+     "publication_only": 1,
+     "duplicate": 2,
+     "off_question": 3,
+     "forecast_wording_in_findings; forecast_wording_in_findings": 1,
+     "actor_not_in_evidence": 1,
+     "attribution_missing; actor_not_in_evidence": 1,
+     "attribution_missing; date_not_in_evidence": 1,
+     "attribution_missing; no rewrite returned": 2
+    },
+    "candidate_id": "GE01",
+    "stratum": "economy, trade and energy",
+    "topic": "European energy prices and gas supply",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 45.9
+   },
+   {
+    "report_id": "rep_prvr4azr7q3a",
+    "status": "delivered",
+    "cost_usd": 0.0412,
+    "stage_seconds": {
+     "verify": 6.4,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 2.8,
+     "write": 3.2,
+     "validate": 5.5,
+     "render": 0.0,
+     "label": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 17.9,
+    "calls": 12,
+    "calls_by_outcome": {
+     "ok": 12
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 5,
+     "removed": 4
+    },
+    "claim_labels": {
+     "single_source": 3
+    },
+    "notes": [],
+    "fail_reasons": {
+     "off_question": 1,
+     "duplicate": 3
+    },
+    "candidate_id": "GE03",
+    "stratum": "economy, trade and energy",
+    "topic": "Pakistan's economy and IMF programme",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 19.6
+   },
+   {
+    "report_id": "rep_dhrknxxgwvrw",
+    "status": "in_review",
+    "cost_usd": 0.1657,
+    "stage_seconds": {
+     "dedup": 0.0,
+     "extract": 7.6,
+     "verify": 10.8,
+     "render": 0.0,
+     "collect": 0.0,
+     "write": 9.1,
+     "label": 0.0,
+     "validate": 17.5
+    },
+    "stage_errors": {},
+    "report_seconds": 45.0,
+    "calls": 16,
+    "calls_by_outcome": {
+     "ok": 16
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 18,
+     "removed": 15,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "single_source": 12
+    },
+    "notes": [
+     "in review: 7 of 26 assertions (27%) failed validation, more than 20%"
+    ],
+    "fail_reasons": {
+     "actor_not_in_evidence": 4,
+     "unsupported": 1,
+     "off_question": 3,
+     "duplicate": 5,
+     "forecast_wording_in_findings; actor_not_in_evidence": 2,
+     "attribution_missing": 1
+    },
+    "candidate_id": "GE04",
+    "stratum": "economy, trade and energy",
+    "topic": "Saudi economy and non-oil sectors",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 47.1
+   },
+   {
+    "report_id": "rep_pbyzfq3w8xh4",
+    "status": "delivered",
+    "cost_usd": 0.0201,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.7,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.7,
+    "calls": 8,
+    "calls_by_outcome": {
+     "ok": 8
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "GS03",
+    "stratum": "security and diplomacy",
+    "topic": "Jordan's security and courts",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.7
+   },
+   {
+    "report_id": "rep_4widafmtc9cr",
+    "status": "delivered",
+    "cost_usd": 0.073,
+    "stage_seconds": {
+     "dedup": 0.0,
+     "validate": 12.5,
+     "extract": 5.8,
+     "render": 0.0,
+     "verify": 7.2,
+     "label": 0.0,
+     "collect": 0.0,
+     "write": 4.6
+    },
+    "stage_errors": {},
+    "report_seconds": 30.1,
+    "calls": 14,
+    "calls_by_outcome": {
+     "ok": 14
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 5,
+     "removed": 5,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "single_source": 3
+    },
+    "notes": [],
+    "fail_reasons": {
+     "off_question": 4,
+     "unsupported": 2
+    },
+    "candidate_id": "GS04",
+    "stratum": "security and diplomacy",
+    "topic": "Egypt's foreign policy",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 31.8
+   },
+   {
+    "report_id": "rep_czz2aka5bvig",
+    "status": "delivered",
+    "cost_usd": 0.3427,
+    "stage_seconds": {
+     "write": 8.9,
+     "collect": 0.0,
+     "extract": 8.7,
+     "verify": 12.4,
+     "validate": 15.4,
+     "render": 0.0,
+     "dedup": 0.0,
+     "label": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 45.4,
+    "calls": 19,
+    "calls_by_outcome": {
+     "ok": 19
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 19,
+     "removed": 11
+    },
+    "claim_labels": {
+     "single_source": 31,
+     "corroborated": 4
+    },
+    "notes": [],
+    "fail_reasons": {
+     "duplicate": 2,
+     "unsupported": 1,
+     "off_question": 5,
+     "speaker_mismatch; speaker_mismatch": 3
+    },
+    "candidate_id": "GS02",
+    "stratum": "security and diplomacy",
+    "topic": "Saudi Arabia's security and defence ties",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 48.0
+   },
+   {
+    "report_id": "rep_h4v3fq87a94i",
+    "status": "delivered",
+    "cost_usd": 0.3155,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 7.4,
+     "verify": 11.2,
+     "label": 0.0,
+     "write": 7.7,
+     "validate": 14.1,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 40.5,
+    "calls": 20,
+    "calls_by_outcome": {
+     "ok": 20
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 19,
+     "removed": 5,
+     "rewritten": 1
+    },
+    "claim_labels": {
+     "corroborated": 7,
+     "single_source": 28
+    },
+    "notes": [],
+    "fail_reasons": {
+     "duplicate": 2,
+     "speaker_mismatch; speaker_mismatch": 2,
+     "attribution_missing; duplicate": 1,
+     "attribution_missing": 1
+    },
+    "candidate_id": "GS01",
+    "stratum": "security and diplomacy",
+    "topic": "Israel's coalition politics",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 42.4
+   }
+  ],
+  "delivered": 6,
+  "in_review": 2,
+  "statuses": {
+   "delivered": 6,
+   "in_review": 2
+  },
+  "seconds": 290.1
+ },
+ "seeded_errors": {
+  "set_a_e3_handwritten": {
+   "caught": 20,
+   "seeded_total": 20,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.839,
+    1.0
+   ],
+   "good_blocked": 5,
+   "good_total": 10,
+   "false_block_rate": 0.5
+  },
+  "set_b_generated_from_pipeline_report": {
+   "caught": 61,
+   "seeded_total": 61,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.941,
+    1.0
+   ],
+   "good_blocked": 3,
+   "good_total": 12,
+   "false_block_rate": 0.25,
+   "by_type": {
+    "wrong speaker": "1/1",
+    "unsupported clause": "12/12",
+    "date added": "12/12",
+    "forecast wording": "10/10",
+    "citation dropped": "12/12",
+    "wrong number": "5/5",
+    "actor added": "4/4",
+    "direction flipped": "3/3",
+    "negation": "2/2"
+   },
+   "report_id": "rep_59dyru6j9n8u"
+  },
+  "seconds": 85.7
+ },
+ "corpus_report": {
+  "report_id": "rep_59dyru6j9n8u",
+  "status": "in_review",
+  "cost_usd": 0.259,
+  "stage_seconds": {
+   "collect": 0.0,
+   "dedup": 0.0,
+   "extract": 8.4,
+   "verify": 10.6,
+   "label": 0.0,
+   "write": 9.3,
+   "validate": 16.9,
+   "render": 0.0
+  },
+  "stage_errors": {},
+  "report_seconds": 45.2,
+  "calls": 17,
+  "calls_by_outcome": {
+   "ok": 17
+  },
+  "models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "assertions": {
+   "pass": 11,
+   "removed": 14,
+   "rewritten": 1
+  },
+  "claim_labels": {
+   "corroborated": 3,
+   "disputed": 2,
+   "insufficient": 1,
+   "single_source": 24
+  },
+  "notes": [
+   "in review: 8 of 20 assertions (40%) failed validation, more than 20%"
+  ],
+  "fail_reasons": {
+   "actor_not_in_evidence": 1,
+   "unsupported": 4,
+   "speaker_mismatch; no rewrite returned": 1,
+   "off_question": 2,
+   "date_not_in_evidence": 1,
+   "duplicate": 4,
+   "attribution_missing; attribution_missing": 2
+  }
+ },
+ "judge": {
+  "judge_model": "claude-opus-5-5",
+  "judge_prompt": "v2 (passages + verified publisher, date and headline as metadata)",
+  "requests": {
+   "assertions": 107,
+   "supported": 102,
+   "support_rate": 0.953,
+   "relevant": 103,
+   "relevance_rate": 0.963,
+   "useful_supported_and_relevant": 98,
+   "briefs": 8,
+   "briefs_with_no_sentence": 1,
+   "requests_with_supported_relevant_answer": 7,
+   "useful_per_brief": 12.25,
+   "support_rate_ci95_bootstrap": [
+    0.929,
+    0.982
+   ],
+   "labels": {
+    "supported": 102,
+    "partly": 5
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "GE02": {
+     "supported": 17,
+     "scored": 18,
+     "useful": 17
+    },
+    "GE01": {
+     "supported": 19,
+     "scored": 20,
+     "useful": 19
+    },
+    "GE03": {
+     "supported": 5,
+     "scored": 5,
+     "useful": 5
+    },
+    "GE04": {
+     "supported": 18,
+     "scored": 19,
+     "useful": 16
+    },
+    "GS03": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "GS04": {
+     "supported": 6,
+     "scored": 6,
+     "useful": 4
+    },
+    "GS02": {
+     "supported": 19,
+     "scored": 19,
+     "useful": 19
+    },
+    "GS01": {
+     "supported": 18,
+     "scored": 20,
+     "useful": 18
+    }
+   }
+  },
+  "corpus_brief": {
+   "assertions": 12,
+   "supported": 10,
+   "support_rate": 0.833,
+   "relevant": 12,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 10,
+   "briefs": 1,
+   "briefs_with_no_sentence": 0,
+   "requests_with_supported_relevant_answer": 1,
+   "useful_per_brief": 10.0,
+   "support_rate_ci95_bootstrap": [
+    0.833,
+    0.833
+   ],
+   "labels": {
+    "supported": 10,
+    "partly": 2
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "HORMUZ_CORPUS": {
+     "supported": 10,
+     "scored": 12,
+     "useful": 10
+    }
+   }
+  },
+  "requests_and_corpus_combined": {
+   "assertions": 119,
+   "supported": 112,
+   "support_rate": 0.941,
+   "relevant": 115,
+   "relevance_rate": 0.966,
+   "useful_supported_and_relevant": 108,
+   "briefs": 8,
+   "briefs_with_no_sentence": 0,
+   "requests_with_supported_relevant_answer": 8,
+   "useful_per_brief": 13.5,
+   "support_rate_ci95_bootstrap": [
+    0.906,
+    0.973
+   ],
+   "labels": {
+    "supported": 112,
+    "partly": 7
+   },
+   "invented_citations": 0
+  },
+  "requests_judge_v1_same_assertions": {
+   "assertions": 107,
+   "supported": 81,
+   "support_rate": 0.757,
+   "relevant": 103,
+   "relevance_rate": 0.963,
+   "useful_supported_and_relevant": 77,
+   "briefs": 7,
+   "briefs_with_no_sentence": 0,
+   "requests_with_supported_relevant_answer": 6,
+   "useful_per_brief": 11.0,
+   "support_rate_ci95_bootstrap": [
+    0.63,
+    0.868
+   ],
+   "labels": {
+    "supported": 81,
+    "not_supported": 3,
+    "partly": 23
+   },
+   "invented_citations": 0
+  },
+  "removed_by_validator": {
+   "requests": 58,
+   "judged_supported": 46,
+   "labels": {
+    "supported": 46,
+    "partly": 12
+   },
+   "note": "removed assertions the judge labels supported are correct statements the validator wrongly blocked (the real-request counterpart of the seeded test's false blocks)"
+  },
+  "judge_tokens": {
+   "input": 86101,
+   "output": 24042
+  },
+  "judge_cost_usd": 0.8252,
+  "targets": "M5: support rate >= 0.90 with lower 95% bound >= 0.85; 0 invented citations",
+  "caveat": "automated judge, not the two human reviewers of proposal M5; human scoring sheets are in live*/human_scoring/",
+  "seconds": 232.1
+ },
+ "baseline_relevance": {
+  "what": "first final test (run 46238249970), request sentences only",
+  "by_request": {
+   "EE09": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "EE11": {
+    "sentences": 4,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE06": {
+    "sentences": 10,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE12": {
+    "sentences": 1,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE10": {
+    "sentences": 23,
+    "relevant": 18,
+    "useful_supported_and_relevant": 12
+   },
+   "SD06": {
+    "sentences": 15,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "SD12": {
+    "sentences": 21,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "SD03": {
+    "sentences": 28,
+    "relevant": 22,
+    "useful_supported_and_relevant": 15
+   },
+   "SD11": {
+    "sentences": 16,
+    "relevant": 8,
+    "useful_supported_and_relevant": 7
+   },
+   "SD13": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   }
+  },
+  "sentences": 138,
+  "relevance_rate": 0.391,
+  "useful_supported_and_relevant": 40,
+  "useful_per_brief": 4.0,
+  "cost_usd": 0.1066,
+  "seconds": 34.1
+ },
+ "human_scoring": {
+  "sample": 40,
+  "seed": 20261129,
+  "files": [
+   "evidence_pack.md",
+   "judge_key_do_not_show_scorers.csv",
+   "sheet_scorer_A.csv",
+   "sheet_scorer_B.csv"
+  ],
+  "seconds": 0.0
+ },
+ "empty_brief_causes": {
+  "by_request": {
+   "GE02": null,
+   "GE01": null,
+   "GE03": null,
+   "GE04": null,
+   "GS03": "no_usable_source",
+   "GS04": null,
+   "GS02": null,
+   "GS01": null
+  },
+  "tally": {
+   "validation_removed": 0,
+   "feed_refused": 0,
+   "no_usable_source": 1,
+   "evidence_insufficient": 0
+  },
+  "seconds": 0.0
+ },
+ "spend": {
+  "by_role_model_outcome": [
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 67,
+    "tin": 146377,
+    "tout": 31099,
+    "cache_read": 73632,
+    "cache_write": 9984,
+    "cost": 0.46882,
+    "booked": 0.46882,
+    "overrun": 0.0,
+    "reserved": 3.17534,
+    "p50_ms": 2760.0,
+    "p95_ms": 7287.999999999999
+   },
+   {
+    "role": "planner",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 9,
+    "tin": 9237,
+    "tout": 2345,
+    "cache_read": 7160,
+    "cache_write": 895,
+    "cost": 0.00148,
+    "booked": 0.00148,
+    "overrun": 0.0,
+    "reserved": 0.0054,
+    "p50_ms": 1903.0,
+    "p95_ms": 2668.6
+   },
+   {
+    "role": "splitter",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 8,
+    "tin": 14424,
+    "tout": 14082,
+    "cache_read": 4977,
+    "cache_write": 711,
+    "cost": 0.00804,
+    "booked": 0.00804,
+    "overrun": 0.0,
+    "reserved": 0.01854,
+    "p50_ms": 5749.0,
+    "p95_ms": 7436.45
+   },
+   {
+    "role": "support",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 43,
+    "tin": 89084,
+    "tout": 12573,
+    "cache_read": 35994,
+    "cache_write": 857,
+    "cost": 0.01198,
+    "booked": 0.01198,
+    "overrun": 0.0,
+    "reserved": 0.10265,
+    "p50_ms": 1335.0,
+    "p95_ms": 5047.5
+   },
+   {
+    "role": "verifier",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 31,
+    "tin": 116146,
+    "tout": 51429,
+    "cache_read": 18452,
+    "cache_write": 1977,
+    "cost": 0.71251,
+    "booked": 0.71251,
+    "overrun": 0.0,
+    "reserved": 1.0014,
+    "p50_ms": 10078.0,
+    "p95_ms": 11767.5
+   },
+   {
+    "role": "writer",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 15,
+    "tin": 125688,
+    "tout": 13563,
+    "cache_read": 29092,
+    "cache_write": 2078,
+    "cost": 0.33279,
+    "booked": 0.33279,
+    "overrun": 0.0,
+    "reserved": 1.62904,
+    "p50_ms": 6020.0,
+    "p95_ms": 9657.999999999998
+   }
+  ],
+  "total_usd": 1.5356,
+  "booked_usd": 1.5356,
+  "overrun_usd": 0.0,
+  "calls_costing_more_than_their_reservation": 0,
+  "basis": "recorded: provider token counts x list prices (config/routing.yaml), cache reads/writes priced separately; not reconciled with the provider invoice",
+  "budgets": [
+   {
+    "purpose": "dev",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "eval",
+    "cap_usd": 70.0,
+    "reserved_usd": 0.0014,
+    "spent_usd": 1.5373
+   },
+   {
+    "purpose": "live",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "other",
+    "cap_usd": 10.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "stage2",
+    "cap_usd": 60.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   }
+  ],
+  "seconds": 0.0
+ },
+ "embeddings": {
+  "hashing": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 27,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 6,
+    "attribution": 9,
+    "single": 20,
+    "quote_set": 2
+   },
+   "embedder": "hashing-ngram-v1",
+   "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
+  },
+  "multilingual_minilm": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 23,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 8,
+    "fn": 8,
+    "precision": 0.636,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.6,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 18,
+    "attribution": 3,
+    "single": 14,
+    "quote_set": 2
+   },
+   "embedder": "paraphrase-multilingual-MiniLM-L12-v2-onnx",
+   "note": "multilingual MiniLM, as designed (thresholds not re-tuned)"
+  },
+  "seconds": 3.8
+ }
+}

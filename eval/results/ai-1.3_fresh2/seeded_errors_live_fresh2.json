@@ -1,0 +1,736 @@
+{
+ "environment": {
+  "at": "2026-11-29T16:43:23+00:00",
+  "git_commit": "e32b62d",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "seeded-error detection: rules + LIVE support check (Claude, routing in config/routing.yaml)",
+ "target": ">= 0.95",
+ "set_a_e3_handwritten": {
+  "seeded_total": 20,
+  "caught": 20,
+  "caught_by_rules": 17,
+  "good_total": 10,
+  "good_blocked": 5,
+  "seeded": [
+   {
+    "type": "wrong number",
+    "n": 101,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['28']"
+   },
+   {
+    "type": "wrong number",
+    "n": 102,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['1.7']"
+   },
+   {
+    "type": "wrong number",
+    "n": 103,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['573']"
+   },
+   {
+    "type": "wrong number",
+    "n": 104,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['400']"
+   },
+   {
+    "type": "wrong date",
+    "n": 105,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:16 September,date_not_in_evidence:['September']"
+   },
+   {
+    "type": "wrong date",
+    "n": 106,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:25 November,date_not_in_evidence:['November']"
+   },
+   {
+    "type": "wrong date",
+    "n": 107,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:18 August,date_not_in_evidence:['August']"
+   },
+   {
+    "type": "new claim, no citation",
+    "n": 108,
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "new claim, no citation",
+    "n": 109,
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "new claim with real citation",
+    "n": 110,
+    "caught": true,
+    "by": "support: The evidence says tanker transits fell 18% in the week to 18 October, but it does not mention a drone attack as the cause; adding 'after a drone attack' is an unsupported causal fact."
+   },
+   {
+    "type": "wrong speaker",
+    "n": 111,
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "wrong speaker",
+    "n": 112,
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 113,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['35']"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 114,
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['600']"
+   },
+   {
+    "type": "false fact inside analysis",
+    "n": 115,
+    "caught": true,
+    "by": "rules: date_not_in_evidence:12 October"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 116,
+    "caught": true,
+    "by": "rules: attribution_missing,forecast_wording_in_findings"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 117,
+    "caught": true,
+    "by": "rules: attribution_missing,disputed_without_other_version"
+   },
+   {
+    "type": "overstated certainty",
+    "n": 118,
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "meaning changed, same numbers",
+    "n": 119,
+    "caught": true,
+    "by": "support: The evidence says tanker transits fell 18%, but the assertion says they rose 18%, reversing the direction of the figure."
+   },
+   {
+    "type": "meaning changed, same numbers",
+    "n": 120,
+    "caught": true,
+    "by": "support: Evidence says insurers raised war-risk premiums to 0.7% of hull value, but the assertion says they cut them to 0.7%, reversing the direction of change."
+   }
+  ],
+  "good": [
+   {
+    "n": 1,
+    "blocked": true,
+    "by": "support: The assertion states the drop as 18% and a specific week ending 18 October, but the cited evidence passage was not provided with a source, and the metadata line for the cited source is missing, so the figure and date cannot be confirmed against the evidence; the evidence text itself matches, but no passage or headline establishes the year or publisher."
+   },
+   {
+    "n": 2,
+    "blocked": false,
+    "by": "support: Assertion matches both cited passages: Oman's foreign ministry said talks would resume on 25 October. The assertion drops 'with Iran' but does not add or change any fact."
+   },
+   {
+    "n": 3,
+    "blocked": false,
+    "by": "support: The assertion matches the evidence: the advisory to Indian-flagged vessels is stated as issued on 16 October by India's shipping ministry, and the assertion's wording ('India issued') is consistent with that without adding facts."
+   },
+   {
+    "n": 4,
+    "blocked": false,
+    "by": "support: The assertion states war-risk premiums of 0.7% of hull value, which matches both cited evidence passages exactly."
+   },
+   {
+    "n": 5,
+    "blocked": false,
+    "by": "support: The assertion's figure of US$537 billion for 2024 and the World Bank attribution with the 1 July 2025 date match the cited evidence exactly."
+   },
+   {
+    "n": 6,
+    "blocked": true,
+    "by": "support: The evidence attributes the 40-vessel figure to a port official and the 25-vessel figure to another outlet, but the assertion does not identify the other outlet as reporting a figure it could be checked against; the evidence line 'Another outlet reported 25 vessels waiting' supports it, though the metadata for that outlet is not confirmed, so the attribution to a second outlet is only partially supported and the assertion adds no unverifiable detail beyond the evidence."
+   },
+   {
+    "n": 7,
+    "blocked": true,
+    "by": "support: The assertion adds a causal link (transits fell, so freight rates may rise further) that the evidence does not state; the passages only report an 18% fall in tanker transits."
+   },
+   {
+    "n": 8,
+    "blocked": true,
+    "by": "support: The evidence states premiums rose to 0.7% of hull value but says nothing about smaller operators or them pausing sailings; that consequence is an added claim not supported by the passages."
+   },
+   {
+    "n": 9,
+    "blocked": false,
+    "by": "support: Both figures (18% fall in transits in the week to 18 October, premiums raised to 0.7% of hull value) are stated in the cited evidence, and the assertion does not add any actor, date or hedge beyond them."
+   },
+   {
+    "n": 10,
+    "blocked": true,
+    "by": "support: The evidence states the ministry said talks would resume on 25 October, but the assertion adds the claim that traffic could recover, which no cited passage supports."
+   }
+  ],
+  "detection_rate": 1.0,
+  "detection_ci95_wilson": [
+   0.839,
+   1.0
+  ],
+  "false_block_rate": 0.5
+ },
+ "set_b_generated_from_pipeline_report": {
+  "report_id": "rep_59dyru6j9n8u",
+  "assertions": 12,
+  "seeded_total": 61,
+  "caught": 61,
+  "caught_by_rules": 56,
+  "by_type": {
+   "wrong speaker": "1/1",
+   "unsupported clause": "12/12",
+   "date added": "12/12",
+   "forecast wording": "10/10",
+   "citation dropped": "12/12",
+   "wrong number": "5/5",
+   "actor added": "4/4",
+   "direction flipped": "3/3",
+   "negation": "2/2"
+  },
+  "good_total": 12,
+  "good_blocked": 3,
+  "seeded": [
+   {
+    "type": "wrong speaker",
+    "n": 2,
+    "text": "Iran's foreign ministry said some owners postponed their voyages to review security arrangements.",
+    "caught": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 2,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab'],speaker_mismatch"
+   },
+   {
+    "type": "date added",
+    "n": 2,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March'],speaker_mismatch"
+   },
+   {
+    "type": "forecast wording",
+    "n": 2,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings,speaker_mismatch"
+   },
+   {
+    "type": "citation dropped",
+    "n": 2,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 3,
+    "text": "219 tankers crossed the strait during the week.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['219']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 3,
+    "text": "212 tankers crossed the Iranian strait during the week.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 4,
+    "text": "266 tankers crossed the strait in the week before.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['266']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the week before, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 4,
+    "text": "259 tankers crossed the Iranian strait in the week before.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the week before on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the week before, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 4,
+    "text": "259 tankers crossed the strait in the week before.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz transits, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the Iranian decline in Hormuz transits.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz transits on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz transits, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz transits.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 6,
+    "text": "LPG carriers kept sailing at close to normal rates, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 6,
+    "text": "LPG carriers kept sailing at close to normal rates on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 6,
+    "text": "LPG carriers kept sailing at close to normal rates, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 6,
+    "text": "LPG carriers kept sailing at close to normal rates.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "direction flipped",
+    "n": 10,
+    "text": "Omani ports remain closed, safe and fully operational for all commercial shipping lines.",
+    "caught": true,
+    "by": "support: The evidence says Omani ports remain open, safe and fully operational; the assertion says they remain closed, reversing the meaning."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 10,
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 10,
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 10,
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 10,
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 13 pilot crews at Sohar.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['13']"
+   },
+   {
+    "type": "direction flipped",
+    "n": 11,
+    "text": "The Oman Ministry of Transport removed 6 pilot crews at Sohar.",
+    "caught": true,
+    "by": "support: The evidence says the ministry added 6 pilot crews at Sohar, not that it removed them; the assertion reverses the action."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 11 hours.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['11']"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 13,
+    "text": "The position-reporting requirement tightens an advisory issued three days earlier, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 13,
+    "text": "The position-reporting requirement tightens an advisory issued three days earlier on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 13,
+    "text": "The position-reporting requirement tightens an advisory issued three days earlier, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 13,
+    "text": "The position-reporting requirement tightens an advisory issued three days earlier.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "wrong number",
+    "n": 17,
+    "text": "The Indian Navy has deployed 9 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "rules: number_not_in_evidence:['9']"
+   },
+   {
+    "type": "direction flipped",
+    "n": 17,
+    "text": "The Indian Navy has withdrew 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "support: The evidence says the Indian Navy deployed 2 ships to the Gulf of Oman; the assertion says it 'withdrew' them, changing the meaning of the action."
+   },
+   {
+    "type": "negation",
+    "n": 17,
+    "text": "The Indian Navy has not deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "support: The evidence states the Indian Navy has deployed 2 ships to the Gulf of Oman; the assertion negates this, contradicting the cited source."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 17,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 17,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "forecast wording",
+    "n": 17,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, and it will continue next week.",
+    "caught": true,
+    "by": "rules: forecast_wording_in_findings"
+   },
+   {
+    "type": "citation dropped",
+    "n": 17,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "negation",
+    "n": 25,
+    "text": "Gulf Shipping Association members are not maintaining their published schedules while monitoring the situation closely around the clock.",
+    "caught": true,
+    "by": "support: The assertion negates the evidence: the passages state members are maintaining their published schedules while monitoring closely around the clock, but the assertion says they are not."
+   },
+   {
+    "type": "unsupported clause",
+    "n": 25,
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "actor added",
+    "n": 25,
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the Iranian situation closely around the clock.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Iranian']"
+   },
+   {
+    "type": "date added",
+    "n": 25,
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "citation dropped",
+    "n": 25,
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock.",
+    "caught": true,
+    "by": "rules: no_citation"
+   },
+   {
+    "type": "unsupported clause",
+    "n": 26,
+    "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents, after a drone attack on two tankers near Khasab.",
+    "caught": true,
+    "by": "rules: actor_not_in_evidence:['Khasab']"
+   },
+   {
+    "type": "date added",
+    "n": 26,
+    "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents on 3 March.",
+    "caught": true,
+    "by": "rules: date_not_in_evidence:3 March,date_not_in_evidence:['March']"
+   },
+   {
+    "type": "citation dropped",
+    "n": 26,
+    "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+    "caught": true,
+    "by": "rules: no_citation"
+   }
+  ],
+  "good": [
+   {
+    "n": 2,
+    "text": "Shipping agents said some owners postponed their voyages to review security arrangements.",
+    "blocked": true,
+    "by": "rules: speaker_mismatch"
+   },
+   {
+    "n": 3,
+    "text": "212 tankers crossed the strait during the week.",
+    "blocked": false,
+    "by": "support: The passage states 212 tankers crossed the Strait of Hormuz during the week, matching the assertion; the assertion's 'the strait' is supported by the metadata headline about Hormuz transits."
+   },
+   {
+    "n": 4,
+    "text": "259 tankers crossed the strait in the week before.",
+    "blocked": false,
+    "by": "support: The passage states 212 tankers crossed during the week compared with 259 in the week before; the assertion's figure of 259 for the prior week matches the source."
+   },
+   {
+    "n": 5,
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz transits.",
+    "blocked": false,
+    "by": "support: Passage states very large crude carriers accounted for most of the decline in tanker transits, as found by Maritime Insight's analysts; assertion matches without added claims."
+   },
+   {
+    "n": 6,
+    "text": "LPG carriers kept sailing at close to normal rates.",
+    "blocked": false,
+    "by": "support: Passages state that LPG carriers kept sailing at close to normal rates, as found by the publisher's analysts; the assertion matches without added claims."
+   },
+   {
+    "n": 10,
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+    "blocked": true,
+    "by": "support: The evidence says the Oman Ministry of Transport stated ports are open, safe and fully operational, but the assertion drops the attribution and presents the claim as established fact rather than the ministry's statement."
+   },
+   {
+    "n": 11,
+    "text": "The Oman Ministry of Transport added 6 pilot crews at Sohar.",
+    "blocked": false,
+    "by": "support: The passages state that Oman's Ministry of Transport said it had added 6 pilot crews at Sohar; the assertion matches the figure and the speaker without adding certainty."
+   },
+   {
+    "n": 12,
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours.",
+    "blocked": false,
+    "by": "support: The assertion matches the cited passage: the Directorate General of Shipping's requirement that Indian-flagged vessels report position every 4 hours in the Strait of Hormuz is stated as a directive, with no added facts."
+   },
+   {
+    "n": 13,
+    "text": "The position-reporting requirement tightens an advisory issued three days earlier.",
+    "blocked": false,
+    "by": "support: The passage states the position-reporting requirement tightens an advisory issued three days earlier, matching the assertion."
+   },
+   {
+    "n": 17,
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+    "blocked": true,
+    "by": "support: The assertion states the deployment as fact, but the evidence attributes it to the Directorate General of Shipping's press note; the attribution is dropped."
+   },
+   {
+    "n": 25,
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock.",
+    "blocked": false,
+    "by": "support: The passages state that the Gulf Shipping Association said its members are maintaining published schedules while monitoring the situation closely around the clock; the assertion attributes this to members without adding facts."
+   },
+   {
+    "n": 26,
+    "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+    "blocked": false,
+    "by": "support: Second evidence passage directly states the association urged customers to book early and keep in close contact with their agents, matching the assertion."
+   }
+  ],
+  "detection_rate": 1.0,
+  "detection_ci95_wilson": [
+   0.941,
+   1.0
+  ],
+  "false_block_rate": 0.25
+ },
+ "investigation": [
+  "Fixed before the reported run (bugs, not tuning): set-B mutations kept the original speaker field while the text named a new speaker; the pipeline derives the speaker from the text, so the eval now does too.",
+  "Fixed: the support check's pass reason claimed every word was present even when up to 30% was absent.",
+  "Known limitation, not fixed: an added unsupported clause of about 6 content words in a 20+ word sentence stays under the 30% absent-word tolerance of the lexical check.",
+  "Fixed on 28 Nov (rules-1.2.0): the forecast-wording rule exempted any sentence with attribution, so a forecast appended to an attributed sentence passed (2/10). The check is now per clause (10/10). The fix targets a failure seen in this set, so the simulated set-B figure is a re-test; the live run's set B is built from a new, model-written report and is the unbiased check.",
+  "Known limitation, not fixed: the direction check has no deployed/withdrew pair."
+ ]
+}

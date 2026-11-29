@@ -1,0 +1,195 @@
+{
+ "notes": [],
+ "title": "Pakistan's economy and IMF programme",
+ "method": {
+  "claims": 3,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 3,
+   "low_reliability": 3
+  },
+  "simulated": false,
+  "assertions": 9,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 71,
+  "items_in_window": 1654,
+  "assertions_removed": 0,
+  "duplicates_grouped": 9,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 4,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.04121,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Pakistan's economy faces risks from global tensions and financial pressures.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.samaa.tv/2087361256-pakistan-s-economy-faces-risks-from-global-tensions-and-financial-pressures-pakistan-news",
+     "tier": "C",
+     "outlet": "samaa.tv",
+     "item_id": 885,
+     "passage": "Pakistan economy faces risks from global tensions and financial pressures",
+     "verdict": "supports",
+     "published": "2026-11-29T15:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 788
+    },
+    {
+     "url": "https://dunyanews.tv/en/Business/985504-middle-east-tensions-climate-change-pose-risks-to-pakistans-econom",
+     "tier": "C",
+     "outlet": "dunyanews.tv",
+     "item_id": 886,
+     "passage": "Middle East tensions , climate change pose risks to Pakistan economy : Finance Ministry",
+     "verdict": "supports",
+     "published": "2026-11-29T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 789
+    }
+   ],
+   "claim_id": 26,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "Pakistan's Finance Ministry said that Middle East tensions and climate change pose risks to the Pakistan economy.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dunyanews.tv/en/Business/985504-middle-east-tensions-climate-change-pose-risks-to-pakistans-econom",
+     "tier": "C",
+     "outlet": "dunyanews.tv",
+     "item_id": 886,
+     "passage": "Middle East tensions , climate change pose risks to Pakistan economy : Finance Ministry",
+     "verdict": "supports",
+     "published": "2026-11-29T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 789
+    }
+   ],
+   "claim_id": 27,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Gilani said that Pakistan needs skilled professionals to boost its economy.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://pakobserver.net/pakistan-needs-skilled-professionals-to-boost-economy-gilani/",
+     "tier": "C",
+     "outlet": "pakobserver.net",
+     "item_id": 874,
+     "passage": "Pakistan needs skilled professionals to boost economy : Gilani",
+     "verdict": "supports",
+     "published": "2026-11-24T02:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 777
+    }
+   ],
+   "claim_id": 28,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "samaa.tv reported that Pakistan's economy faces risks from global tensions.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "samaa.tv reported that Pakistan's economy faces financial pressures.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "dunyanews.tv reported that the Finance Ministry said Middle East tensions pose risks to the Pakistan economy.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "dunyanews.tv reported that the Finance Ministry said climate change poses risks to the Pakistan economy.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "pakobserver.net reported that Gilani said Pakistan needs skilled professionals to boost its economy.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What was reported about Pakistan's economy, budget or IMF programme in the last 7 days?\""
+  ],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about Pakistan's economy, budget or IMF programme in the last 7 days?"
+ ],
+ "report_id": "rep_prvr4azr7q3a",
+ "duration_s": 17,
+ "request_id": "req_yv8vcdknkuxc",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:39:04.452111+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

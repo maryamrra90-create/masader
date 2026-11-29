@@ -1,0 +1,139 @@
+{
+ "run": "fresh2",
+ "empty_briefs": 1,
+ "causes": {
+  "validation_removed": 0,
+  "feed_refused": 0,
+  "no_usable_source": 1,
+  "evidence_insufficient": 0
+ },
+ "answered": {
+  "requests": 8,
+  "with_supported_relevant_answer": 7,
+  "which": [
+   "GE02",
+   "GE01",
+   "GE03",
+   "GE04",
+   "GS04",
+   "GS02",
+   "GS01"
+  ]
+ },
+ "requests": [
+  {
+   "request": "GE02",
+   "topic": "India's economy and markets",
+   "cause": null,
+   "feed_ok": false,
+   "feed_items": null,
+   "feed_error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429",
+   "candidates": 80,
+   "claims": 12,
+   "assertions": {
+    "pass": 17,
+    "removed": 5,
+    "rewritten": 1
+   }
+  },
+  {
+   "request": "GE01",
+   "topic": "European energy prices and gas supply",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 154,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 13,
+   "assertions": {
+    "pass": 12,
+    "removed": 13,
+    "rewritten": 8
+   }
+  },
+  {
+   "request": "GE03",
+   "topic": "Pakistan's economy and IMF programme",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 79,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 3,
+   "assertions": {
+    "pass": 5,
+    "removed": 4
+   }
+  },
+  {
+   "request": "GE04",
+   "topic": "Saudi economy and non-oil sectors",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 105,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 12,
+   "assertions": {
+    "pass": 18,
+    "removed": 15,
+    "rewritten": 1
+   }
+  },
+  {
+   "request": "GS03",
+   "topic": "Jordan's security and courts",
+   "cause": "no_usable_source",
+   "feed_ok": true,
+   "feed_items": 250,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 0,
+   "assertions": {}
+  },
+  {
+   "request": "GS04",
+   "topic": "Egypt's foreign policy",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 30,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 3,
+   "assertions": {
+    "pass": 5,
+    "removed": 5,
+    "rewritten": 1
+   }
+  },
+  {
+   "request": "GS02",
+   "topic": "Saudi Arabia's security and defence ties",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 250,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 35,
+   "assertions": {
+    "pass": 19,
+    "removed": 11
+   }
+  },
+  {
+   "request": "GS01",
+   "topic": "Israel's coalition politics",
+   "cause": null,
+   "feed_ok": true,
+   "feed_items": 250,
+   "feed_error": null,
+   "candidates": 80,
+   "claims": 35,
+   "assertions": {
+    "pass": 19,
+    "removed": 5,
+    "rewritten": 1
+   }
+  }
+ ]
+}

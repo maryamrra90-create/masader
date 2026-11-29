@@ -1,0 +1,444 @@
+{
+ "notes": [
+  "in review: 7 of 26 assertions (27%) failed validation, more than 20%"
+ ],
+ "title": "Saudi economy and non-oil sectors",
+ "method": {
+  "claims": 12,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 12,
+   "low_reliability": 12
+  },
+  "simulated": false,
+  "assertions": 34,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 1,
+  "origin_groups": 59,
+  "items_in_window": 1654,
+  "assertions_removed": 7,
+  "duplicates_grouped": 21,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 8,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 7
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.16574,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Saudi Arabia approved its 2027 budget on Nov. 24, with spending of 1.392 trillion riyals ($371.2 billion) to support public services, infrastructure and economic diversification.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.hurriyetdailynews.com/saudi-arabia-approves-371-billion-budget-for-2027-229825",
+     "tier": "C",
+     "outlet": "Hurriyet Daily News - Economy",
+     "item_id": 460,
+     "passage": "Saudi Arabia approved its 2027 budget on Nov. 24, with spending of 1.392 trillion riyals ($371.2 billion) to support public services, infrastructure and economic diversification.",
+     "verdict": "supports",
+     "published": "2026-11-25T08:13:48+00:00",
+     "first_hand": false,
+     "origin_group": 449
+    }
+   ],
+   "claim_id": 36,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Minister of Investment Fahad Al-Saif said the state budget for fiscal year 2027 reflects the leadership's commitment to advancing the development goals of Saudi Vision 2030.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666507/saudi-arabia/ministeral-saif-budget-sustains-growth-enhances-investment-competitiveness",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 604,
+     "passage": "Minister of Investment Fahad Al-Saif said the state budget for fiscal year 2027 reflects the leadership’s commitment to advancing the development goals of Saudi Vision 2030.",
+     "verdict": "supports",
+     "published": "2026-11-24T21:50:02+00:00",
+     "first_hand": false,
+     "origin_group": 593
+    }
+   ],
+   "claim_id": 29,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Oil exports increased by 25.6 percent, raising their share of total merchandise exports from 68.6 percent in September 2025 to 75.4 percent in September 2026, while non-oil exports, including re-exports, declined by 10.8 percent.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666522/saudi-arabia/saudi-arabias-trade-surplus-surges-745-in-september-as-merchandise-exports-hit-sr115-billion",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 599,
+     "passage": "Oil exports increased by 25.6 percent, raising their share of total merchandise exports from 68.6 percent in September 2025 to 75.4 percent in September 2026. Meanwhile, non-oil exports, including re-exports, declined by 10.8 percent",
+     "verdict": "supports",
+     "published": "2026-11-25T08:14:04+00:00",
+     "first_hand": false,
+     "origin_group": 588
+    }
+   ],
+   "claim_id": 30,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Saudi Arabia has identified infrastructure investment opportunities worth approximately $1 trillion over the next eight to 10 years, according to Minister of Economy and Planning Faisal Alibrahim.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666525/saudi-arabia/saudi-arabia-identifies-1-trillion-in-infrastructure-investment-opportunities-over-next-decade",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 598,
+     "passage": "Saudi Arabia has identified infrastructure investment opportunities worth approximately $1 trillion over the next eight to 10 years, Minister of Economy and Planning Faisal Alibrahim said.",
+     "verdict": "supports",
+     "published": "2026-11-25T11:09:23+00:00",
+     "first_hand": false,
+     "origin_group": 587
+    }
+   ],
+   "claim_id": 34,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Alibrahim said the infrastructure opportunities were identified through a two-year study, amid growing international interest in the Kingdom's infrastructure sector.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666525/saudi-arabia/saudi-arabia-identifies-1-trillion-in-infrastructure-investment-opportunities-over-next-decade",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 598,
+     "passage": "Alibrahim explained that the opportunities were identified through a two-year study, amid growing international interest in the Kingdom's infrastructure sector.",
+     "verdict": "supports",
+     "published": "2026-11-25T11:09:23+00:00",
+     "first_hand": false,
+     "origin_group": 587
+    }
+   ],
+   "claim_id": 35,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Finance Minister Mohammed Al-Jadaan stated that non-oil revenues currently cover around 37 percent of total government spending, compared with 16 percent in previous years.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666528/saudi-arabia/al-jadaan-non-oil-revenues-cover-37-of-government-spending",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 596,
+     "passage": "He stated that non-oil revenues currently cover around 37 percent of total government spending, compared with 16 percent in previous years.",
+     "verdict": "supports",
+     "published": "2026-11-25T12:47:00+00:00",
+     "first_hand": false,
+     "origin_group": 585
+    }
+   ],
+   "claim_id": 32,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Kuwait's Ministry of Foreign Affairs condemned the Houthi attack on the Jazan oil refinery, which it said killed one worker and injured several others, as well as the attack on Jazan Port.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666582/saudi-arabia/condemnations-mount-over-attacks-on-saudi-arabia-following-houthi-strikes-on-jazan-refinery-and-port",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 572,
+     "passage": "including the attack on the Jazan oil refinery, which killed one worker and injured several others, as well as the attack on Jazan Port.",
+     "verdict": "supports",
+     "published": "2026-11-27T12:55:35+00:00",
+     "first_hand": false,
+     "origin_group": 561
+    }
+   ],
+   "claim_id": 39,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Minister of Transport and Logistics Saleh Al-Jasser said new investment commitments in the transport and logistics sector are expected to reach SR45 billion in 2026, despite regional challenges.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://saudigazette.com.sa/article/666540/saudi-arabia/saudi-transport-and-logistics-investments-set-to-hit-sr45-billion-in-2026",
+     "tier": "C",
+     "outlet": "Saudi Gazette",
+     "item_id": 586,
+     "passage": "He said that new investment commitments in the sector are expected to reach SR45 billion in 2026, despite regional challenges.",
+     "verdict": "supports",
+     "published": "2026-11-25T19:32:49+00:00",
+     "first_hand": false,
+     "origin_group": 575
+    }
+   ],
+   "claim_id": 31,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Minister of Economy and Planning Faisal Alibrahim said Saudi Arabia has identified about $1 trillion in infrastructure investment opportunities over the next eight to 10 years.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "The attack on the Jazan oil refinery killed one worker.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "The attack on the Jazan oil refinery injured several others.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to Saudi Gazette, oil exports rose as a share of total merchandise exports to 75.4 percent in September 2026 while non-oil exports, including re-exports, declined by 10.8 percent.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The finance minister stated that non-oil revenues cover about 37 percent of government spending.",
+    "findings": [
+     "f3",
+     "f6"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Saudi Arabia approved its 2027 budget on Nov. 24.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The 2027 budget has spending of 1.392 trillion riyals ($371.2 billion).",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The budget supports public services, infrastructure and economic diversification.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Minister of Investment Fahad Al-Saif said the state budget for fiscal year 2027 reflects the leadership's commitment to advancing the development goals of Saudi Vision 2030.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Oil exports increased by 25.6 percent.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Oil's share of total merchandise exports rose from 68.6 percent in September 2025 to 75.4 percent in September 2026.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Non-oil exports, including re-exports, declined by 10.8 percent.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Saudi Arabia has identified infrastructure investment opportunities worth approximately $1 trillion over the next eight to 10 years.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "The infrastructure investment opportunities were identified through a two-year study.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "There is growing international interest in the Kingdom's infrastructure sector.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further monthly trade data could show whether non-oil exports continue to decline relative to oil exports.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Follow-up reporting could indicate whether the SR45 billion in transport and logistics commitments and the $1 trillion infrastructure pipeline translate into awarded projects.",
+    "findings": [
+     "f8",
+     "f4"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Non-oil revenues cover around 37 percent of total government spending.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Oil exports rose 25.6 percent.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Non-oil exports, including re-exports, fell 10.8 percent.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Oil accounted for 75.4 percent of merchandise exports in September 2026.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about Saudi Arabia's economy, budget or non-oil sectors in the last 7 days?"
+ ],
+ "report_id": "rep_dhrknxxgwvrw",
+ "duration_s": 45,
+ "request_id": "req_rvb4y62cas7v",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:39:51.605265+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

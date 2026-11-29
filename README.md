@@ -214,7 +214,10 @@ run once on eight fresh requests (run 46273754587): 25 of 26 cited sentences ful
 show the 90% target, the release gate was not rerun, and no person has scored the sentences, so ai-1.2 is not
 promoted either (section 10 of the results page). The five empty briefs were traced: 3 had no usable source and 2 were
 refused by GDELT, none was emptied by the validator. The current configuration, ai-1.3, adds 16 checked RSS feeds
-for that reason and **has not been measured live** (section 11). Recorded spend is token counts times list prices and has not been reconciled with the provider
+for that reason. It was run once on eight further new requests (run 46283886217): 7 of 8 requests got at least one
+supported, relevant sentence, 102 of 107 cited sentences were fully supported (interval 0.93 to 0.98), 103 of 107
+were relevant, 2 briefs were held for review and 1 was empty. These are the automated judge's labels on one run;
+no release gate has been passed, so ai-1.3 is **an unpromoted candidate** (sections 11 and 12). Recorded spend is token counts times list prices and has not been reconciled with the provider
 invoice. Every number, the Egypt/IMF trace and the open human checks are in
 [`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
 `eval/results/live_test_run1/`.

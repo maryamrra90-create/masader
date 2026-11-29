@@ -1,0 +1,41 @@
+item,report,assertion_no,judge_label,judge_reason
+1,GE02,3,supported,Passage states the rupee settled at 92.98 (provisional) against the greenback.
+2,GE04,19,supported,Passage states oil exports increased 25.6 percent.
+3,GS02,30,supported,Passage lists these discussion topics.
+4,GE01,30,supported,"All figures match, and the claim is attributed to the commissioned modelling, as in the Guardian passage."
+5,GE01,3,supported,Passage says the fall came amid supply concerns and recovering Gulf exports.
+6,GE02,6,supported,"Passage states FIIs bought equities worth ₹4,479.08 crore on November 25."
+7,GE04,10,supported,Passage states ~$1 trillion opportunities over eight to 10 years.
+8,GE03,2,supported,samaa.tv headline states economy faces financial pressures.
+9,GS01,6,supported,France 24 states Eisenkot ended coalition talks with caretaker PM Netanyahu on Sunday.
+10,GS01,17,supported,"The Guardian passage states Netanyahu, fighting for political survival, offered to rotate the top job with Eisenkot."
+11,GE01,8,supported,The dailycaller.com headline matches the assertion.
+12,GS02,17,supported,Headline states Saudi Arabia and Turkey signed two defence cooperation agreements.
+13,GE02,4,supported,Passage states a loss of 60 paise from the previous close.
+14,GE02,13,supported,Passage states crude was hovering near the $95-per-barrel level.
+15,GE04,34,partly,"The 37 percent claim is supported, but the speaker is only 'He'/Al-Jadaan; the finance minister title is not stated."
+16,GE01,1,supported,Passage states Brent crude drops 2.3% to $94.15 a barrel.
+17,GE02,7,supported,"Passage attributes this view to forex traders, matching the assertion."
+18,GE01,16,supported,Evidence states Brent crude dropped 2.3% to $94.15 a barrel; oil is part of the energy prices context.
+19,GE04,8,supported,Share figures and dates match passage.
+20,GS04,11,supported,Passage states Foreign Minister Badr Abdelatty attended the meeting.
+21,GS04,9,supported,"Passage states Saudi condolences to Egypt and the families; this is Saudi action, not Egypt's foreign policy."
+22,GE02,14,supported,Passage lists these winners; the headline places the move in early trade.
+23,GS02,21,supported,Quote and attribution to Pakistan army match the passage.
+24,GS01,22,supported,Passage attributes this assessment to political analysts.
+25,GS02,14,supported,Passage states this verbatim.
+26,GE02,1,supported,"Passage states the exact fall of 989.33 points, or 1.17%, and the 83,339.26 close."
+27,GS02,27,supported,Passage states exactly this.
+28,GS02,7,supported,"Passage states troops heading to bolster kingdom's defence capabilities, per ISPR."
+29,GS01,4,supported,The aol.com headline states this almost verbatim.
+30,GS01,3,supported,The passage states the meeting was three weeks to the day after the president tasked Eisenkot with forming a government.
+31,GE04,21,supported,Evidence states oil's share of merchandise exports reached 75.4 percent in September 2026.
+32,GS02,19,supported,"Passage states exactly this, announced Sunday by Pakistani military."
+33,GS02,13,supported,Passage says deployment came days after the three reaffirmed commitment to the agreement.
+34,GS04,1,supported,"Passage states Saudi condolences to Egypt and victims' families after the fuel tanker explosion, but this is Saudi action, not Egypt's foreign policy."
+35,GS01,15,partly,"The party said it Saturday; '21 November' comes only from the publication date, which cannot date the event itself."
+36,GE02,8,supported,Passage states crude reversed its easing trend and hovered near $95 a barrel.
+37,GS01,25,supported,The France 24 passage matches verbatim.
+38,GE04,20,supported,"Evidence states non-oil exports, including re-exports, declined by 10.8 percent."
+39,GS04,5,supported,"Passage states Abdelatty, with that full title, attended the meeting described in the headline."
+40,GS02,10,supported,Dawn passage mentions the body met in Islamabad.

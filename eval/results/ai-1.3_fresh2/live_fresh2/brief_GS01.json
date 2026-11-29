@@ -1,0 +1,684 @@
+{
+ "notes": [],
+ "title": "Israel's coalition politics",
+ "method": {
+  "claims": 35,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 7,
+   "insufficient": 0,
+   "single_source": 28,
+   "low_reliability": 20
+  },
+  "simulated": false,
+  "assertions": 25,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 43,
+  "items_in_window": 1654,
+  "assertions_removed": 3,
+  "duplicates_grouped": 37,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 2,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 6
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.31553,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Neither man's political bloc won a clear majority in the October parliamentary elections.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 232,
+     "passage": "Neither man's political bloc won a clear majority in the October parliamentary elections.",
+     "verdict": "supports",
+     "published": "2026-11-29T07:41:15+00:00",
+     "first_hand": false,
+     "origin_group": 221
+    },
+    {
+     "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 241,
+     "passage": "Israel's former military chief Gadi Eisenkot on Thursday struck a coalition deal with Yair Golan's left-leaning Democrats, bringing the country's opposition closer to forming a government after no single bloc secured a majority in the October elections.",
+     "verdict": "supports",
+     "published": "2026-11-27T06:46:42+00:00",
+     "first_hand": false,
+     "origin_group": 230
+    }
+   ],
+   "claim_id": 80,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "Netanyahu and Eisenkot met on Sunday morning to discuss forming a unity government, three weeks to the day after Israel's president tasked Eisenkot with trying to form a government.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 229,
+     "passage": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections.",
+     "verdict": "supports",
+     "published": "2026-11-29T12:27:26+00:00",
+     "first_hand": false,
+     "origin_group": 218
+    },
+    {
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": "B",
+     "outlet": "The Guardian - Middle East",
+     "item_id": 168,
+     "passage": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals.",
+     "verdict": "supports",
+     "published": "2026-11-29T14:58:55+00:00",
+     "first_hand": false,
+     "origin_group": 157
+    },
+    {
+     "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+     "tier": "C",
+     "outlet": "Africanews",
+     "item_id": 659,
+     "passage": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive polls.",
+     "verdict": "supports",
+     "published": "2026-11-29T11:37:10+00:00",
+     "first_hand": false,
+     "origin_group": 218
+    }
+   ],
+   "claim_id": 81,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f3",
+   "text": "Netanyahu and Eisenkot held talks in a push for a unity government to break a deadlock.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": "B",
+     "outlet": "The Guardian - Middle East",
+     "item_id": 168,
+     "passage": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+     "verdict": "supports",
+     "published": "2026-11-29T14:58:55+00:00",
+     "first_hand": false,
+     "origin_group": 157
+    },
+    {
+     "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 229,
+     "passage": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+     "verdict": "supports",
+     "published": "2026-11-29T12:27:26+00:00",
+     "first_hand": false,
+     "origin_group": 218
+    },
+    {
+     "url": "https://www.aol.com/articles/israel-netanyahu-eisenkot-hold-talks-113405000.html",
+     "tier": "C",
+     "outlet": "aol.com",
+     "item_id": 1387,
+     "passage": "Israel Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+     "verdict": "supports",
+     "published": "2026-11-29T14:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1067
+    },
+    {
+     "url": "https://www.middleeasteye.net/news/netanyahu-eisenkot-hold-talks-unity-government-both-keep-arab-parties-out",
+     "tier": "C",
+     "outlet": "Middle East Eye",
+     "item_id": 362,
+     "passage": "Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+     "verdict": "supports",
+     "published": "2026-11-29T11:20:55+00:00",
+     "first_hand": false,
+     "origin_group": 351
+    },
+    {
+     "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+     "tier": "C",
+     "outlet": "Africanews",
+     "item_id": 659,
+     "passage": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive polls.",
+     "verdict": "supports",
+     "published": "2026-11-29T11:37:10+00:00",
+     "first_hand": false,
+     "origin_group": 218
+    }
+   ],
+   "claim_id": 113,
+   "reliability": {
+    "reason": "4 independent origins (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 4
+  },
+  {
+   "id": "f4",
+   "text": "Netanyahu offered a rotation deal as Israeli unity talks intensified.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": "B",
+     "outlet": "The Guardian - Middle East",
+     "item_id": 168,
+     "passage": "Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister.",
+     "verdict": "supports",
+     "published": "2026-11-29T14:58:55+00:00",
+     "first_hand": false,
+     "origin_group": 157
+    },
+    {
+     "url": "https://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+     "tier": "C",
+     "outlet": "africanews.com",
+     "item_id": 1354,
+     "passage": "Netanyahu offers rotation deal as Israeli unity talks intensify",
+     "verdict": "supports",
+     "published": "2026-11-29T13:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1047
+    },
+    {
+     "url": "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
+     "tier": "C",
+     "outlet": "Africanews",
+     "item_id": 659,
+     "passage": "Netanyahu offers rotation deal as Israeli unity talks intensify",
+     "verdict": "supports",
+     "published": "2026-11-29T11:37:10+00:00",
+     "first_hand": false,
+     "origin_group": 218
+    }
+   ],
+   "claim_id": 100,
+   "reliability": {
+    "reason": "3 independent origins (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 3
+  },
+  {
+   "id": "f5",
+   "text": "Israeli opposition leader Gadi Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu and is instead focusing on trying to form a government with parties of his own bloc.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 232,
+     "passage": "Israeli opposition leader Gadi Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu, instead focusing on trying to form a government with parties of his own bloc.",
+     "verdict": "supports",
+     "published": "2026-11-29T07:41:15+00:00",
+     "first_hand": false,
+     "origin_group": 221
+    }
+   ],
+   "claim_id": 79,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Eisenkot appeared to play down the prospects of forming a unity government with Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+     "tier": "B",
+     "outlet": "Dawn",
+     "item_id": 333,
+     "passage": "appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv.",
+     "verdict": "supports",
+     "published": "2026-11-29T16:16:07+00:00",
+     "first_hand": false,
+     "origin_group": 322
+    }
+   ],
+   "claim_id": 82,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Gadi Eisenkot, Israel's former military chief, struck a coalition deal with Yair Golan's left-leaning Democrats on Thursday, bringing the opposition closer to forming a government after no single bloc secured a majority in the October elections.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 241,
+     "passage": "Israel's former military chief Gadi Eisenkot on Thursday struck a coalition deal with Yair Golan's left-leaning Democrats, bringing the country's opposition closer to forming a government after no single bloc secured a majority in the October elections.",
+     "verdict": "supports",
+     "published": "2026-11-27T06:46:42+00:00",
+     "first_hand": false,
+     "origin_group": 230
+    }
+   ],
+   "claim_id": 95,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Talks between the parties of Netanyahu and Eisenkot ended without a deal on forming an Israeli government.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 232,
+     "passage": "Israeli opposition leader Gadi Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu, instead focusing on trying to form a government with parties of his own bloc.",
+     "verdict": "supports",
+     "published": "2026-11-29T07:41:15+00:00",
+     "first_hand": false,
+     "origin_group": 221
+    },
+    {
+     "url": "https://www.straitstimes.com/world/middle-east/netanyahu-eisenkot-parties-end-talks-without-deal-on-forming-israel-government",
+     "tier": "C",
+     "outlet": "straitstimes.com",
+     "item_id": 1378,
+     "passage": "Netanyahu , Eisenkot parties end talks without deal on forming Israel government",
+     "verdict": "supports",
+     "published": "2026-11-22T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1062
+    }
+   ],
+   "claim_id": 88,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f9",
+   "text": "Israeli opposition leader Gadi Eisenkot invited caretaker prime minister Benjamin Netanyahu's right-wing Likud party for coalition talks, according to Eisenkot's centrist Yashar party.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261121-eisenkot-invites-netanyahu-s-party-for-marathon-israeli-coalition-talks",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 257,
+     "passage": "Israeli opposition leader Gadi Eisenkot has invited caretaker prime minister Benjamin Netanyahu's right-wing Likud party for coalition talks, his centrist Yashar party said Saturday.",
+     "verdict": "supports",
+     "published": "2026-11-21T20:49:04+00:00",
+     "first_hand": false,
+     "origin_group": 246
+    }
+   ],
+   "claim_id": 86,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 21 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "The Yashar party said a \"marathon series of talks\" with Likud starts Sunday, reflecting a commitment to form \"the broadest possible government\" after the October election failed to deliver an outright winner.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.france24.com/en/middle-east/20261121-eisenkot-invites-netanyahu-s-party-for-marathon-israeli-coalition-talks",
+     "tier": "B",
+     "outlet": "France 24 - Middle East",
+     "item_id": 257,
+     "passage": "The \"marathon series of talks\" starts Sunday, the party said, adding that the move reflected a commitment to form \"the broadest possible government\" after the October election failed to deliver an outright winner.",
+     "verdict": "supports",
+     "published": "2026-11-21T20:49:04+00:00",
+     "first_hand": false,
+     "origin_group": 246
+    }
+   ],
+   "claim_id": 87,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 21 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Netanyahu had offered to rotate the top job with Eisenkot, and Eisenkot appears to have distanced himself from a unity government with Netanyahu following Sunday's talks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+     "tier": "B",
+     "outlet": "The Guardian - Middle East",
+     "item_id": 168,
+     "passage": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot",
+     "verdict": "supports",
+     "published": "2026-11-29T14:58:55+00:00",
+     "first_hand": false,
+     "origin_group": 157
+    }
+   ],
+   "claim_id": 84,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "Eisenkot accused Netanyahu's party of stalling Israeli coalition talks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.naharnet.com/stories/en/324077-eisenkot-accuses-netanyahu-s-party-of-stalling-israeli-coalition-talks",
+     "tier": "C",
+     "outlet": "naharnet.com",
+     "item_id": 1495,
+     "passage": "Eisenkot accuses Netanyahu party of stalling Israeli coalition talks",
+     "verdict": "supports",
+     "published": "2026-11-28T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 1089
+    },
+    {
+     "url": "https://www.naharnet.com:443/stories/en/324077-eisenkot-accuses-netanyahu-s-party-of-stalling-israeli-coalition-talks",
+     "tier": "C",
+     "outlet": "naharnet.com",
+     "item_id": 1496,
+     "passage": "Eisenkot accuses Netanyahu party of stalling Israeli coalition talks",
+     "verdict": "supports",
+     "published": "2026-11-28T14:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 1089
+    },
+    {
+     "url": "https://www.sbs.com.au/news/article/eisenkot-accuses-netanyahu-stalling-israel-government-talks/0t7mol6om",
+     "tier": "C",
+     "outlet": "sbs.com.au",
+     "item_id": 1404,
+     "passage": "Gadi Eisenkot accuses Benjamin Netanyahu Likud party of stalling Israeli government talks",
+     "verdict": "supports",
+     "published": "2026-11-27T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 1079
+    }
+   ],
+   "claim_id": 91,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f13",
+   "text": "Political analysts have said Eisenkot seems more likely to form a governing coalition with parties seeking to oust Netanyahu than to ally with him.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+     "tier": "B",
+     "outlet": "Dawn",
+     "item_id": 333,
+     "passage": "Rather than an alliance with Netanyahu, Eisenkot, a former military chief, seems more likely to form a governing coalition with parties seeking to oust the veteran premier, political analysts have said.",
+     "verdict": "supports",
+     "published": "2026-11-29T16:16:07+00:00",
+     "first_hand": false,
+     "origin_group": 322
+    }
+   ],
+   "claim_id": 83,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "The Yashar party said on Saturday 21 November that Eisenkot had invited Likud for coalition talks.",
+    "findings": [
+     "f9",
+     "f10"
+    ]
+   },
+   {
+    "text": "The Yashar party said a \"marathon series of talks\" starting Sunday reflected a commitment to form \"the broadest possible government\".",
+    "findings": [
+     "f9",
+     "f10"
+    ]
+   },
+   {
+    "text": "According to The Guardian, Netanyahu, who is fighting for political survival, had offered to rotate the top job with Eisenkot.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "According to The Guardian, Eisenkot appears to have distanced himself from a unity government following Sunday's talks.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "According to naharnet.com, Eisenkot accused Netanyahu's party of stalling Israeli coalition talks.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Political analysts have said Eisenkot seems more likely to form a governing coalition with parties seeking to oust Netanyahu than to ally with him.",
+    "findings": [
+     "f13"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to France 24 - Middle East, Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu, instead focusing on trying to form a government with parties of his own bloc.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Neither Netanyahu's nor Eisenkot's political bloc won a clear majority in the October parliamentary elections.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Netanyahu and Eisenkot met on Sunday morning to discuss forming a unity government.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The Sunday meeting was three weeks to the day after Israel's president tasked Eisenkot with trying to form a government.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Netanyahu and Eisenkot held talks in a push for a unity government to break a deadlock.",
+    "findings": [
+     "f3",
+     "f4"
+    ]
+   },
+   {
+    "text": "Netanyahu offered a rotation deal as the talks intensified.",
+    "findings": [
+     "f3",
+     "f4"
+    ]
+   },
+   {
+    "text": "According to France 24, Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "According to France 24, Eisenkot instead focused on trying to form a government with parties of his own bloc.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "According to Dawn, Eisenkot appeared to play down the prospects of forming a unity government with Netanyahu.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "According to Dawn, Netanyahu and Eisenkot held two-hour talks on Sunday in Tel Aviv.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "According to France 24, Eisenkot on Thursday struck a coalition deal with Yair Golan's left-leaning Democrats.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "According to France 24, the coalition deal brought the opposition closer to forming a government after no single bloc secured a majority in the October elections.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Earlier talks between the parties of Netanyahu and Eisenkot ended without a deal on forming an Israeli government.",
+    "findings": [
+     "f8"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Whether Likud joins a government despite Eisenkot ending the talks, as suggested by the France 24 headline saying he left the door open.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Whether Eisenkot's deal with the Democrats leads to further coalition agreements with other parties.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "The Sunday meeting took place three weeks to the day after Israel's president tasked Eisenkot with forming a government.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about talks to form or change Israel's government in the last 7 days?"
+ ],
+ "report_id": "rep_h4v3fq87a94i",
+ "duration_s": 40,
+ "request_id": "req_etiwtkkvj6z8",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T16:41:57.477133+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}
