@@ -1,6 +1,6 @@
 # Live evaluation: the one workflow that calls the real Anthropic API, the real news sources and the multilingual
 # embedding model. Run it by hand (Actions -> live-eval -> Run workflow). The key comes from the repository
-# secret ANTHROPIC_API_KEY; it is never printed, committed or written to the results. Each run costs a few
+# secret ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY2026); it is never printed, committed or written to the results. Each run costs a few
 # US dollars of API usage and is capped by the 'eval' budget row in the database.
 name: live-eval
 on:
@@ -28,7 +28,7 @@ jobs:
       DATABASE_URL: postgresql://masader:masader@localhost:5432/masader
       REDIS_URL: redis://localhost:6379/0
       MODEL_MODE: live
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
     steps:
       - name: check that the secret is set
         run: test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
