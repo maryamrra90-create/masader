@@ -37,4 +37,4 @@ people who will use the system are users, not contributors.
 
 Name: Mariam Alshamsi (student ID 26021253)        Date: 29 November 2026
 
-Signed: ____________________
+Signed: Mariam Alshamsi, 29 November 2026 (confirmed in the project thread)
