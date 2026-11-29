@@ -1,0 +1,9 @@
+--- frozen_sets
+--- preflight
+--- seeded_errors
+wrote eval/results/seeded_errors_live_seeded_only.json
+{'set_a_e3_handwritten': (20, 20, 1, 10), 'set_b_generated_from_pipeline_report': (118, 120, 7, 27)}
+{'wrong number': '16/16', 'wrong date': '7/7', 'direction flipped': '8/8', 'unsupported clause': '26/27', 'forecast wording': '19/19', 'citation dropped': '27/27', 'wrong speaker': '8/8', 'negation': '7/7', 'attribution removed': '0/1'}
+--- spend
+wrote eval/results/live_eval_seeded_only.json
+results in eval/results/live_eval_seeded_only.json
