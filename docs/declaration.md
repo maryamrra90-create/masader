@@ -37,6 +37,6 @@ people who will use the system are users, not contributors.
   (`perf/demo/record_demo.js`, `perf/demo/record_narrated.js`). The narration in `masader_demo_narrated.mp4` is a
   **synthetic text-to-speech voice** (Pico TTS) reading a script written with Claude; it is not MRA's voice.
 
-Name: Mariam Alshamsi (student ID 26021253)        Date: 29 November 2026
+Name: Mariam Alshamsi (student ID 26021253)        Date: ____________
 
-Signed: Mariam Alshamsi, 29 November 2026 (confirmed in the project thread; re-signed the same day after the ChatGPT review row was added)
+Signed: ______________________ (to be signed by Mariam Alshamsi; left blank on her instruction of 29 Nov 2026 until the final results are verified)

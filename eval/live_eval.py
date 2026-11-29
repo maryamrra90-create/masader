@@ -368,8 +368,9 @@ def _boot(by_report: dict[str, list[dict]]) -> list[float] | None:
     return [round(boot[int(0.025 * len(boot))], 3), round(boot[int(0.975 * len(boot)) - 1], 3)] if boot else None
 
 
-def _summary(rows: list[dict]) -> dict:
-    by_report: dict[str, list[dict]] = {}
+def _summary(rows: list[dict], briefs: list[str] | None = None) -> dict:
+    """briefs: every brief in scope, including those with no delivered sentence (they count as 0 useful)."""
+    by_report: dict[str, list[dict]] = {b: [] for b in briefs or []}
     for r in rows:
         by_report.setdefault(r["report"], []).append(r)
     k, n = _rate(rows)
@@ -378,6 +379,7 @@ def _summary(rows: list[dict]) -> dict:
     return {"assertions": n, "supported": k, "support_rate": round(k / n, 3) if n else None,
             "relevant": sum(r["relevant"] is True for r in rel), "relevance_rate": round(sum(r["relevant"] is True for r in rel) / len(rel), 3) if rel else None,
             "useful_supported_and_relevant": sum(useful.values()),
+            "briefs": len(by_report), "briefs_with_no_sentence": sum(not rs for rs in by_report.values()),
             "useful_per_brief": round(sum(useful.values()) / len(by_report), 2) if by_report else None,
             "support_rate_ci95_bootstrap": _boot(by_report), "labels": _count(r["label"] for r in rows),
             "invented_citations": sum(r["invented_citation"] for r in rows),
@@ -418,7 +420,7 @@ def judge(report_ids: dict[str, str], corpus: str = "HORMUZ_CORPUS", requests: d
     cost = usage[0] / 1e6 * JUDGE_PRICE[0] + usage[1] / 1e6 * JUDGE_PRICE[1]
     rem_req = [r for r in removed_rows if r["report"] != corpus]
     return {"judge_model": JUDGE_MODEL, "judge_prompt": "v2 (passages + verified publisher, date and headline as metadata)",
-            "requests": _summary(req), "corpus_brief": _summary([r for r in rows if r["report"] == corpus]),
+            "requests": _summary(req, [n for n in report_ids if n != corpus]), "corpus_brief": _summary([r for r in rows if r["report"] == corpus]),
             "requests_and_corpus_combined": {k: v for k, v in _summary(rows).items() if k != "by_report"},
             "requests_judge_v1_same_assertions": {k: v for k, v in _summary([r for r in rows_v1 if r["report"] != corpus]).items()
                                                   if k != "by_report"},
