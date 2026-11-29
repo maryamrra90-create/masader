@@ -1,0 +1,991 @@
+{
+ "environment": {
+  "at": "2026-11-29T14:59:18+00:00",
+  "git_commit": "b6d099e",
+  "python": "3.12.16",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "live",
+  "embedder": "hashing"
+ },
+ "what": "live evaluation: real Claude calls, real sources, independent judge",
+ "config_dir": "config/ with live sources on",
+ "eval_set": "fresh",
+ "frozen_sets": {
+  "verified": true,
+  "seed": 20261128,
+  "output": [
+   "All 6 set files and 0 snapshots match the manifest."
+  ],
+  "seconds": 0.0
+ },
+ "preflight": {
+  "models": {
+   "claude-haiku-4-5": "Claude Haiku 4.5",
+   "claude-haiku-5-5": "Claude Haiku 5.5",
+   "claude-opus-5-5": "Claude Opus 5.5",
+   "claude-sonnet-5-5": "Claude Sonnet 5.5"
+  },
+  "seconds": 2.3
+ },
+ "real_sources": {
+  "sources": {
+   "worldbank.api": [
+    {
+     "ok": true,
+     "fetched": null,
+     "stored_new": 77,
+     "seconds": 1.0
+    }
+   ],
+   "rss.bbc.middleeast.en": [
+    {
+     "ok": true,
+     "fetched": 27,
+     "stored_new": 27,
+     "seconds": 0.2
+    }
+   ],
+   "rss.aljazeera.all.en": [
+    {
+     "ok": true,
+     "fetched": 25,
+     "stored_new": 25,
+     "seconds": 0.2
+    }
+   ],
+   "gdelt.doc": [
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 13,
+     "stored_new": 13,
+     "seconds": 37.3
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: non-JSON answer: One or more of your keywords contained an illegal character. To use a dash in a word, place it in quotes like \"f-16\".\n"
+    },
+    {
+     "ok": true,
+     "fetched": 147,
+     "stored_new": 147,
+     "seconds": 33.4
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: https://api.gdeltproject.org/api/v2/doc/doc: HTTP 429"
+    },
+    {
+     "ok": true,
+     "fetched": 34,
+     "stored_new": 34,
+     "seconds": 62.2
+    },
+    {
+     "ok": true,
+     "fetched": 158,
+     "stored_new": 157,
+     "seconds": 68.8
+    },
+    {
+     "ok": true,
+     "fetched": 13,
+     "stored_new": 13,
+     "seconds": 75.9
+    },
+    {
+     "ok": false,
+     "error": "SourceFailed: non-JSON answer: One or more of your keywords contained an illegal character. To use a dash in a word, place it in quotes like \"f-16\".\n"
+    },
+    {
+     "ok": true,
+     "fetched": 102,
+     "stored_new": 100,
+     "seconds": 23.7
+    }
+   ]
+  },
+  "gdelt_second_pass": [
+   "FE02",
+   "FE01",
+   "FE04",
+   "FS02",
+   "FS04",
+   "FS03"
+  ],
+  "ok_calls": 9,
+  "failed_calls": 8,
+  "note": "raw headlines and links saved in eval/results/live/source_snapshot.json",
+  "seconds": 963.7
+ },
+ "real_requests": {
+  "requests": [
+   {
+    "report_id": "rep_k9ch7emee5qh",
+    "status": "delivered",
+    "cost_usd": 0.0281,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 2.2,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 2.3,
+    "calls": 6,
+    "calls_by_outcome": {
+     "ok": 6
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "FE02",
+    "stratum": "economy, trade and energy",
+    "topic": "Gulf stock markets and share listings",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 5.8
+   },
+   {
+    "report_id": "rep_tuqym3yfkgse",
+    "status": "delivered",
+    "cost_usd": 0.0128,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.7,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.7,
+    "calls": 8,
+    "calls_by_outcome": {
+     "ok": 8
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "FE03",
+    "stratum": "economy, trade and energy",
+    "topic": "Solar and renewable power projects in the Gulf",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.2
+   },
+   {
+    "report_id": "rep_kdsdvfti85jg",
+    "status": "delivered",
+    "cost_usd": 0.0523,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 3.3,
+     "verify": 7.8,
+     "label": 0.0,
+     "write": 3.1,
+     "validate": 5.1,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 19.3,
+    "calls": 12,
+    "calls_by_outcome": {
+     "ok": 12
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 4,
+     "removed": 4
+    },
+    "claim_labels": {
+     "single_source": 4
+    },
+    "notes": [],
+    "fail_reasons": {
+     "duplicate": 2,
+     "publication_only": 2
+    },
+    "candidate_id": "FE01",
+    "stratum": "economy, trade and energy",
+    "topic": "Gulf airlines",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 22.0
+   },
+   {
+    "report_id": "rep_h2v3jx7cdu5k",
+    "status": "delivered",
+    "cost_usd": 0.0123,
+    "stage_seconds": {
+     "extract": 1.6,
+     "dedup": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0,
+     "collect": 0.0,
+     "verify": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.7,
+    "calls": 8,
+    "calls_by_outcome": {
+     "ok": 8
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "FE04",
+    "stratum": "economy, trade and energy",
+    "topic": "Turkey's economy, inflation and central bank",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.2
+   },
+   {
+    "report_id": "rep_5tbk2ejn9qa4",
+    "status": "delivered",
+    "cost_usd": 0.0118,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 2.7,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 2.7,
+    "calls": 6,
+    "calls_by_outcome": {
+     "ok": 6
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "FS02",
+    "stratum": "security and diplomacy",
+    "topic": "Turkey's regional diplomacy",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 5.3
+   },
+   {
+    "report_id": "rep_5hsphjucbpri",
+    "status": "delivered",
+    "cost_usd": 0.0128,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 1.6,
+     "verify": 0.0,
+     "label": 0.0,
+     "write": 0.0,
+     "validate": 0.0,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 1.6,
+    "calls": 8,
+    "calls_by_outcome": {
+     "ok": 8
+    },
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {},
+    "claim_labels": {},
+    "notes": [
+     "write: no claim had enough evidence; the brief has no findings"
+    ],
+    "fail_reasons": {},
+    "candidate_id": "FS04",
+    "stratum": "security and diplomacy",
+    "topic": "Security and politics in Somalia",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 3.0
+   },
+   {
+    "report_id": "rep_gjpb38rkykb8",
+    "status": "delivered",
+    "cost_usd": 0.2211,
+    "stage_seconds": {
+     "validate": 14.2,
+     "render": 0.0,
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 4.1,
+     "verify": 10.0,
+     "label": 0.0,
+     "write": 7.7
+    },
+    "stage_errors": {},
+    "report_seconds": 36.1,
+    "calls": 19,
+    "calls_by_outcome": {
+     "ok": 19
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 17,
+     "removed": 5,
+     "rewritten": 2
+    },
+    "claim_labels": {
+     "single_source": 28
+    },
+    "notes": [],
+    "fail_reasons": {
+     "publication_only": 4,
+     "unsupported": 1,
+     "attribution_missing": 2
+    },
+    "candidate_id": "FS01",
+    "stratum": "security and diplomacy",
+    "topic": "Israeli military operations and settler violence in the West Bank",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 37.8
+   },
+   {
+    "report_id": "rep_pae8pvvfn2kq",
+    "status": "delivered",
+    "cost_usd": 0.0364,
+    "stage_seconds": {
+     "collect": 0.0,
+     "dedup": 0.0,
+     "extract": 4.2,
+     "verify": 3.5,
+     "label": 0.0,
+     "write": 1.9,
+     "validate": 3.5,
+     "render": 0.0
+    },
+    "stage_errors": {},
+    "report_seconds": 13.1,
+    "calls": 12,
+    "calls_by_outcome": {
+     "ok": 12
+    },
+    "models": [
+     "claude-haiku-5-5",
+     "claude-sonnet-5-5"
+    ],
+    "assertions": {
+     "pass": 3
+    },
+    "claim_labels": {
+     "single_source": 1
+    },
+    "notes": [],
+    "fail_reasons": {},
+    "candidate_id": "FS03",
+    "stratum": "security and diplomacy",
+    "topic": "India-Pakistan relations",
+    "window": [
+     "2026-11-22",
+     "2026-11-29"
+    ],
+    "wall_seconds": 15.0
+   }
+  ],
+  "delivered": 8,
+  "in_review": 0,
+  "statuses": {
+   "delivered": 8
+  },
+  "seconds": 95.3
+ },
+ "seeded_errors": {
+  "set_a_e3_handwritten": {
+   "caught": 20,
+   "seeded_total": 20,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.839,
+    1.0
+   ],
+   "good_blocked": 5,
+   "good_total": 10,
+   "false_block_rate": 0.5
+  },
+  "set_b_generated_from_pipeline_report": {
+   "caught": 160,
+   "seeded_total": 160,
+   "detection_rate": 1.0,
+   "detection_ci95_wilson": [
+    0.977,
+    1.0
+   ],
+   "good_blocked": 2,
+   "good_total": 28,
+   "false_block_rate": 0.071,
+   "by_type": {
+    "wrong number": "13/13",
+    "wrong date": "5/5",
+    "direction flipped": "8/8",
+    "unsupported clause": "28/28",
+    "actor added": "11/11",
+    "date added": "28/28",
+    "forecast wording": "19/19",
+    "citation dropped": "28/28",
+    "wrong speaker": "12/12",
+    "negation": "8/8"
+   },
+   "report_id": "rep_7zciwkzziebt"
+  },
+  "seconds": 131.7
+ },
+ "corpus_report": {
+  "report_id": "rep_7zciwkzziebt",
+  "status": "delivered",
+  "cost_usd": 0.2621,
+  "stage_seconds": {
+   "write": 9.8,
+   "dedup": 0.0,
+   "extract": 8.2,
+   "render": 0.0,
+   "verify": 10.6,
+   "label": 0.0,
+   "collect": 0.0,
+   "validate": 24.8
+  },
+  "stage_errors": {},
+  "report_seconds": 53.5,
+  "calls": 16,
+  "calls_by_outcome": {
+   "ok": 16
+  },
+  "models": [
+   "claude-haiku-5-5",
+   "claude-sonnet-5-5"
+  ],
+  "assertions": {
+   "pass": 28,
+   "removed": 5
+  },
+  "claim_labels": {
+   "corroborated": 5,
+   "insufficient": 1,
+   "disputed": 2,
+   "single_source": 20
+  },
+  "notes": [],
+  "fail_reasons": {
+   "off_question": 1,
+   "unsupported": 2,
+   "duplicate": 1,
+   "actor_not_in_evidence": 1
+  }
+ },
+ "judge": {
+  "judge_model": "claude-opus-5-5",
+  "judge_prompt": "v2 (passages + verified publisher, date and headline as metadata)",
+  "requests": {
+   "assertions": 26,
+   "supported": 25,
+   "support_rate": 0.962,
+   "relevant": 26,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 25,
+   "briefs": 8,
+   "briefs_with_no_sentence": 5,
+   "useful_per_brief": 3.12,
+   "support_rate_ci95_bootstrap": [
+    0.75,
+    1.0
+   ],
+   "labels": {
+    "supported": 25,
+    "partly": 1
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "FE02": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "FE03": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "FE01": {
+     "supported": 3,
+     "scored": 4,
+     "useful": 3
+    },
+    "FE04": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "FS02": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "FS04": {
+     "supported": 0,
+     "scored": 0,
+     "useful": 0
+    },
+    "FS01": {
+     "supported": 19,
+     "scored": 19,
+     "useful": 19
+    },
+    "FS03": {
+     "supported": 3,
+     "scored": 3,
+     "useful": 3
+    }
+   }
+  },
+  "corpus_brief": {
+   "assertions": 28,
+   "supported": 24,
+   "support_rate": 0.857,
+   "relevant": 28,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 24,
+   "briefs": 1,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 24.0,
+   "support_rate_ci95_bootstrap": [
+    0.857,
+    0.857
+   ],
+   "labels": {
+    "supported": 24,
+    "partly": 4
+   },
+   "invented_citations": 0,
+   "by_report": {
+    "HORMUZ_CORPUS": {
+     "supported": 24,
+     "scored": 28,
+     "useful": 24
+    }
+   }
+  },
+  "requests_and_corpus_combined": {
+   "assertions": 54,
+   "supported": 49,
+   "support_rate": 0.907,
+   "relevant": 54,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 49,
+   "briefs": 4,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 12.25,
+   "support_rate_ci95_bootstrap": [
+    0.825,
+    1.0
+   ],
+   "labels": {
+    "supported": 49,
+    "partly": 5
+   },
+   "invented_citations": 0
+  },
+  "requests_judge_v1_same_assertions": {
+   "assertions": 26,
+   "supported": 25,
+   "support_rate": 0.962,
+   "relevant": 26,
+   "relevance_rate": 1.0,
+   "useful_supported_and_relevant": 25,
+   "briefs": 3,
+   "briefs_with_no_sentence": 0,
+   "useful_per_brief": 8.33,
+   "support_rate_ci95_bootstrap": [
+    0.947,
+    1.0
+   ],
+   "labels": {
+    "supported": 25,
+    "partly": 1
+   },
+   "invented_citations": 0
+  },
+  "removed_by_validator": {
+   "requests": 9,
+   "judged_supported": 8,
+   "labels": {
+    "supported": 8,
+    "partly": 1
+   },
+   "note": "removed assertions the judge labels supported are correct statements the validator wrongly blocked (the real-request counterpart of the seeded test's false blocks)"
+  },
+  "judge_tokens": {
+   "input": 36463,
+   "output": 8527
+  },
+  "judge_cost_usd": 0.3164,
+  "targets": "M5: support rate >= 0.90 with lower 95% bound >= 0.85; 0 invented citations",
+  "caveat": "automated judge, not the two human reviewers of proposal M5; human scoring sheets are in live*/human_scoring/",
+  "seconds": 86.9
+ },
+ "baseline_relevance": {
+  "what": "first final test (run 46238249970), request sentences only",
+  "by_request": {
+   "EE09": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "EE11": {
+    "sentences": 4,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE06": {
+    "sentences": 10,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE12": {
+    "sentences": 1,
+    "relevant": 0,
+    "useful_supported_and_relevant": 0
+   },
+   "EE10": {
+    "sentences": 23,
+    "relevant": 18,
+    "useful_supported_and_relevant": 12
+   },
+   "SD06": {
+    "sentences": 15,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   },
+   "SD12": {
+    "sentences": 21,
+    "relevant": 1,
+    "useful_supported_and_relevant": 0
+   },
+   "SD03": {
+    "sentences": 28,
+    "relevant": 22,
+    "useful_supported_and_relevant": 15
+   },
+   "SD11": {
+    "sentences": 16,
+    "relevant": 8,
+    "useful_supported_and_relevant": 7
+   },
+   "SD13": {
+    "sentences": 10,
+    "relevant": 2,
+    "useful_supported_and_relevant": 2
+   }
+  },
+  "sentences": 138,
+  "relevance_rate": 0.399,
+  "useful_supported_and_relevant": 40,
+  "useful_per_brief": 4.0,
+  "cost_usd": 0.1066,
+  "seconds": 33.9
+ },
+ "human_scoring": {
+  "sample": 26,
+  "seed": 20261129,
+  "files": [
+   "evidence_pack.md",
+   "judge_key_do_not_show_scorers.csv",
+   "sheet_scorer_A.csv",
+   "sheet_scorer_B.csv"
+  ],
+  "seconds": 0.0
+ },
+ "spend": {
+  "by_role_model_outcome": [
+   {
+    "role": "extractor",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 65,
+    "tin": 125988,
+    "tout": 12986,
+    "cache_read": 73632,
+    "cache_write": 7488,
+    "cost": 0.24568,
+    "booked": 0.24568,
+    "overrun": 0.0,
+    "reserved": 3.01799,
+    "p50_ms": 1614.0,
+    "p95_ms": 5937.199999999998
+   },
+   {
+    "role": "planner",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 9,
+    "tin": 9278,
+    "tout": 2617,
+    "cache_read": 7160,
+    "cache_write": 895,
+    "cost": 0.00162,
+    "booked": 0.00162,
+    "overrun": 0.0,
+    "reserved": 0.0054,
+    "p50_ms": 1775.0,
+    "p95_ms": 3059.2
+   },
+   {
+    "role": "splitter",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 4,
+    "tin": 5880,
+    "tout": 4833,
+    "cache_read": 2133,
+    "cache_write": 711,
+    "cost": 0.00283,
+    "booked": 0.00283,
+    "overrun": 0.0,
+    "reserved": 0.00902,
+    "p50_ms": 3889.5,
+    "p95_ms": 7923.249999999999
+   },
+   {
+    "role": "support",
+    "model": "claude-haiku-5-5",
+    "outcome": "ok",
+    "calls": 63,
+    "tin": 93450,
+    "tout": 8865,
+    "cache_read": 53134,
+    "cache_write": 857,
+    "cost": 0.00899,
+    "booked": 0.00899,
+    "overrun": 0.0,
+    "reserved": 0.14396,
+    "p50_ms": 1237.0,
+    "p95_ms": 2691.7999999999997
+   },
+   {
+    "role": "verifier",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 14,
+    "tin": 41406,
+    "tout": 20791,
+    "cache_read": 8567,
+    "cache_write": 659,
+    "cost": 0.27477,
+    "booked": 0.27477,
+    "overrun": 0.0,
+    "reserved": 0.41256,
+    "p50_ms": 9236.0,
+    "p95_ms": 10343.95
+   },
+   {
+    "role": "writer",
+    "model": "claude-sonnet-5-5",
+    "outcome": "ok",
+    "calls": 6,
+    "tin": 47047,
+    "tout": 4717,
+    "cache_read": 10390,
+    "cache_write": 2078,
+    "cost": 0.12256,
+    "booked": 0.12256,
+    "overrun": 0.0,
+    "reserved": 0.64056,
+    "p50_ms": 5383.5,
+    "p95_ms": 9346.0
+   }
+  ],
+  "total_usd": 0.6564,
+  "booked_usd": 0.6564,
+  "overrun_usd": 0.0,
+  "calls_costing_more_than_their_reservation": 0,
+  "basis": "recorded: provider token counts x list prices (config/routing.yaml), cache reads/writes priced separately; not reconciled with the provider invoice",
+  "budgets": [
+   {
+    "purpose": "dev",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "eval",
+    "cap_usd": 70.0,
+    "reserved_usd": 0.0029,
+    "spent_usd": 0.6577
+   },
+   {
+    "purpose": "live",
+    "cap_usd": 30.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "other",
+    "cap_usd": 10.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   },
+   {
+    "purpose": "stage2",
+    "cap_usd": 60.0,
+    "reserved_usd": 0.0,
+    "spent_usd": 0.0
+   }
+  ],
+  "seconds": 0.0
+ },
+ "embeddings": {
+  "hashing": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 27,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 6,
+    "attribution": 9,
+    "single": 20,
+    "quote_set": 2
+   },
+   "embedder": "hashing-ngram-v1",
+   "note": "hashing embedder (no cross-lingual meaning) stands in for the multilingual MiniLM of the architecture"
+  },
+  "multilingual_minilm": {
+   "items": 37,
+   "true_groups": 26,
+   "predicted_groups": 23,
+   "all_pairs": {
+    "tp": 14,
+    "fp": 8,
+    "fn": 8,
+    "precision": 0.636,
+    "recall": 0.636
+   },
+   "by_language_pair": {
+    "same_language": {
+     "tp": 12,
+     "fp": 8,
+     "fn": 0,
+     "precision": 0.6,
+     "recall": 1.0
+    },
+    "cross_language": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2
+    }
+   },
+   "items_by_method": {
+    "embedding": 18,
+    "attribution": 3,
+    "single": 14,
+    "quote_set": 2
+   },
+   "embedder": "paraphrase-multilingual-MiniLM-L12-v2-onnx",
+   "note": "multilingual MiniLM, as designed (thresholds not re-tuned)"
+  },
+  "seconds": 4.3
+ }
+}

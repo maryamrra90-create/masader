@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Emirates was named world best airline in a TIME and Statista ranking.",
+  "cites": [
+   1
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Etihad Miles is offering a bonus of up to 60%.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The ROX African Grand Tour arrives in Nigeria with Etihad.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "115 Emirati cadet pilots and engineers were celebrated at Etihad's 2026 graduation ceremony.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 6,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 24 November.",
+  "cites": [
+   3
+  ]
+ },
+ {
+  "n": 7,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "The Etihad Miles bonus offer is up to 60%.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 22 November.",
+  "cites": [
+   2
+  ]
+ }
+]

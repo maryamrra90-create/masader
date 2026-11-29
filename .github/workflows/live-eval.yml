@@ -10,7 +10,7 @@ on:
         description: "request set: final_test (first reported result), reserve (the 6 reserved requests: held-out test of D-29/D-31, run once), development / validation (for tuning), seeded_only (only the seeded-error test), release_gate (the AI release gate)"
         default: final_test
         type: choice
-        options: [final_test, reserve, development, validation, seeded_only, release_gate]
+        options: [final_test, reserve, development, validation, seeded_only, release_gate, fresh]
 permissions:
   contents: write          # only to push the results to the live-eval-results branch
 concurrency:
@@ -35,6 +35,7 @@ jobs:
       REDIS_URL: redis://localhost:6379/0
       MODEL_MODE: live
       EVAL_SET: ${{ inputs.eval_set || 'final_test' }}
+      LIVE_EVAL_REQUESTS_MAX_USD: ${{ inputs.eval_set == 'fresh' && '1.20' || '0' }}   # fresh run approved up to US$2 in all
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY26 || secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
     steps:
       - name: check that the secret is set (prints only its shape, never the value)

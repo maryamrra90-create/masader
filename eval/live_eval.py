@@ -44,11 +44,12 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
 EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
-SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "reserve")
+SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "reserve", "fresh")
 if EVAL_SET not in SETS_ALLOWED:
     raise SystemExit(f"EVAL_SET must be one of {', '.join(SETS_ALLOWED)}, not {EVAL_SET!r}")
 # reserve: the 6 reserved requests frozen on 28 Nov 2026 (eval/sets/manifest.json) and never run before; used once,
 # after the D-29/D-31 candidate was frozen, as the held-out test of that change.
+# fresh: 8 new requests written and frozen on 29 Nov 2026 for one run of candidate ai-1.2 (D-33); see manifest.json.
 SEEDED_ONLY = EVAL_SET == "seeded_only"      # only the seeded-error test (with the live support check) and its spend
 SUFFIX = "" if EVAL_SET == "final_test" else f"_{EVAL_SET}"
 OUT = ROOT / "eval" / "results" / f"live{SUFFIX}"
@@ -227,7 +228,12 @@ def real_requests(requests: list[dict], client, key) -> dict:
     today = dt.datetime.now(dt.UTC).date()
     d0 = today - dt.timedelta(days=7)
     out = []
+    stop_at = float(os.environ.get("LIVE_EVAL_REQUESTS_MAX_USD", "0") or 0)    # optional guard on the spend of one run
     for r in requests:
+        if stop_at and sum(d.get("cost_usd") or 0 for d in out) >= stop_at:
+            out.append({"error": f"not run: the requests before it reached the US${stop_at:.2f} guard",
+                        "candidate_id": r["candidate_id"], "stratum": r["stratum"], "topic": r["topic"]})
+            continue
         body = {"topic": r["topic"], "questions": [r["questions"]], "from": d0.isoformat(), "to": today.isoformat(),
                 "geography": [g for g in r["geography"].split(";") if g], "purpose": "eval"}
         t0 = time.monotonic()

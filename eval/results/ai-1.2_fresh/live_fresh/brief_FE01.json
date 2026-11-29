@@ -1,0 +1,284 @@
+{
+ "notes": [],
+ "title": "Gulf airlines",
+ "method": {
+  "claims": 4,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 4,
+   "low_reliability": 4
+  },
+  "simulated": false,
+  "assertions": 8,
+  "candidates": 77,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 44,
+  "items_in_window": 509,
+  "assertions_removed": 0,
+  "duplicates_grouped": 33,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 4,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 2
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.05229,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Emirates was named world best airline in a TIME and Statista ranking.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://gadgetsmagazine.com.ph/mobility/travel/emirates-worlds-best-airline",
+     "tier": "C",
+     "outlet": "gadgetsmagazine.com.ph",
+     "item_id": 267,
+     "passage": "EMIRATES NAMED WORLD BEST AIRLINE IN TIME AND STATISTA RANKING",
+     "verdict": "supports",
+     "published": "2026-11-25T03:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 197
+    }
+   ],
+   "claim_id": 1,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.zawya.com/en/press-release/companies-news/etihad-celebrates-115-emirati-cadet-pilots-and-engineers-at-its-2026-graduation-ceremony-2470562",
+     "tier": "C",
+     "outlet": "zawya.com",
+     "item_id": 256,
+     "passage": "Etihad celebrates 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony",
+     "verdict": "supports",
+     "published": "2026-11-24T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 189
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Etihad Miles is offering a bonus of up to 60%.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.indiablooms.com/travel/want-more-etihad-miles-heres-how-to-grab-up-to-60-bonus/details",
+     "tier": "C",
+     "outlet": "indiablooms.com",
+     "item_id": 263,
+     "passage": "Want more Etihad Miles ? Here how to grab up to 60 % bonus",
+     "verdict": "supports",
+     "published": "2026-11-22T16:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 193
+    }
+   ],
+   "claim_id": 2,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "The ROX African Grand Tour arrives in Nigeria with Etihad.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://punchng.com/rox-brings-its-15000-km-african-grand-tour-to-nigeria-with-etihad-airways-as-strategic-partner/",
+     "tier": "C",
+     "outlet": "punchng.com",
+     "item_id": 264,
+     "passage": "ROX African Grand Tour arrives in Nigeria with Etihad",
+     "verdict": "supports",
+     "published": "2026-11-28T19:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 194
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Emirates was named world best airline in a TIME and Statista ranking.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation ceremony.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Etihad Miles is offering a bonus of up to 60%.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The ROX African Grand Tour arrives in Nigeria with Etihad.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What did Emirates, Qatar Airways, Etihad or Saudia announce or report in the last 7 days?"
+ ],
+ "report_id": "rep_kdsdvfti85jg",
+ "duration_s": 19,
+ "request_id": "req_hekrdqt27dwv",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 161692857142.857,
+   "country": "QAT",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 379825066666.667,
+   "country": "SAU",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 100.213647199618,
+   "country": "QAT",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 57.9182238579808,
+   "country": "SAU",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 215559615384.615,
+   "country": "QAT",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 1276942933333.33,
+   "country": "SAU",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T14:53:57.186413+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}
