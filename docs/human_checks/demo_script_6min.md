@@ -1,4 +1,8 @@
-# Six-minute demo, recorded by MRA in her own voice
+# Six-minute demo script for the live demonstration
+
+> Update, 29 Nov 2026: the student chose an AI-narrated recording for the submitted video (`Masader_Demo.mp4`,
+> made with `perf/demo/record_6min.js`). This script stays as the practice plan for the **live** demonstration at
+> the defence, which carries 4 points and must be done in person.
 
 The earlier video (`masader_demo_narrated.mp4`, 3:38) uses a synthetic voice reading a written script. The
 course guideline asks for about 5 to 10 minutes, and demonstration and defence carry 10 points. This version is

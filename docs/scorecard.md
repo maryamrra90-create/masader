@@ -56,7 +56,7 @@ earn it in the room. Every number is traced in `docs/review_round_results.md`.
 | Sub-point | Est. | Evidence | What blocks full marks |
 |---|---|---|---|
 | Setup and execution instructions (4) | 3 | `README.md`: install, configure, run, tests, examples, troubleshooting | Nobody outside the project has yet started it from the README alone |
-| Deployment and configuration reproducibility (3) | 3 | Dockerfile, Compose, pinned versions, `.env.example`, published image | No cloud host (the brief asks for this only "where relevant") |
+| Deployment and configuration reproducibility (3) | 3 | Dockerfile, Compose, pinned versions, `.env.example`, published image; `ops/verify_stack.py` passed 11 of 11 checks on the Docker stack (`eval/results/verify_stack.log`) | No cloud host (the brief asks for this only "where relevant") |
 | Technical documentation (3) | 3 | Report (15 pages plus appendices), API reference, architecture, toolchain | none found |
 
 ## 7. Demonstration, understanding and technical defence (10) — blank
@@ -77,13 +77,12 @@ earn it in the room. Every number is traced in `docs/review_round_results.md`.
 | Proposal-to-implementation matrix | yes, `traceability.md` and report Appendix B | |
 | README and setup instructions | yes, `README.md` | |
 | Testing and evaluation evidence | yes, `review_round_results.md` and `eval/results/` in the source | |
-| Demonstration video, about 5 to 10 minutes | **not yet** | The video in the ZIP is 3 min 38 s with a synthetic voice. Record the six-minute script in your own voice |
-| Contribution and AI usage declaration | yes, `declaration.md` | **Unsigned** on the student's instruction |
+| Demonstration video, about 5 to 10 minutes | yes, `Masader_Demo.mp4`, 5 min 34 s | AI-generated voice at the student's choice, declared. Live part in simulated model mode; real-model briefs shown from saved output |
+| Contribution and AI usage declaration | yes, `declaration.md` | Typed signature entered on the student's instruction |
 
 ## Highest-value remaining actions
 
-1. Record the demo video (checklist item; also prepares the 4 live-demo points).
+1. Rehearse the live demonstration yourself with `docs/human_checks/demo_script_6min.md` (4 points; the recorded video cannot earn them).
 2. Practise the defence (6 points for explaining and answering).
 3. Two-person scoring of the 16 held-out sentences (about 1 point in category 5, and it protects category 2).
 4. Classmate start from the README (1 point in category 6).
-5. Sign the declaration.

@@ -213,6 +213,10 @@ judge's labels are a model's opinion: the scoring sheet is in the pilot format s
 
 ## Deploy with Docker Compose
 
+To check the whole stack in one step, run `python ops/verify_stack.py`: it starts the Compose stack, waits for
+every service to be healthy, sends one request, checks the delivered brief and its cited passages, publishes it
+with a reviewer key and saves `eval/results/verify_stack.log` (last run: 11 of 11 checks passed).
+
 ```bash
 cp .env.example .env        # set POSTGRES_PASSWORD, KEY_PEPPER (and GRAFANA_ADMIN_PASSWORD for monitoring)
 docker compose up -d --build                         # postgres, redis, migrate, api, worker-llm, worker-cpu, scheduler

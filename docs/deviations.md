@@ -73,8 +73,7 @@ These are reported, not hidden; see the implementation report, Section 5.
 * Correct sentences wrongly blocked in the seeded test, release ai-1.0: 19 of 28 in the main run (112 of 112
   errors caught) and 7 of 27 in the later seeded-only run (118 of 120 caught). Candidate ai-1.1: 1 to 3 of
   24–25 on the generated set, 2 of 10 on the hand-written set.
-* Human checks not done: two-person scoring, a classmate's start from the README, the six-minute demo in the
-  student's voice, and reconciliation of recorded spend with the provider invoice. The judge's labels are a
+* Human checks not done: two-person scoring, a classmate's start from the README, and reconciliation of recorded spend with the provider invoice. The judge's labels are a
   model's opinion until two people have scored the sheets in `eval/results/live_reserve/human_scoring/`.
 * Live sources: GDELT answered 4 of 10 requests (HTTP 429 rate limits); RSS and World Bank answered all.
 * Cross-language duplicate detection with the multilingual MiniLM embedder, thresholds not re-tuned: recall

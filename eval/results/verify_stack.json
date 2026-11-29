@@ -1,0 +1,64 @@
+{
+ "what": "docker compose up -d, then one request from submission to reviewer publication",
+ "at": "2026-11-29T13:42:51+00:00",
+ "commit": "d0ab572",
+ "checks": {
+  "compose up exited 0": true,
+  "core services healthy": true,
+  "/readyz returns 200": true,
+  "request without a key is refused (401)": true,
+  "request accepted (202)": true,
+  "report delivered": true,
+  "all eight stages done": true,
+  "every finding carries a cited passage": true,
+  "brief is private before review (404)": true,
+  "reviewer publishes the brief (200)": true,
+  "published brief is public (200)": true
+ },
+ "services": {
+  "api": "healthy",
+  "postgres": "healthy",
+  "redis": "healthy",
+  "scheduler": "running",
+  "worker-cpu": "healthy",
+  "worker-llm": "healthy"
+ },
+ "model_mode": "simulated",
+ "report": {
+  "id": "rep_n5qm548katrg",
+  "status": "delivered",
+  "seconds": 1.0,
+  "stages": {
+   "collect": "done",
+   "dedup": "done",
+   "extract": "done",
+   "label": "done",
+   "render": "done",
+   "validate": "done",
+   "verify": "done",
+   "write": "done"
+  },
+  "findings": 16,
+  "versions": {
+   "config": "cfg-93edbb825886",
+   "writer": "sim:claude-sonnet-5-5 / writer.en.v1.2",
+   "planner": "sim:claude-haiku-5-5 / planner.en.v1.0",
+   "release": "ai-1.1",
+   "support": "sim:claude-haiku-5-5 / support.en.v1.1",
+   "variant": "B0",
+   "splitter": "sim:claude-haiku-5-5 / splitter.en.v1.1",
+   "template": "brief.en.html.j2@1.0",
+   "verifier": "sim:claude-sonnet-5-5 / verifier.en.v1.0",
+   "extractor": "sim:claude-sonnet-5-5 / extractor.en.v1.2"
+  }
+ },
+ "example_finding": {
+  "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+  "label": "corroborated",
+  "outlet": "Oman Ministry of Transport press office (fixture)",
+  "published": "2026-10-15T08:00:00Z",
+  "passage": "Vessel traffic data reviewed by the ministry show that tanker transits through the Strait of Hormuz fell 18 percent over the past week."
+ },
+ "passed": true,
+ "seconds": 51.4
+}

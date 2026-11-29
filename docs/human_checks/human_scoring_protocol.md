@@ -1,11 +1,11 @@
 # Two-person scoring of the reserved-request briefs
 
 Purpose: proposal criterion M5 asks for the support rate to be scored by people, not only by the automated
-judge. Two people score **the same 40 sentences independently**. Then the script compares them with each other
+judge. Two people score **the same sentences independently (16 in the held-out run)**. Then the script compares them with each other
 and with the judge.
 
 **Files** (written by the reserved-request run, in `eval/results/live_reserve/human_scoring/`):
-* `sheet_scorer_A.csv` and `sheet_scorer_B.csv`: one blank sheet per person, with the same 40 sentences drawn at
+* `sheet_scorer_A.csv` and `sheet_scorer_B.csv`: one blank sheet per person, with the same sentences drawn at
   random (seed 20261129) from the delivered sentences of the 6 reserved requests.
 * `evidence_pack.md`: for each sentence, the cited passages, the publisher, the publication date, the headline
   and the link.
@@ -23,7 +23,7 @@ sheet or the judge key until both are finished.
 * `partly`: the core is there, but one detail is missing, added or stretched.
 * `not supported`: the core is not in the evidence, or the evidence says something else.
 
-Write one line of reason and the minutes spent per sentence. 40 sentences take about 40 to 60 minutes each.
+Write one line of reason and the minutes spent per sentence. The 16 held-out sentences take about 20 to 30 minutes per person.
 
 **When both are done:**
 

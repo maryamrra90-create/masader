@@ -22,7 +22,8 @@ The section has three parts, kept separate on purpose:
 | Tool | What it did | How its output was checked | Evidence |
 |---|---|---|---|
 | **Claude (Anthropic), through Claude Code** | Generated most of the source code, tests, evaluation scripts, deployment files and documentation from MRA's Proposal and Architecture v1.2, under MRA's direction. Ran the test suite, the evaluations, the security scans and the Compose stack, and reported the measured results. Also wrote the narration script for the demo video. | Every number in the report comes from a script in the repository that was run, with its raw output and commit id in `eval/results/`. 139 automated tests, CI green on GitHub Actions, bandit and pip-audit clean. Deviations from the architecture are listed in `docs/deviations.md`. MRA reviews and accepts the deliverables. | `docs/declaration.md`; report Section 7; `eval/results/*.json` (each file records `git_commit`) |
-| **Pico TTS (`pico2wave`, British English voice)** | Read the narration script aloud for `masader_demo_narrated.mp4`. It is a synthetic voice, not MRA's, and this is declared. | Transcript published next to the video so the words can be checked. | `perf/demo/record_narrated.js` (line 2), `perf/demo/narration/lines.json`, `demo/narration_transcript.md` |
+| **Kokoro text-to-speech** (open neural model `kokoro-v1.0`, voice `bf_emma`, run locally with `kokoro-onnx`) | AI-generated voice for the submitted demo video `Masader_Demo.mp4`. It is not MRA's voice; MRA chose an AI narration, and this is declared in the video and in the declaration. | `perf/demo/narration/lines_6min.json` |
+| **Pico TTS (`pico2wave`, British English voice)** | Read the narration script aloud for the earlier video `masader_demo_narrated.mp4`, which `Masader_Demo.mp4` replaces. It is a synthetic voice, not MRA's, and this is declared. | Transcript published next to the video so the words can be checked. | `perf/demo/record_narrated.js` (line 2), `perf/demo/narration/lines.json`, `demo/narration_transcript.md` |
 
 > Pico TTS is a classic rule-based speech synthesiser rather than a generative model. It is listed here
 > because it produced media that appears in the submission and is not the student's own voice.
@@ -150,7 +151,8 @@ tests, evaluations and demo use the **synthetic corpus** and a World Bank fixtur
 | **Mermaid** + **Mermaid CLI** 12.0.0 (Puppeteer) | All architecture diagrams are text (`.mmd`) rendered to PNG/SVG, so diagrams are versioned with the code. | `docs/architecture.mmd`; `architecture/diagrams/*.mmd`; `architecture/diagrams/puppeteer-config.json`; `architecture/REPRODUCE.md` §5 |
 | **OpenAPI 3** | Machine-readable API contract, committed and checked in CI. | `docs/openapi.v1.json` |
 | **Playwright** (Chromium, Node.js) | Records the demo videos automatically from the running stack, with captions. | `perf/demo/record_demo.js`; `perf/demo/record_narrated.js` |
-| **Pico TTS** | Synthetic narration (see Part A). | as above |
+| **Kokoro text-to-speech, ffmpeg** | AI narration of the six-minute demo and mixing it into the screen capture (see Part A). | `perf/demo/record_6min.js`; `perf/demo/narration/` |
+| **Pico TTS** | Synthetic narration of the earlier, replaced video (see Part A). | as above |
 
 ### C.6 Tools used in the architecture validation experiments (E1–E3)
 

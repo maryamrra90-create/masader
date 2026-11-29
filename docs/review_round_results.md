@@ -95,9 +95,10 @@ unpromoted candidate so that the results can be reproduced; the published releas
 |---|---|---|---|
 | Two people score the same 16 held-out sentences without seeing the judge | two reviewers | `docs/human_checks/human_scoring_protocol.md` | blank |
 | A classmate starts the system from the README alone | one classmate | `docs/human_checks/readme_trial_form.md` | blank |
-| Six-minute demo in the student's own voice | student | `docs/human_checks/demo_script_6min.md` | blank |
+| Demo video | done differently | The student chose an AI-narrated video; `Masader_Demo.mp4` (5 min 34 s) was captured from the running system with `perf/demo/record_6min.js` | done, AI voice declared |
+| Full stack on Docker | done | `python ops/verify_stack.py`; log in `eval/results/verify_stack.log` | 11 of 11 checks passed (simulated model mode) |
 | Reconcile recorded spend with the provider invoice | student | Anthropic console, usage for 29 Nov | blank |
-| Declaration signature | student | `docs/declaration.md` | blank |
+| Declaration signature | student | `docs/declaration.md` | typed signature entered on the student's instruction, 29 Nov 2026 |
 
 ## 7. Found by CI on this branch
 
