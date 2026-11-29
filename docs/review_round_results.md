@@ -86,8 +86,8 @@ Ten of twelve checks passed. Two failed:
 Also measured: 14 of 16 sentences the validator removed on validation requests were judged correct, mostly
 through `actor_not_in_evidence` on outlet names and `disputed_without_other_version`. p95 report time 42.6 s
 against 42.1 s; mean recorded cost per report US$0.081 against US$0.123; rollback rehearsal passed; 67
-security tests passed. **Decision: ai-1.1 is not promoted.** `config/active.yaml` on this branch holds the
-candidate so that the results can be reproduced; release v1.0.0 remains ai-1.0.
+security tests passed. **Decision: ai-1.1 is not promoted.** The repository's current `config/active.yaml` holds the
+unpromoted candidate so that the results can be reproduced; the published release v1.0.0 remains ai-1.0.
 
 ## 6. Checks that need a person (not done, left blank)
 
