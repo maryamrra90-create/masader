@@ -1,0 +1,436 @@
+{
+ "notes": [],
+ "title": "Security in the Strait of Hormuz",
+ "method": {
+  "claims": 9,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 1,
+   "insufficient": 0,
+   "single_source": 8,
+   "low_reliability": 6
+  },
+  "simulated": false,
+  "assertions": 16,
+  "candidates": 70,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 1,
+  "origin_groups": 55,
+  "items_in_window": 337,
+  "assertions_removed": 0,
+  "duplicates_grouped": 15,
+  "assertions_rewritten": 7,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.11676,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Israeli air strike kills Hamas internal security chief in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": false,
+     "origin_group": 37
+    },
+    {
+     "url": "https://news.antiwar.com/2026/11/24/israeli-attacks-in-gaza-kill-seven-palestinians-including-head-of-internal-security-service/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 182,
+     "passage": "Israeli Attacks in Gaza Kill Seven Palestinians , Including Head of Internal Security Service",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 159
+    }
+   ],
+   "claim_id": 107,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "Two Italians were killed in a strike in Kuwait, and Iran denied responsibility.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 39,
+     "passage": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+     "verdict": "supports",
+     "published": "2026-11-26T21:17:53+00:00",
+     "first_hand": false,
+     "origin_group": 29
+    }
+   ],
+   "claim_id": 113,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "According to Italy's foreign ministry, the two Italians killed in the strike were technicians for the German company Rheinmetall.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 39,
+     "passage": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
+     "verdict": "supports",
+     "published": "2026-11-26T21:17:53+00:00",
+     "first_hand": false,
+     "origin_group": 29
+    }
+   ],
+   "claim_id": 114,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Six armed individuals reportedly boarded a merchant vessel off Somalia in the Gulf of Aden.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://horseedmedia.net/six-armed-individuals-reportedly-board-merchant-vessel-off-somalia-in-gulf-of-aden/428097/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 92,
+     "passage": "Six Armed Individuals Reportedly Board Merchant Vessel Off Somalia in Gulf of Aden",
+     "verdict": "supports",
+     "published": "2026-11-28T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 82
+    }
+   ],
+   "claim_id": 108,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Qatar urged restraint and dialogue amid US-Iran tensions and said diplomacy is the only viable path.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://news.webindia123.com/news/Articles/World/20261125/4524126.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 273,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-24T23:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 233
+    },
+    {
+     "url": "http://www.bignewsnetwork.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 334,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-24T23:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 233
+    },
+    {
+     "url": "http://www.batonrougepost.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 335,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-25T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 233
+    }
+   ],
+   "claim_id": 109,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "A report claims the Mossad chief pushed the US to attack Iran despite objections from his own analysts.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dailycaller.com/2026/11/24/mossad-chief-pushed-iran-attack-analyst-objections/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 367,
+     "passage": "Mossad Chief Reportedly Pushed US To Attack Iran Despite His Own Analyst Objections",
+     "verdict": "supports",
+     "published": "2026-11-24T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 282
+    }
+   ],
+   "claim_id": 106,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Qatar said diplomacy is the only viable path and urged restraint and dialogue amid US-Iran tensions.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Iran denied responsibility for the strike in Kuwait that killed two Italians.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Italy's foreign ministry said the two Italians killed in the strike were Rheinmetall technicians.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The Mossad chief pushed the US to attack Iran despite objections from his own analysts.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to BBC News - Middle East, a strike in Kuwait killed two Italians.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "According to BBC News - Middle East, Iran denied responsibility for the Kuwait strike.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Qatar said diplomacy is the only viable path and urged restraint and dialogue amid US-Iran tensions, according to GDELT DOC 2.0.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Israeli attacks in Gaza killed seven Palestinians.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Israeli attacks in Gaza killed the head of the internal security service.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Two Italians were killed in a strike in Kuwait.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Iran denied responsibility for the strike in Kuwait.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Italy's foreign ministry said the two Italians killed in the strike were technicians for the German company Rheinmetall.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Six armed individuals reportedly boarded a merchant vessel off Somalia in the Gulf of Aden.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What naval or security incidents near the Strait of Hormuz were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Any attribution of responsibility for the strike in Kuwait that killed two Italians could be monitored, given Iran's denial.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Further boardings of merchant vessels in the Gulf of Aden could be an indicator of maritime security conditions.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Diplomatic steps following Qatar's call for dialogue between the US and Iran could be worth monitoring.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Two Italians were killed in a strike in Kuwait, according to BBC News - Middle East.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Six armed individuals reportedly boarded a merchant vessel off Somalia in the Gulf of Aden, according to GDELT DOC 2.0.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What naval or security incidents near the Strait of Hormuz were reported in the last 7 days?"
+ ],
+ "report_id": "rep_eu6smajn3cun",
+ "duration_s": 33,
+ "request_id": "req_w7eit9puh4bu",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 68100000000.0,
+   "country": "OMN",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 94.7,
+   "country": "OMN",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 109604780696.23,
+   "country": "OMN",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:44:45.547147+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

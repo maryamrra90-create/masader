@@ -1,0 +1,302 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+  "cites": [
+   88
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The killings are the latest in a series of near-daily Israeli attacks on what Israel says are Hamas targets.",
+  "cites": [
+   89
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claim attributes the killing to doctors' statements; assertion states it as fact without attribution, though the claim itself is 'doctors say' so the attribution is dropped, turning a reported claim into fact.",
+  "text": "Doctors said Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed along with his wife and two teenage daughters in an Israeli strike in Gaza City, according to BBC News.",
+  "cites": [
+   101
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oxfam said Israeli attacks have turned Gaza into a 'toxic wasteland'.",
+  "cites": [
+   91,
+   92
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oxfam said its report shows signs of possible contamination across almost all of Gaza.",
+  "cites": [
+   91,
+   92
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claims give the strike as killing two MSF staff; assertion's 'Doctors Without Borders' wording is consistent, but cited claim 99 is a discovery-only source; the core fact matches, so this is a pass on content.",
+  "text": "According to BBC News, an Israeli strike killed two Doctors Without Borders (MSF) staff members at a clinic in Gaza City, a report that two further outlets also carried.",
+  "cites": [
+   99,
+   102
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The head of COGAT discussed a Gaza winter aid plan with UN officials.",
+  "cites": [
+   73
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claim says Kushner is pushing approval of a multinational force; assertion's content matches but the claim also states this is a push, which is consistent; however the assertion omits nothing material, so pass on closer reading.",
+  "text": "According to GDELT-indexed reporting, Kushner is pushing Netanyahu to approve a Gaza multinational force.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Kushner is pushing Netanyahu to expand humanitarian aid to Gaza.",
+  "cites": [
+   69
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli ceasefire violations in Gaza have killed 1,690 people.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli ceasefire violations in Gaza have injured 6,120 people.",
+  "cites": [
+   76
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel has committed 6,464 ceasefire violations in Gaza in 413 days.",
+  "cites": [
+   72
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An Israeli strike brought the aid worker death toll in Gaza to 600 since October 2023.",
+  "cites": [
+   85
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A weather system threatens 1.3 million Palestinians in Gaza with a humanitarian disaster.",
+  "cites": [
+   84
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A Hamas minister was among 10 people killed in Gaza City.",
+  "cites": [
+   74
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The UN relief chief condemned the killing of two aid workers in a strike in Gaza.",
+  "cites": [
+   78
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claims present Israel's position as a claim; assertion states it as Israel saying, which is consistent with attribution, so pass on attribution.",
+  "text": "Israel said the UN has failed to deliver promised aid to Gaza, according to GDELT-indexed reporting.",
+  "cites": [
+   86
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel claimed the UN is falsely blaming Israel for the UN's own logistical and budget problems.",
+  "cites": [
+   86,
+   87
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Minister Hamad called for international pressure to open Gaza crossings.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Minister Hamad called for expediting the entry of relief aid into Gaza.",
+  "cites": [
+   68
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egypt and Jordan called for stabilizing Gaza.",
+  "cites": [
+   70
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Egypt and Jordan called for ensuring aid delivery to Gaza.",
+  "cites": [
+   70
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "US senators are urging Secretary of State Rubio to press Israel on winter aid for Gaza.",
+  "cites": [
+   79
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Netanyahu and Kushner held a substantive call to advance humanitarian support for Gaza.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Reported strikes on Hamas figures occurred alongside US pressure for a ceasefire plan.",
+  "cites": [
+   88,
+   89,
+   81
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Reported strikes on aid workers occurred alongside US pressure for expanded humanitarian aid.",
+  "cites": [
+   102,
+   69
+  ]
+ },
+ {
+  "n": 27,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Assertion adds an inferential claim that strikes and pressure may complicate negotiations and aid delivery, which goes beyond what the cited claims state.",
+  "text": "Strikes on Gaza continued, including the killings of a Hamas security official and of two MSF staff, while Kushner was pushing Netanyahu to approve a multinational force, according to the cited reports.",
+  "cites": [
+   101,
+   102,
+   69
+  ]
+ },
+ {
+  "n": 28,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery, and US senators urged Secretary of State Rubio to press Israel on winter aid, according to GDELT-indexed reporting.",
+  "cites": [
+   70,
+   79
+  ]
+ },
+ {
+  "n": 29,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Minister Hamad called for international pressure to open Gaza crossings and expedite the entry of relief aid, according to GDELT-indexed reporting.",
+  "cites": [
+   68
+  ]
+ }
+]

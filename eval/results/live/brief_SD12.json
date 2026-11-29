@@ -1,0 +1,621 @@
+{
+ "notes": [
+  "extract: 1 claim(s) dropped because their passage was not in the source"
+ ],
+ "title": "The UN Security Council and the Middle East",
+ "method": {
+  "claims": 14,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 1,
+   "insufficient": 0,
+   "single_source": 13,
+   "low_reliability": 7
+  },
+  "simulated": false,
+  "assertions": 22,
+  "candidates": 46,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 36,
+  "items_in_window": 337,
+  "assertions_removed": 1,
+  "duplicates_grouped": 10,
+  "assertions_rewritten": 5,
+  "invented_passages_dropped": 1
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.15158,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of an internal security service.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Israeli air strike kills Hamas internal security chief in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": true,
+     "origin_group": 37
+    },
+    {
+     "url": "https://news.antiwar.com/2026/11/24/israeli-attacks-in-gaza-kill-seven-palestinians-including-head-of-internal-security-service/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 182,
+     "passage": "Israeli Attacks in Gaza Kill Seven Palestinians , Including Head of Internal Security Service",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 159
+    }
+   ],
+   "claim_id": 56,
+   "reliability": {
+    "reason": "2 independent origins (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "An Israeli air strike killed Hamas internal security chief Naeem Abu Nahel in Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Israeli air strike kills Hamas internal security chief in Gaza",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": false,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 62,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Naeem Abu Nahel had held the post of Hamas internal security chief for two months and was among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Naeem Abu Nahel, who had been in the post for two months, is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": false,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 63,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "The Iran-backed Houthis are gaining ground in Yemen, and their advance could have dangerous consequences.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 51,
+     "passage": "The Iran-backed Houthis are gaining ground and their advance could have dangerous consequences, writes the BBC's security correspondent.",
+     "verdict": "supports",
+     "published": "2026-11-16T21:40:07+00:00",
+     "first_hand": true,
+     "origin_group": 41
+    }
+   ],
+   "claim_id": 55,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 16 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Iran's army says a US drone struck a fishing boat with three people on board off the coast of Sirik.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 79,
+     "passage": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
+     "verdict": "supports",
+     "published": "2026-11-29T00:00:47+00:00",
+     "first_hand": false,
+     "origin_group": 69
+    }
+   ],
+   "claim_id": 65,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict in Syria, according to figures.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 48,
+     "passage": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict, figures show.",
+     "verdict": "supports",
+     "published": "2026-11-24T15:17:28+00:00",
+     "first_hand": false,
+     "origin_group": 38
+    }
+   ],
+   "claim_id": 66,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "UN rapporteur Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 85,
+     "passage": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+     "verdict": "supports",
+     "published": "2026-11-28T22:00:22+00:00",
+     "first_hand": false,
+     "origin_group": 75
+    }
+   ],
+   "claim_id": 67,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 28 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "UN Secretary-General Guterres said there can be no peace in the Middle East without Palestinian self-determination.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://pajhwok.com/2026/11/29/guterres-no-peace-in-middle-east-without-palestinian-self-determination/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 274,
+     "passage": "Guterres : No peace in Middle East without Palestinian self - determination",
+     "verdict": "supports",
+     "published": "2026-11-29T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 234
+    }
+   ],
+   "claim_id": 54,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "The Turkish foreign minister stressed that no troops are being sent to Yemen yet, as Ankara focuses on Saudi defense.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.dailysabah.com/politics/diplomacy/fm-stresses-no-troops-to-yemen-yet-as-ankara-focuses-on-saudi-defense",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 320,
+     "passage": "FM stresses no troops to Yemen yet as Ankara focuses on Saudi defense",
+     "verdict": "supports",
+     "published": "2026-11-22T19:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 261
+    }
+   ],
+   "claim_id": 57,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Minister Hamad called for international pressure to open Gaza crossings and expedite the entry of relief aid.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.wafa.ps/Pages/Details/177295",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 370,
+     "passage": "Minister Hamad calls for international pressure to open Gaza crossings , expedite entry of relief aid",
+     "verdict": "supports",
+     "published": "2026-11-24T20:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 285
+    }
+   ],
+   "claim_id": 58,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://sana.sy/en/politics/2361605/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 304,
+     "passage": "Jordan , Uzbekistan reaffirm support for Syria unity , sovereignty and stability",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 250
+    }
+   ],
+   "claim_id": 59,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "Israel says it killed the Hamas security chief for northern Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279454015/israel-says-killed-hamas-security-chief-for-n-gaza",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 248,
+     "passage": "Israel says killed Hamas security chief for N . Gaza",
+     "verdict": "supports",
+     "published": "2026-11-25T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 217
+    }
+   ],
+   "claim_id": 61,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f13",
+   "text": "Houthi rebels are closing in on Aden while Yemeni forces dig in behind a fortified line.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.nvdaily.com/associated_press_national/houthi-rebels-close-in-on-aden-as-yemeni-forces-dig-in-behind-a-fortified-line/article_5e6f5698-c229-5879-9bd9-b90d47fdd448.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 318,
+     "passage": "Houthi rebels close in on Aden as Yemeni forces dig in behind a fortified line",
+     "verdict": "supports",
+     "published": "2026-11-24T20:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 224
+    },
+    {
+     "url": "https://www.texarkanagazette.com/news/2026/nov/24/houthi-rebels-close-in-on-aden-as-yemeni-forces/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 319,
+     "passage": "Houthi rebels close in on Aden as Yemeni forces dig in behind a fortified line",
+     "verdict": "supports",
+     "published": "2026-11-25T02:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 224
+    },
+    {
+     "url": "https://www.hindustantimes.com/world-news/us-news/houthi-rebels-close-in-on-the-city-of-aden-as-yemeni-forces-dig-in-behind-a-fortified-line-101795554051541.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 257,
+     "passage": "Houthi rebels close in on the city of Aden as Yemeni forces dig in behind a fortified line",
+     "verdict": "supports",
+     "published": "2026-11-24T22:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 224
+    }
+   ],
+   "claim_id": 64,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f14",
+   "text": "Mladenov pressed Netanyahu to honor commitments regarding Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.aawsat.com/arab-world/5346832-mladenov-presses-netanyahu-honor-gaza-commitments",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 244,
+     "passage": "Mladenov Presses Netanyahu to Honor Gaza Commitments",
+     "verdict": "supports",
+     "published": "2026-11-29T07:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 213
+    }
+   ],
+   "claim_id": 60,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "UN Secretary-General Guterres said there can be no peace in the Middle East without Palestinian self-determination.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "The Turkish foreign minister said no troops are being sent to Yemen yet.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Ankara is focusing on Saudi defense.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Minister Hamad said international pressure is needed to open Gaza crossings and expedite the entry of relief aid, according to GDELT DOC 2.0.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "Israel said it killed the Hamas security chief for northern Gaza.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Iran's army said a US drone struck a fishing boat off the coast of Sirik.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Israeli attacks in Gaza killed seven Palestinians.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Israeli attacks in Gaza killed the head of an internal security service.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "An Israeli air strike killed Hamas internal security chief Naeem Abu Nahel in Gaza.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Naeem Abu Nahel had held the post of Hamas internal security chief for two months.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Naeem Abu Nahel was among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The Iran-backed Houthis are gaining ground in Yemen.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "According to the BBC, a BBC security correspondent said the Iran-backed Houthis are gaining ground in Yemen and that their advance could have dangerous consequences.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Iran's army says a US drone struck a fishing boat with three people on board off the coast of Sirik.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict in Syria.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "UN rapporteur Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What did the UN Security Council discuss or decide about the Middle East in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Observers might watch whether international pressure to open Gaza crossings, as called for by Minister Hamad, leads to any change in aid access.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Developments around Aden and any shift in Turkish or other foreign involvement in Yemen could be indicators to monitor.",
+    "findings": [
+     "f9",
+     "f13"
+    ]
+   },
+   {
+    "text": "Further statements on Gaza commitments, such as Mladenov's reported pressing of Netanyahu, might indicate the direction of diplomacy.",
+    "findings": [
+     "f14"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of an internal security service.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Naeem Abu Nahel had held the post of Hamas internal security chief for two months.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to BBC News, nearly 1,000 children are among those killed or injured by explosives left over from the conflict in Syria.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Iran's army said a US drone struck a fishing boat with three people on board off the coast of Sirik, according to Al Jazeera English.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What did the UN Security Council discuss or decide about the Middle East in the last 7 days?"
+ ],
+ "report_id": "rep_fs4tqpe3md38",
+ "duration_s": 37,
+ "request_id": "req_yecxsjga94qg",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:43:17.234637+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

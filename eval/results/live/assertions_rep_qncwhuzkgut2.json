@@ -1,0 +1,164 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Mohammed Abu al-Ouf was head of Hamas's internal security service in northern Gaza.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited evidence attributes the killing to doctors' account ('according to doctors'); the assertion states it as established fact without that attribution.",
+  "text": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters in an Israeli strike in Gaza City, according to doctors cited by BBC News.",
+  "cites": [
+   43
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Assertion is a claim by Israel, but the cited evidence is also Israel's claim; it is presented here without attribution, which is acceptable only as attributed. The statement 'Israel says it killed' is faithfully reported, so this is a pass on reflection.",
+  "text": "Israel said it killed Hamas's security chief for northern Gaza, according to GDELT DOC 2.0 (discovery only).",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Cited claim is a headline without attribution of who reported the staff deaths; the assertion adds no stronger certainty, but the cited evidence supports the event only as a headline claim, so the statement is equivalent and passes.",
+  "text": "An Israeli strike on a Doctors Without Borders clinic in Gaza killed two staff, according to GDELT DOC 2.0 (discovery only).",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The US military said it has disabled another ship that was trying to breach its blockade.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A police officer was set on fire during protests in Albania.",
+  "cites": [
+   47
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of the internal security service, according to GDELT DOC 2.0 (discovery only).",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']; unsupported: The evidence only reports a headline claiming Iranian drones killed 2 Italians in Kuwait; the assertion states it as fact attributed to GDELT, which is consistent with the attribution, but the underlying headline is a single unverified discovery item, so the certainty is not supported as a settled fact.",
+  "text": "Iranian drones killed 2 Italians in Kuwait, as of 26 November.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 11,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "One version says 8 people were killed by Israeli strikes in Gaza.",
+  "cites": [
+   44,
+   51
+  ]
+ },
+ {
+  "n": 12,
+  "section": "disputed",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Another version says 10 people were killed by Israeli strikes in Gaza.",
+  "cites": [
+   44,
+   51
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel said it killed Hamas's security chief for northern Gaza.",
+  "cites": [
+   45
+  ]
+ },
+ {
+  "n": 14,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The US military said it has disabled another ship that was trying to breach its blockade.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+  "cites": [
+   42
+  ]
+ },
+ {
+  "n": 16,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel is intensifying targeted killings of Hamas leaders while the US pushes for a Gaza ceasefire.",
+  "cites": [
+   53
+  ]
+ }
+]

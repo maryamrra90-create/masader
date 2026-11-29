@@ -1,0 +1,299 @@
+{
+ "notes": [],
+ "title": "Egypt's economy and IMF programme",
+ "method": {
+  "claims": 10,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 10,
+   "low_reliability": 6
+  },
+  "simulated": false,
+  "assertions": 10,
+  "candidates": 49,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 46,
+  "items_in_window": 337,
+  "assertions_removed": 0,
+  "duplicates_grouped": 3,
+  "assertions_rewritten": 3,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.10952,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Thirty-one people were killed in a massive fire after a fuel tanker crashed on a Cairo highway.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 43,
+     "passage": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
+     "verdict": "supports",
+     "published": "2026-11-25T22:18:06+00:00",
+     "first_hand": false,
+     "origin_group": 33
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 25 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Another 21 people were injured after the tanker reportedly overturned on a busy ring road in the Egyptian capital.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 43,
+     "passage": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
+     "verdict": "supports",
+     "published": "2026-11-25T22:18:06+00:00",
+     "first_hand": false,
+     "origin_group": 33
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 25 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Egyptian authorities arrested a motorist over a tanker crash that killed 31 people.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 40,
+     "passage": "Egyptian authorities arrest motorist over tanker crash that killed 31",
+     "verdict": "supports",
+     "published": "2026-11-26T12:16:06+00:00",
+     "first_hand": false,
+     "origin_group": 30
+    }
+   ],
+   "claim_id": 1,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Piyush Goyal ended a visit to Egypt, and discussions on a proposed CEPA are to begin.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.orissapost.com/piyush-goyal-ends-egypt-visit-discussions-on-proposed-cepa-to-begin/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 94,
+     "passage": "Piyush Goyal ends Egypt visit , discussions on proposed CEPA to begin",
+     "verdict": "supports",
+     "published": "2026-11-22T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 84
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279452768/egypt-jordan-call-for-stabilizing-gaza-ensuring-aid-delivery",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 194,
+     "passage": "Egypt , Jordan call for stabilizing Gaza , ensuring aid delivery",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 170
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Officials say the arrested man confessed to travelling at speed and clipping the fuel truck while overtaking traffic.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c3gre90l0g45o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 40,
+     "passage": "Officials say the man confessed to travelling at speed and clipping the fuel truck as he was overtaking traffic.",
+     "verdict": "supports",
+     "published": "2026-11-26T12:16:06+00:00",
+     "first_hand": false,
+     "origin_group": 30
+    }
+   ],
+   "claim_id": 2,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Officials said the arrested man confessed to travelling at speed and clipping the fuel truck while overtaking traffic, according to BBC News - Middle East.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Thirty-one people were killed in a massive fire after a fuel tanker crashed on a Cairo highway, according to BBC News - Middle East.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "21 people were injured after the tanker reportedly overturned on a busy ring road in the Egyptian capital.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Egyptian authorities arrested a motorist over the tanker crash that killed 31 people.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Piyush Goyal ended a visit to Egypt.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Discussions on a proposed CEPA are to begin.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Egypt and Jordan called for stabilizing Gaza and ensuring aid delivery.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What was reported about Egypt's economy, currency or IMF programme in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Discussions on the proposed CEPA following Piyush Goyal's visit to Egypt could be an indicator to monitor, according to GDELT DOC 2.0 (a discovery-only source).",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Thirty-one people were killed in the tanker crash on a Cairo highway, according to BBC News - Middle East.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "21 people were injured in the crash.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What was reported about Egypt's economy, currency or IMF programme in the last 7 days?"
+ ],
+ "report_id": "rep_t256sn2c2b82",
+ "duration_s": 26,
+ "request_id": "req_q3nwgd56tr8d",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:40:18.700097+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

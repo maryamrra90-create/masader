@@ -1,0 +1,223 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli attacks in Gaza killed seven Palestinians.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israeli attacks in Gaza killed the head of an internal security service.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An Israeli air strike killed Hamas internal security chief Naeem Abu Nahel in Gaza.",
+  "cites": [
+   62
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Naeem Abu Nahel had held the post of Hamas internal security chief for two months.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Naeem Abu Nahel was among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Iran-backed Houthis are gaining ground in Yemen.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "According to the BBC, a BBC security correspondent said the Iran-backed Houthis are gaining ground in Yemen and that their advance could have dangerous consequences.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran's army says a US drone struck a fishing boat with three people on board off the coast of Sirik.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict in Syria.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "UN rapporteur Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+  "cites": [
+   67
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "Israeli attacks in Gaza killed seven Palestinians, including the head of an internal security service.",
+  "cites": [
+   56
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Naeem Abu Nahel had held the post of Hamas internal security chief for two months.",
+  "cites": [
+   63
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['24']",
+  "text": "According to BBC News, nearly 1,000 children are among those killed or injured by explosives left over from the conflict in Syria.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['29']",
+  "text": "Iran's army said a US drone struck a fishing boat with three people on board off the coast of Sirik, according to Al Jazeera English.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 15,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "UN Secretary-General Guterres said there can be no peace in the Middle East without Palestinian self-determination.",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Turkish foreign minister said no troops are being sent to Yemen yet.",
+  "cites": [
+   57
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Ankara is focusing on Saudi defense.",
+  "cites": [
+   57
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Minister Hamad said international pressure is needed to open Gaza crossings and expedite the entry of relief aid, according to GDELT DOC 2.0.",
+  "cites": [
+   58
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Jordan and Uzbekistan reaffirmed their support for Syria's unity, sovereignty and stability.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Israel said it killed the Hamas security chief for northern Gaza.",
+  "cites": [
+   61
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iran's army said a US drone struck a fishing boat off the coast of Sirik.",
+  "cites": [
+   65
+  ]
+ },
+ {
+  "n": 22,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: Cited claims say Houthis are gaining ground and closing in on Aden, but do not establish that this points to a deteriorating security picture; that is an added interpretive conclusion.; no rewrite returned",
+  "text": "Reported Houthi advances toward Aden may point to a deteriorating security picture in Yemen.",
+  "cites": [
+   55,
+   64
+  ]
+ }
+]

@@ -1,0 +1,1022 @@
+{
+ "notes": [],
+ "title": "Commercial shipping through the Strait of Hormuz",
+ "method": {
+  "claims": 39,
+  "labels": {
+   "disputed": 2,
+   "corroborated": 3,
+   "insufficient": 0,
+   "single_source": 34,
+   "low_reliability": 1
+  },
+  "simulated": false,
+  "assertions": 30,
+  "candidates": 27,
+  "items_kept": 26,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 18,
+  "items_in_window": 36,
+  "assertions_removed": 2,
+  "duplicates_grouped": 9,
+  "assertions_rewritten": 4,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-10-19",
+  "from": "2026-10-12"
+ },
+ "version": 1,
+ "cost_usd": 0.343,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "The number of oil tankers transiting the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week, according to ship-tracking data compiled by Gulf Wire Service.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+     "tier": "A",
+     "outlet": "Gulf Wire Service Arabic (fixture)",
+     "item_id": 5,
+     "passage": "تراجع عدد ناقلات النفط التي عبرت مضيق هرمز بنسبة 18 بالمئة في الأسبوع المنتهي في 15 أكتوبر مقارنة بالأسبوع السابق، وفقا لبيانات تتبع السفن التي جمعتها وكالة أنباء الخليج.",
+     "verdict": "supports",
+     "published": "2026-10-16T06:30:00+00:00",
+     "first_hand": true,
+     "origin_group": 2
+    },
+    {
+     "url": "https://gulfwire.example/news/2026/tanker-wire",
+     "tier": "A",
+     "outlet": "Gulf Wire Service (fixture)",
+     "item_id": 1,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T05:40:00+00:00",
+     "first_hand": true,
+     "origin_group": 1
+    },
+    {
+     "url": "https://harbourtimes.example/news/2026/tanker-ht-copy",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 2,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T09:05:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    },
+    {
+     "url": "https://newsroundup.example/news/2026/tanker-roundup",
+     "tier": "C",
+     "outlet": "Daily News Roundup (fixture)",
+     "item_id": 4,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T14:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    }
+   ],
+   "claim_id": 144,
+   "reliability": {
+    "reason": "2 independent origins (best tier A); newest 16 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "212 tankers crossed the Strait of Hormuz during the week, compared with 259 in the week before.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+     "tier": "A",
+     "outlet": "Gulf Wire Service Arabic (fixture)",
+     "item_id": 5,
+     "passage": "وعبرت 212 ناقلة المضيق خلال الأسبوع مقابل 259 في الأسبوع الذي سبقه.",
+     "verdict": "supports",
+     "published": "2026-10-16T06:30:00+00:00",
+     "first_hand": true,
+     "origin_group": 2
+    },
+    {
+     "url": "https://gulfwire.example/news/2026/tanker-wire",
+     "tier": "A",
+     "outlet": "Gulf Wire Service (fixture)",
+     "item_id": 1,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T05:40:00+00:00",
+     "first_hand": true,
+     "origin_group": 1
+    },
+    {
+     "url": "https://harbourtimes.example/news/2026/tanker-ht-copy",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 2,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T09:05:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    },
+    {
+     "url": "https://newsroundup.example/news/2026/tanker-roundup",
+     "tier": "C",
+     "outlet": "Daily News Roundup (fixture)",
+     "item_id": 4,
+     "passage": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week, according to vessel-tracking data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-16T14:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    }
+   ],
+   "claim_id": 145,
+   "reliability": {
+    "reason": "2 independent origins (best tier A); newest 16 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f3",
+   "text": "Shipping agents said some vessel owners postponed their voyages to review security arrangements.",
+   "label": "corroborated",
+   "sources": [
+    {
+     "url": "https://gulfwire.example/news/2026/tanker-wire",
+     "tier": "A",
+     "outlet": "Gulf Wire Service (fixture)",
+     "item_id": 1,
+     "passage": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+     "verdict": "supports",
+     "published": "2026-10-16T05:40:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    },
+    {
+     "url": "https://alkhaleejnews.example/news/2026/tanker-alkhaleej-ar",
+     "tier": "B",
+     "outlet": "Al Khaleej News (fixture)",
+     "item_id": 6,
+     "passage": "وقال وكلاء شحن إن بعض الملاك أجلوا رحلاتهم لمراجعة الترتيبات الأمنية.",
+     "verdict": "supports",
+     "published": "2026-10-17T04:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 2
+    },
+    {
+     "url": "https://harbourtimes.example/news/2026/tanker-ht-copy",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 2,
+     "passage": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+     "verdict": "supports",
+     "published": "2026-10-16T09:05:00+00:00",
+     "first_hand": false,
+     "origin_group": 1
+    }
+   ],
+   "claim_id": 152,
+   "reliability": {
+    "reason": "2 independent origins (best tier A); newest 17 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f4",
+   "text": "Very large crude carriers accounted for most of the decline in Hormuz tanker transits, while LPG carriers kept sailing at close to normal rates.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://maritimeinsight.example/news/2026/tanker-mi-independent",
+     "tier": "B",
+     "outlet": "Maritime Insight (fixture)",
+     "item_id": 7,
+     "passage": "Very large crude carriers accounted for most of the decline, our analysts found, while LPG carriers kept sailing at close to normal rates.",
+     "verdict": "supports",
+     "published": "2026-10-17T07:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 3
+    }
+   ],
+   "claim_id": 132,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 17 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "India's Directorate General of Shipping said Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, tightening an advisory issued three days earlier.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dgs-in.example/news/2026/dgs-advisory-v2",
+     "tier": "A",
+     "outlet": "India Directorate General of Shipping press office (fixture)",
+     "item_id": 12,
+     "passage": "Revising its advisory of 14 October, the Directorate General of Shipping now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+     "verdict": "supports",
+     "published": "2026-10-17T04:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 6
+    },
+    {
+     "url": "https://harbourtimes.example/news/2026/dgs-ht-report",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 13,
+     "passage": "India's Directorate General of Shipping said Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours, tightening an advisory issued three days earlier.",
+     "verdict": "supports",
+     "published": "2026-10-17T10:10:00+00:00",
+     "first_hand": false,
+     "origin_group": 6
+    }
+   ],
+   "claim_id": 128,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 17 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, the Directorate General of Shipping said.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dgs-in.example/news/2026/navy-dgs",
+     "tier": "A",
+     "outlet": "India Directorate General of Shipping press office (fixture)",
+     "item_id": 21,
+     "passage": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, the Directorate General of Shipping said in a press note.",
+     "verdict": "supports",
+     "published": "2026-10-16T12:30:00+00:00",
+     "first_hand": true,
+     "origin_group": 13
+    }
+   ],
+   "claim_id": 135,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 16 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Oman's Ministry of Transport said the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://mtcit-om.example/news/2026/oman-statement",
+     "tier": "A",
+     "outlet": "Oman Ministry of Transport press office (fixture)",
+     "item_id": 8,
+     "passage": "The Ministry of Transport, Communications and Information Technology confirms that the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+     "verdict": "supports",
+     "published": "2026-10-15T08:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 4
+    },
+    {
+     "url": "https://khaleejdaily.example/news/2026/oman-kd-copy",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 9,
+     "passage": "Oman's Ministry of Transport said in a statement that the ports of Sohar and Duqm are operating normally and are ready to receive diverted vessels.",
+     "verdict": "supports",
+     "published": "2026-10-15T12:40:00+00:00",
+     "first_hand": false,
+     "origin_group": 4
+    }
+   ],
+   "claim_id": 138,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 15 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://gulfwire.example/news/2026/lng-wire",
+     "tier": "A",
+     "outlet": "Gulf Wire Service (fixture)",
+     "item_id": 26,
+     "passage": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, according to shipping data compiled by Gulf Wire Service.",
+     "verdict": "supports",
+     "published": "2026-10-15T04:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 17
+    },
+    {
+     "url": "https://khaleejdaily.example/news/2026/lng-kd-rewrite",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 27,
+     "passage": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October, in line with its normal schedule, Gulf Wire Service reported, citing shipping data.",
+     "verdict": "supports",
+     "published": "2026-10-15T08:10:00+00:00",
+     "first_hand": false,
+     "origin_group": 17
+    }
+   ],
+   "claim_id": 146,
+   "reliability": {
+    "reason": "1 independent origin (best tier A); newest 15 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Oman's transport ministry said Omani ports remain open, safe and fully operational for all commercial shipping lines, and that it had added 6 pilot crews at Sohar.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://mtcit-om.example/news/2026/oman-statement",
+     "tier": "A",
+     "outlet": "Oman Ministry of Transport press office (fixture)",
+     "item_id": 8,
+     "passage": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said.",
+     "verdict": "supports",
+     "published": "2026-10-15T08:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 4
+    },
+    {
+     "url": "https://khaleejdaily.example/news/2026/oman-kd-copy",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 9,
+     "passage": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said, adding that it had added 6 pilot crews at Sohar.",
+     "verdict": "supports",
+     "published": "2026-10-15T12:40:00+00:00",
+     "first_hand": false,
+     "origin_group": 4
+    }
+   ],
+   "claim_id": 139,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 15 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://maritimeinsight.example/news/2026/insurance-mi",
+     "tier": "B",
+     "outlet": "Maritime Insight (fixture)",
+     "item_id": 14,
+     "passage": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week.",
+     "verdict": "supports",
+     "published": "2026-10-15T05:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 7
+    },
+    {
+     "url": "https://harbourtimes.example/news/2026/insurance-ht",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 15,
+     "passage": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week.",
+     "verdict": "contradicts",
+     "published": "2026-10-16T06:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 8
+    }
+   ],
+   "claim_id": 141,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week.",
+   "label": "disputed",
+   "sources": [
+    {
+     "url": "https://harbourtimes.example/news/2026/insurance-ht",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 15,
+     "passage": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week.",
+     "verdict": "supports",
+     "published": "2026-10-16T06:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 8
+    },
+    {
+     "url": "https://maritimeinsight.example/news/2026/insurance-mi",
+     "tier": "B",
+     "outlet": "Maritime Insight (fixture)",
+     "item_id": 14,
+     "passage": "Brokers said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week.",
+     "verdict": "contradicts",
+     "published": "2026-10-15T05:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 7
+    }
+   ],
+   "claim_id": 142,
+   "reliability": {
+    "reason": "1 supporting and 1 contradicting independent origins",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "The Omani ministry said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://mtcit-om.example/news/2026/oman-statement",
+     "tier": "A",
+     "outlet": "Oman Ministry of Transport press office (fixture)",
+     "item_id": 8,
+     "passage": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said.",
+     "verdict": "supports",
+     "published": "2026-10-15T08:00:00+00:00",
+     "first_hand": true,
+     "origin_group": 4
+    },
+    {
+     "url": "https://khaleejdaily.example/news/2026/oman-kd-copy",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 9,
+     "passage": "\"Omani ports remain open, safe and fully operational for all commercial shipping lines,\" the ministry said, adding that it had added 6 pilot crews at Sohar.",
+     "verdict": "supports",
+     "published": "2026-10-15T12:40:00+00:00",
+     "first_hand": false,
+     "origin_group": 4
+    }
+   ],
+   "claim_id": 127,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 15 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f13",
+   "text": "The Directorate General of Shipping advised masters to keep the Automatic Identification System switched on at all times and maintain a continuous watch on VHF channel 16.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dgs-in.example/news/2026/dgs-advisory-v1",
+     "tier": "A",
+     "outlet": "India Directorate General of Shipping press office (fixture)",
+     "item_id": 11,
+     "passage": "Masters should keep the Automatic Identification System switched on at all times and maintain a continuous watch on VHF channel 16.",
+     "verdict": "supports",
+     "published": "2026-10-14T04:30:00+00:00",
+     "first_hand": true,
+     "origin_group": 5
+    }
+   ],
+   "claim_id": 134,
+   "reliability": {
+    "reason": "1 independent origin, including an official statement (best tier A); newest 14 October; no contradiction found",
+    "best_tier": "A",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f14",
+   "text": "Indian officials said the Indian Navy deployment was precautionary.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://khaleejdaily.example/news/2026/navy-kd",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 22,
+     "passage": "The officials said the deployment was precautionary.",
+     "verdict": "supports",
+     "published": "2026-10-16T17:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 14
+    }
+   ],
+   "claim_id": 137,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 16 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f15",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules while monitoring the situation closely around the clock.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://harbourtimes.example/news/2026/association-ht",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 19,
+     "passage": "\"Members are maintaining their published schedules while monitoring the situation closely around the clock,\" it said.",
+     "verdict": "supports",
+     "published": "2026-10-18T07:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 12
+    },
+    {
+     "url": "https://maritimeinsight.example/news/2026/association-mi",
+     "tier": "B",
+     "outlet": "Maritime Insight (fixture)",
+     "item_id": 20,
+     "passage": "\"Members are maintaining their published schedules while monitoring the situation closely around the clock,\" the note read.",
+     "verdict": "supports",
+     "published": "2026-10-18T09:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 12
+    }
+   ],
+   "claim_id": 148,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 18 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f16",
+   "text": "A major container line said it would reroute two of its Asia-Gulf services through Salalah from next week.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://khaleejdaily.example/news/2026/carrier-reroute",
+     "tier": "B",
+     "outlet": "Khaleej Daily (fixture)",
+     "item_id": 16,
+     "passage": "A major container line said it would reroute two of its Asia-Gulf services through Salalah from next week.",
+     "verdict": "supports",
+     "published": "2026-10-17T08:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 9
+    }
+   ],
+   "claim_id": 153,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 17 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f17",
+   "text": "Shipping lines said the Indian reporting change would add some work for crews but was manageable.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://harbourtimes.example/news/2026/dgs-ht-report",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 13,
+     "passage": "Shipping lines said the change would add some work for crews but was manageable.",
+     "verdict": "supports",
+     "published": "2026-10-17T10:10:00+00:00",
+     "first_hand": false,
+     "origin_group": 6
+    }
+   ],
+   "claim_id": 129,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 17 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f18",
+   "text": "Several underwriters have shortened the period for which war-risk quotes remain valid.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://harbourtimes.example/news/2026/insurance-ht",
+     "tier": "B",
+     "outlet": "Harbour Times (fixture)",
+     "item_id": 15,
+     "passage": "Several underwriters have also shortened the period for which quotes remain valid.",
+     "verdict": "supports",
+     "published": "2026-10-16T06:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 8
+    }
+   ],
+   "claim_id": 143,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 16 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f19",
+   "text": "Analysts expect freight rates on Gulf routes to rise further next week as insurers reprice cover.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://maritimeinsight.example/news/2026/freight-forecast",
+     "tier": "B",
+     "outlet": "Maritime Insight (fixture)",
+     "item_id": 23,
+     "passage": "Analysts expect freight rates on Gulf routes will rise further next week as insurers reprice cover.",
+     "verdict": "supports",
+     "published": "2026-10-18T12:00:00+00:00",
+     "first_hand": false,
+     "origin_group": 15
+    }
+   ],
+   "claim_id": 157,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 18 October; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Masters were advised to keep the Automatic Identification System switched on at all times",
+    "findings": [
+     "f13"
+    ]
+   },
+   {
+    "text": "Masters were advised to maintain a continuous watch on VHF channel 16",
+    "findings": [
+     "f13"
+    ]
+   },
+   {
+    "text": "The Indian Navy deployment was precautionary",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock",
+    "findings": [
+     "f15"
+    ]
+   },
+   {
+    "text": "A major container line will reroute two of its Asia-Gulf services through Salalah from next week",
+    "findings": [
+     "f16"
+    ]
+   },
+   {
+    "text": "The Indian reporting change would add some work for crews but was manageable",
+    "findings": [
+     "f17"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "Tanker transits dropped 18 percent",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "A major container line said it would reroute two Asia-Gulf services via Salalah, according to Khaleej Daily, which fits with Oman's statement that its ports are ready to receive diverted vessels.",
+    "findings": [
+     "f16",
+     "f7"
+    ]
+   },
+   {
+    "text": "Brokers and underwriters gave differing war-risk premium figures, and, according to Harbour Times, several underwriters have shortened the period for which war-risk quotes remain valid.",
+    "findings": [
+     "f10",
+     "f11",
+     "f18"
+    ]
+   }
+  ],
+  "disputed": [
+   {
+    "text": "Brokers said war-risk insurance premiums for Hormuz voyages rose to 0.5 percent of hull value this week, while underwriters said they rose to 0.7 percent of hull value.",
+    "findings": [
+     "f10",
+     "f11"
+    ]
+   }
+  ],
+  "key_findings": [
+   {
+    "text": "The number of oil tankers transiting the Strait of Hormuz fell 18 percent in the week ending 15 October compared with the previous week",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "212 tankers crossed the Strait of Hormuz during the week",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "259 tankers crossed the Strait of Hormuz in the week before",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Some vessel owners postponed their voyages to review security arrangements",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Very large crude carriers accounted for most of the decline in Hormuz tanker transits",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "LPG carriers kept sailing at close to normal rates",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position every 4 hours",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "The advisory tightened by India's Directorate General of Shipping was issued three days earlier",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "The ports of Sohar and Duqm are operating normally",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "The ports of Sohar and Duqm are ready to receive diverted vessels",
+    "findings": [
+     "f7"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Weekly tanker transit counts could show whether the decline from 259 to 212 deepens or reverses.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "War-risk premiums and freight rates could move further, as analysts told Maritime Insight that freight rates may rise next week as insurers reprice cover.",
+    "findings": [
+     "f19"
+    ]
+   },
+   {
+    "text": "Further changes to Indian reporting requirements or to Omani port arrangements could emerge.",
+    "findings": [
+     "f5",
+     "f7"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Tanker transits fell 18 percent in the week ending 15 October",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "212 tankers crossed versus 259 the week before",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Qatar's Ras Laffan LNG loadings were in line with its normal schedule",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Oman's transport ministry added 6 pilot crews at Sohar",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "212 tankers crossed the Strait of Hormuz during the week, compared with 259 in the week before.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "What has happened to commercial shipping in the last 7 days, and how have Gulf and Indian officials responded?"
+ ],
+ "report_id": "rep_m8tj5j5it5ui",
+ "duration_s": 48,
+ "request_id": "req_ttduibf26knw",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 820000000000.0,
+   "country": "IND",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 68100000000.0,
+   "country": "OMN",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 44.6,
+   "country": "IND",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 94.7,
+   "country": "OMN",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 3956067115771.63,
+   "country": "IND",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 109604780696.23,
+   "country": "OMN",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:46:17.589303+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}
