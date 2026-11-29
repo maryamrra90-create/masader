@@ -1,0 +1,4 @@
+wrote eval/results/seeded_errors.json
+{'set_a_e3_handwritten': (20, 20, 3, 10), 'set_b_generated_from_pipeline_report': (107, 111, 0, 16)}
+{'wrong number': '12/12', 'wrong date': '4/4', 'direction flipped': '6/8', 'unsupported clause': '16/16', 'actor added': '11/11', 'date added': '16/16', 'attribution removed': '3/5', 'forecast wording': '10/10', 'citation dropped': '16/16', 'negation': '7/7', 'wrong speaker': '6/6'}
+exit 0

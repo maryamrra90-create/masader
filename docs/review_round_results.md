@@ -107,3 +107,9 @@ The first CI run on the pull request failed at the security step: bandit reporte
 embedded text is a module constant and no request data enters it, so the three lines are marked
 `# nosec B608` with that reason in the code. The 173 tests of `tests_run_4f6c1e2.json` were run outside CI on
 PostgreSQL, Redis and real workers; the CI test result for the final commit is on the pull request.
+
+## 8. Validation appendix
+
+The validation work (independent re-run of the 173 tests on a fresh machine, recount of 56 reported numbers,
+verdict per requirement) is in `docs/validation/`. Its three reporting points were corrected in the
+Implementation Report; `docs/validation/README.md` lists what changed after it was written.
