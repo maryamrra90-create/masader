@@ -1,33 +1,89 @@
-# Honest scorecard (29 November 2026, commit of this branch)
+# Honest scorecard against the instructor's 100-point rubric
 
-**Read this first.** The instructor's 100-point rubric with six oral-defence points is not among the files I
-was given. The only weighted rubric in the course files is the proposal rubric (nine categories, 100%), so
-the points below use those weights as an estimate by the author's AI assistant. They are not the
-instructor's marks. Send the 100-point rubric and this table will be redone against its categories. The six
-oral-defence points are left blank because only the student can earn them.
+Written on 29 November 2026 for the code on `main` after pull request 16. The points are an estimate by the
+author's AI assistant, not the instructor's marks. Category 7 is left blank because only the student can
+earn it in the room. Every number is traced in `docs/review_round_results.md`.
 
-| Category (weight) | Estimate | Evidence (file or test) | What prevents full marks |
+**Estimate: 79 of the 90 points that can be judged from the files. The last 10 depend on the live defence.**
+
+## 1. Alignment with proposal and architecture (15) — estimate 14
+
+| Sub-point | Est. | Evidence | What blocks full marks |
 |---|---|---|---|
-| Problem definition and significance (10) | 9 | Report §1–2; slide 2 | No interview or usage evidence from a real analyst |
-| Requirements, users, use cases (10) | 9 | `docs/traceability.md` (FR1–FR14, NFR1–NFR12, each with a test) | Stage 2 requirements (web app, Arabic) are not built |
-| AI justification and technical approach (10) | 7 | Report §3–4; `masader/rules/evidence_rules.py`; `tests/unit/test_relevance.py` | Only 39% of first-test sentences answered the question; the fix leaves half of held-out briefs empty |
-| Production design (15) | 13 | `masader/pipeline/kit.py` (lease and fenced commit); `tests/e2e/`; 12 of 12 drills in `eval/results/drills.json` | Cross-language grouping still uses the hashing embedder (recall 0.20) |
-| Deployment and scalability (10) | 6 | `docker-compose.yml`; CI/CD; release v1.0.0 image; `eval/results/load_nfr1.json` | No cloud host; availability and restore time not measured at production size; no classmate has yet started it from the README |
-| Testing strategy (10) | 9 | `eval/results/tests_run_4f6c1e2.json`: 173 passed, 0 failed, 0 skipped, 93.5% coverage on PostgreSQL, Redis and real workers | Worker-subprocess code is not counted in coverage; load test used simulated call latency |
-| MLOps and lifecycle (20) | 15 | Versioned prompts and rules (`config/`); frozen sets with SHA-256 manifest; `eval/release_gate.py`; rollback rehearsal passed | The release gate **failed** (2 of 12 checks) and ai-1.1 is not promoted; the gate was run once, on one day |
-| Monitoring and evaluation (10) | 6 | `docs/review_round_results.md`; `eval/results/live_eval_reserve.json`; Prometheus, Grafana, Jaeger profile | M5 not met (74.6%) and not demonstrated on held-out data (16 sentences, lower bound 0.81); judge is a model; two-person scoring not done; spend not reconciled with the invoice |
-| Privacy and responsible AI (5) | 4 | Report §8; redaction and refusal tests (67 security tests); `docs/declaration.md` | Declaration unsigned; demo still has a synthetic voice |
-| **Total (100)** | **78** | | |
-| Oral defence (6, in the instructor's rubric) | blank | `docs/human_checks/oral_defence_practice.md` | Earned by the student in the room |
+| Proposed functional requirements implemented (6) | 5 | `docs/traceability.md`: FR1–FR14 each with a test; report §2 | Stage 2 items (web app, Arabic output) not built; quality target M5 not met |
+| Consistent with the architecture or justified improvements (4) | 4 | Report §3 with the updated diagram (Figure 1, `docs/architecture.png`) | none found |
+| Traceability between proposed and implemented (3) | 3 | `docs/traceability.md`; report Appendix B | none found |
+| Transparent deviations and missing features (2) | 2 | `docs/deviations.md`: 32 deviations with reason and cost; "Results that miss their targets" | none found |
 
-## What would raise the estimate, in order of marks at risk
+## 2. Functional completeness and correctness (20) — estimate 16
 
-1. **Two-person scoring of the 16 held-out sentences** (about one hour). It settles whether judge v1 or v2
-   is right and turns a model's opinion into the evidence the proposal promised.
-2. **A cloud host** for the Compose stack with one availability and one restore drill.
-3. **Thicker briefs:** more sources per topic and wider retrieval, then the release gate again.
-4. **Classmate README trial** and the **six-minute demo in the student's voice**.
+| Sub-point | Est. | Evidence | What blocks full marks |
+|---|---|---|---|
+| Core functions operate correctly (8) | 6 | Live runs with Claude and real sources: 10 of 10 and 6 of 6 briefs delivered, 0 invented citations | Briefs are thin: on held-out requests 3 of 6 were empty and 10 of 16 sentences answered the question; first test 74.6% supported |
+| End-to-end workflows (5) | 4 | `tests/e2e/` over real Uvicorn, Celery and beat; `eval/results/live_reserve/` | No run on a cloud host; no run by another person yet |
+| Correct behaviour under different inputs (4) | 3 | Clarification cases 8 of 8 (re-test); input policy and refusal tests | Validator removed 14 of 16 correct sentences on validation requests; clarification result is a re-test, not independent |
+| Errors and exceptional cases (3) | 3 | 12 of 12 failure drills (`eval/results/drills.json`): worker kill, database stop, provider outage, budget cap | none found |
 
-An A+ cannot honestly be promised on today's evidence: the main quality target is still not met, and the
-candidate that fixes accuracy failed its own release gate. What the submission does well is show this
-plainly, with the run that proves each number.
+## 3. Code quality and engineering practices (20) — estimate 17
+
+| Sub-point | Est. | Evidence | What blocks full marks |
+|---|---|---|---|
+| Readability, consistency, organisation (5) | 4 | ruff clean; one stage protocol; typed code | Some long functions in the evaluation scripts; the student must be able to read any file aloud |
+| Modularity and maintainability (5) | 4 | `masader/pipeline/kit.py`, gateway, rules and stages are separate modules; versioned prompts and rules in `config/` | The outlet SQL fragment is embedded in three queries; `pipeline/tasks.py` is only covered through subprocess tests |
+| Error handling, logging, validation (4) | 4 | Gateway retry, repair, fallback; schema validation; structured logs and traces | none found |
+| Secure configuration and dependencies (3) | 3 | Pinned requirements; no secrets (gitleaks on full history); pip-audit, bandit, Trivy, CodeQL in CI | none found |
+| Version control and practices (3) | 2 | Pull requests with CI gates; release v1.0.0 with SBOM | The repository reached GitHub late and most commits are AI-authored, so the history shows little of the student's own steps |
+
+## 4. Architecture, integration and technical decisions (10) — estimate 9
+
+| Sub-point | Est. | Evidence | What blocks full marks |
+|---|---|---|---|
+| Integration and interfaces (4) | 4 | API, Celery stages, gateway, PostgreSQL with pgvector, Redis; OpenAPI contract check | none found |
+| Technologies and design patterns (3) | 3 | Lease and fenced commit; budget reservation; independent support check | The rubric warns about complexity: be ready to say why eight stages and two worker pools are needed |
+| Justified decisions and trade-offs (3) | 2 | ADRs; `docs/deviations.md`; report §4 | The hashing embedder (cross-language recall 0.20) and the unpromoted candidate left on main are trade-offs that need a spoken defence |
+
+## 5. Testing, validation and performance (15) — estimate 14
+
+| Sub-point | Est. | Evidence | What blocks full marks |
+|---|---|---|---|
+| Unit and integration tests (5) | 5 | 173 passed, 0 failed, 0 skipped, 93.5% coverage (`eval/results/tests_run_4f6c1e2.json`); CI green | none found |
+| End-to-end and failure-case tests (4) | 4 | `tests/e2e/`; drills; injection and XML-bomb tests | none found |
+| Quantitative evaluation (4) | 3 | Frozen sets, held-out run, confidence intervals, release gate | Labels come from a model judge; two-person scoring not done; held-out sample is 16 sentences |
+| Interpretation and limitations (2) | 2 | Report §5.4 and §8; failed release gate reported | none found |
+
+## 6. Reproducibility, deployment and documentation (10) — estimate 9
+
+| Sub-point | Est. | Evidence | What blocks full marks |
+|---|---|---|---|
+| Setup and execution instructions (4) | 3 | `README.md`: install, configure, run, tests, examples, troubleshooting | Nobody outside the project has yet started it from the README alone |
+| Deployment and configuration reproducibility (3) | 3 | Dockerfile, Compose, pinned versions, `.env.example`, published image | No cloud host (the brief asks for this only "where relevant") |
+| Technical documentation (3) | 3 | Report (15 pages plus appendices), API reference, architecture, toolchain | none found |
+
+## 7. Demonstration, understanding and technical defence (10) — blank
+
+| Sub-point | Est. | Material | What the student must do |
+|---|---|---|---|
+| Live demonstration (4) | blank | `docs/human_checks/demo_script_6min.md` | Run it live once before the day; have the recorded video as backup |
+| Explain code, architecture, decisions (3) | blank | `docs/human_checks/oral_defence_practice.md` | Practise the six questions aloud, twice |
+| Answer questions, diagnose, show ownership (3) | blank | same file, follow-up questions | Be able to open a file and change one line when asked |
+
+## Submission checklist (8 items)
+
+| Item | In the ZIP | Note |
+|---|---|---|
+| Source code repository | yes, `masader-source.zip` and GitHub | |
+| Implementation report | yes | Body is 15 pages; detail moved to Appendices C to G |
+| Updated architecture diagram | yes, `architecture.png` and report Figure 1 | |
+| Proposal-to-implementation matrix | yes, `traceability.md` and report Appendix B | |
+| README and setup instructions | yes, `README.md` | |
+| Testing and evaluation evidence | yes, `review_round_results.md` and `eval/results/` in the source | |
+| Demonstration video, about 5 to 10 minutes | **not yet** | The video in the ZIP is 3 min 38 s with a synthetic voice. Record the six-minute script in your own voice |
+| Contribution and AI usage declaration | yes, `declaration.md` | **Unsigned** on the student's instruction |
+
+## Highest-value remaining actions
+
+1. Record the demo video (checklist item; also prepares the 4 live-demo points).
+2. Practise the defence (6 points for explaining and answering).
+3. Two-person scoring of the 16 held-out sentences (about 1 point in category 5, and it protects category 2).
+4. Classmate start from the README (1 point in category 6).
+5. Sign the declaration.
