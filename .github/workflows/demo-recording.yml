@@ -7,10 +7,10 @@ name: demo-recording
 on:
   workflow_dispatch:
   push:
-    branches: [demo-live-recording]
+    branches: ['demo-live-recording*']
     paths: [perf/demo/live/trigger.txt]
 permissions:
-  contents: read
+  contents: write          # only to push the capture to the demo-recording-output-<run> branch
 concurrency:
   group: demo-recording
   cancel-in-progress: false
@@ -81,6 +81,15 @@ jobs:
       - name: recorded spend
         if: always()
         run: PYTHONPATH="$PWD" python perf/demo/live/prepare.py spend | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: push the output to a branch (capture, event log, briefs, logs; never the key)
+        if: always()
+        run: |
+          mkdir -p /tmp/rec && cp -r perf/demo/work/out perf/demo/work/logs /tmp/rec/ 2>/dev/null || true
+          cp perf/demo/work/spend.json perf/demo/work/ingest.json perf/demo/work/record.log /tmp/rec/ 2>/dev/null || true
+          cd /tmp/rec && find . -type f -size +90M -exec sh -c 'split -b 90m "$1" "$1.part-" && rm "$1"' _ {} \;
+          git init -q -b out && git config user.name "demo-recording workflow" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Output of demo-recording run ${{ github.run_id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "out:demo-recording-output-${{ github.run_id }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

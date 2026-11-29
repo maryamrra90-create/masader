@@ -157,8 +157,9 @@ const iso = (d) => d.toISOString().slice(0, 10);
     return { rid, final };
   }
 
+  const PARTS = (process.env.DEMO_PARTS || 'takes,review,kill').split(',');
   const takes = [];
-  for (const t of TOPICS) {
+  for (const t of PARTS.includes('takes') ? TOPICS : []) {
     try {
       await page.goto(BASE + '/'); await sleep(900);
       ev('take_start', { id: t.id, topic: t.topic, question: t.question });
@@ -188,7 +189,7 @@ const iso = (d) => d.toISOString().slice(0, 10);
 
   // ---------------------------------------------------------------------------------- 3. reviewer approval
   const best = takes.filter((x) => x.final.status === 'delivered').sort((a, b) => b.findings - a.findings)[0];
-  if (best) {
+  if (best && PARTS.includes('review')) {
     try {
       ev('review_start', { report_id: best.rid, id: best.t.id });
       await clearPane();
@@ -236,13 +237,20 @@ const iso = (d) => d.toISOString().slice(0, 10);
   saveEvents();
 
   // ---------------------------------------------------------------------------------- 4. a worker is killed
-  const kt = (best || takes[0] || { t: TOPICS[0] }).t;
+  // One attempt per listed request, until a brief comes out delivered. Every attempt is kept in the capture and the log.
+  const bt = (best || takes[0] || { t: TOPICS[0] }).t;
+  const killList = PARTS.includes('takes') ? [[bt, bt.kill_question], [bt, bt.question]] : TOPICS.filter((t) => (process.env.DEMO_KILL_IDS || 'AIR,IND,SIM').split(',').includes(t.id)).map((t) => [t, t.question]);
+  let killNo = 0;
+  for (const [kt, kq] of PARTS.includes('kill') ? killList : []) {
+  killNo += 1; let killStatus = null;
   try {
+    try { TM(['kill-pane', '-a', '-t', 'demo:0.0']); } catch (e) { /* single pane */ }
+    TM(['send-keys', '-t', 'demo:0.0', 'C-c']); await sleep(400);
     await clearPane();
     TM(['split-window', '-v', '-t', 'demo:0', '-l', '7', `bash --rcfile ${bashrc}`]); await sleep(900);   // pane 0 on top (status), pane 1 below (commands)
     await page.goto(BASE + '/'); await sleep(800);
-    ev('kill_take_start', { id: kt.id, question: kt.kill_question });
-    await fillForm(kt, kt.kill_question);
+    ev('kill_take_start', { id: kt.id, question: kq || kt.kill_question, attempt: killNo });
+    await fillForm(kt, kq || kt.kill_question);
     await term(`pkill -9 -f "celery_app worker -Q llm"`, 'demo:0.1'); ev('kill_command_typed');
     let rid2 = null, killed = false, restarted = false, watching = false, second = false;
     const { final } = await submitAndFollow(kt, 'kill', async (rep, rid) => {
@@ -258,12 +266,17 @@ const iso = (d) => d.toISOString().slice(0, 10);
       }
       if (killed && ex && ex.attempts >= 2 && !second) { second = true; ev('second_attempt', { stage: ex.stage, attempts: ex.attempts }); }
     });
-    ev('kill_take_done', { report_id: rid2, status: final && final.status, stages: final && final.stages, killed, restarted });
-    if (final) fs.writeFileSync(path.join(OUT, 'report_KILL.json'), JSON.stringify(final, null, 1));
+    killStatus = final && final.status;
+    ev('kill_take_done', { attempt: killNo, report_id: rid2, status: final && final.status, stages: final && final.stages, killed, restarted });
+    if (final) fs.writeFileSync(path.join(OUT, `report_KILL${killNo}.json`), JSON.stringify(final, null, 1));
     await sleep(2500);
     await page.waitForSelector('iframe', { timeout: 15000 }).catch(() => null);
     const fr = page.locator('iframe'); if (await fr.count()) { await pointer(1800, 640); await page.mouse.move(1800 / DSF, 300); const b = await fr.boundingBox(); await wheel(page, b.y - 8); ev('kill_brief_open'); await sleep(5000); }
   } catch (e) { ev('kill_error', { error: String(e).slice(0, 400) }); }
+  saveEvents();
+  if (killStatus === 'delivered') break;
+  await sleep(2500);
+  }
 
   ev('recording_stopping');
   await sleep(1500);
