@@ -1,0 +1,33 @@
+# Copies the output of one demo-recording run (capture, event log, briefs) to the demo-recording-output branch,
+# so that it can be fetched with git. It makes no model call. Starts when perf/demo/live/fetch.txt (a run id) changes.
+name: demo-recording-fetch
+on:
+  push:
+    branches: [demo-live-recording]
+    paths: [perf/demo/live/fetch.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - id: run
+        run: echo "id=$(tr -d '[:space:]' < perf/demo/live/fetch.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: demo-recording
+          path: /tmp/rec
+          run-id: ${{ steps.run.outputs.id }}
+          github-token: ${{ github.token }}
+      - name: push to the demo-recording-output branch
+        run: |
+          cd /tmp/rec && find . -type f | xargs ls -la
+          find . -type f -size +90M -exec sh -c 'split -b 90m "$1" "$1.part-" && rm "$1"' _ {} \;
+          git init -q -b demo-recording-output
+          git config user.name "demo-recording workflow"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Output of demo-recording run ${{ steps.run.outputs.id }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" demo-recording-output
