@@ -38,9 +38,16 @@ also labelled in the code, the API (`model_mode`, `sim:` model names) and every 
 
 These are reported, not hidden; see the implementation report, Section 5.
 
-* Seeded errors caught by the validator: target ≥ 95%. Measured with the **simulated** support check:
-  60/82 = 73% (Wilson 95% CI 0.63–0.82) on errors generated from a pipeline report; 20/20 on the
-  hand-written E3 set, which the heuristic was written against (optimistic).
-* Clarification: 5 of 8 cases asked the expected questions; the three misses are the "widen" question,
-  because the hit count matches generic words.
+* Seeded errors caught by the validator: target ≥ 95%. Measured with the **simulated** support check on
+  rules-1.2.0: 68/83 = 82% (Wilson 95% CI 0.72–0.89) on errors generated from a pipeline report, with 0 of
+  16 good sentences blocked; 20/20 on the hand-written E3 set, which the heuristic was written against
+  (optimistic), with 3 of 10 good sentences blocked. Most misses are "unsupported clause" (5/16), which a
+  lexical check cannot see; this is the job of the model support check, which `eval/live_eval.py` measures
+  with Claude Haiku 5.5. (First run on rules-1.1.1: 60/82 = 73%.)
+* Clarification: first run 5 of 8; the three misses were the "widen" question, because the hit count
+  matched generic words. After D-26 the re-test is 8 of 8; this is a re-test on the same 8 cases, not an
+  independent measurement.
+* Real-model quality (M5) and seeded errors with the model support check: the live evaluation is built
+  (`eval/live_eval.py`, `.github/workflows/live-eval.yml`) but no result is reported until it has run with a
+  valid key; nothing in the report is a live-model number unless it cites `eval/results/live_eval.json`.
 * Cross-language duplicate detection: recall 0.20 (hashing embedder, D-02).

@@ -23,7 +23,8 @@ Architecture v1.2 (28 Oct 2026). Differences from the architecture are listed wi
 > wording and judgement in simulated briefs are **not model outputs**. Simulated runs record model names as
 > `sim:<model>` and every simulated brief shows a banner. The evaluation corpus is **synthetic**: 37 items
 > from fictional outlets marked "(fixture)". `MODEL_MODE=live` uses the Anthropic API through the same
-> gateway; it is implemented but has not been run against the real API in this build.
+> gateway, and `eval/live_eval.py` evaluates it on real sources with Claude (see [Live evaluation](#live-evaluation)).
+> A quality figure is a live-model figure only if it comes from `eval/results/live_eval.json`.
 
 ## Contents
 
@@ -169,8 +170,26 @@ Scripts in [eval/](eval/) write raw results with the environment and commit id t
 | `eval/report_time.py` | report time and admission for a burst of 10 requests on real workers |
 | `perf/run_load.py` | NFR1 read load: 50 Locust users for 3 minutes |
 
-Results and their limits are summarised in the implementation report. All quality figures describe the
-simulator and the synthetic corpus, not Claude on live news.
+Results and their limits are summarised in the implementation report. The figures from these scripts
+describe the simulator and the synthetic corpus, not Claude on live news.
+
+### Live evaluation
+
+`eval/live_eval.py` runs the system with `MODEL_MODE=live` on real sources and scores it with an independent
+judge. It (1) verifies the frozen evaluation sets in `eval/sets/` against their SHA-256 manifest, (2) checks
+that the key and every routed model answer, (3) ingests RSS, World Bank and GDELT for the 10 final-test
+requests and saves the raw source snapshot, (4) runs those requests through the full pipeline, (5) repeats
+the seeded-error test with the model support check, (6) has Claude Opus 5.5 label every cited sentence
+supported / partly / not supported / no citation, with a bootstrap 95% interval over requests, and
+(7) reports spend from the `ai_calls` table. Results go to `eval/results/live_eval.json`,
+`eval/results/seeded_errors_live.json` and `eval/results/live/` (briefs, scoring sheet, source snapshot).
+
+* **On GitHub:** add the repository secret `ANTHROPIC_API_KEY`, then run the **live-eval** workflow
+  (Actions → live-eval → Run workflow). It pushes the results to the `live-eval-results` branch.
+* **Locally:** put `ANTHROPIC_API_KEY=...` in `.env` (ignored by Git) and run `make live-eval`.
+
+The key is read from the environment only; it is never printed, logged or written to a result file. The
+judge's labels are a model's opinion: the scoring sheet is in the pilot format so a person can re-score it.
 
 ## Deploy with Docker Compose
 
