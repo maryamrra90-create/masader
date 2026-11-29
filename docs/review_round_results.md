@@ -153,3 +153,29 @@ What it does not show: the 90% target with a lower bound of 85% (26 sentences, t
 that briefs are usually non-empty (5 of 8 were empty: the feeds held little on those topics and GDELT refused half
 the queries); or what human scorers would say. The release gate was not rerun, so ai-1.2 is still not promoted.
 The empty briefs are the main open weakness: coverage of sources, not the checking, now limits usefulness.
+
+## 11. Why five briefs were empty, and what was changed (candidate ai-1.3, not measured live)
+
+One cause per empty brief, from what run 46273754587 recorded (`eval/results/ai-1.2_fresh/empty_briefs.json`):
+
+| Request | Topic | Cause | Evidence |
+|---|---|---|---|
+| FE02 | Gulf stock markets and share listings | news search refused the request | GDELT returned HTTP 429 on both passes |
+| FS04 | Security and politics in Somalia | news search refused the request | GDELT rejected the query: a dash in "al-Shabaab" must be quoted |
+| FE03 | Solar and renewable power projects in the Gulf | no usable source | GDELT returned 13 items; no headline mentioned solar or renewable power; 0 claims |
+| FE04 | Turkey's economy, inflation and central bank | no usable source | GDELT returned 158 items, mostly about Thanksgiving turkey prices; 0 claims |
+| FS02 | Turkey's regional diplomacy | no usable source | GDELT returned 13 items of the same kind; 0 claims, 2 dropped as off the question |
+
+Tally: no usable source 3, refused 2, findings removed by the validator 0. Requests with at least one supported
+and relevant sentence: 3 of 8 (FE01, FS01, FS03).
+
+The most common cause was fixed by widening the sources (decision D-34): 16 RSS feeds with summaries were added
+after a free check that each answers and carries summaries, and dashed words in GDELT queries are now quoted
+(with the quoted form GDELT returned 33 Somalia headlines in the check). This configuration is named ai-1.3. It
+has unit tests only. Whether it produces fewer empty briefs is not known until it is run on the 8 new requests of
+`eval/sets/fresh2.csv`. Blank scoring sheets for the 26 sentences of the first fresh run are in
+`docs/human_checks/scoring_pack_fresh/`; no person has scored them.
+
+The release check was also corrected: it reads the candidate's name and versions from `config/`, and it uses a
+result file only if the evaluation exited 0 and wrote the file during this run. No release decision has been saved
+for ai-1.2 or ai-1.3 yet; the last saved decision is ai-1.1, 10 of 12 checks, not promoted.

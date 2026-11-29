@@ -11,7 +11,7 @@
 #   * fixture sources: fictional outlets used by the SYNTHETIC sample corpus in data/sample/. Their
 #     names end in "(fixture)" and their domains are under .example, so they are never mistaken for
 #     real outlets.
-version: sources-1.0
+version: sources-1.1
 sources:
   # ---------------- live sources (core slice) ----------------
   - code: gdelt.doc
@@ -59,6 +59,187 @@ sources:
     allow_fulltext: false
     active: false
     endpoint: https://www.aljazeera.com/xml/rss/all.xml
+
+  # ---------------- live feeds added on 29 Nov 2026 (D-34) ----------------
+  # Each answered HTTP 200 with items and summaries in the free source check (ops/check_feeds.py, run 46283072569).
+  # Tier B only where the outlet is a long-established publisher with named editors and a public corrections policy;
+  # the others stay tier C until the register review. Summary (first 600 characters) and link only.
+  - code: rss.bbc.world.en
+    kind: rss
+    outlet_name: BBC News - World
+    outlet_domain: bbc.co.uk
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://feeds.bbci.co.uk/news/world/rss.xml
+  - code: rss.bbc.business.en
+    kind: rss
+    outlet_name: BBC News - Business
+    outlet_domain: bbc.co.uk
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://feeds.bbci.co.uk/news/business/rss.xml
+  - code: rss.guardian.middleeast.en
+    kind: rss
+    outlet_name: The Guardian - Middle East
+    outlet_domain: theguardian.com
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.theguardian.com/world/middleeast/rss
+  - code: rss.guardian.business.en
+    kind: rss
+    outlet_name: The Guardian - Business
+    outlet_domain: theguardian.com
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.theguardian.com/uk/business/rss
+  - code: rss.france24.middleeast.en
+    kind: rss
+    outlet_name: France 24 - Middle East
+    outlet_domain: france24.com
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.france24.com/en/middle-east/rss
+  - code: rss.npr.world.en
+    kind: rss
+    outlet_name: NPR - World
+    outlet_domain: npr.org
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://feeds.npr.org/1004/rss.xml
+  - code: rss.thehindu.business.en
+    kind: rss
+    outlet_name: The Hindu - Business
+    outlet_domain: thehindu.com
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.thehindu.com/business/feeder/default.rss
+  - code: rss.dawn.en
+    kind: rss
+    outlet_name: Dawn
+    outlet_domain: dawn.com
+    language: en
+    tier: B
+    tier_reason: Named editors, public corrections policy, original reporting
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.dawn.com/feeds/home
+  - code: rss.middleeasteye.en
+    kind: rss
+    outlet_name: Middle East Eye
+    outlet_domain: middleeasteye.net
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.middleeasteye.net/rss
+  - code: rss.almonitor.en
+    kind: rss
+    outlet_name: Al-Monitor
+    outlet_domain: al-monitor.com
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.al-monitor.com/rss
+  - code: rss.dailysabah.economy.en
+    kind: rss
+    outlet_name: Daily Sabah - Economy
+    outlet_domain: dailysabah.com
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.dailysabah.com/rssFeed/economy
+  - code: rss.hurriyet.economy.en
+    kind: rss
+    outlet_name: Hurriyet Daily News - Economy
+    outlet_domain: hurriyetdailynews.com
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.hurriyetdailynews.com/rss/economy
+  - code: rss.aa.economy.en
+    kind: rss
+    outlet_name: Anadolu Agency - Economy
+    outlet_domain: aa.com.tr
+    language: en
+    tier: C
+    tier_reason: State news agency; added 29 Nov 2026, not yet reviewed against the tier criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.aa.com.tr/en/rss/default?cat=economy
+  - code: rss.saudigazette.en
+    kind: rss
+    outlet_name: Saudi Gazette
+    outlet_domain: saudigazette.com.sa
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://saudigazette.com.sa/rssFeed/74
+  - code: rss.gulftimes.en
+    kind: rss
+    outlet_name: Gulf Times
+    outlet_domain: gulf-times.com
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.gulf-times.com/rssFeed/1
+  - code: rss.africanews.en
+    kind: rss
+    outlet_name: Africanews
+    outlet_domain: africanews.com
+    language: en
+    tier: C
+    tier_reason: Added 29 Nov 2026; not yet reviewed against the tier B criteria
+    terms: To verify in the register review before enabling (headline, summary and link only)
+    allow_fulltext: false
+    active: false
+    endpoint: https://www.africanews.com/feed/rss
 
   # ---------------- fixture sources (synthetic sample corpus) ----------------
   - {code: fx.gulfwire.en, kind: rss, outlet_name: Gulf Wire Service (fixture), aliases: [Gulf Wire], outlet_domain: gulfwire.example, language: en, tier: A, tier_reason: Wire service (fixture), terms: synthetic test data, allow_fulltext: true, active: true}

@@ -58,3 +58,31 @@ def test_recorded_run_still_fails_this_check():
     r = delivery_check(dev["real_requests"]["requests"], expected_ids("development"))
     assert not r["passed"] and not r["missing"]
     assert sum(gate["checks"].values()) == 10 and len(gate["checks"]) == 12
+
+
+def test_candidate_label_comes_from_the_active_configuration():
+    import yaml
+
+    from eval.release_gate import ROOT, active_version
+    v = active_version()
+    active = yaml.safe_load((ROOT / "config" / "active.yaml").read_text())
+    assert v["release"] == active["release"] and v["label"].startswith(active["release"])
+    assert v["rules"] == v["rules_in_active_yaml"]                 # the code and the config name the same rules
+    assert v["prompts"]["support"].replace("support.en.", "support ") in v["label"]
+
+
+def test_stale_or_failed_results_are_not_used(tmp_path):
+    import json
+    import os
+    import time
+
+    from eval.release_gate import fresh_result
+    p = tmp_path / "live_eval_validation.json"
+    p.write_text(json.dumps({"judge": {"requests": {"support_rate": 0.99}}}))
+    now = time.time()
+    os.utime(p, (now - 3600, now - 3600))                          # written an hour before this run started
+    assert "stale" in fresh_result(p, now, 0)["error"]
+    os.utime(p, (now + 5, now + 5))
+    assert "exited 1" in fresh_result(p, now, 1)["error"]          # a failed run is an error even with a file
+    assert fresh_result(p, now, 0)["judge"]["requests"]["support_rate"] == 0.99
+    assert "without results" in fresh_result(tmp_path / "missing.json", now, 0)["error"]

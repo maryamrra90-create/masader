@@ -4,6 +4,7 @@ the linked article, tiered by its outlet. At most one request per 5 seconds; a r
 from __future__ import annotations
 
 import datetime as dt
+import re
 import threading
 import time
 
@@ -31,9 +32,19 @@ def parse_artlist(code: str, data: dict) -> list[RawItem]:
     return out
 
 
+_DASHED = re.compile(r'(?<!["\w-])([A-Za-z0-9]+(?:-[A-Za-z0-9]+)+)(?!["\w-])')
+
+
+def safe_query(query: str) -> str:
+    """GDELT rejects a bare word with a dash ("al-Shabaab") as an illegal character and asks for quotes; quote it.
+    Text already inside quotes is left alone."""
+    parts = query.split('"')
+    return '"'.join(p if i % 2 else _DASHED.sub(r'"\1"', p) for i, p in enumerate(parts))
+
+
 class GDELTConnector:
     def __init__(self, source: dict, query: str, timespan: str = "7d", client: httpx.Client | None = None, sleep=None):
-        self.code, self.url, self.query, self.timespan = source["code"], source["endpoint"], query, timespan
+        self.code, self.url, self.query, self.timespan = source["code"], source["endpoint"], safe_query(query), timespan
         self.client = client or httpx.Client()
         self.sleep = sleep or time.sleep
 

@@ -212,7 +212,9 @@ corrected, GDELT retries wait longer). The numbers in the table are for ai-1.0 a
 run once on eight fresh requests (run 46273754587): 25 of 26 cited sentences fully supported (interval 0.75 to
 1.00), 26 of 26 relevant, 0 invented citations, but **5 of 8 briefs had no finding**. That is too few sentences to
 show the 90% target, the release gate was not rerun, and no person has scored the sentences, so ai-1.2 is not
-promoted either (section 10 of the results page). Recorded spend is token counts times list prices and has not been reconciled with the provider
+promoted either (section 10 of the results page). The five empty briefs were traced: 3 had no usable source and 2 were
+refused by GDELT, none was emptied by the validator. The current configuration, ai-1.3, adds 16 checked RSS feeds
+for that reason and **has not been measured live** (section 11). Recorded spend is token counts times list prices and has not been reconciled with the provider
 invoice. Every number, the Egypt/IMF trace and the open human checks are in
 [`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
 `eval/results/live_test_run1/`.

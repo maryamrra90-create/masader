@@ -44,7 +44,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 SETS = ROOT / "eval" / "sets"
 EVAL_SET = os.environ.get("EVAL_SET", "final_test")      # final_test (default) or development / validation for tuning
-SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "reserve", "fresh")
+SETS_ALLOWED = ("final_test", "development", "validation", "seeded_only", "reserve", "fresh", "fresh2")
 if EVAL_SET not in SETS_ALLOWED:
     raise SystemExit(f"EVAL_SET must be one of {', '.join(SETS_ALLOWED)}, not {EVAL_SET!r}")
 # reserve: the 6 reserved requests frozen on 28 Nov 2026 (eval/sets/manifest.json) and never run before; used once,
@@ -395,6 +395,7 @@ def _summary(rows: list[dict], briefs: list[str] | None = None) -> dict:
             "relevant": sum(r["relevant"] is True for r in rel), "relevance_rate": round(sum(r["relevant"] is True for r in rel) / len(rel), 3) if rel else None,
             "useful_supported_and_relevant": sum(useful.values()),
             "briefs": len(by_report), "briefs_with_no_sentence": sum(not rs for rs in by_report.values()),
+            "requests_with_supported_relevant_answer": sum(v >= 1 for v in useful.values()),
             "useful_per_brief": round(sum(useful.values()) / len(by_report), 2) if by_report else None,
             "support_rate_ci95_bootstrap": _boot(by_report), "labels": _count(r["label"] for r in rows),
             "invented_citations": sum(r["invented_citation"] for r in rows),
@@ -609,6 +610,19 @@ def main() -> dict:
         step("judge", lambda: judge(ids, requests=reqs), out)
         step("baseline_relevance", baseline_relevance, out)
         step("human_scoring", lambda: human_scoring_sample(json.loads((OUT / "judge_rows.json").read_text())["delivered"]), out)
+    if not SEEDED_ONLY:                                # one cause for every brief that came back empty
+        def causes() -> dict:
+            from empty_briefs import CAUSES, classify, gdelt_final
+            src = out.get("real_sources", {})
+            last = gdelt_final(src.get("sources", {}).get("gdelt.doc", []), [r["candidate_id"] for r in requests],
+                               src.get("gdelt_second_pass", []))
+            rows = {}
+            for d in out.get("real_requests", {}).get("requests", []):
+                brief = OUT / f"brief_{d['candidate_id']}.json"
+                method = json.loads(brief.read_text())["method"] if brief.exists() else {}
+                rows[d["candidate_id"]] = classify(d, method, last.get(d["candidate_id"], {}).get("ok"))
+            return {"by_request": rows, "tally": {c: sum(v == c for v in rows.values()) for c in CAUSES}}
+        step("empty_brief_causes", causes, out)
     step("spend", lambda: spend(started), out)
     if not SEEDED_ONLY:
         step("embeddings", embeddings, out)
