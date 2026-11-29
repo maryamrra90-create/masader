@@ -228,7 +228,12 @@ def real_requests(requests: list[dict], client, key) -> dict:
     today = dt.datetime.now(dt.UTC).date()
     d0 = today - dt.timedelta(days=7)
     out = []
+    stop_at = float(os.environ.get("LIVE_EVAL_REQUESTS_MAX_USD", "0") or 0)    # optional guard on the spend of one run
     for r in requests:
+        if stop_at and sum(d.get("cost_usd") or 0 for d in out) >= stop_at:
+            out.append({"error": f"not run: the requests before it reached the US${stop_at:.2f} guard",
+                        "candidate_id": r["candidate_id"], "stratum": r["stratum"], "topic": r["topic"]})
+            continue
         body = {"topic": r["topic"], "questions": [r["questions"]], "from": d0.isoformat(), "to": today.isoformat(),
                 "geography": [g for g in r["geography"].split(";") if g], "purpose": "eval"}
         t0 = time.monotonic()
