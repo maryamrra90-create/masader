@@ -98,6 +98,7 @@ unpromoted candidate so that the results can be reproduced; the published releas
 | Demo video | done differently | The student chose an AI-narrated video; `Masader_Demo.mp4` (5 min 34 s) was captured from the running system with `perf/demo/record_6min.js` | done, AI voice declared |
 | Full stack on Docker | done | `python ops/verify_stack.py`; log in `eval/results/verify_stack.log` | 11 of 11 checks passed (simulated model mode) |
 | Reconcile recorded spend with the provider invoice | student | Anthropic console, usage for 29 Nov | blank |
+| Informal feedback (not an evaluation result) | two colleagues, relayed by the author | none: second-hand, no names, durations or specific questions recorded | they told the author informally that Masader saved them time preparing work reports and let them cover a wider range of topics |
 | Declaration signature | student | `docs/declaration.md` | typed signature entered on the student's instruction, 29 Nov 2026 |
 
 ## 7. Found by CI on this branch
