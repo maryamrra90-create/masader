@@ -1,0 +1,146 @@
+{
+ "notes": [],
+ "title": "India-Pakistan relations",
+ "method": {
+  "claims": 1,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 1,
+   "low_reliability": 1
+  },
+  "simulated": false,
+  "assertions": 3,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 55,
+  "items_in_window": 509,
+  "assertions_removed": 0,
+  "duplicates_grouped": 25,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 0,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 9
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.03641,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Pakistan Minister Musadik Malik was said to be exposed again on Indian soil for dodging terror accountability and to be begging for talks with New Delhi.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.heraldglobe.com/news/279449008/pakistan-minister-musadik-malik-exposed-again-on-indian-soil-for-dodging-terror-accountability-begs-for-talks-with-new-delhi",
+     "tier": "C",
+     "outlet": "heraldglobe.com",
+     "item_id": 470,
+     "passage": "Pakistan Minister Musadik Malik exposed again on Indian soil for dodging terror accountability , begs for talks with New Delhi",
+     "verdict": "supports",
+     "published": "2026-11-22T18:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 301
+    }
+   ],
+   "claim_id": 33,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be exposed again on Indian soil.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be dodging terror accountability.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to heraldglobe.com, Pakistan Minister Musadik Malik was said to be begging for talks with New Delhi.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported about relations, talks or incidents between India and Pakistan in the last 7 days?"
+ ],
+ "report_id": "rep_pae8pvvfn2kq",
+ "duration_s": 13,
+ "request_id": "req_vhmmq6pr35rw",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 880740846621.545,
+   "country": "IND",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 46.2682006859907,
+   "country": "IND",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 3956067115771.63,
+   "country": "IND",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T14:55:01.418063+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

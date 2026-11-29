@@ -1,0 +1,27 @@
+item,report,assertion_no,judge_label,judge_reason
+1,FE01,1,supported,Headline states Emirates named world best airline in TIME and Statista ranking.
+2,FS01,10,supported,The headline states Israeli forces arrested 27 others in the West Bank.
+3,FS01,23,supported,Headline states France demands accountability regarding settler attacks.
+4,FS01,6,supported,The headline states settlers damaged Palestinian family homes in a West Bank attack.
+5,FS01,2,supported,The headline matches exactly: the Israeli military kills a Palestinian in the occupied West Bank.
+6,FE01,2,supported,Headline states Etihad celebrated 115 Emirati cadet pilots and engineers at its 2026 graduation.
+7,FS01,9,supported,The headline states Israeli forces injured a Palestinian man in the West Bank.
+8,FS01,24,supported,Headline states Israel probes West Bank fires allegedly set by settlers.
+9,FS03,1,supported,Headline from heraldglobe.com states Malik was exposed again on Indian soil.
+10,FS01,3,supported,The headline states Israeli attacks killed a Palestinian and injured two in the occupied West Bank.
+11,FS03,3,supported,Headline says he begs for talks with New Delhi.
+12,FS01,22,supported,Headline states France condemns Israeli occupation settler attacks in West Bank.
+13,FS01,4,supported,The headline states Israeli settlers killed a 72-year-old Palestinian woman in the West Bank.
+14,FE01,3,partly,"Headline mentions grabbing up to 60% bonus on Etihad Miles, but doesn't state Etihad Miles itself is offering it."
+15,FS01,15,supported,The headline states that in the outpost raid police arrested seven teenagers.
+16,FE01,4,supported,Headline states ROX African Grand Tour arrives in Nigeria with Etihad.
+17,FS01,17,supported,Headline states three Israelis arrested after shooting in West Bank.
+18,FS01,5,supported,"The passage states this verbatim, including the journalist's name and nationality."
+19,FS01,14,supported,The headline states police raided an outpost in a West Bank closed military zone.
+20,FS01,20,supported,abc.net.au headline calls Gadi Eisenkot Israeli opposition leader.
+21,FS01,18,supported,Headline states IDF officer injured in the shooting incident.
+22,FS01,7,supported,The headline states settlers smashed the foundations of Palestinian family homes.
+23,FS01,8,supported,The headline matches: masked settlers attacked electricity workers near a West Bank village.
+24,FS01,21,supported,Both abc.net.au and inquisitr.com headlines report Eisenkot calling arson Jewish terrorism.
+25,FS01,1,supported,The headline states the Israeli military killed a Palestinian man in the West Bank.
+26,FS03,2,supported,Headline says he was exposed for dodging terror accountability.

@@ -1,0 +1,26 @@
+--- frozen_sets
+--- preflight
+--- real_sources
+--- real_requests
+{"candidate_id": "FE02", "status": "delivered", "assertions": {}, "cost_usd": 0.0281, "error": null}
+{"candidate_id": "FE03", "status": "delivered", "assertions": {}, "cost_usd": 0.0128, "error": null}
+{"candidate_id": "FE01", "status": "delivered", "assertions": {"pass": 4, "removed": 4}, "cost_usd": 0.0523, "error": null}
+{"candidate_id": "FE04", "status": "delivered", "assertions": {}, "cost_usd": 0.0123, "error": null}
+{"candidate_id": "FS02", "status": "delivered", "assertions": {}, "cost_usd": 0.0118, "error": null}
+{"candidate_id": "FS04", "status": "delivered", "assertions": {}, "cost_usd": 0.0128, "error": null}
+{"candidate_id": "FS01", "status": "delivered", "assertions": {"pass": 17, "removed": 5, "rewritten": 2}, "cost_usd": 0.2211, "error": null}
+{"candidate_id": "FS03", "status": "delivered", "assertions": {"pass": 3}, "cost_usd": 0.0364, "error": null}
+--- seeded_errors
+wrote eval/results/seeded_errors_live_fresh.json
+{'set_a_e3_handwritten': (20, 20, 5, 10), 'set_b_generated_from_pipeline_report': (160, 160, 2, 28)}
+{'wrong number': '13/13', 'wrong date': '5/5', 'direction flipped': '8/8', 'unsupported clause': '28/28', 'actor added': '11/11', 'date added': '28/28', 'forecast wording': '19/19', 'citation dropped': '28/28', 'wrong speaker': '12/12', 'negation': '8/8'}
+--- judge
+--- baseline_relevance
+--- human_scoring
+--- spend
+--- embeddings
+[0;93m2026-11-29 14:59:14.147645027 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  4.19it/s]Fetching 5 files: 100%|██████████| 5/5 [00:01<00:00,  4.36it/s]
+wrote eval/results/live_eval_fresh.json
+results in eval/results/live_eval_fresh.json

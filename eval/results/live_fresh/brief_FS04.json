@@ -1,0 +1,71 @@
+{
+ "notes": [
+  "write: no claim had enough evidence; the brief has no findings"
+ ],
+ "title": "Security and politics in Somalia",
+ "method": {
+  "claims": 0,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 0,
+   "low_reliability": 0
+  },
+  "simulated": false,
+  "assertions": 0,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 49,
+  "items_in_window": 509,
+  "assertions_removed": 0,
+  "duplicates_grouped": 31,
+  "assertions_rewritten": 0,
+  "assertions_off_question": 0,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.01284,
+ "findings": [],
+ "sections": {
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What attacks, military operations or political developments were reported in Somalia in the last 7 days?\""
+  ],
+  "what_to_watch": []
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What attacks, military operations or political developments were reported in Somalia in the last 7 days?"
+ ],
+ "report_id": "rep_5hsphjucbpri",
+ "duration_s": 1,
+ "request_id": "req_vcwjqdpki4vg",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T14:54:08.674489+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

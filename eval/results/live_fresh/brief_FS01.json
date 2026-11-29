@@ -1,0 +1,780 @@
+{
+ "notes": [],
+ "title": "Israeli military operations and settler violence in the West Bank",
+ "method": {
+  "claims": 28,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 28,
+   "low_reliability": 27
+  },
+  "simulated": false,
+  "assertions": 24,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-da64eee96af6",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 1,
+  "origin_groups": 54,
+  "items_in_window": 502,
+  "assertions_removed": 1,
+  "duplicates_grouped": 26,
+  "assertions_rewritten": 2,
+  "assertions_off_question": 4,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 1
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-11-22"
+ },
+ "version": 1,
+ "cost_usd": 0.22114,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "The Israeli military killed a Palestinian man in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+     "tier": "C",
+     "outlet": "english.aawsat.com",
+     "item_id": 160,
+     "passage": "Israeli Military Kills Palestinian Man in the West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T12:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 132
+    },
+    {
+     "url": "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
+     "tier": "C",
+     "outlet": "wsbradio.com",
+     "item_id": 176,
+     "passage": "Israeli troops kill a Palestinian in the occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 141
+    },
+    {
+     "url": "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+     "tier": "C",
+     "outlet": "ksat.com",
+     "item_id": 171,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+     "verdict": "supports",
+     "published": "2026-11-29T13:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    },
+    {
+     "url": "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+     "tier": "C",
+     "outlet": "newsday.com",
+     "item_id": 157,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+     "verdict": "supports",
+     "published": "2026-11-29T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    },
+    {
+     "url": "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+     "tier": "C",
+     "outlet": "clickondetroit.com",
+     "item_id": 172,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank , and other Mideast news",
+     "verdict": "supports",
+     "published": "2026-11-29T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "3 independent origins (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 3
+  },
+  {
+   "id": "f2",
+   "text": "The Israeli military killed a Palestinian in the occupied West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.newsday.com/news/nation/west-bank-gaza-israel-november-29-2026-a07719",
+     "tier": "C",
+     "outlet": "newsday.com",
+     "item_id": 157,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    },
+    {
+     "url": "https://www.wsbradio.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
+     "tier": "C",
+     "outlet": "wsbradio.com",
+     "item_id": 176,
+     "passage": "Israeli troops kill a Palestinian in the occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 141
+    },
+    {
+     "url": "https://www.ksat.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+     "tier": "C",
+     "outlet": "ksat.com",
+     "item_id": 171,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T13:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    },
+    {
+     "url": "https://www.clickondetroit.com/news/world/2026/11/29/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/",
+     "tier": "C",
+     "outlet": "clickondetroit.com",
+     "item_id": 172,
+     "passage": "Israeli military kills a Palestinian in the occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T13:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 130
+    },
+    {
+     "url": "https://english.aawsat.com/arab-world/5346897-israeli-military-kills-palestinian-man-west-bank",
+     "tier": "C",
+     "outlet": "english.aawsat.com",
+     "item_id": 160,
+     "passage": "Israeli Military Kills Palestinian Man in the West Bank",
+     "verdict": "supports",
+     "published": "2026-11-29T12:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 132
+    }
+   ],
+   "claim_id": 7,
+   "reliability": {
+    "reason": "3 independent origins (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 3
+  },
+  {
+   "id": "f3",
+   "text": "Israeli attacks killed a Palestinian and injured 2 others in the occupied West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-palestinian-injure-2-in-occupied-west-bank/4141693",
+     "tier": "C",
+     "outlet": "aa.com.tr",
+     "item_id": 105,
+     "passage": "Israeli attacks kill Palestinian , injure 2 in occupied West Bank",
+     "verdict": "supports",
+     "published": "2026-11-28T21:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 92
+    }
+   ],
+   "claim_id": 12,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Israeli settlers killed a 72-year-old Palestinian woman in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dunyanews.tv/en/World/985050-israeli-settlers-kill-palestinian-woman-72-in-west-bank",
+     "tier": "C",
+     "outlet": "dunyanews.tv",
+     "item_id": 107,
+     "passage": "Israeli settlers kill Palestinian woman , 72 , in West Bank",
+     "verdict": "supports",
+     "published": "2026-11-26T22:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 94
+    }
+   ],
+   "claim_id": 9,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while she was reporting on settler violence in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 87,
+     "passage": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
+     "verdict": "supports",
+     "published": "2026-11-29T09:39:27+00:00",
+     "first_hand": false,
+     "origin_group": 77
+    }
+   ],
+   "claim_id": 10,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "Israeli settlers damaged Palestinian family homes in an attack in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://dominicanrepublicpost.com/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack/",
+     "tier": "C",
+     "outlet": "dominicanrepublicpost.com",
+     "item_id": 115,
+     "passage": "Israeli settlers damage Palestinian family homes in West Bank attack",
+     "verdict": "supports",
+     "published": "2026-11-27T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 102
+    },
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank",
+     "tier": "C",
+     "outlet": "middleeasteye.net",
+     "item_id": 125,
+     "passage": "Settlers smash foundations of Palestinian family homes in West Bank",
+     "verdict": "supports",
+     "published": "2026-11-27T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 109
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f7",
+   "text": "Settlers smashed the foundations of Palestinian family homes in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/settlers-smash-foundations-palestinian-familys-homes-west-bank",
+     "tier": "C",
+     "outlet": "middleeasteye.net",
+     "item_id": 125,
+     "passage": "Settlers smash foundations of Palestinian family homes in West Bank",
+     "verdict": "supports",
+     "published": "2026-11-27T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 109
+    }
+   ],
+   "claim_id": 18,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Masked settlers attacked electricity workers near a West Bank village.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279471339/masked-settlers-attack-electricity-workers-near-west-bank-village",
+     "tier": "C",
+     "outlet": "bignewsnetwork.com",
+     "item_id": 130,
+     "passage": "Masked settlers attack electricity workers near West Bank village",
+     "verdict": "supports",
+     "published": "2026-11-28T17:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 114
+    },
+    {
+     "url": "https://english.news.cn/20261129/e7fe5e53dd274ff7b5e4db2cf590b1ed/c.html",
+     "tier": "C",
+     "outlet": "english.news.cn",
+     "item_id": 131,
+     "passage": "Masked settlers attack electricity workers near West Bank village",
+     "verdict": "supports",
+     "published": "2026-11-28T18:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 114
+    }
+   ],
+   "claim_id": 16,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Israeli forces injured a Palestinian man and arrested 27 others in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-injure-palestinian-man-arrest-27-others-west-bank",
+     "tier": "C",
+     "outlet": "middleeasteye.net",
+     "item_id": 114,
+     "passage": "Israeli forces injure Palestinian man , arrest 27 others in West Bank",
+     "verdict": "supports",
+     "published": "2026-11-27T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 101
+    }
+   ],
+   "claim_id": 17,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Police raided an outpost in a West Bank closed military zone and arrested seven teenagers.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/middle-east/article-915896",
+     "tier": "C",
+     "outlet": "jpost.com",
+     "item_id": 103,
+     "passage": "Police raid outpost in West Bank closed military zone , arrest seven teenagers",
+     "verdict": "supports",
+     "published": "2026-11-24T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 91
+    },
+    {
+     "url": "https://www.jpost.com/middle-east/article-915896",
+     "tier": "C",
+     "outlet": "jpost.com",
+     "item_id": 104,
+     "passage": "Police raid outpost in West Bank closed military zone , arrest seven teenagers",
+     "verdict": "supports",
+     "published": "2026-11-24T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 91
+    }
+   ],
+   "claim_id": 26,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Three Israelis were arrested after a shooting in the West Bank in which an IDF officer was injured.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/israel-news/article-916394",
+     "tier": "C",
+     "outlet": "jpost.com",
+     "item_id": 111,
+     "passage": "Three Israelis arrested after shooting in West Bank , IDF officer injured",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 98
+    }
+   ],
+   "claim_id": 30,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "Israeli opposition leader Gadi Eisenkot called arson attacks in the West Bank Jewish terrorism.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+     "tier": "C",
+     "outlet": "abc.net.au",
+     "item_id": 118,
+     "passage": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks Jewish terrorism",
+     "verdict": "supports",
+     "published": "2026-11-22T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 105
+    },
+    {
+     "url": "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/",
+     "tier": "C",
+     "outlet": "inquisitr.com",
+     "item_id": 112,
+     "passage": "Gadi Eisenkot calls West Bank arson Jewish terrorism",
+     "verdict": "supports",
+     "published": "2026-11-22T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 99
+    },
+    {
+     "url": "https://www.dailymail.com/news/article-16313465/Israeli-PM-waiting-blasts-Jewish-terrorism-claims.html",
+     "tier": "C",
+     "outlet": "dailymail.com",
+     "item_id": 108,
+     "passage": "Israeli PM - in - waiting blasts Jewish terrorism after claims settlers torched four Palestinian villages in the West Bank",
+     "verdict": "supports",
+     "published": "2026-11-22T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 95
+    }
+   ],
+   "claim_id": 21,
+   "reliability": {
+    "reason": "3 independent origins (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 3
+  },
+  {
+   "id": "f13",
+   "text": "Gadi Eisenkot called an arson attack in the West Bank Jewish terrorism.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.inquisitr.com/gadi-eisenkot-west-bank-arson/",
+     "tier": "C",
+     "outlet": "inquisitr.com",
+     "item_id": 112,
+     "passage": "Gadi Eisenkot calls West Bank arson Jewish terrorism",
+     "verdict": "supports",
+     "published": "2026-11-22T20:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 99
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-11-23/israel-gadi-eisenkot-west-bank-arson-attacks/107415280",
+     "tier": "C",
+     "outlet": "abc.net.au",
+     "item_id": 118,
+     "passage": "Israeli opposition leader Gadi Eisenkot calls West Bank arson attacks Jewish terrorism",
+     "verdict": "supports",
+     "published": "2026-11-22T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 105
+    }
+   ],
+   "claim_id": 31,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f14",
+   "text": "France condemns Israeli occupation settler attacks in the West Bank and demands accountability.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://sana.sy/en/middle-east/2361610/",
+     "tier": "C",
+     "outlet": "sana.sy",
+     "item_id": 128,
+     "passage": "France condemns Israeli occupation settler attacks in West Bank , demands accountability",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 112
+    }
+   ],
+   "claim_id": 8,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f15",
+   "text": "Israel is probing fires in the West Bank that were allegedly set by settlers.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://jowhar.com/israel-probes-west-bank-fires-allegedly-set-by-settlers/",
+     "tier": "C",
+     "outlet": "jowhar.com",
+     "item_id": 109,
+     "passage": "Israel Probes West Bank Fires Allegedly Set by Settlers",
+     "verdict": "supports",
+     "published": "2026-11-22T18:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 96
+    }
+   ],
+   "claim_id": 25,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f16",
+   "text": "Israel has been accused of systematic abuse and obstruction of medics in the West Bank.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/22/israel-accused-of-systematic-abuse-and-obstruction-of-west-bank-medics/",
+     "tier": "C",
+     "outlet": "thenationalnews.com",
+     "item_id": 142,
+     "passage": "Israel accused of systematic abuse and obstruction of West Bank medics",
+     "verdict": "supports",
+     "published": "2026-11-23T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 121
+    }
+   ],
+   "claim_id": 32,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Gadi Eisenkot is an Israeli opposition leader, according to abc.net.au.",
+    "findings": [
+     "f12"
+    ]
+   },
+   {
+    "text": "Gadi Eisenkot called West Bank arson attacks \"Jewish terrorism\", according to abc.net.au and inquisitr.com.",
+    "findings": [
+     "f12",
+     "f13"
+    ]
+   },
+   {
+    "text": "France condemns Israeli occupation settler attacks in the West Bank.",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "France demands accountability for Israeli occupation settler attacks in the West Bank.",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "Israel is probing West Bank fires allegedly set by settlers.",
+    "findings": [
+     "f15"
+    ]
+   }
+  ],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "The Israeli military killed a Palestinian man in the West Bank.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Israeli military killed a Palestinian in the occupied West Bank.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Israeli attacks killed a Palestinian and injured 2 others in the occupied West Bank.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Israeli settlers killed a Palestinian woman, 72, in the West Bank.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while she was reporting on settler violence in the West Bank.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "Israeli settlers damaged Palestinian family homes in a West Bank attack.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Settlers smashed the foundations of Palestinian family homes.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Masked settlers attacked electricity workers near a West Bank village.",
+    "findings": [
+     "f8"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Whether the Israeli probe into the fires allegedly set by settlers leads to any announced findings or arrests.",
+    "findings": [
+     "f15"
+    ]
+   },
+   {
+    "text": "Whether France's call for accountability is followed by further statements from other governments.",
+    "findings": [
+     "f14"
+    ]
+   },
+   {
+    "text": "Further reporting on the accusations of abuse and obstruction of West Bank medics, which thenationalnews.com said Israel faces.",
+    "findings": [
+     "f16"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Israeli forces injured a Palestinian man in the West Bank.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Israeli forces arrested 27 others in the West Bank.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Police raided an outpost in a West Bank closed military zone.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Police arrested seven teenagers at the outpost in a West Bank closed military zone.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Three Israelis were arrested after a shooting in the West Bank.",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "An IDF officer was injured in the West Bank shooting.",
+    "findings": [
+     "f11"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-da64eee96af6",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.2",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What incidents in the West Bank were reported in the last 7 days, and what did governments say about them?"
+ ],
+ "report_id": "rep_gjpb38rkykb8",
+ "duration_s": 36,
+ "request_id": "req_dcci28p7vzp3",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T14:54:46.436250+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}
