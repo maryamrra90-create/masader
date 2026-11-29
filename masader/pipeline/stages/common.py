@@ -7,6 +7,7 @@ from ...store.db import pool
 
 # The outlet a passage is attributed to. GDELT is an index, not a publisher: its items are credited to the
 # site that published the article (the URL's host, without "www."), never to "GDELT DOC 2.0" (D-29).
+# Module constant: no request data enters this SQL text, so the three queries that embed it carry "nosec B608".
 OUTLET_SQL = ("CASE WHEN s.kind = 'gdelt' THEN regexp_replace(coalesce(substring(i.url from '^[a-z]+://([^/:?#]+)'), "
               "s.outlet_name), '^www[.]', '') ELSE s.outlet_name END")
 
@@ -16,7 +17,7 @@ def load_items(ids: list[int]) -> dict[int, dict]:
         return {}
     with pool().connection() as c:
         rows = c.execute(
-            "SELECT i.id, i.url, i.title, coalesce(i.full_text, i.excerpt) AS text, i.published_at, i.lang, "
+            "SELECT i.id, i.url, i.title, coalesce(i.full_text, i.excerpt) AS text, i.published_at, i.lang, "  # nosec B608
             f"i.origin_group_id, i.embedding::text AS embedding, {OUTLET_SQL} AS outlet_name, s.tier::text AS tier, s.official, s.code "
             "FROM items i JOIN sources s ON s.id=i.source_id WHERE i.id = ANY(%s)", (ids,)).fetchall()
     return {r["id"]: dict(r) for r in rows}

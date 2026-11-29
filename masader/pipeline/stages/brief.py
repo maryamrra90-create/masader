@@ -16,7 +16,7 @@ def labelled_claims(report_id: str, label_out: dict) -> list[dict]:
             "l.low_reliability, l.reliability_reason FROM claims cl JOIN claim_labels l ON l.claim_id=cl.id "
             "WHERE cl.report_id=%s ORDER BY cl.id", (report_id,)).fetchall()
         meta = {r["id"]: r for r in c.execute(
-            f"SELECT i.id, {OUTLET_SQL} AS outlet_name, i.published_at, i.title "
+            f"SELECT i.id, {OUTLET_SQL} AS outlet_name, i.published_at, i.title "  # nosec B608
             "FROM items i JOIN sources s ON s.id=i.source_id WHERE i.id IN "
             "(SELECT p.item_id FROM claim_passages p JOIN claims cl ON cl.id=p.claim_id WHERE cl.report_id=%s "
             " UNION SELECT e.item_id FROM claim_evidence e JOIN claims cl ON cl.id=e.claim_id WHERE cl.report_id=%s)",

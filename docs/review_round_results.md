@@ -98,3 +98,11 @@ unpromoted candidate so that the results can be reproduced; the published releas
 | Six-minute demo in the student's own voice | student | `docs/human_checks/demo_script_6min.md` | blank |
 | Reconcile recorded spend with the provider invoice | student | Anthropic console, usage for 29 Nov | blank |
 | Declaration signature | student | `docs/declaration.md` | blank |
+
+## 7. Found by CI on this branch
+
+The first CI run on the pull request failed at the security step: bandit reported three medium findings
+(B608, SQL text built with an f-string) in the queries that credit GDELT items to their publisher. The
+embedded text is a module constant and no request data enters it, so the three lines are marked
+`# nosec B608` with that reason in the code. The 173 tests of `tests_run_4f6c1e2.json` were run outside CI on
+PostgreSQL, Redis and real workers; the CI test result for the final commit is on the pull request.
