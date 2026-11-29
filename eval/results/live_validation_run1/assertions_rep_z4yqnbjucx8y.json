@@ -1,0 +1,262 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelenskyy said he will not accept a US-mediated deal that makes Ukraine pay for Russia's war.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Al Jazeera English reported that Zelenskyy said he will not accept a US-mediated deal that makes Ukraine pay for Russia's war.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Russia demands that Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+  "cites": [
+   51
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The Kremlin says a proposed \u20ac100B EU fund for Ukraine could hurt peace talks.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A proposed \u20ac100B EU fund for Ukraine exists.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The fund is valued at \u20ac100 billion.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The Financial Times reported that the U.S. has shelved plans for business deals with Russia meant to help end the war in Ukraine.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place very soon, before the holidays.",
+  "cites": [
+   55
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelenskyy warned of an imminent major Russian attack on Ukraine's power grid.",
+  "cites": [
+   59
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump made a fresh appeal to Putin for a Ukraine peace deal.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump called on Russia to pull back all military aggression from Europe.",
+  "cites": [
+   52
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin says a proposed \u20ac100B EU fund for Ukraine could hurt peace talks, according to GDELT DOC 2.0 (discovery only).",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']",
+  "text": "The Kremlin said a proposed EU fund for Ukraine of \u20ac100B could hurt peace talks, according to GDELT DOC 2.0 (discovery only).",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A US revelation reports that Kyiv refuses to cede 10% of Donbass.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Kyiv fears a Russian push to take Novorossiya or 55% of Ukraine.",
+  "cites": [
+   66
+  ]
+ },
+ {
+  "n": 16,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelenskyy said he will not accept a US-mediated deal that makes Ukraine pay for Russia's war.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump said he had very impactful talks with the NATO chief on the Ukraine war and U.S. defense production.",
+  "cites": [
+   60
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+  "cites": [
+   53
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin said a proposed \u20ac100B EU fund for Ukraine could hurt peace talks.",
+  "cites": [
+   46
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "J\u00f8rgensen told Euronews that the EU will not return to Russian energy regardless of US-led peace talks.",
+  "cites": [
+   54
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Politico reported that Poland warns peace in Ukraine will not end Russian sabotage in Europe.",
+  "cites": [
+   48
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Dmitry Medvedev warned that actions by Ukraine and NATO could lead to Russian nuclear strikes.",
+  "cites": [
+   64
+  ]
+ },
+ {
+  "n": 23,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Russia reportedly demands that Ukraine cede Donbas as a precondition.",
+  "cites": [
+   51
+  ]
+ },
+ {
+  "n": 24,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Zelenskyy has stated a refusal of a deal that makes Ukraine pay.",
+  "cites": [
+   50
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The US has reportedly shelved business deals with Russia.",
+  "cites": [
+   49
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kremlin objects to the EU fund.",
+  "cites": [
+   46
+  ]
+ }
+]

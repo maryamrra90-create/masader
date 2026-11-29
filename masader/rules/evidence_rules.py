@@ -19,7 +19,8 @@ from datetime import datetime
 RULE_VERSION = "rules-1.3.0"  # 1.1: reported speech may contain forecast words; "will" counts as forecast wording
 # 1.2: the forecast check is per clause, so a forecast appended to an attributed sentence no longer passes
 # 1.3: one speaker named two ways ("Zelenskyy", "Volodymyr Zelenskyy") is the same speaker; attribution is
-#      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check
+#      checked on the brief sentence; a cited outlet's name is part of the evidence for the number check and
+#      an attribution to it is not a wrong speaker; "Iran" and "Iran's security chief" are one speaker
 #                               1.1.1: reason wording only (no stray comma without an official source); labels unchanged
 ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫", "0123456789.")
 MONTHS = ("January February March April May June July August September October November December").split()
@@ -151,7 +152,7 @@ _TITLE = re.compile(r"\b(president|prime minister|minister|king|crown prince|she
 def same_speaker(a: str, b: str) -> bool:
     """One speaker named two ways: "Zelenskyy" and "Volodymyr Zelenskyy", "President Erdogan" and "Erdogan".
     The words of the shorter name (titles and "the" removed) must all appear in the longer one."""
-    wa, wb = (set(re.findall(r"[\w'-]+", _TITLE.sub(" ", x).lower())) for x in (a, b))
+    wa, wb = (set(re.findall(r"[\w-]+", re.sub(r"['\u2019]s\b", "", _TITLE.sub(" ", x)).lower())) for x in (a, b))
     if not wa or not wb:
         return a.strip().lower() == b.strip().lower()
     return wa <= wb or wb <= wa
@@ -176,7 +177,8 @@ def check_assertion(a: Assertion, claims: dict[int, Claim], labels: dict[int, La
     if extra_months:
         fails.append(f"date_not_in_evidence:{sorted(extra_months)}")
     speakers = {c.speaker for c in cited if c.speaker}
-    if a.speaker and speakers and not any(same_speaker(a.speaker, s) for s in speakers):
+    outlets = {o for c in cited for o in c.outlets}
+    if a.speaker and speakers and not any(same_speaker(a.speaker, s) for s in speakers | outlets):
         fails.append("speaker_mismatch")
     for i in a.cited:                                                # step 5: wording must match the label
         lab = labels.get(i)

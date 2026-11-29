@@ -62,6 +62,8 @@ def test_forecast_check_is_per_clause(text, blocked):
     ("Saudi Aramco", "Aramco", True),
     ("Qatar", "Qatar Energy", True),
     ("Iran's foreign ministry", "Israel's foreign ministry", False),
+    ("Iran", "Iran's security chief", True),
+    ("Iran", "Iraq's oil ministry", False),
 ])
 def test_speaker_named_two_ways_is_the_same_speaker(a, b, same):
     from masader.rules.evidence_rules import same_speaker
@@ -83,3 +85,14 @@ def test_attribution_is_checked_on_the_brief_sentence_and_outlet_names_are_evide
     assert _attributed({"section": "key_findings", "cites": [1]}, sentences)
     assert not _attributed({"section": "analysis", "cites": [1]}, sentences)
     assert not _attributed({"section": "key_findings", "cites": [2]}, sentences)
+
+
+def test_attribution_to_the_cited_outlet_is_not_a_wrong_speaker():
+    from masader.rules import Assertion, Claim, Label
+    claims = {1: Claim(1, "Iraq's oil ministry rejected the review.", "attributed", speaker="Iraq's oil ministry",
+                       passages=["Iraq's oil ministry rejected the review."], outlets=["Reuters"])}
+    labels = {1: Label("single_source", False, True, [10], "1 independent origin")}
+    ok = Assertion(1, "key_findings", "According to Reuters, Iraq rejected the review.", [1], "Reuters")
+    bad = Assertion(2, "key_findings", "According to Reuters, Kuwait rejected the review.", [1], "Kuwait")
+    assert check_assertion(ok, claims, labels) == []
+    assert check_assertion(bad, claims, labels) == ["speaker_mismatch"]

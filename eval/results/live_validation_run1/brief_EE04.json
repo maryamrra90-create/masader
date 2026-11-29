@@ -1,0 +1,152 @@
+{
+ "notes": [],
+ "title": "UAE trade agreements",
+ "method": {
+  "claims": 1,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 1,
+   "low_reliability": 1
+  },
+  "simulated": false,
+  "assertions": 4,
+  "candidates": 55,
+  "items_kept": 40,
+  "config_hash": "cfg-69f0f82f4509",
+  "rule_version": "rules-1.3.0",
+  "claims_merged": 0,
+  "origin_groups": 44,
+  "items_in_window": 539,
+  "assertions_removed": 0,
+  "duplicates_grouped": 11,
+  "assertions_rewritten": 0,
+  "invented_passages_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.04198,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "A UAE oil giant is running U.S.-protected tanker convoys despite repeated Iranian attacks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.theyeshivaworld.com/news/israel-news/2626959/hormuz-showdown-uae-oil-giant-runs-u-s-protected-tanker-convoys-despite-repeated-iranian-attacks.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 415,
+     "passage": "HORMUZ SHOWDOWN : UAE Oil Giant Runs U . S .- Protected Tanker Convoys Despite Repeated Iranian Attacks",
+     "verdict": "supports",
+     "published": "2026-11-23T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 310
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to GDELT DOC 2.0, a UAE oil giant is running U.S.-protected tanker convoys.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, a UAE oil giant is running tanker convoys despite repeated Iranian attacks.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, the tanker convoys are U.S.-protected.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0, there have been repeated Iranian attacks on the tanker convoys.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"Which trade or investment agreements involving the UAE were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-69f0f82f4509",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.1",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.1"
+ },
+ "questions": [
+  "Which trade or investment agreements involving the UAE were reported in the last 7 days?"
+ ],
+ "report_id": "rep_icwsj5s5umkd",
+ "duration_s": 10,
+ "request_id": "req_avj3je7f8rrv",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T07:20:25.161020+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

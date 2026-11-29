@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Dozens of Hezbollah rockets and launchers were struck in southern Lebanon.",
+  "cites": [
+   81
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited evidence attributes the claim to Israel's Defence Minister; the assertion states it as established fact, turning an attributed statement into a fact.",
+  "text": "Israel's Defence Minister said Iran is developing chemical weapons, according to GDELT DOC 2.0.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The evidence describes the Houthi attacks as testing the kingdom's image of security, but the assertion's framing is not an attributed claim; it is presented as fact without attribution, which is a stronger certainty than the cited source. This is a minor overstatement rather than a change in meaning.",
+  "text": "According to BBC News - Middle East, Houthi attacks on Saudi Arabia are testing the kingdom's image of security, while markets and restaurants in Riyadh remain busy.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Markets and restaurants in Riyadh remain busy.",
+  "cites": [
+   83
+  ]
+ },
+ {
+  "n": 5,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Same as assertion 2: the cited source attributes the claim to Israel's Defence Minister, but the assertion states it as established fact.",
+  "text": "Israel's Defence Minister said Iran is developing chemical weapons, according to GDELT DOC 2.0.",
+  "cites": [
+   82
+  ]
+ },
+ {
+  "n": 6,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The cited evidence attributes the claim to Jared Kushner; the assertion states it as fact without attribution, turning an attributed statement into a fact.",
+  "text": "Jared Kushner said Israel could become a global pariah if it continues its current course in Gaza, according to GDELT DOC 2.0.",
+  "cites": [
+   84
+  ]
+ }
+]

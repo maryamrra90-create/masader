@@ -1,0 +1,270 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil rose as traders weighed Middle East supply risks.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Traders weighed an OPEC+ meeting.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude slid after Trump offered more time for diplomacy to resolve the Iran crisis.",
+  "cites": [
+   28
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil prices rose on attacks on ships in the Strait of Hormuz.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "An outlook of surplus supply limited the oil price gains.",
+  "cites": [
+   33
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Crude oil snapped a three-week losing streak.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent was back near $100 as Middle East tensions flared.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil recorded its first weekly gain of November.",
+  "cites": [
+   25,
+   23
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Oil's weekly gain was driven by supply fears linked to the Middle East war.",
+  "cites": [
+   25,
+   23
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Opec+ is bracing for difficult talks on 2027 oil output.",
+  "cites": [
+   27
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Brent was back near $100 after a three-week losing streak.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 12,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']",
+  "text": "According to GDELT DOC 2.0, Brent was back near $100 after crude snapped a three-week losing streak as Middle East tensions flared.",
+  "cites": [
+   22
+  ]
+ },
+ {
+  "n": 13,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Azerbaijan's Azeri Light oil price exceeds $100 per barrel.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 14,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "According to GDELT DOC 2.0, Azerbaijan's Azeri Light oil price exceeds $100 per barrel.",
+  "cites": [
+   24
+  ]
+ },
+ {
+  "n": 15,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The US Oil Fund gained 1.55% while oil stocks sank.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['25']",
+  "text": "According to GDELT DOC 2.0, the US Oil Fund gained 1.55% while oil stocks sank.",
+  "cites": [
+   31
+  ]
+ },
+ {
+  "n": 17,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   26
+  ]
+ },
+ {
+  "n": 18,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iraq puts its oil smuggling losses through Kurdistan at over $100 billion.",
+  "cites": [
+   37
+  ]
+ },
+ {
+  "n": 19,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump backs Iraqi PM al-Zaidi's efforts to assert state authority throughout Iraq.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 20,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Trump backs efforts to curb oil smuggling and end corruption in Iraq.",
+  "cites": [
+   34
+  ]
+ },
+ {
+  "n": 21,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iran has warned Iraq against cooperating with Trump.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 22,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "A US naval blockade is hurting oil exports.",
+  "cites": [
+   36
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq's prime minister ordered the oil ministry to manage oilfields in areas under Kurdish control.",
+  "cites": [
+   30,
+   38
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Kurds rejected the oilfield management order.",
+  "cites": [
+   30,
+   38
+  ]
+ },
+ {
+  "n": 25,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The cited claims only report price moves tied to headlines; the assertion adds an interpretive inference that prices are reacting mainly to geopolitical headlines, which is not stated in the sources.",
+  "text": "Prices may be reacting mainly to geopolitical headlines.",
+  "cites": [
+   20,
+   22,
+   28,
+   33
+  ]
+ },
+ {
+  "n": 26,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The assertion adds an inference that supply management is a continuing price factor, which goes beyond the cited claims about surplus outlook, Hormuz attacks, and OPEC+ talks.",
+  "text": "A surplus-supply outlook limited gains and OPEC+ faces difficult talks on 2027 output, pointing to supply management as a continuing price factor.",
+  "cites": [
+   27,
+   33
+  ]
+ }
+]
