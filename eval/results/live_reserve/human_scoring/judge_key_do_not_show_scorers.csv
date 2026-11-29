@@ -1,0 +1,17 @@
+item,report,assertion_no,judge_label,judge_reason
+1,EE03,1,supported,Headline from koreaherald.com states exactly this request by South Korea to Qatar.
+2,SD07,1,supported,The passage states exactly that the coalition released video of strikes targeting Houthi missile production resources.
+3,SD07,5,supported,The passage says the BBC's security correspondent writes that the Iran-backed Houthis are gaining ground.
+4,SD01,2,supported,"Matches the passage exactly; publisher correct. Concerns Riyadh public mood, not shipping security."
+5,EE03,3,supported,Headline from koreaherald.com states exactly this request by South Korea to Qatar.
+6,SD07,11,supported,"Al Jazeera reports that Pakistan sends troops to Saudi Arabia, which fits the hedged claim."
+7,SD07,10,supported,"The publisher matches the metadata, and the passage matches the claim."
+8,SD07,8,supported,"The publisher matches the metadata, and the passage contains the correspondent's statement that the Houthis are gaining ground."
+9,SD07,7,supported,"The publisher and the 16 November report date match the metadata; the claim is about reporting, not military actions."
+10,EE03,2,supported,"Metadata shows koreaherald.com published the report on 2026-11-23, given as the report date."
+11,SD01,3,supported,Passage states residents express trust in the government to protect them. Not about shipping.
+12,SD07,9,supported,"The passage says the Houthis' advance could have dangerous consequences, per the correspondent."
+13,SD07,3,supported,"The passage states this directly, but daily life in Riyadh is not a military action."
+14,SD07,4,supported,"The passage states this directly, but residents' attitudes are not a military action."
+15,SD01,1,supported,Passage states markets and restaurants in Riyadh remain busy despite strikes; publisher matches. Not about Red Sea shipping incidents.
+16,SD07,2,supported,The passage and headline state that Pakistan sends troops to Saudi Arabia to boost defences against the Houthis.

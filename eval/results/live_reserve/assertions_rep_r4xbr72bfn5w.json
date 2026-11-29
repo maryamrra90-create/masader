@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The metadata gives 27 November 2026 as the publication date, which supports 'reported on' but the assertion says 'a report was published on 27 November' without year; this is a date-of-report claim matching metadata, so it is supported only as publication date. Treating the publication date as the report date is acceptable.",
+  "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes, as residents express trust in the government to protect them.",
+  "cites": [
+   2
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to BBC News - Middle East, residents expressed trust in the government to protect them.",
+  "cites": [
+   2
+  ]
+ }
+]

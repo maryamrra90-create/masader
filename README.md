@@ -177,8 +177,7 @@ describe the simulator and the synthetic corpus; the live results are below.
 
 `eval/live_eval.py` runs the system with `MODEL_MODE=live` on real sources and scores it with an independent
 judge. It (1) verifies the frozen evaluation sets in `eval/sets/` against their SHA-256 manifest, (2) checks
-that the key and every routed model answer, (3) ingests RSS, World Bank and GDELT for the 10 final-test
-requests and saves the raw source snapshot, (4) runs those requests through the full pipeline, (5) repeats
+that the key and every routed model answer, (3) ingests RSS, World Bank and GDELT for the requests of the chosen set (`EVAL_SET`) and saves the raw source snapshot, (4) runs those requests through the full pipeline, (5) repeats
 the seeded-error test with the model support check, (6) has Claude Opus 5.5 label every cited sentence
 supported / partly / not supported / no citation, with a bootstrap 95% interval over requests, and
 (7) reports spend from the `ai_calls` table. Results go to `eval/results/live_eval.json`,
@@ -188,11 +187,26 @@ supported / partly / not supported / no citation, with a bootstrap 95% interval 
   (Actions → live-eval → Run workflow). It pushes the results to the `live-eval-results` branch.
 * **Locally:** put `ANTHROPIC_API_KEY=...` in `.env` (ignored by Git) and run `make live-eval`.
 
-**Results (29 Nov 2026, final test set, run once after tuning on the development and validation sets):**
-10 of 10 briefs delivered; an automated judge (Claude Opus 5.5) rated 125 of 166 cited sentences fully
-supported, 75% (bootstrap 95% CI 0.69–0.83), none unsupported, 0 invented citations (target 90%: not met);
-seeded errors caught with the Claude support check 118/120 = 98% (target 95%); US$0.13 per brief, 12–51 s per
-report. The first test run, before the fixes in D-28, is kept in `eval/results/live_test_run1/`.
+**Results (29 Nov 2026). All labels come from an automated judge (Claude Opus 5.5); no person has scored
+them yet.**
+
+| | Release ai-1.0, final test (10 requests, run 46238249970) | Candidate ai-1.1, held-out reserve (6 requests, one run, 46256994852) |
+|---|---|---|
+| Briefs delivered | 10 of 10 | 6 of 6, 3 of them with no finding |
+| Cited sentences fully supported | 103 of 138 = 74.6% (CI 0.67–0.81) | 16 of 16 (CI 0.81–1.00) |
+| Relevant to the question | 54 of 138 = 39.1% | 10 of 16 = 62.5% |
+| Useful sentences per brief | 4.0 | 1.67 |
+| Invented citations | 0 | 0 |
+| Target 90% with lower bound 85% | not met | not demonstrated (too few sentences) |
+
+The synthetic Hormuz corpus brief is scored separately (22 of 28, then 23 of 24). Seeded errors caught with
+the Claude support check: 118 of 120 with 7 of 27 correct sentences wrongly blocked (ai-1.0), 140 of 140
+with 3 of 24 wrongly blocked (ai-1.1). The release gate for ai-1.1 (`python eval/release_gate.py`) **did not
+pass**, so ai-1.1 is not promoted; this branch carries the candidate configuration so the runs can be
+reproduced. Recorded spend is token counts times list prices and has not been reconciled with the provider
+invoice. Every number, the Egypt/IMF trace and the open human checks are in
+[`docs/review_round_results.md`](docs/review_round_results.md). The first test run, before D-28, is kept in
+`eval/results/live_test_run1/`.
 
 The key is read from the environment only; it is never printed, logged or written to a result file. The
 judge's labels are a model's opinion: the scoring sheet is in the pilot format so a person can re-score it.

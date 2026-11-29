@@ -1,0 +1,395 @@
+{
+ "notes": [],
+ "title": "UAE trade agreements",
+ "method": {
+  "claims": 7,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 7,
+   "low_reliability": 7
+  },
+  "simulated": false,
+  "assertions": 13,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 0,
+  "origin_groups": 60,
+  "items_in_window": 708,
+  "assertions_removed": 0,
+  "duplicates_grouped": 20,
+  "assertions_rewritten": 0,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.06952,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "UAE Chambers discussed strengthening trade and investment partnerships with South Africa.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.kenyastar.com/news/279448783/uae-chambers-discusses-strengthening-trade-investment-partnerships-with-south-africa",
+     "tier": "C",
+     "outlet": "kenyastar.com",
+     "item_id": 96,
+     "passage": "UAE Chambers discusses strengthening trade , investment partnerships with South Africa",
+     "verdict": "supports",
+     "published": "2026-11-22T12:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    }
+   ],
+   "claim_id": 1,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Dubai Chambers discussed strengthening trade and investment ties with Canada.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279461231/dubai-chambers-discusses-strengthening-trade-and-investment-ties-with-canada",
+     "tier": "C",
+     "outlet": "bignewsnetwork.com",
+     "item_id": 91,
+     "passage": "Dubai Chambers discusses strengthening trade and investment ties with Canada",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 81
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "The Indonesian Ministry of Trade is targeting the UAE market to boost service exports.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://indonesiatribune.com/indonesian-ministry-of-trade-targets-uae-market-to-boost-service-exports/",
+     "tier": "C",
+     "outlet": "indonesiatribune.com",
+     "item_id": 158,
+     "passage": "Indonesian Ministry of Trade Targets UAE Market to Boost Service Exports",
+     "verdict": "supports",
+     "published": "2026-11-28T16:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 141
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "India and the UAE agreed a broader defence cooperation agenda.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://thearabianpost.com/india-and-uae-agree-broader-defence-cooperation-agenda/",
+     "tier": "C",
+     "outlet": "thearabianpost.com",
+     "item_id": 127,
+     "passage": "India and UAE agree broader defence cooperation agenda",
+     "verdict": "supports",
+     "published": "2026-11-29T10:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 112
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "A UAE emirate announced digital development deals.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21183-uae-emirate-announces-digital-development-deals.html",
+     "tier": "C",
+     "outlet": "developingtelecoms.com",
+     "item_id": 137,
+     "passage": "UAE emirate announces digital development deals",
+     "verdict": "supports",
+     "published": "2026-11-25T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 122
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "A UAE delegation explores Russian industrial partnerships at a forum.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://thearabianpost.com/uae-delegation-explores-russian-industrial-partnerships-at-forum/",
+     "tier": "C",
+     "outlet": "thearabianpost.com",
+     "item_id": 99,
+     "passage": "UAE delegation explores Russian industrial partnerships at forum",
+     "verdict": "supports",
+     "published": "2026-11-26T20:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 88
+    }
+   ],
+   "claim_id": 7,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "India and the UAE are set for $200bn annual trade by 2032.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://tradearabia.com:443/News/490442/India-UAE-set-for-%24200bn-annual-trade-by-2032",
+     "tier": "C",
+     "outlet": "tradearabia.com",
+     "item_id": 161,
+     "passage": "India - UAE set for $200bn annual trade by 2032",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 144
+    },
+    {
+     "url": "https://tradearabia.com:443/News/490442/India-UAE-set-for-$200bn-annual-trade-by-2032",
+     "tier": "C",
+     "outlet": "tradearabia.com",
+     "item_id": 162,
+     "passage": "India - UAE set for $200bn annual trade by 2032",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 144
+    }
+   ],
+   "claim_id": 2,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "The reported items are mostly discussions, targets and exploratory talks rather than concluded agreements.",
+    "findings": [
+     "f1",
+     "f3",
+     "f2",
+     "f6"
+    ]
+   },
+   {
+    "text": "The reported items may indicate ongoing UAE trade outreach across several regions.",
+    "findings": [
+     "f1",
+     "f3",
+     "f2",
+     "f6"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "UAE Chambers discussed strengthening trade and investment partnerships with South Africa.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The report about UAE Chambers and South Africa is dated 22 November.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Dubai Chambers discussed strengthening trade and investment ties with Canada.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The report about Dubai Chambers and Canada is dated 26 November.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "The Indonesian Ministry of Trade is targeting the UAE market to boost service exports.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "India and the UAE agreed a broader defence cooperation agenda.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "The India and UAE defence cooperation agenda was reported on 29 November.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "A UAE emirate announced digital development deals.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "A UAE delegation is exploring Russian industrial partnerships at a forum.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Follow-up announcements could show whether the Chamber discussions with South Africa and Canada turn into formal trade or investment agreements.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "Further details on the digital development deals and the India-UAE defence cooperation agenda might clarify their scope.",
+    "findings": [
+     "f4",
+     "f5"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "India and the UAE are set for $200bn in annual trade by 2032.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "The report about India and UAE annual trade of $200bn by 2032 is dated 28 November.",
+    "findings": [
+     "f7"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "Which trade or investment agreements involving the UAE were reported in the last 7 days?"
+ ],
+ "report_id": "rep_eghjuncpeexj",
+ "duration_s": 22,
+ "request_id": "req_pyun9urfpeue",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 512000000000.0,
+   "country": "ARE",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 178.3,
+   "country": "ARE",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data (fixture values)",
+   "last_updated": "2026-07-01"
+  },
+  {
+   "tier": "A",
+   "year": 2024,
+   "value": 552324919095.872,
+   "country": "ARE",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:17:48.457640+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

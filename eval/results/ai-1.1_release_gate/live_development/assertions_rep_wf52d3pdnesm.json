@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to tradearabia.com, India and the UAE are set for $200bn in annual trade by 2032.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "India and the UAE are set for $200bn in annual trade by 2032.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 3,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to tradearabia.com, in a report published on 28 November, India-UAE annual trade is set to reach $200bn by 2032.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 4,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to tradearabia.com, a report was published on 28 November.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to tradearabia.com, India-UAE annual trade is set to reach $200bn by 2032.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 6,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to tradearabia.com, which reported on 28 November, India and the UAE are set for $200bn in annual trade by 2032.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 7,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "actor_not_in_evidence:['Gulf']; attribution_missing; no_citation",
+  "text": "The checked material gives no information on other Gulf states.",
+  "cites": [
+   92
+  ]
+ },
+ {
+  "n": 8,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no_citation",
+  "text": "The checked material gives no information on investment flows.",
+  "cites": [
+   92
+  ]
+ }
+]

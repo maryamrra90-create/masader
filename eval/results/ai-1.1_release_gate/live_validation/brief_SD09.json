@@ -1,0 +1,580 @@
+{
+ "notes": [
+  "extract: 1 claim(s) dropped because their passage was not in the source"
+ ],
+ "title": "Russia-Ukraine peace negotiations",
+ "method": {
+  "claims": 16,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 16,
+   "low_reliability": 16
+  },
+  "simulated": false,
+  "assertions": 26,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 2,
+  "origin_groups": 50,
+  "items_in_window": 708,
+  "assertions_removed": 4,
+  "duplicates_grouped": 30,
+  "assertions_rewritten": 2,
+  "invented_passages_dropped": 1,
+  "off_question_claims_dropped": 1
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.15609,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.latintimes.com/kremlin-warns-eu-ukraine-funding-could-undermine-talks-601926",
+     "tier": "C",
+     "outlet": "latintimes.com",
+     "item_id": 195,
+     "passage": "Kremlin Says Proposed €100B EU Ukraine Fund Could Hurt Peace Talks",
+     "verdict": "supports",
+     "published": "2026-11-28T09:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 163
+    }
+   ],
+   "claim_id": 46,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Peskov said that Europe wants to expand the format of the Ukraine talks.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.azernews.az/region/268038.html",
+     "tier": "C",
+     "outlet": "azernews.az",
+     "item_id": 552,
+     "passage": "Peskov : Europe wants to expand Ukraine talks format",
+     "verdict": "supports",
+     "published": "2026-11-25T05:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 409
+    }
+   ],
+   "claim_id": 61,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Russia has drawn a red line on foreign troops in Ukraine.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.thenews.com.pk/latest/1425060-russia-draws-red-line-on-foreign-troops-in-ukraine",
+     "tier": "C",
+     "outlet": "thenews.com.pk",
+     "item_id": 582,
+     "passage": "Russia draws red line on foreign troops in Ukraine",
+     "verdict": "supports",
+     "published": "2026-11-25T14:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 430
+    }
+   ],
+   "claim_id": 59,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "The US has shelved plans for business deals with Russia to end the Ukraine war, according to the FT.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.themoscowtimes.com/2026/11/25/us-shelves-plans-for-business-deals-with-russia-to-end-ukraine-war-ft-a94370",
+     "tier": "C",
+     "outlet": "themoscowtimes.com",
+     "item_id": 577,
+     "passage": "U . S . Shelves Plans for Business Deals With Russia to End Ukraine War – FT",
+     "verdict": "supports",
+     "published": "2026-11-25T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 426
+    }
+   ],
+   "claim_id": 56,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.straitstimes.com/asia/trump-and-nato-chief-urge-russia-to-avoid-actions-that-widen-ukraine-war",
+     "tier": "C",
+     "outlet": "straitstimes.com",
+     "item_id": 578,
+     "passage": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war",
+     "verdict": "supports",
+     "published": "2026-11-26T04:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 427
+    }
+   ],
+   "claim_id": 55,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "A US envoy says the largest prisoner swap of the Russia-Ukraine war will take place very soon, before the holidays.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aa.com.tr/en/russia-ukraine-war/us-envoy-says-largest-prisoner-swap-of-russia-ukraine-war-to-take-place-very-soon-before-the-holidays/4138130",
+     "tier": "C",
+     "outlet": "aa.com.tr",
+     "item_id": 570,
+     "passage": "US envoy says largest prisoner swap of Russia - Ukraine war to take place very soon , before the holidays",
+     "verdict": "supports",
+     "published": "2026-11-26T04:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 421
+    }
+   ],
+   "claim_id": 54,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Zelenskyy warned of a major Russian attack while Trump urged Putin to pull back.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back",
+     "tier": "C",
+     "outlet": "aljazeera.com",
+     "item_id": 646,
+     "passage": "Zelenskyy warns of major Russian attack as Trump urges Putin to pull back | Russia - Ukraine war News",
+     "verdict": "supports",
+     "published": "2026-11-27T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 465
+    },
+    {
+     "url": "https://dominicanrepublicpost.com/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back/",
+     "tier": "C",
+     "outlet": "dominicanrepublicpost.com",
+     "item_id": 759,
+     "passage": "Zelenskyy warns of major Russian attack as Trump urges Putin to pull back - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+     "verdict": "supports",
+     "published": "2026-11-27T03:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 541
+    }
+   ],
+   "claim_id": 48,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f8",
+   "text": "Zelensky says he will seek more military aid from the new US Congress if peace talks fail.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://news.antiwar.com/2026/11/24/zelensky-says-he-will-seek-more-military-aid-from-new-us-congress-if-peace-talks-fail/",
+     "tier": "C",
+     "outlet": "news.antiwar.com",
+     "item_id": 678,
+     "passage": "Zelensky Says He Will Seek More Military Aid From New US Congress if Peace Talks Fail",
+     "verdict": "supports",
+     "published": "2026-11-24T21:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 487
+    }
+   ],
+   "claim_id": 60,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "The EU will not return to Russian energy regardless of US-led peace talks, Jørgensen told Euronews.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.euronews.com/2026/11/24/eu-rules-out-russian-energy-return-regardless-of-us-russia-peace-talks-jorgensen-tells-eur",
+     "tier": "C",
+     "outlet": "euronews.com",
+     "item_id": 572,
+     "passage": "EU wont return to Russian energy regardless of US - led peace talks , Jørgensen tells Euronews",
+     "verdict": "supports",
+     "published": "2026-11-24T22:30:00+00:00",
+     "first_hand": true,
+     "origin_group": 422
+    }
+   ],
+   "claim_id": 51,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": true,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.politico.eu/article/ukraine-peace-wont-end-russian-sabotage-in-europe-poland-warns/",
+     "tier": "C",
+     "outlet": "politico.eu",
+     "item_id": 652,
+     "passage": "Peace in Ukraine wont end Russian sabotage in Europe , Poland warns",
+     "verdict": "supports",
+     "published": "2026-11-24T04:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 471
+    }
+   ],
+   "claim_id": 47,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "Trump described talks with the NATO chief on the Ukraine war and U.S. defense production as very impactful.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.oann.com/newsroom/trump-very-impactful-talks-with-nato-chief-on-ukraine-war-u-s-defense-production/",
+     "tier": "C",
+     "outlet": "oann.com",
+     "item_id": 688,
+     "passage": "Trump : Very impactful talks with NATO chief on Ukraine war , U .",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 494
+    }
+   ],
+   "claim_id": 57,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "Ukraine says a major prisoner swap with Russia could begin as early as late November.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://en.ce.cn/main/latest/202611/t20261126_3307877.shtml",
+     "tier": "C",
+     "outlet": "en.ce.cn",
+     "item_id": 773,
+     "passage": "Ukraine says major prisoner swap with Russia could begin as early as late November",
+     "verdict": "supports",
+     "published": "2026-11-26T02:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 551
+    }
+   ],
+   "claim_id": 58,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f13",
+   "text": "Russia demands that Ukraine cede Donbas as a precondition of ceasefire negotiations.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.dailykos.com/stories/2026/11/25/800134195/community/1736/",
+     "tier": "C",
+     "outlet": "dailykos.com",
+     "item_id": 729,
+     "passage": "RU demands UKR cede Donbas as a precondition of ceasefire negotiations",
+     "verdict": "supports",
+     "published": "2026-11-26T05:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 525
+    }
+   ],
+   "claim_id": 52,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Peskov said Europe wants to expand the format of the Ukraine talks.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Zelenskyy warned of a major Russian attack.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Trump urged Putin to pull back.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Zelensky said he will seek more military aid from the new US Congress if peace talks fail.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Jørgensen told Euronews that the EU will not return to Russian energy regardless of US-led peace talks.",
+    "findings": [
+     "f9"
+    ]
+   },
+   {
+    "text": "Poland warned that peace in Ukraine will not end Russian sabotage in Europe.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Trump described talks with the NATO chief on the Ukraine war and U.S. defense production as \"very impactful\".",
+    "findings": [
+     "f11"
+    ]
+   },
+   {
+    "text": "Ukraine said a major prisoner swap with Russia could begin as early as late November.",
+    "findings": [
+     "f12"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to thenews.com.pk, Russia has drawn a red line on foreign troops in Ukraine.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "An expected prisoner swap is reported.",
+    "findings": [
+     "f6",
+     "f12"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "The Kremlin said a proposed €100B EU Ukraine fund could hurt peace talks.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "The Kremlin's statement about the proposed EU Ukraine fund was reported by latintimes.com.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Peskov said that Europe wants to expand the format of the Ukraine talks.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Peskov's statement was reported by azernews.az.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Russia has drawn a red line on foreign troops in Ukraine.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to themoscowtimes.com, which cited the FT, plans for business deals with Russia to end the Ukraine war have been shelved.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "Trump and the NATO chief urged Russia to avoid actions that widen the Ukraine war.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "A US envoy said the largest prisoner swap of the Russia-Ukraine war will take place \"very soon, before the holidays\".",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "The US envoy's statement about the prisoner swap was reported by aa.com.tr.",
+    "findings": [
+     "f6"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Whether the prisoner swap that a US envoy and Ukraine described as imminent actually takes place before the holidays.",
+    "findings": [
+     "f6",
+     "f12"
+    ]
+   },
+   {
+    "text": "Whether Europe's reported push to widen the format of the Ukraine talks, as Peskov described it, gains traction or meets resistance from Moscow.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Whether the reported Russian demand that Ukraine cede Donbas as a precondition shifts in any further ceasefire discussions.",
+    "findings": [
+     "f13"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "The proposed EU Ukraine fund that the Kremlin criticised is worth €100B.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "latintimes.com reported on the proposed EU Ukraine fund on 28 November.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What was reported in the last 7 days about talks to end the war in Ukraine?"
+ ],
+ "report_id": "rep_xt43pju5abj5",
+ "duration_s": 36,
+ "request_id": "req_qrm28fgrwn9b",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:19:47.330268+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

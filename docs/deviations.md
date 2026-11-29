@@ -34,6 +34,10 @@ also labelled in the code, the API (`model_mode`, `sim:` model names) and every 
 | D-26 | Planner | "Too little evidence" from the hit count | "Too broad" still uses the keyword hit count; "too little evidence" counts relevant items: a full-text match AND cosine ≥ 0.30 to the topic (`retrieve.relevant_count`) | Generic words in a request ("port", "traffic") matched unrelated items and hid thin evidence (clarification eval 5/8) | Clarification eval 8/8 (a re-test: the fix followed the finding). |
 | D-27 | Evaluation sets | DVC-tracked development / validation / final test sets drawn after the pilot | `eval/sets/`: 28 candidate requests (14 per stratum) drawn with the proposal's `freeze_sets.py`, seed 20261128, into development 4, validation 8, final test 10 and reserve 6, with a SHA-256 manifest verified before every live run | No pilot with human scoring was run, so the test size could not be derived from it; Git instead of DVC (D-18) | The final test set is smaller than the 30–40 the proposal planned; the raw source snapshot is saved at run time, not before. |
 | D-28 | Live pipeline fixes from the first live run | Prompts v1.0, rules-1.2.0, extractor schema bound of 8 claims | Splitter v1.1 keeps the sentence's attribution; writer v1.1 writes about events only, attributes every single-source sentence and returns one rewrite per failing sentence; extractor v1.1 and no `maxItems` in its schema (the stage keeps 8 per call); rules-1.3.0: attribution is checked on the brief sentence, a cited outlet's name counts as evidence and as a valid attribution, and one speaker named two ways is one speaker | Live test run 1 sent 9 of 10 briefs to review: the splitter dropped "according to …" so attributed sentences failed, "GDELT DOC 2.0" failed the number check, and the extractor schema rejected valid answers with more than 8 claims | Found on test run 1, then tuned only on the development and validation sets; the final test set was run once more. Both test runs are reported (`eval/results/live_test_run1/`, `eval/results/live/`). |
+| D-29 | Source details in the brief (review of 29 Nov) | Validator checks citation, numbers, months, speaker and label wording | Extractor v1.2 and writer v1.2 keep the source's actor, date and qualifiers, and the writer now receives the verbatim passages, publisher, publication date and headline of every claim. rules-1.4.0 adds three checks read from the passages and headline, not from the extractor's sentence: `actor_not_in_evidence` (a name, group, place or title the source does not give), `date_not_in_evidence` (a day and month not in the source; the publication date is allowed only as the date of the report) and `qualifier_dropped` ("reportedly" turned into fact). Support check v1.1 gets the same metadata. GDELT items are credited to the site that published them, never to "GDELT DOC 2.0". The judge (v2) gets publisher, date and headline as verified metadata apart from the passage | In the first final test a brief said "Houthi strikes" where the passage said "the strikes", several sentences gave a date the passage did not, one dropped "reportedly", and the judge could not tell a valid "according to BBC News" from an invented detail | Stricter validator: more sentences are rewritten or removed, so correct sentences wrongly blocked are now reported next to the support rate. Judge v1 and v2 are both reported on the same sentences, because part of the change in score comes from the judge seeing the metadata. |
+| D-30 | Budget booking | Reserve the worst case, settle at the real cost | The recorded cost of a call (provider token counts at list prices, cache reads and writes at their own rates) is booked in full, even above the reservation; only the cap limits it, and any part the cap refuses is kept in `ai_calls.overrun_usd` (migration 0003). Until 29 Nov the booked charge was `min(cost, reservation)` and cache tokens were priced as plain input | The review pointed out that the booked charge was capped at the reservation, so "spend" could understate cost | "Spend" in the results is **recorded** spend, not the provider's bill; it was not reconciled with the invoice. In the saved live runs before this change no call cost more than its reservation (recomputed from the saved token counts), so those totals stand. |
+| D-31 | Relevance of claims | Retrieval and the extractor choose what answers the question | The extractor marks each claim `answers_question` and is told to return fewer or no claims when the sources do not answer the question; a rule (`processing/relevance.py`) also drops a claim when it, its passage and its headline share no content word with the request once place names are set aside. The judge labels every sentence relevant or not, and "useful sentences per brief" (supported and relevant) is reported with the baseline | The Egypt/IMF brief of the first final test led with a fuel-tanker crash in Cairo: the feed had Egyptian news, retrieval matched "Egypt", and the extractor filled its 8 slots. Judged afterwards, only 39% of the 138 baseline sentences answered their question | A brief can now come back with few or no findings when the sources do not cover the question (it says so) instead of filling the page. Regression test `tests/unit/test_relevance.py` uses the real sentences. |
+| D-32 | Held-out test of D-29 to D-31 | Final test set used once | The 10 final-test requests had already been seen, so the change was tuned on development and validation only, the candidate was frozen (branch `ai-1.1-candidate`), and the 6 reserved requests of the 28 Nov freeze, never run before, were run once | The final test set could not serve twice as an unseen test | The held-out result rests on 6 requests, so its interval is wide. |
 
 ## Results that miss their targets
 
@@ -50,12 +54,28 @@ These are reported, not hidden; see the implementation report, Section 5.
 * Clarification: first run 5 of 8; the three misses were the "widen" question, because the hit count
   matched generic words. After D-26 the re-test is 8 of 8; this is a re-test on the same 8 cases, not an
   independent measurement.
-* Real-model quality (M5), live final test (Claude, real sources, 10 requests, 29 Nov): an automated judge
-  (Claude Opus 5.5) rated 125 of 166 cited sentences fully supported, 75% (bootstrap 95% CI 0.69–0.83),
-  41 partly supported, none unsupported, and 0 invented citations. Target ≥ 90% with a lower bound ≥ 85%:
-  **not met**. The judge is a model standing in for the two human reviewers of the proposal; its labels are in
-  `eval/results/live/scoring_sheet.csv` for a person to check. Test run 1, before D-28: 67% (CI 0.55–0.77),
-  1 of 10 briefs delivered.
+* Real-model quality (M5), release ai-1.0, live final test (Claude, real sources, 10 requests, 29 Nov, run
+  46238249970): an automated judge (Claude Opus 5.5) rated **103 of 138** cited sentences of the ten requests
+  fully supported, 74.6% (Wilson 95% CI 0.67–0.81), and 0 invented citations. The synthetic Hormuz corpus
+  brief scored 22 of 28 and is reported separately; the earlier figure of 125 of 166 added the two together.
+  Target ≥ 90% with a lower bound ≥ 85%: **not met**. Judged afterwards for relevance, only 54 of the 138
+  sentences (39.1%) answered the question asked. Test run 1, before D-28: 67% (CI 0.55–0.77), 1 of 10 briefs
+  delivered.
+* Real-model quality after D-29 to D-31, candidate ai-1.1, six held-out reserved requests run once (run
+  46256994852): 16 of 16 cited sentences fully supported (Wilson 0.81–1.00), 0 invented citations, but only
+  10 of 16 relevant, 3 of 6 briefs with no finding and 1.67 useful sentences per brief. The lower bound is
+  under 0.85, so M5 is **still not demonstrated**, and usefulness fell. Full table:
+  `docs/review_round_results.md`.
+* Release gate for ai-1.1 (run 46255925367): **not passed**, 10 of 12 checks. Quality against the current
+  release with the same judge fell 15.5 points (limit 5) and the replay rehearsal held 1 of 4 briefs for
+  review. On validation requests 14 of 16 sentences the validator removed were judged correct. ai-1.1 is not
+  promoted (`eval/results/ai-1.1_release_gate/release_gate.json`).
+* Correct sentences wrongly blocked in the seeded test, release ai-1.0: 19 of 28 in the main run (112 of 112
+  errors caught) and 7 of 27 in the later seeded-only run (118 of 120 caught). Candidate ai-1.1: 1 to 3 of
+  24–25 on the generated set, 2 of 10 on the hand-written set.
+* Human checks not done: two-person scoring, a classmate's start from the README, the six-minute demo in the
+  student's voice, and reconciliation of recorded spend with the provider invoice. The judge's labels are a
+  model's opinion until two people have scored the sheets in `eval/results/live_reserve/human_scoring/`.
 * Live sources: GDELT answered 4 of 10 requests (HTTP 429 rate limits); RSS and World Bank answered all.
 * Cross-language duplicate detection with the multilingual MiniLM embedder, thresholds not re-tuned: recall
   still 0.20 and same-language precision fell to 0.60, so the hashing embedder stays the default (D-02).

@@ -1,0 +1,114 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "OPEC+ ministers are to discuss oil production plans for 2027.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The report was published on 29 November.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "OPEC+ is bracing for difficult talks on 2027 oil output.",
+  "cites": [
+   10,
+   13
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "OPEC+ is facing tricky talks on its 2027 output and capacity targets.",
+  "cites": [
+   10,
+   13
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The evidence says Iraq, according to sources, is seeking a higher estimate; the assertion drops the attribution to sources and states it as fact.; actor_not_in_evidence:['Times']",
+  "text": "Iraq seeks a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate.",
+  "cites": [
+   9
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "forecast_wording_in_findings",
+  "text": "According to thecourier.com.au, a headline stated that the Iran war is set to keep OPEC+ oil output unchanged.",
+  "cites": [
+   11
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "unsupported: Metadata gives publication date 2026-11-25 for the Iraq report, which the assertion states as 25 November; this is supported, but the assertion has no matching evidence source for an OPEC+ report, so the citation is consistent. However the metadata date is 2026-11-25, so this matches and passes.",
+  "text": "According to hindustantimes.com, in a report published on 25 November, Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 10,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   12
+  ]
+ },
+ {
+  "n": 11,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The evidence attributes the claim to sources ('according to sources'); the assertion drops this hedge and states it as fact.; actor_not_in_evidence:['Times']",
+  "text": "Iraq is seeking a higher estimate of its oil output capacity ahead of the 2027 OPEC+ quota debate.",
+  "cites": [
+   9
+  ]
+ }
+]

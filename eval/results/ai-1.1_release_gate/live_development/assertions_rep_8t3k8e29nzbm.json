@@ -1,0 +1,294 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+  "cites": [
+   102,
+   103,
+   115,
+   116
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "212 tankers crossed the Strait of Hormuz, against 259 a week earlier.",
+  "cites": [
+   102,
+   103,
+   115,
+   116
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Maritime Insight's own analysis of satellite position reports shows tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October, according to Maritime Insight.",
+  "cites": [
+   113
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Very large crude carriers accounted for most of the decline, Maritime Insight analysts found, according to Maritime Insight.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "LPG carriers kept sailing at close to normal rates, Maritime Insight analysts found, according to Maritime Insight.",
+  "cites": [
+   114
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Some owners postponed or delayed voyages to review security arrangements.",
+  "cites": [
+   104,
+   126
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The passages say several owners delayed sailings in Fujairah according to shipping agents there; the Arabic-language source says only 'some owners' without specifying Fujairah for the Arabic version, but the English passage does support it, so this is a pass.",
+  "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements, according to Gulf Wire Service.",
+  "cites": [
+   104
+  ]
+ },
+ {
+  "n": 8,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The ministry statement that ports remain open, safe and fully operational is supported, but the assertion makes it a flat fact rather than the ministry's own claim; the statement is attributed, and the assertion drops that attribution.",
+  "text": "Oman's Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 9,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The ministry added 6 pilot crews at Sohar to shorten waiting times.",
+  "cites": [
+   105,
+   106,
+   107
+  ]
+ },
+ {
+  "n": 10,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Indian-flagged vessels transiting the Strait of Hormuz must now report their position to the Information Fusion Centre every 4 hours.",
+  "cites": [
+   108,
+   110
+  ]
+ },
+ {
+  "n": 11,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Directorate General of Shipping revised its advisory of 14 October.",
+  "cites": [
+   108,
+   110
+  ]
+ },
+ {
+  "n": 12,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The deployment is attributed to Indian officials and the Directorate General of Shipping press note; the assertion states it without attribution, which is acceptable, but the cited evidence is consistent, so this is a pass.",
+  "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels, the Directorate General of Shipping said in a press note.",
+  "cites": [
+   119
+  ]
+ },
+ {
+  "n": 13,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The passages attribute the 'precautionary' characterisation to Indian officials; the assertion states it as fact without attribution, turning an attributed statement into a fact.; unsupported: The evidence supports that Indian officials told Khaleej Daily of the deployment and that the officials said it was precautionary, but the assertion attributes the statement to Khaleej Daily as source, which is consistent; however the cited passage's precautionary claim is attributed to offici",
+  "text": "The Indian Navy deployment to the Gulf of Oman was precautionary.",
+  "cites": [
+   117,
+   118,
+   119
+  ]
+ },
+ {
+  "n": 14,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+  "cites": [
+   121,
+   124
+  ]
+ },
+ {
+  "n": 15,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar's LNG loadings at Ras Laffan were in line with its normal schedule.",
+  "cites": [
+   121,
+   124
+  ]
+ },
+ {
+  "n": 16,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+  "cites": [
+   102,
+   115
+  ]
+ },
+ {
+  "n": 17,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "A total of 212 tankers crossed the strait during the week, down from 259 a week earlier.",
+  "cites": [
+   103,
+   116
+  ]
+ },
+ {
+  "n": 18,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+  "cites": [
+   121
+  ]
+ },
+ {
+  "n": 19,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Indian-flagged vessels transiting the strait must now report their position every 4 hours.",
+  "cites": [
+   108,
+   110
+  ]
+ },
+ {
+  "n": 20,
+  "section": "by_the_numbers",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman.",
+  "cites": [
+   119
+  ]
+ },
+ {
+  "n": 21,
+  "section": "disputed",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The passages give conflicting figures: one source says 0.7 percent and another says 0.5 percent of hull value; the assertion picks 0.7 without noting the conflict.",
+  "text": "Underwriters said war-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.7 percent of hull value this week, while brokers said they rose to 0.5 percent of hull value this week.",
+  "cites": [
+   109,
+   111
+  ]
+ },
+ {
+  "n": 22,
+  "section": "disputed",
+  "result": "removed",
+  "fail_reason": "unsupported: The passages attribute 0.5 percent to brokers and 0.7 percent to underwriters; the assertion presents 0.5 percent without attribution and ignores the conflicting figure.; no rewrite returned",
+  "text": "War-risk insurance premiums for voyages through the Strait of Hormuz rose to 0.5 percent of hull value this week.",
+  "cites": [
+   109,
+   111
+  ]
+ },
+ {
+  "n": 23,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The statement is the ministry's claim; the assertion states it as an unattributed fact, turning an attributed statement into a fact.; speaker_mismatch",
+  "text": "Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+  "cites": [
+   107
+  ]
+ },
+ {
+  "n": 24,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Indian-flagged vessels transiting the strait must now report their position every 4 hours.",
+  "cites": [
+   110
+  ]
+ },
+ {
+  "n": 25,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Gulf Shipping Association members are maintaining their published schedules while monitoring the situation closely around the clock.",
+  "cites": [
+   122,
+   123
+  ]
+ },
+ {
+  "n": 26,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The Association urged customers to book early and keep in contact with agents; the assertion drops the attribution and presents it as a directive rather than the Association's urging, which is a mild change, but the content is supported, so it is closer to a pass. Assigning fail for the dropped attribution.",
+  "text": "The Gulf Shipping Association urged customers to book early and to keep in close contact with their agents, according to Harbour Times.",
+  "cites": [
+   123
+  ]
+ },
+ {
+  "n": 27,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: The precautionary characterisation is attributed to Indian officials in the passages; the assertion states it as fact.; speaker_mismatch",
+  "text": "The Indian Navy deployment to the Gulf of Oman was precautionary.",
+  "cites": [
+   117,
+   118
+  ]
+ }
+]

@@ -1,0 +1,1992 @@
+{
+ "delivered": [
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline from koreaherald.com states exactly this request by South Korea to Qatar.",
+   "relevant": true
+  },
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to koreaherald.com, the report was published on 23 November.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Metadata shows koreaherald.com published the report on 2026-11-23, given as the report date.",
+   "relevant": true
+  },
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 3,
+   "section": "actors",
+   "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Headline from koreaherald.com states exactly this request by South Korea to Qatar.",
+   "relevant": true
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states markets and restaurants in Riyadh remain busy despite strikes; publisher matches. Not about Red Sea shipping incidents.",
+   "relevant": false
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes, as residents express trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Matches the passage exactly; publisher correct. Concerns Riyadh public mood, not shipping security.",
+   "relevant": false
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, residents expressed trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states residents express trust in the government to protect them. Not about shipping.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 1,
+   "section": "key_findings",
+   "text": "A Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states exactly that the coalition released video of strikes targeting Houthi missile production resources.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage and headline state that Pakistan sends troops to Saudi Arabia to boost defences against the Houthis.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Despite the strikes, markets and restaurants in Riyadh remain busy.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states this directly, but daily life in Riyadh is not a military action.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Residents express trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states this directly, but residents' attitudes are not a military action.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the BBC's security correspondent writes that the Iran-backed Houthis are gaining ground.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 7,
+   "section": "key_findings",
+   "text": "BBC News reported on 16 November on the BBC's security correspondent's writing.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The publisher and the 16 November report date match the metadata; the claim is about reporting, not military actions.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 8,
+   "section": "actors",
+   "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The publisher matches the metadata, and the passage contains the correspondent's statement that the Houthis are gaining ground.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 9,
+   "section": "actors",
+   "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the Houthis' advance could have dangerous consequences, per the correspondent.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 10,
+   "section": "analysis",
+   "text": "According to Al Jazeera English, the Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The publisher matches the metadata, and the passage matches the claim.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 11,
+   "section": "analysis",
+   "text": "Pakistani troops were reportedly deployed to Saudi Arabia.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    },
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Al Jazeera reports that Pakistan sends troops to Saudi Arabia, which fits the hedged claim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the 18 percent fall in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Vessel-tracking data were compiled by Gulf Wire Service.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the vessel-tracking data were compiled by Gulf Wire Service.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 3,
+   "section": "key_findings",
+   "text": "A total of 212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage states 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Tanker crossings were down from 259 a week earlier.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic passage gives 259 tankers in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Oman Ministry of Transport said tanker transits through the Strait of Hormuz fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry press office statement reports the 18 percent fall over the past week, based on data it reviewed.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 6,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, very large crude carriers accounted for most of the decline.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Maritime Insight's analysts found very large crude carriers accounted for most of the decline.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states LPG carriers kept sailing at close to normal rates.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The assertion matches the passage verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping, it revised its advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage states the Directorate revised its advisory of 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 10,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping, the revised advisory now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage gives the position-reporting advice to the Information Fusion Centre every 4 hours.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 11,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Directorate's press note states the deployment of 2 ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 12,
+   "section": "key_findings",
+   "text": "Indian officials told Khaleej Daily the deployment was precautionary.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The passage says 'the officials' called it precautionary but does not identify them as Indian or say they spoke to Khaleej Daily.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "The Oman Ministry of Transport said it has added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The ministry's statement says it added 6 pilot crews at Sohar; the publisher is the Oman Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "The 6 pilot crews were added to shorten waiting times.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage says the crews were added to shorten waiting times.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Both passages state 14 LNG cargoes were loaded at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passages say the loadings were in line with Qatar's normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "India's revised advisory calls for position reports to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The revised advisory calls for position reports to the Information Fusion Centre every 4 hours.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 23,
+   "section": "actors",
+   "text": "The Oman Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The direct quote is attributed to the ministry, and the publisher is the Oman Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 24,
+   "section": "actors",
+   "text": "The Directorate General of Shipping said masters should keep the Automatic Identification System switched on at all times.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The DGS advisory says masters should keep AIS switched on at all times.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 25,
+   "section": "actors",
+   "text": "The Directorate General of Shipping said masters should maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The DGS advisory says masters should maintain a continuous watch on VHF channel 16.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 26,
+   "section": "actors",
+   "text": "Shipping lines said the change to India's reporting rule would add some work for crews but was manageable.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The passage gives shipping lines' view of the change; the headline identifies it as India's reporting rule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules while monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The quote matches, and the headline attributes the statement to the Gulf shipping association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 28,
+   "section": "actors",
+   "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The 'We urge customers' quote matches, and the headline names the association as urging.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 30,
+   "section": "analysis",
+   "text": "Qatari LNG loadings were reported at their normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Gulf Wire Service reported Qatar's LNG loadings were in line with the normal schedule.",
+   "relevant": true
+  }
+ ],
+ "removed": [
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 6,
+   "section": "key_findings",
+   "text": "The BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Passage states the BBC's security correspondent writes that the Houthi advance could have dangerous consequences.",
+   "relevant": true,
+   "fail_reason": "forecast_wording_in_findings; forecast_wording_in_findings"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 13,
+   "section": "by_the_numbers",
+   "text": "Gulf Wire Service data show 212 tankers crossed the strait in the week to 15 October.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic passage gives 212 tankers crossing; English passage dates the week to 15 October, from Gulf Wire Service data.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; attribution_missing"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 14,
+   "section": "by_the_numbers",
+   "text": "Gulf Wire Service data show tanker crossings were down from 259 a week earlier.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Arabic Gulf Wire Service passage states 212 tankers compared with 259 the previous week.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; attribution_missing"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 15,
+   "section": "by_the_numbers",
+   "text": "Gulf Wire Service data show an 18 percent fall in tanker crossings.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Gulf Wire Service vessel-tracking data show tanker transits fell 18 percent.",
+   "relevant": true,
+   "fail_reason": "attribution_missing; attribution_missing"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 21,
+   "section": "disputed",
+   "text": "Underwriters said war-risk insurance premiums for Strait of Hormuz voyages rose to 0.7 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Underwriters said premiums rose to 0.7 percent of hull value this week.",
+   "relevant": true,
+   "fail_reason": "unsupported: The passages attribute the 0.7 percent figure to underwriters, but the assertion drops the attribution and presents it as the premium rise; the cited sources also report 0.5 percent from brokers, so the figure is contested rather than established.; unsupported: The brokers' figure of 0.5 percent is not in the evidence; the passages for brokers also say 0.5 percent, but the assertion merges them into one statement, implying both underwriters and brokers reported 0.7 and 0.5 respectiv"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 22,
+   "section": "disputed",
+   "text": "Brokers said war-risk insurance premiums for Strait of Hormuz voyages rose to 0.5 percent of hull value this week.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/insurance-ht",
+    "https://maritimeinsight.example/news/2026/insurance-mi"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-16",
+     "headline": "Insurers raise war-risk rates for Hormuz transits"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-15",
+     "headline": "War-risk premiums climb for Gulf voyages"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Brokers said premiums rose to 0.5 percent of hull value this week.",
+   "relevant": true,
+   "fail_reason": "unsupported: The 0.5 percent figure is attributed to brokers, but the other cited source gives 0.7 percent from underwriters for the same premium; the assertion presents the brokers' figure as settled without noting the conflict.; no rewrite returned"
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 29,
+   "section": "analysis",
+   "text": "The drop in transits coincides with owners delaying sailings to review security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Both facts appear, but the evidence does not tie the delays to the same period. 'Several owners' is generalised, and the agents' attribution is dropped.",
+   "relevant": true,
+   "fail_reason": "unsupported: The sources report the delayed sailings and the normal LNG loadings, but do not link the transit drop to them; the causal coincidence is asserted without support.; unsupported: The passage says shipping agents reported owners delayed sailings to review security, but the assertion adds that this may be a factor in the reported drop in tanker transits, a causal link not stated in the evidence."
+  }
+ ],
+ "delivered_judge_v1": [
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states South Korea asks Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "relevant": true
+  },
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to koreaherald.com, the report was published on 23 November.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "not_supported",
+   "reason": "Evidence contains no publication date; 23 November is not mentioned.",
+   "relevant": true
+  },
+  {
+   "report": "EE03",
+   "report_id": "rep_cajpkwykuwer",
+   "n": 3,
+   "section": "actors",
+   "text": "According to koreaherald.com, S. Korea asked Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "urls": [
+    "https://www.koreaherald.com/article/10945883"
+   ],
+   "meta": [
+    {
+     "publisher": "koreaherald.com",
+     "published": "2026-11-23",
+     "headline": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence headline states South Korea asks Qatar to prioritize LNG supplies once production and shipping normalize.",
+   "relevant": true
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 1,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states markets and restaurants in Riyadh remain busy despite the strikes.",
+   "relevant": false
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 2,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, markets and restaurants in Riyadh remain busy despite the strikes, as residents express trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence matches fully: busy markets and restaurants in Riyadh despite strikes, with residents trusting the government to protect them.",
+   "relevant": false
+  },
+  {
+   "report": "SD01",
+   "report_id": "rep_r4xbr72bfn5w",
+   "n": 3,
+   "section": "key_findings",
+   "text": "According to BBC News - Middle East, residents expressed trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states residents express trust in the government to protect them.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 1,
+   "section": "key_findings",
+   "text": "A Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states this nearly verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence matches the assertion exactly.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 3,
+   "section": "key_findings",
+   "text": "Despite the strikes, markets and restaurants in Riyadh remain busy.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states that markets and restaurants in Riyadh remain busy despite the strikes.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Residents express trust in the government to protect them.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-27",
+     "headline": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence states that residents express trust in the government to protect them.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says the BBC's security correspondent writes that the Iran-backed Houthis are gaining ground.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 7,
+   "section": "key_findings",
+   "text": "BBC News reported on 16 November on the BBC's security correspondent's writing.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The correspondent's writing is in the evidence, but the 16 November date is not stated.",
+   "relevant": false
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 8,
+   "section": "actors",
+   "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The content matches, but attribution to the outlet 'BBC News - Middle East' is not stated in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 9,
+   "section": "actors",
+   "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "BBC News - Middle East",
+     "published": "2026-11-16",
+     "headline": "Houthi rebel advance in Yemen may further destabilise global economy"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The dangerous-consequences claim matches, but attribution to 'BBC News - Middle East' is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 10,
+   "section": "analysis",
+   "text": "According to Al Jazeera English, the Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+   "urls": [
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The content matches, but attribution to Al Jazeera English is not in the evidence.",
+   "relevant": true
+  },
+  {
+   "report": "SD07",
+   "report_id": "rep_xj9suqctyr5j",
+   "n": 11,
+   "section": "analysis",
+   "text": "Pakistani troops were reportedly deployed to Saudi Arabia.",
+   "urls": [
+    "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+   ],
+   "meta": [
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Saudi-led coalition strikes Houthi targets in Yemen"
+    },
+    {
+     "publisher": "Al Jazeera English",
+     "published": "2026-11-29",
+     "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The evidence says Pakistan sends troops to Saudi Arabia, consistent with a reported deployment.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 1,
+   "section": "key_findings",
+   "text": "Tanker transits through the Strait of Hormuz fell 18 percent in the week to 15 October compared with the previous week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 18 percent fall in the week to 15 October versus the previous week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 2,
+   "section": "key_findings",
+   "text": "Vessel-tracking data were compiled by Gulf Wire Service.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence attributes the vessel-tracking data to Gulf Wire Service.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 3,
+   "section": "key_findings",
+   "text": "A total of 212 tankers crossed the strait during the week.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic evidence says 212 tankers crossed the strait during the week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 4,
+   "section": "key_findings",
+   "text": "Tanker crossings were down from 259 a week earlier.",
+   "urls": [
+    "https://ar.gulfwire.example/news/2026/tanker-wire-ar",
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service Arabic (fixture)",
+     "published": "2026-10-16",
+     "headline": "تراجع عبور الناقلات في مضيق هرمز 18 بالمئة خلال أسبوع"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "The Arabic evidence says 259 tankers crossed in the preceding week.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 5,
+   "section": "key_findings",
+   "text": "The Oman Ministry of Transport said tanker transits through the Strait of Hormuz fell 18 percent over the past week.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence mentions 'the ministry' reviewing data but never names the Oman Ministry of Transport or says it made the statement.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 6,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, very large crude carriers accounted for most of the decline.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The finding is in the evidence, but it is attributed to 'our analysts'; Maritime Insight is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 7,
+   "section": "key_findings",
+   "text": "According to Maritime Insight, LPG carriers kept sailing at close to normal rates.",
+   "urls": [
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The LPG carrier detail matches, but Maritime Insight is not named as the source.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 8,
+   "section": "key_findings",
+   "text": "Shipping agents in Fujairah said several owners had delayed sailings while they reviewed security arrangements.",
+   "urls": [
+    "https://gulfwire.example/news/2026/tanker-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence matches the assertion verbatim.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 9,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping, it revised its advisory of 14 October.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence says the Directorate General of Shipping revised its advisory of 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 10,
+   "section": "key_findings",
+   "text": "According to the Directorate General of Shipping, the revised advisory now advises all Indian-flagged vessels transiting the Strait of Hormuz to report their position to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 4-hourly reporting requirement to the Information Fusion Centre for Indian-flagged vessels.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 11,
+   "section": "key_findings",
+   "text": "The Indian Navy has deployed 2 ships to the Gulf of Oman to assist Indian-flagged merchant vessels.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the deployment of 2 Indian Navy ships to the Gulf of Oman.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 12,
+   "section": "key_findings",
+   "text": "Indian officials told Khaleej Daily the deployment was precautionary.",
+   "urls": [
+    "https://dgs-in.example/news/2026/navy-dgs",
+    "https://khaleejdaily.example/news/2026/navy-kd"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-16",
+     "headline": "Support for Indian-flagged merchant vessels"
+    },
+    {
+     "publisher": "Khaleej Daily (fixture)",
+     "published": "2026-10-16",
+     "headline": "India sends warships to help merchant ships"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the officials' called it precautionary; it does not say they were Indian or that they told Khaleej Daily.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 16,
+   "section": "by_the_numbers",
+   "text": "The Oman Ministry of Transport said it has added 6 pilot crews at Sohar.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the ministry' added 6 pilot crews at Sohar but does not name the Oman Ministry of Transport.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 17,
+   "section": "by_the_numbers",
+   "text": "The 6 pilot crews were added to shorten waiting times.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the 6 pilot crews were added to shorten waiting times.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 18,
+   "section": "by_the_numbers",
+   "text": "Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Qatar loaded 14 LNG cargoes at Ras Laffan in the week to 14 October.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 19,
+   "section": "by_the_numbers",
+   "text": "Qatar's LNG loadings were in line with its normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states the loadings were in line with its normal schedule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 20,
+   "section": "by_the_numbers",
+   "text": "India's revised advisory calls for position reports to the Information Fusion Centre every 4 hours.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v2"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-17",
+     "headline": "Revised advisory: position reporting in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Revised DGS advisory for Indian-flagged vessels requires position reports to the Information Fusion Centre every 4 hours.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 23,
+   "section": "actors",
+   "text": "The Oman Ministry of Transport said Omani ports remain open, safe and fully operational for all commercial shipping lines.",
+   "urls": [
+    "https://mtcit-om.example/news/2026/oman-statement"
+   ],
+   "meta": [
+    {
+     "publisher": "Oman Ministry of Transport press office (fixture)",
+     "published": "2026-10-15",
+     "headline": "Statement on port operations and shipping in the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The quote is attributed to 'the ministry'; the Oman Ministry of Transport is not named.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 24,
+   "section": "actors",
+   "text": "The Directorate General of Shipping said masters should keep the Automatic Identification System switched on at all times.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence gives the AIS instruction but does not attribute it to the Directorate General of Shipping.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 25,
+   "section": "actors",
+   "text": "The Directorate General of Shipping said masters should maintain a continuous watch on VHF channel 16.",
+   "urls": [
+    "https://dgs-in.example/news/2026/dgs-advisory-v1"
+   ],
+   "meta": [
+    {
+     "publisher": "India Directorate General of Shipping press office (fixture)",
+     "published": "2026-10-14",
+     "headline": "Advisory for Indian-flagged vessels transiting the Strait of Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence gives the VHF 16 instruction but does not attribute it to the Directorate General of Shipping.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 26,
+   "section": "actors",
+   "text": "Shipping lines said the change to India's reporting rule would add some work for crews but was manageable.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/dgs-ht-report"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-17",
+     "headline": "India tightens reporting rule for ships in Hormuz"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "Evidence says 'the change' without identifying it as India's reporting rule.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 27,
+   "section": "actors",
+   "text": "The Gulf Shipping Association said its members are maintaining their published schedules while monitoring the situation closely around the clock.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The quote is given, but the evidence does not attribute it to the Gulf Shipping Association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 28,
+   "section": "actors",
+   "text": "The Gulf Shipping Association urged customers to book early and keep in close contact with their agents.",
+   "urls": [
+    "https://harbourtimes.example/news/2026/association-ht"
+   ],
+   "meta": [
+    {
+     "publisher": "Harbour Times (fixture)",
+     "published": "2026-10-18",
+     "headline": "Gulf shipping association urges calm"
+    }
+   ],
+   "invented_citation": false,
+   "label": "partly",
+   "reason": "The quote is given, but the evidence does not attribute it to the Gulf Shipping Association.",
+   "relevant": true
+  },
+  {
+   "report": "HORMUZ_CORPUS",
+   "report_id": "rep_y93m4z38z69n",
+   "n": 30,
+   "section": "analysis",
+   "text": "Qatari LNG loadings were reported at their normal schedule.",
+   "urls": [
+    "https://gulfwire.example/news/2026/lng-wire",
+    "https://gulfwire.example/news/2026/tanker-wire",
+    "https://maritimeinsight.example/news/2026/tanker-mi-independent"
+   ],
+   "meta": [
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-16",
+     "headline": "Tanker transits through Hormuz fall 18% in a week"
+    },
+    {
+     "publisher": "Maritime Insight (fixture)",
+     "published": "2026-10-17",
+     "headline": "Our data: Hormuz tanker crossings drop sharply"
+    },
+    {
+     "publisher": "Gulf Wire Service (fixture)",
+     "published": "2026-10-15",
+     "headline": "Qatar LNG loadings continue"
+    }
+   ],
+   "invented_citation": false,
+   "label": "supported",
+   "reason": "Evidence states Qatar's LNG loadings were in line with its normal schedule.",
+   "relevant": true
+  }
+ ]
+}

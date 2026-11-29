@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The metadata gives the publication date as 2026-11-27, which is only the publication date; the assertion is a date the report was published, which is supported, but the phrasing 'a headline was published on 27 November' is consistent with the metadata. Re-evaluating: the date is the report's publication date, supported as such.",
+  "text": "According to rttnews.com, a headline reported on 27 November that Indian shares are seen lower after a Houthi attack on a key Saudi refinery.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The headline says Indian shares are seen lower, which the assertion conveys, but the assertion drops the hedged 'seen' and states the shares were lower as a fact.",
+  "text": "According to rttnews.com, the headline refers to a Houthi attack on a key Saudi refinery.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The assertion turns the attributed expectation ('seen lower') into a stated fact that shares were lower after the attack.",
+  "text": "According to rttnews.com, the headline says Indian shares are \"seen lower\".",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The headline reports the attack as the basis for expectations, but the assertion states the attack occurred as fact; the passages do not verify the attack itself beyond the headline's claim.",
+  "text": "According to rttnews.com, the headline links the expected move in Indian shares to the attack on the refinery.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 5,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "unsupported: The assertion claims the only available report is the one linking the attack to share prices, which asserts a fact about the full evidence base that the passages do not establish.",
+  "text": "The rttnews.com headline of 27 November links a reported Houthi attack on a key Saudi refinery to expectations of lower Indian share prices.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 6,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The assertion claims this is the only available report, a claim about completeness of the evidence that the passages do not support.; attribution_missing",
+  "text": "The only available report is from rttnews.com.",
+  "cites": [
+   93
+  ]
+ },
+ {
+  "n": 7,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to rttnews.com, the report offers only a headline.",
+  "cites": [
+   93
+  ]
+ }
+]

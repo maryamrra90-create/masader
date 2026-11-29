@@ -1,0 +1,254 @@
+{
+ "notes": [],
+ "title": "Houthi attacks and strikes in Yemen",
+ "method": {
+  "claims": 4,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 4,
+   "low_reliability": 0
+  },
+  "simulated": false,
+  "assertions": 11,
+  "candidates": 17,
+  "items_kept": 17,
+  "config_hash": "cfg-14fa8951418e",
+  "rule_version": "rules-1.4.0",
+  "claims_merged": 0,
+  "origin_groups": 17,
+  "items_in_window": 102,
+  "assertions_removed": 1,
+  "duplicates_grouped": 0,
+  "assertions_rewritten": 3,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 0
+ },
+ "status": "delivered",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.04757,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "A Saudi-led coalition released video showing strikes in Yemen that target 'vital resources' of Houthi missile production.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 74,
+     "passage": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+     "verdict": "supports",
+     "published": "2026-11-29T09:05:49+00:00",
+     "first_hand": false,
+     "origin_group": 64
+    }
+   ],
+   "claim_id": 3,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Pakistan is sending troops to Saudi Arabia to boost defences against the Houthis.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "tier": "B",
+     "outlet": "Al Jazeera English",
+     "item_id": 69,
+     "passage": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "verdict": "supports",
+     "published": "2026-11-29T10:19:27+00:00",
+     "first_hand": false,
+     "origin_group": 59
+    }
+   ],
+   "claim_id": 6,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 29 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Houthi attacks inside Saudi Arabia are testing the kingdom's image of security, although markets and restaurants in Riyadh remain busy despite the strikes.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 38,
+     "passage": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
+     "verdict": "supports",
+     "published": "2026-11-27T06:04:51+00:00",
+     "first_hand": true,
+     "origin_group": 28
+    }
+   ],
+   "claim_id": 5,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 27 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "The Iran-backed Houthis are gaining ground in Yemen, and their advance could have dangerous consequences, according to the BBC's security correspondent.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 51,
+     "passage": "The Iran-backed Houthis are gaining ground and their advance could have dangerous consequences, writes the BBC's security correspondent.",
+     "verdict": "supports",
+     "published": "2026-11-16T21:40:07+00:00",
+     "first_hand": true,
+     "origin_group": 41
+    }
+   ],
+   "claim_id": 4,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 16 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": true,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "According to BBC News - Middle East, the BBC's security correspondent wrote that the Houthis' advance could have dangerous consequences.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "According to Al Jazeera English, the Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Pakistani troops were reportedly deployed to Saudi Arabia.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "A Saudi-led coalition released video showing strikes in Yemen targeting 'vital resources' of Houthi missile production.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Despite the strikes, markets and restaurants in Riyadh remain busy.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Residents express trust in the government to protect them.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "The BBC's security correspondent wrote that the Iran-backed Houthis are gaining ground.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "BBC News reported on 16 November on the BBC's security correspondent's writing.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Further coalition strikes on Houthi missile-production sites, and any additional troop deployments to Saudi Arabia, may be worth monitoring.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "Whether Houthi strikes continue to test public confidence in Saudi Arabia, where Riyadh markets and restaurants were reported busy, is a possible indicator to follow.",
+    "findings": [
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-14fa8951418e",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.1",
+  "support": "claude-haiku-5-5 / support.en.v1.1",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What military actions involving the Houthis were reported in the last 7 days?"
+ ],
+ "report_id": "rep_xj9suqctyr5j",
+ "duration_s": 28,
+ "request_id": "req_n6kijf436rv4",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T11:41:05.923526+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}
