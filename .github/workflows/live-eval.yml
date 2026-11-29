@@ -30,8 +30,19 @@ jobs:
       MODEL_MODE: live
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY26 || secrets.ANTHROPIC_API_KEY || secrets.ANTHROPIC_API_KEY2026 }}
     steps:
-      - name: check that the secret is set
-        run: test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
+      - name: check that the secret is set (prints only its shape, never the value)
+        env:
+          K_26: ${{ secrets.ANTHROPIC_API_KEY26 }}
+          K_PLAIN: ${{ secrets.ANTHROPIC_API_KEY }}
+          K_2026: ${{ secrets.ANTHROPIC_API_KEY2026 }}
+        run: |
+          for n in K_26 K_PLAIN K_2026; do
+            v="${!n}"; t="$(printf '%s' "$v" | tr -d '[:space:]')"
+            if [ -z "$v" ]; then echo "$n: not set"; continue; fi
+            case "$t" in sk-ant-api*) p="starts like an Anthropic API key";; sk-ant-*) p="starts with sk-ant- but not sk-ant-api";; sk-*) p="starts with sk- but not sk-ant- (another provider's key?)";; *) p="does not start with sk-";; esac
+            echo "$n: set, ${#t} characters, $p, whitespace removed: $(( ${#v} - ${#t} )) characters"
+          done
+          test -n "$ANTHROPIC_API_KEY" || { echo "::error::Add the repository secret ANTHROPIC_API_KEY first"; exit 1; }
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
@@ -39,6 +50,7 @@ jobs:
       - name: live evaluation (real Claude, real sources, independent judge)
         run: |
           set -o pipefail
+          export ANTHROPIC_API_KEY="$(printf '%s' "$ANTHROPIC_API_KEY" | tr -d '[:space:]')"
           python eval/live_eval.py 2>&1 | tee live_eval.log
       - name: summary
         if: always()

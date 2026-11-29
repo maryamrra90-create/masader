@@ -109,7 +109,7 @@ def preflight() -> dict:
         try:
             out[m] = client.models.retrieve(m).display_name
         except anthropic.AuthenticationError as e:
-            raise SystemExit("the Anthropic API rejected the key (check the ANTHROPIC_API_KEY secret)") from e
+            raise SystemExit(f"the Anthropic API rejected the key (HTTP {e.status_code}: {getattr(e, 'message', '')[:200]}); check the secret") from e
         except anthropic.APIError as e:
             out[m] = f"unavailable: {type(e).__name__}"
     return {"models": out}
