@@ -32,6 +32,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))                      # run as a script: make the masader package importable
 RES = ROOT / "eval" / "results"
 CURRENT = {"name": "ai-1.0 (writer v1.1, extractor v1.1, support v1.0, rules-1.3.0)",
            "validation": RES / "live_validation_run1" / "live_eval_validation.json",
