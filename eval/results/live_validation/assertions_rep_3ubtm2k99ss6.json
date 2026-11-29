@@ -1,0 +1,157 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, Opec+ is bracing for difficult talks on 2027 oil output and capacity targets.",
+  "cites": [
+   7,
+   11
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "According to GDELT DOC 2.0, Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, oil prices rose as traders weighed Middle East supply risks and an OPEC+ meeting.",
+  "cites": [
+   9
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, oil notched its first weekly gain in November on supply fears.",
+  "cites": [
+   10,
+   12
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, the US pushed Venezuela and Iraq to consider leaving OPEC.",
+  "cites": [
+   16
+  ]
+ },
+ {
+  "n": 6,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, Iraq's prime minister ordered a ministry to manage oilfields in areas under Kurdish control.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 7,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, the Kurds rejected the move to manage oilfields in areas under Kurdish control.",
+  "cites": [
+   15
+  ]
+ },
+ {
+  "n": 8,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']",
+  "text": "According to GDELT DOC 2.0, Brent was back near $100 after crude oil snapped a three-week losing streak.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 9,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['28']",
+  "text": "According to GDELT DOC 2.0, crude oil snapped a three-week losing streak.",
+  "cites": [
+   13
+  ]
+ },
+ {
+  "n": 10,
+  "section": "by_the_numbers",
+  "result": "rewritten",
+  "fail_reason": "date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "According to GDELT DOC 2.0, the Azeri Light oil price from Azerbaijan exceeds $100 per barrel.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 11,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "According to GDELT DOC 2.0, Iraq rejects a review putting its production capacity below 5 million barrels a day.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 12,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "Iraq rejects an OPEC review that puts its oil production capacity below 5 million barrels a day, according to GDELT DOC 2.0.",
+  "cites": [
+   8
+  ]
+ },
+ {
+  "n": 13,
+  "section": "actors",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, the US pushed Venezuela and Iraq to consider leaving OPEC.",
+  "cites": [
+   16
+  ]
+ },
+ {
+  "n": 14,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "speaker_mismatch; speaker_mismatch",
+  "text": "The dispute over Iraq's capacity figure, alongside talks on 2027 output and capacity targets, may point to friction over how quotas are set within Opec+, according to GDELT DOC 2.0.",
+  "cites": [
+   7,
+   8,
+   11
+  ]
+ },
+ {
+  "n": 15,
+  "section": "analysis",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Price gains tied to Middle East tensions and attacks on ships in the Strait of Hormuz appear to have been limited by an outlook of surplus supply, according to GDELT DOC 2.0.",
+  "cites": [
+   13,
+   14
+  ]
+ }
+]

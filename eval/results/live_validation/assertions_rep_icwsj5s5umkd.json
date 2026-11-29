@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, a UAE oil giant is running U.S.-protected tanker convoys.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, a UAE oil giant is running tanker convoys despite repeated Iranian attacks.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, the tanker convoys are U.S.-protected.",
+  "cites": [
+   6
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to GDELT DOC 2.0, there have been repeated Iranian attacks on the tanker convoys.",
+  "cites": [
+   6
+  ]
+ }
+]
