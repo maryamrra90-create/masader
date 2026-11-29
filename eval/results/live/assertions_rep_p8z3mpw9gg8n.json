@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']",
+  "text": "The only checked claim concerns a US-Qatar Strategic Dialogue on defence, security and economic ties.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 2,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; attribution_missing",
+  "text": "The source for the checked claim is GDELT DOC 2.0.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 3,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; no rewrite returned",
+  "text": "GDELT DOC 2.0 is a discovery-only source.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 4,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The checked claim does not address interest rates.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 5,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The checked claim does not address any central bank decision.",
+  "cites": [
+   20
+  ]
+ },
+ {
+  "n": 6,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "These findings cannot answer the question about Gulf central bank rate decisions or statements in the period.",
+  "cites": [
+   20
+  ]
+ }
+]

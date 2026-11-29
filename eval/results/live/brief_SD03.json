@@ -1,0 +1,568 @@
+{
+ "notes": [
+  "in review: 7 of 23 assertions (30%) failed validation, more than 20%"
+ ],
+ "title": "Humanitarian aid and ceasefire talks in Gaza",
+ "method": {
+  "claims": 20,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 2,
+   "insufficient": 0,
+   "single_source": 18,
+   "low_reliability": 12
+  },
+  "simulated": false,
+  "assertions": 23,
+  "candidates": 56,
+  "items_kept": 40,
+  "config_hash": "cfg-7034cfc42988",
+  "rule_version": "rules-1.2.0",
+  "claims_merged": 7,
+  "origin_groups": 36,
+  "items_in_window": 412,
+  "assertions_removed": 7,
+  "duplicates_grouped": 20,
+  "assertions_rewritten": 12,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.21475,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "A Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 41,
+     "passage": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+     "verdict": "supports",
+     "published": "2026-11-26T10:14:08+00:00",
+     "first_hand": false,
+     "origin_group": 31
+    }
+   ],
+   "claim_id": 71,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "The killings are the latest in a series of near daily Israeli attacks against what Israel says are Hamas targets.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 41,
+     "passage": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
+     "verdict": "supports",
+     "published": "2026-11-26T10:14:08+00:00",
+     "first_hand": false,
+     "origin_group": 31
+    }
+   ],
+   "claim_id": 72,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 26 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "An Israeli strike in Gaza City killed Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, together with his wife and two teenage daughters, according to doctors.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cmd718zydz9qo?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 45,
+     "passage": "Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, was killed with his wife and two teenage daughters, doctors say.",
+     "verdict": "supports",
+     "published": "2026-11-25T14:06:13+00:00",
+     "first_hand": false,
+     "origin_group": 35
+    }
+   ],
+   "claim_id": 77,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 25 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Naeem Abu Nahel, who had been Hamas internal security chief for two months, was killed in an Israeli air strike in Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "Naeem Abu Nahel, who had been in the post for two months, is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": false,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 87,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 47,
+     "passage": "is among seven Palestinians reportedly killed in Israeli strikes on Tuesday.",
+     "verdict": "supports",
+     "published": "2026-11-24T15:35:53+00:00",
+     "first_hand": false,
+     "origin_group": 37
+    }
+   ],
+   "claim_id": 88,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 24 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "An Oxfam report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o?at_medium=RSS&at_campaign=rss",
+     "tier": "B",
+     "outlet": "BBC News - Middle East",
+     "item_id": 49,
+     "passage": "The report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+     "verdict": "supports",
+     "published": "2026-11-23T17:07:25+00:00",
+     "first_hand": false,
+     "origin_group": 39
+    }
+   ],
+   "claim_id": 75,
+   "reliability": {
+    "reason": "1 independent origin (best tier B); newest 23 November; no contradiction found",
+    "best_tier": "B",
+    "primary_source": false,
+    "low_reliability": false
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Jared Kushner said Israel could become a global pariah if it continues its current course in Gaza.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/american-politics/article-915887",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 231,
+     "passage": "Jared Kushner : Israel could become global pariah if it continues current Gaza course",
+     "verdict": "supports",
+     "published": "2026-11-23T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 180
+    }
+   ],
+   "claim_id": 89,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 23 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Minister McConalogue said the situation in Gaza remains dire.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://donegalnews.com/situation-in-gaza-remains-dire-minister-mcconalogue/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 251,
+     "passage": "Situation in Gaza remains dire : Minister McConalogue",
+     "verdict": "supports",
+     "published": "2026-11-28T15:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 196
+    }
+   ],
+   "claim_id": 76,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f9",
+   "text": "Qatar urged restraint and dialogue amid US-Iran tensions and said diplomacy is the only viable path.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://news.webindia123.com/news/Articles/World/20261125/4524126.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 159,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-24T23:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 140
+    },
+    {
+     "url": "http://www.bignewsnetwork.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 194,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-24T23:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 140
+    },
+    {
+     "url": "http://www.batonrougepost.com/news/279452813/qatar-urges-restraint-dialogue-amid-us-iran-tensions-says-diplomacy-only-viable-path",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 195,
+     "passage": "Qatar urges restraint , dialogue amid US - Iran tensions , says diplomacy only viable path",
+     "verdict": "supports",
+     "published": "2026-11-25T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 140
+    }
+   ],
+   "claim_id": 83,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 25 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f10",
+   "text": "Israel is intensifying assassinations in Gaza while the US urges Netanyahu to proceed with a ceasefire plan.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://krdo.com/news/national-world/cnn-world/2026/11/26/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 239,
+     "passage": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+     "verdict": "supports",
+     "published": "2026-11-26T20:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 187
+    },
+    {
+     "url": "https://www.cbc.bb/news/international-news/israel-intensifies-assassinations-in-gaza-as-us-urges-netanyahu-to-proceed-with-ceasefire-plan/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 273,
+     "passage": "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 187
+    }
+   ],
+   "claim_id": 70,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f11",
+   "text": "The White House is reportedly working to arrange a meeting between Trump and Eisenkot.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.theyeshivaworld.com/news/israel-news/2628841/summit-talks-white-house-reportedly-working-to-arrange-trump-meeting-with-eisenkot.html",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 139,
+     "passage": "White House Reportedly Working To Arrange Trump Meeting With Eisenkot",
+     "verdict": "supports",
+     "published": "2026-11-26T19:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 123
+    }
+   ],
+   "claim_id": 82,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f12",
+   "text": "High Representative Mladenov is seeking Russian support for Gaza peace and reconstruction.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.novinite.com/view_news.php?id=241764",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 262,
+     "passage": "High Representative Mladenov Seeks Russian Support for Gaza Peace and Reconstruction",
+     "verdict": "supports",
+     "published": "2026-11-24T22:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 205
+    }
+   ],
+   "claim_id": 79,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [
+   {
+    "text": "Israel says its near daily attacks target Hamas targets.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Jared Kushner said Israel could become a global pariah if it continues its current course in Gaza, according to a low-reliability GDELT listing.",
+    "findings": [
+     "f7"
+    ]
+   },
+   {
+    "text": "Minister McConalogue said the situation in Gaza remains dire, according to a low-reliability GDELT listing.",
+    "findings": [
+     "f8"
+    ]
+   },
+   {
+    "text": "Qatar urged restraint and dialogue amid US-Iran tensions and said diplomacy is the only viable path, according to a low-reliability GDELT listing.",
+    "findings": [
+     "f9"
+    ]
+   }
+  ],
+  "analysis": [
+   {
+    "text": "Strikes on senior Hamas security figures occurred alongside a stated US push for a ceasefire plan.",
+    "findings": [
+     "f10",
+     "f3",
+     "f4"
+    ]
+   },
+   {
+    "text": "A GDELT listing says Israel is intensifying assassinations while the US urges Netanyahu to proceed with a ceasefire plan, but this rests on a single low-reliability source and is not independently confirmed.",
+    "findings": [
+     "f10"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "According to BBC News, a Hamas political official and his wife were among eight Palestinians killed in Israeli strikes on Gaza.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "According to BBC News, the killings are the latest in a series of near daily Israeli attacks against what Israel says are Hamas targets.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Doctors said an Israeli strike in Gaza City killed Mohammed Abu al-Ouf.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to BBC News, and as reported by doctors, an Israeli strike in Gaza City killed Mohammed Abu al-Ouf, head of Hamas's internal security service in northern Gaza, together with his wife and two teenage daughters.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to BBC News, Naeem Abu Nahel, who had been Hamas internal security chief for two months, was killed in an Israeli air strike in Gaza.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "According to BBC News, seven Palestinians were reportedly killed in Israeli strikes on Tuesday.",
+    "findings": [
+     "f5"
+    ]
+   },
+   {
+    "text": "According to BBC News, an Oxfam report says there are signs of possible contamination across almost all of Gaza as a result of Israel's actions.",
+    "findings": [
+     "f6"
+    ]
+   },
+   {
+    "text": "Israeli attacks against what Israel says are Hamas targets occur in a series of near daily strikes.",
+    "findings": [
+     "f2"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Whether the reported US urging of Netanyahu to proceed with a ceasefire plan is confirmed by more reliable sources could indicate the state of negotiations.",
+    "findings": [
+     "f10"
+    ]
+   },
+   {
+    "text": "Whether near daily Israeli strikes continue might be a signal of how far ceasefire talks are progressing.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Reported efforts such as the White House arranging a Trump-Eisenkot meeting or Mladenov seeking Russian support could point to diplomatic movement, though both rest on low-reliability single sources.",
+    "findings": [
+     "f11",
+     "f12"
+    ]
+   }
+  ],
+  "by_the_numbers": [
+   {
+    "text": "Eight Palestinians were killed in Israeli strikes on Gaza, according to BBC News.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Seven Palestinians were reportedly killed in Israeli strikes on Tuesday, according to BBC News.",
+    "findings": [
+     "f5"
+    ]
+   }
+  ]
+ },
+ "versions": {
+  "config": "cfg-7034cfc42988",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.0",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.0",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.0"
+ },
+ "questions": [
+  "What was reported in the last 7 days about aid deliveries and ceasefire negotiations in Gaza?"
+ ],
+ "report_id": "rep_v5g57k48mssw",
+ "duration_s": 47,
+ "request_id": "req_9yagj45jja5y",
+ "statistics": [
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 161692857142.857,
+   "country": "QAT",
+   "indicator": "NE.EXP.GNFS.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2022,
+   "value": 100.213647199618,
+   "country": "QAT",
+   "indicator": "NE.TRD.GNFS.ZS",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  },
+  {
+   "tier": "A",
+   "year": 2025,
+   "value": 215559615384.615,
+   "country": "QAT",
+   "indicator": "NY.GDP.MKTP.CD",
+   "outlet_name": "World Bank Open Data",
+   "last_updated": "2026-11-11"
+  }
+ ],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T06:51:48.486843+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

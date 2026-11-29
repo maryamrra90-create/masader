@@ -1,0 +1,83 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "According to BBC News - Middle East, Egyptian authorities arrested a motorist over a tanker crash that killed 31 people.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch",
+  "text": "The tanker crash killed 31 people.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "Officials say the arrested man confessed to travelling at speed.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; speaker_mismatch; no rewrite returned",
+  "text": "The arrested man confessed to clipping the fuel truck as he was overtaking traffic.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['26']",
+  "text": "A tanker crash in Egypt killed 31 people.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 6,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "attribution_missing; date_not_in_evidence:['November']; number_not_in_evidence:['26']; no rewrite returned",
+  "text": "The newest report is dated 26 November.",
+  "cites": [
+   18
+  ]
+ },
+ {
+  "n": 7,
+  "section": "actors",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "Officials said, according to BBC News - Middle East, that the arrested man confessed to travelling at speed and clipping the fuel truck while overtaking.",
+  "cites": [
+   19
+  ]
+ },
+ {
+  "n": 8,
+  "section": "analysis",
+  "result": "rewritten",
+  "fail_reason": "attribution_missing",
+  "text": "The checked claims contain no reporting on Suez Canal traffic or revenue; they concern only a tanker crash and an arrest, as reported by BBC News - Middle East.",
+  "cites": [
+   18,
+   19
+  ]
+ }
+]

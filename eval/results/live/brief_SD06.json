@@ -1,0 +1,356 @@
+{
+ "notes": [
+  "in review: 17 of 20 assertions (85%) failed validation, more than 20%"
+ ],
+ "title": "Syria's political transition and security",
+ "method": {
+  "claims": 17,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 17,
+   "low_reliability": 17
+  },
+  "simulated": false,
+  "assertions": 20,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-7034cfc42988",
+  "rule_version": "rules-1.2.0",
+  "claims_merged": 2,
+  "origin_groups": 64,
+  "items_in_window": 412,
+  "assertions_removed": 17,
+  "duplicates_grouped": 16,
+  "assertions_rewritten": 1,
+  "invented_passages_dropped": 0
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.17346,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "An ISIS attack in northeastern Syria killed two security personnel.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.israelnationalnews.com/news/437165",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 106,
+     "passage": "ISIS attack in northeastern Syria kills two security personnel",
+     "verdict": "supports",
+     "published": "2026-11-26T06:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 94
+    },
+    {
+     "url": "http://www.jpost.com/middle-east/article-916158",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 111,
+     "passage": "Islamic State attack kills two Syrian security personnel , state media says",
+     "verdict": "supports",
+     "published": "2026-11-26T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 97
+    }
+   ],
+   "claim_id": 22,
+   "reliability": {
+    "reason": "2 independent origins (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 2
+  },
+  {
+   "id": "f2",
+   "text": "Syrian state media said an Islamic State attack killed two Syrian security personnel.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/middle-east/article-916158",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 111,
+     "passage": "Islamic State attack kills two Syrian security personnel , state media says",
+     "verdict": "supports",
+     "published": "2026-11-26T01:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 97
+    }
+   ],
+   "claim_id": 24,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 26 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Syria and Iraq announced the seizure of 400,000 Captagon pills in a joint operation.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.iraqsun.com/news/279461875/syria-iraq-announce-seizure-of-400000-captagon-pills-in-joint-operation",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 158,
+     "passage": "Syria , Iraq announce seizure of 400 , 000 Captagon pills in joint operation",
+     "verdict": "supports",
+     "published": "2026-11-27T01:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 139
+    }
+   ],
+   "claim_id": 30,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Two Syrian security personnel were killed and several were injured in an armed attack in Deir ez-Zor.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://aa.com.tr/en/middle-east/2-syrian-security-personnel-killed-several-injured-in-armed-attack-in-deir-ez-zor/4140980",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 134,
+     "passage": "2 Syrian security personnel killed , several injured in armed attack in Deir ez - Zor",
+     "verdict": "supports",
+     "published": "2026-11-27T22:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 118
+    }
+   ],
+   "claim_id": 27,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 27 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f5",
+   "text": "The US is discussing military training for Syrian forces.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.jpost.com/middle-east/article-915877",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 95,
+     "passage": "US discussing military training for Syrian forces",
+     "verdict": "supports",
+     "published": "2026-11-23T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "https://www.algemeiner.com/2026/11/23/us-discussing-military-training-syrian-forces/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 96,
+     "passage": "US discussing military training for Syrian forces",
+     "verdict": "supports",
+     "published": "2026-11-24T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    }
+   ],
+   "claim_id": 34,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f6",
+   "text": "The United States is discussing military training for Syrian forces.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.algemeiner.com/2026/11/23/us-discussing-military-training-syrian-forces/",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 96,
+     "passage": "US Discussing Military Training for Syrian Forces",
+     "verdict": "supports",
+     "published": "2026-11-24T00:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    },
+    {
+     "url": "http://www.jpost.com/middle-east/article-915877",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 95,
+     "passage": "US Discussing Military Training for Syrian Forces",
+     "verdict": "supports",
+     "published": "2026-11-23T21:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 85
+    }
+   ],
+   "claim_id": 37,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 24 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f7",
+   "text": "Israeli airstrikes hit Lebanon's Bekaa Valley while Israeli forces continue incursions in southern Syria.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.albawaba.net/news/israeli-airstrikes-lebanon%E2%80%99s-bekaa-1642178",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 147,
+     "passage": "Israeli airstrikes in Lebanon Bekaa Valley as forces continue incursions in southern Syria",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 131
+    }
+   ],
+   "claim_id": 33,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f8",
+   "text": "Turkey says Israel could use Druze tensions to justify an operation in Syria.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.middle-east-online.com/en/turkey-says-israel-could-use-druze-tensions-justify-syria-operation",
+     "tier": "C",
+     "outlet": "GDELT DOC 2.0 (discovery only)",
+     "item_id": 107,
+     "passage": "Turkey says Israel could use Druze tensions to justify Syria operation",
+     "verdict": "supports",
+     "published": "2026-11-22T10:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 95
+    }
+   ],
+   "claim_id": 38,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 22 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Syrian state media said two Syrian security personnel died.",
+    "findings": [
+     "f1",
+     "f2"
+    ]
+   },
+   {
+    "text": "Syria and Iraq announced the seizure of 400,000 Captagon pills in a joint operation.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "According to GDELT DOC 2.0 (discovery only), two Syrian security personnel were killed and several were injured in an armed attack in Deir ez-Zor.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [],
+  "what_to_watch": [
+   {
+    "text": "Possible indicators include whether further ISIS attacks occur in Deir ez-Zor and northeastern Syria.",
+    "findings": [
+     "f1",
+     "f4"
+    ]
+   },
+   {
+    "text": "Possible indicators include any confirmation of US military training discussions for Syrian forces.",
+    "findings": [
+     "f5",
+     "f6"
+    ]
+   },
+   {
+    "text": "Possible indicators include further Israeli activity in southern Syria and any Turkish or Israeli statements on Druze tensions.",
+    "findings": [
+     "f7",
+     "f8"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-7034cfc42988",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.0",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.0",
+  "support": "claude-haiku-5-5 / support.en.v1.0",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.0",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.0"
+ },
+ "questions": [
+  "What did the Syrian government and foreign governments do or say in the last 7 days?"
+ ],
+ "report_id": "rep_5vn32822ptq6",
+ "duration_s": 36,
+ "request_id": "req_2krdnkia85y3",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T06:50:10.628972+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

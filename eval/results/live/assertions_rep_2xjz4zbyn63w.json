@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited claim 21 is not provided in the inputs; the assertion's evidence consists only of a headline and a GDELT discovery source, which does not verify that Putin himself made the statement or that retaliation was described as inevitable.; number_not_in_evidence:['2']",
+  "text": "Putin said retaliation is inevitable after Ukraine hit Russian oil plants.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; no rewrite returned",
+  "text": "The claim comes from GDELT DOC 2.0.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['2']; no rewrite returned",
+  "text": "GDELT DOC 2.0 is a discovery-only source rated low reliability.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; number_not_in_evidence:['7']; no rewrite returned",
+  "text": "No checked claim describes how gold prices moved over the last 7 days.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 5,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "No checked claim gives reasons for any gold price movement.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 6,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "unsupported: Identical to assertion 1; the cited claim 21 is not provided and the evidence is only a headline from a discovery source, so the attribution of the statement to Putin is unverified.; number_not_in_evidence:['2']",
+  "text": "Putin said retaliation is inevitable after Ukraine hit Russian oil plants.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 7,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "number_not_in_evidence:['2']; no rewrite returned",
+  "text": "The statement is reported by GDELT DOC 2.0.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 8,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; unsupported: The assertion says the cited claim is 'checked' and rests only on tier C sources, but the cited evidence describes the claim only as coming from GDELT DOC 2.0 for discovery; it does not establish that the claim was checked or that its sources are tier C. The assertion adds a reliability classification not stated in the cited claim.",
+  "text": "The single available claim is a statement by Putin about retaliation.",
+  "cites": [
+   21
+  ]
+ },
+ {
+  "n": 9,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "attribution_missing; no rewrite returned",
+  "text": "The available claim contains no gold price data.",
+  "cites": [
+   21
+  ]
+ }
+]
