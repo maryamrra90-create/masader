@@ -1,0 +1,271 @@
+{
+ "notes": [
+  "in review: 3 of 9 assertions (33%) failed validation, more than 20%"
+ ],
+ "title": "Security in Iraq",
+ "method": {
+  "claims": 5,
+  "labels": {
+   "disputed": 0,
+   "corroborated": 0,
+   "insufficient": 0,
+   "single_source": 5,
+   "low_reliability": 5
+  },
+  "simulated": false,
+  "assertions": 12,
+  "candidates": 80,
+  "items_kept": 40,
+  "config_hash": "cfg-0220e480fd6c",
+  "rule_version": "rules-1.5.0",
+  "claims_merged": 0,
+  "origin_groups": 69,
+  "items_in_window": 1779,
+  "assertions_removed": 3,
+  "duplicates_grouped": 11,
+  "assertions_rewritten": 1,
+  "assertions_off_question": 3,
+  "invented_passages_dropped": 0,
+  "off_question_claims_dropped": 6
+ },
+ "status": "in_review",
+ "window": {
+  "to": "2026-11-29",
+  "from": "2026-10-30"
+ },
+ "version": 1,
+ "cost_usd": 0.07548,
+ "findings": [
+  {
+   "id": "f1",
+   "text": "Iran urged Iraq to strengthen border security during a visit to Tehran.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-urges-iraq-to-strengthen-border-security-during-tehran-visit/articleshow/136270438.cms",
+     "tier": "C",
+     "outlet": "timesofindia.indiatimes.com",
+     "item_id": 945,
+     "passage": "Iran urges Iraq to strengthen border security during Tehran visit",
+     "verdict": "supports",
+     "published": "2026-11-29T16:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 871
+    }
+   ],
+   "claim_id": 66,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f2",
+   "text": "Iran's security chief warned against foreign interference in economic ties with Iraq.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279471753/iran-security-chief-warns-against-foreign-interference-in-economic-ties-with-iraq",
+     "tier": "C",
+     "outlet": "bignewsnetwork.com",
+     "item_id": 976,
+     "passage": "Iran security chief warns against foreign interference in economic ties with Iraq",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 894
+    },
+    {
+     "url": "http://www.austinglobe.com/news/279471753/iran-security-chief-warns-against-foreign-interference-in-economic-ties-with-iraq",
+     "tier": "C",
+     "outlet": "austinglobe.com",
+     "item_id": 977,
+     "passage": "Iran security chief warns against foreign interference in economic ties with Iraq",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 894
+    },
+    {
+     "url": "http://www.iranherald.com/news/279471753/iran-security-chief-warns-against-foreign-interference-in-economic-ties-with-iraq",
+     "tier": "C",
+     "outlet": "iranherald.com",
+     "item_id": 978,
+     "passage": "Iran security chief warns against foreign interference in economic ties with Iraq",
+     "verdict": "supports",
+     "published": "2026-11-28T22:45:00+00:00",
+     "first_hand": false,
+     "origin_group": 894
+    }
+   ],
+   "claim_id": 67,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f3",
+   "text": "Iranian and Iraqi officials discussed bilateral security cooperation, according to media.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "http://www.bignewsnetwork.com/news/279471727/iranian-iraqi-officials-discuss-bilateral-security-cooperation-media",
+     "tier": "C",
+     "outlet": "bignewsnetwork.com",
+     "item_id": 1002,
+     "passage": "Iranian , Iraqi officials discuss bilateral security cooperation -- media",
+     "verdict": "supports",
+     "published": "2026-11-28T22:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 908
+    },
+    {
+     "url": "http://www.iranherald.com/news/279471727/iranian-iraqi-officials-discuss-bilateral-security-cooperation-media",
+     "tier": "C",
+     "outlet": "iranherald.com",
+     "item_id": 1013,
+     "passage": "Iranian , Iraqi officials discuss bilateral security cooperation -- media",
+     "verdict": "supports",
+     "published": "2026-11-29T02:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 908
+    }
+   ],
+   "claim_id": 68,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 29 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  },
+  {
+   "id": "f4",
+   "text": "Iran warned Iraq against becoming a tool of Donald Trump as a security delegation visits.",
+   "label": "single_source",
+   "sources": [
+    {
+     "url": "https://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "jpost.com",
+     "item_id": 970,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T15:15:00+00:00",
+     "first_hand": false,
+     "origin_group": 890
+    },
+    {
+     "url": "http://www.jpost.com/middle-east/iran-news/article-916383",
+     "tier": "C",
+     "outlet": "jpost.com",
+     "item_id": 971,
+     "passage": "Iran warns Iraq against becoming tool of Donald Trump as security delegation visits",
+     "verdict": "supports",
+     "published": "2026-11-28T17:30:00+00:00",
+     "first_hand": false,
+     "origin_group": 890
+    }
+   ],
+   "claim_id": 69,
+   "reliability": {
+    "reason": "1 independent origin (best tier C); newest 28 November; no contradiction found; low reliability: only tier C sources",
+    "best_tier": "C",
+    "primary_source": false,
+    "low_reliability": true
+   },
+   "origin_groups": 1
+  }
+ ],
+ "sections": {
+  "actors": [],
+  "analysis": [
+   {
+    "text": "According to timesofindia.indiatimes.com, Iran urged Iraq to strengthen border security during a visit to Tehran.",
+    "findings": [
+     "f1"
+    ]
+   }
+  ],
+  "disputed": [],
+  "key_findings": [
+   {
+    "text": "Iran urged Iraq to strengthen border security during a visit to Tehran.",
+    "findings": [
+     "f1"
+    ]
+   },
+   {
+    "text": "Iran's security chief warned against foreign interference in economic ties with Iraq.",
+    "findings": [
+     "f2"
+    ]
+   },
+   {
+    "text": "Iranian and Iraqi officials discussed bilateral security cooperation.",
+    "findings": [
+     "f3"
+    ]
+   },
+   {
+    "text": "Iran warned Iraq against becoming a tool of Donald Trump.",
+    "findings": [
+     "f4"
+    ]
+   },
+   {
+    "text": "A security delegation visits as Iran issues this warning.",
+    "findings": [
+     "f4"
+    ]
+   }
+  ],
+  "evidence_gaps": [
+   "No checked finding addresses this part of the request: \"What security incidents or political decisions in Iraq were reported in the last 7 days?\""
+  ],
+  "what_to_watch": [
+   {
+    "text": "Possible indicators include whether the discussed Iran-Iraq security cooperation produces any announced border-security measures.",
+    "findings": [
+     "f1",
+     "f3"
+    ]
+   }
+  ],
+  "by_the_numbers": []
+ },
+ "versions": {
+  "config": "cfg-0220e480fd6c",
+  "writer": "claude-sonnet-5-5 / writer.en.v1.2",
+  "planner": "claude-haiku-5-5 / planner.en.v1.0",
+  "release": "ai-1.3",
+  "support": "claude-haiku-5-5 / support.en.v1.2",
+  "variant": "B0",
+  "splitter": "claude-haiku-5-5 / splitter.en.v1.1",
+  "template": "brief.en.html.j2@1.0",
+  "verifier": "claude-sonnet-5-5 / verifier.en.v1.0",
+  "extractor": "claude-sonnet-5-5 / extractor.en.v1.2"
+ },
+ "questions": [
+  "What security incidents or political decisions in Iraq were reported in the last 7 days?"
+ ],
+ "report_id": "rep_qreyq39sfjec",
+ "duration_s": 27,
+ "request_id": "req_w3ha2fdqshhw",
+ "statistics": [],
+ "change_note": null,
+ "publication": "private",
+ "ai_generated": true,
+ "generated_at": "2026-11-29T17:09:24.760124+00:00",
+ "review_status": "not_reviewed",
+ "supersedes": null,
+ "superseded_by": null
+}

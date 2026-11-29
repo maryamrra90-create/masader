@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to news.antiwar.com, Israel is stepping up strikes across southern Lebanon.",
+  "cites": [
+   71
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "According to news.antiwar.com, home destruction is surging in southern Lebanon.",
+  "cites": [
+   71
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The news.antiwar.com report was published on 24 November.",
+  "cites": [
+   71
+  ]
+ }
+]

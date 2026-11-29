@@ -1,0 +1,94 @@
+[
+ {
+  "n": 1,
+  "section": "key_findings",
+  "result": "pass",
+  "fail_reason": null,
+  "text": "Dubai Chambers discusses strengthening trade and investment ties with Canada.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 2,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 26 November.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 3,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "India and the UAE are set for $200bn annual trade by 2032.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 4,
+  "section": "key_findings",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 28 November.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 5,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "India-UAE annual trade is set to reach $200bn by 2032.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 6,
+  "section": "by_the_numbers",
+  "result": "removed",
+  "fail_reason": "publication_only",
+  "text": "The report was published on 28 November.",
+  "cites": [
+   4
+  ]
+ },
+ {
+  "n": 7,
+  "section": "actors",
+  "result": "removed",
+  "fail_reason": "duplicate",
+  "text": "Dubai Chambers is discussing strengthening trade and investment ties with Canada.",
+  "cites": [
+   5
+  ]
+ },
+ {
+  "n": 8,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "off_question: the support model says this does not help answer the request",
+  "text": "The reported items include a trade-volume projection for UAE-India trade.",
+  "cites": [
+   4,
+   5
+  ]
+ },
+ {
+  "n": 9,
+  "section": "analysis",
+  "result": "removed",
+  "fail_reason": "unsupported: The cited passages say Dubai Chambers 'discussed strengthening trade and investment ties' with Canada; they do not state that no signed agreement exists, so 'rather than a signed agreement' adds a claim the evidence does not support.; duplicate",
+  "text": "The reported items include a discussion of UAE-Canada trade and investment ties rather than a signed agreement.",
+  "cites": [
+   4,
+   5
+  ]
+ }
+]
