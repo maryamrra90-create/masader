@@ -2,7 +2,8 @@
 
 **Project:** Masader, evidence-labelled research briefs (individual project) · **Student:** Mariam Alshamsi (26021253) ·
 **Course:** MAAI7102 Software Engineering and Programming · **Date:** 6 December 2026 ·
-**Commit validated:** `8110922` (`main`)
+**Product commit validated:** `8110922` (`main`); the exact checkout that holds this file and its evidence is
+pinned in Section 6.2
 
 **Repository:** <https://github.com/maryamrra90-create/masader>. The links in this file are relative to the
 repository root, so they open when the file is read on GitHub.
@@ -11,7 +12,13 @@ This file is the full validation record of the implemented system. It shows, wit
 re-run, which requirements the system meets, which it does not meet, and why. It links to test code,
 scripts and raw result files and does not paste them. No feature was added for this deliverable; the only
 new code is evaluation code ([eval/baselines.py], [perf/step_load.py], [perf/sample_resources.py],
-[eval/validation_check.py]).
+[eval/validation_check.py] and [eval/delivered_only.py]).
+
+**Revised on 6 December 2026** after a review of the first version. Three things changed: the support
+figures are now given for delivered briefs only, next to the earlier figures that also counted briefs held for
+review (Sections 3.3 to 3.7); Section 6 pins the exact checkout and states where Docker is needed; and FR15,
+FR16, FR17 and NFR7 each have their own criterion in the proposal's words (Section 1.2). No status in the
+matrix changed.
 
 **How to read the evidence.** Every result in this file is marked as one of three kinds.
 
@@ -67,6 +74,7 @@ with its reason, as the brief asks. No numeric target was lowered.
 | 7 | **Duplicate grouping has no numeric target in the proposal.** The regression test fixes "no two different stories joined, every same-language copy found" | The floor was written after the first measurement so that later changes cannot make grouping worse | It is a regression floor, not a target set in advance. FR5 is rated on the requirement text |
 | 8 | **Automated judge in place of people.** The proposal says the student scores every sentence, a second reviewer scores 25%, and label agreement is at least 85% | The human scoring was not done | Not a threshold change. The human part of M5 is **unmeasured** and M5 is rated fail |
 | 9 | **Smaller evaluation sets** than the 30 requests the proposal planned: 28 candidates, final test 10, reserve 6 | Time, and all drawn requests were used | Intervals are wide. Stated with every result |
+| 10 | **The support rate is now also counted on delivered briefs only** (recount of 6 Dec from the saved judge labels, after a review of the first version of this file) | M5 defines the rate on delivered briefs, but the run summaries also counted the sentences of briefs that were held for review | Second fresh set: 65 of 68 = 95.6% delivered only, 102 of 107 = 95.3% all scored. Validation set: 41 of 47 = 87.2% delivered only, 52 of 58 = 89.7% all scored. Both counts are shown wherever they differ. No status changes |
 
 ### 1.2 Traceability matrix
 
@@ -74,6 +82,12 @@ In the "Test(s)" column, test names are functions in the linked test file. Unles
 test or script was run on 6 Dec and passed in that run ([tests_run_8110922.json][V-tests]).
 
 **Functional requirements** (Proposal, Section 5)
+
+FR12 and FR14 to FR17 are the proposal's "Should" and "Could" items for stage 2. The proposal gives their
+thresholds as conditional criteria C1 to C9, "assessed only if the feature is implemented" (Section 13). None
+of the five was implemented, so each row below quotes the proposal's requirement and threshold, says where the
+proposal set no threshold, and is rated fail (not built). "Planned" test codes are those of the proposal's
+test plan.
 
 | Requirement | Acceptance criterion | Test(s) | Result | Status (pass / fail / partial) |
 |---|---|---|---|---|
@@ -88,12 +102,14 @@ test or script was run on 6 Dec and passed in that run ([tests_run_8110922.json]
 | **FR9** Validate every checkable assertion against the cited evidence; remove or flag unsupported ones | At least 95% of seeded wrong sentences are blocked (M6). A brief with more than 20% failed sentences is held for review | [test_rules_a15.py]. [test_pipeline.py]: `test_validator_independence_sends_report_to_review`, `test_sentence_that_does_not_answer_the_request_is_left_out`. [eval/seeded_errors.py]. Live, saved | Real model, saved: **118 of 120 = 98.3%** (95% interval 0.941 to 0.995), but **7 of 27 correct sentences were also blocked** ([seeded-only run][R-seeded]). Simulated check, 6 Dec: 107 of 111 = 96.4%, 0 of 16 blocked ([seeded_errors.json][V-seeded]). No threshold was set for wrongly blocked sentences | pass (with a measured side effect, Section 3.4) |
 | **FR10** Private delivery; publication only after a reviewer approves; corrections as new versions | A brief is private until a reviewer publishes it; a published brief cannot be changed; a correction creates version 2 | [test_api.py]: `test_publish_withdraw_and_public_page`, `test_published_report_is_immutable`, `test_correction_creates_a_new_version`, `test_review_decision_for_in_review_report` | All pass, 6 Dec | pass |
 | **FR11** JSON and a simple HTML page | Both formats are returned with an ETag; an unchanged report returns `304` | [test_api.py]: `test_report_access_etag_exports_and_cache` | Pass, 6 Dec | pass |
-| **FR12** Watched topics refreshed on a schedule (Should) | A watched topic creates a new version only on a material change | none | Not built (planned for stage 2) | fail (not built) |
+| **FR12** Watched topics refreshed on a schedule (Should) | Proposal: "refresh on schedule and create a new report version only when there is a material change, with a change note". Threshold (C5): "At least 95% of scheduled refreshes succeed; a new version only on material change, with a change note" | none (planned: I11, S6) | Not built (planned for stage 2). C5 not assessed | fail (not built) |
 | **FR13** Label AI content; record model, prompt and configuration versions with each output | Each brief carries the AI label and the versions; simulated output is marked `sim:` and shows a banner | [test_pipeline.py]: `test_full_pipeline_delivers_a_labelled_brief`. [test_simulator_and_schemas.py]: `test_prompt_files_match_code` | Pass, 6 Dec | pass |
-| **FR14** Statement-type classifier (Should) | A trained classifier serves the extractor and validator | none | Not built. The extractor model assigns the type, as the requirement allows until the classifier exists | fail (not built) |
-| **FR15 to FR17** RSI module (Could); web app with Arabic output (Should); second topic area (Should) | As in the proposal | none | Not built (stage 2 by design, D-19) | fail (not built) |
+| **FR14** Statement-type classifier (Should) | Proposal: "Statement-type classifier serving the extractor and validator (LLM classification is used until it exists)". Threshold (C4): "Macro-F1 at least 0.80 on its test split; fallback rate to the LLM reported" | none (planned: A10, I9) | Not built. The extractor model assigns the type, as the requirement allows until the classifier exists. C4 not assessed | fail (not built) |
+| **FR15** RSI module (Could) | Proposal: "Optional RSI module: compute a daily RSI and six sub-scores for configured country pairs, each linked to its evidence". Observable check: for each configured country pair and each day, one RSI value and six sub-scores are stored, and each sub-score opens the evidence it was computed from. Threshold (C8): "Direction agrees with expert judgement on at least 70% of 20 events; low-data flags shown" | none (planned: U1 RSI rules, A8 backtest on the 20 events, S2 drill-down to evidence) | Not built: the repository has no RSI code, no RSI method file and no backtest events. C8 not assessed | fail (not built) |
+| **FR16** Web app with Arabic output, login and PDF (Should) | Proposal: "Web app with request, report, review and library pages, Arabic output with right-to-left layout, email login with four roles, and A4 PDF export". Observable checks: (1) the four pages exist and the main workflow passes on them in a browser test; (2) a brief requested in Arabic is written in Arabic and shown right to left; (3) a user signs in by email, and each of the four roles can do only what its role allows; (4) a brief downloads as an A4 PDF. Thresholds: C1, "Request, report, review and library pages with Arabic right-to-left layout; p95 page load under 2 s; Arabic-output requests evaluated as their own stratum, reported with intervals"; C7 for the PDF, "Pass the same end-to-end and quality checks as the one-page brief". **The proposal sets no threshold for email login and the four roles** | none (planned: U7 frontend components, S1 repeated in the browser with login and PDF download) | Not built (stage 2 by design, D-19). What exists in its place: one minimal English HTML form at `/`, API keys with three roles and no login (NFR4), a plain HTML page per brief (FR11), English output only, no PDF. C1 and C7 not assessed | fail (not built) |
+| **FR17** Second topic area (Should) | Proposal: "A second topic area (technology monitoring) with the Guardian and arXiv connectors". Observable check: a Guardian connector and an arXiv connector parse recorded responses and store items under the source register, and a technology request ends in a delivered brief. Threshold (C2): "Its own sets drawn and frozen by the same procedure; the same quality criteria as M5", that is at least 90% of cited sentences fully supported with a lower 95% bound of at least 85% and 0 invented citations, on a frozen technology test set | none (planned: U3 connectors, S1) | Not built (D-19): [masader/connectors/] holds only the GDELT, RSS and World Bank connectors; the Guardian appears only as two RSS feeds of the first topic area in [config/sources.yaml]; there is no arXiv connector and no technology request set. C2 not assessed | fail (not built) |
 
-**Non-functional requirements** (Architecture v1.2, table A.4)
+**Non-functional requirements** (Proposal, Section 5; targets as made measurable in Architecture v1.2, table A.4)
 
 | Requirement | Acceptance criterion | Test(s) | Result | Status (pass / fail / partial) |
 |---|---|---|---|---|
@@ -103,7 +119,7 @@ test or script was run on 6 Dec and passed in that run ([tests_run_8110922.json]
 | **NFR4** Access control | Every `/v1` route needs a valid key; roles are enforced | [test_api.py]: `test_auth`, `test_eval_purpose_needs_admin`, `test_key_management`. [test_openapi_contract.py]: `test_every_v1_route_needs_an_api_key_except_public_pages` | All pass, 6 Dec | pass |
 | **NFR5** Privacy | Personal data is redacted before any external AI call; no secrets in Git | [test_text_and_redact.py]: `test_redaction_of_personal_data`, `test_card_number_needs_luhn`, `test_input_policy`. [test_api.py]: `test_input_policy_and_redaction`. gitleaks in CI | Pass, 6 Dec. gitleaks scan of the whole history passed in [CI run 46302332706][CI] on this commit | pass |
 | **NFR6** Cost | AI spend at most US$200 for the semester; a per-purpose cap is never exceeded | [test_gateway.py]: `test_budget_cap_refuses_the_call_before_it_is_made`, `test_concurrent_reservations_never_overspend`. [test_api.py]: `test_budget_admission`, `test_rate_limit` | Tests pass, 6 Dec. Recorded spend of all 13 saved live runs: **US$17.15** (pipeline 12.07, judge 4.23, relevance labels 0.85). Not compared with the provider invoice | pass (on recorded spend) |
-| **NFR7** Arabic right-to-left layout once the web app exists | As in the proposal | none | The web app was not built | fail (not built) |
+| **NFR7** Arabic layout and accessibility of the web app | Proposal: "Once the web app exists: Arabic right-to-left layout and basic WCAG 2.1 AA accessibility (contrast, keyboard use)". Observable checks: (1) pages with Arabic content are marked and drawn right to left; (2) text contrast meets WCAG 2.1 level AA, which itself requires at least 4.5:1 for normal text (success criterion 1.4.3); (3) every function can be reached and used with the keyboard alone (success criterion 2.1.1). **The proposal sets no number of its own** beyond naming WCAG 2.1 AA, and architecture table A.4 does not restate NFR7. Related threshold: p95 page load under 2 s (NFR1: "the same target applies to web pages once they exist"; C1) | none (planned: U7, S1) | Not tested: the web app was not built, so the condition "once the web app exists" is not met. The existing HTML form and brief page are English, left to right, and were not checked against WCAG | fail (not built) |
 | **NFR8** Reproducibility | Clean checkout to running stack in under 30 minutes, checked by a classmate | [ops/verify_stack.py], saved. Section 6 of this file | Docker stack: image built in 38 s, ready 11 s after `up`, full check 51 s, saved ([compose_stack.json][R-compose], [verify_stack.json][R-verify]). 6 Dec, without Docker: a new virtual environment installed in 24 s (packages already in pip's cache) and all tests ran in 2 minutes, by the author's AI assistant. **Classmate trial: blank (not done)** | partial |
 | **NFR9** Retention | Full text removed after 30 days, AI traces after 90 days; a user's data is deleted on request | [test_ingest_cli.py]: `test_retention_purges_old_full_text_and_traces_but_keeps_excerpts`. [test_api.py]: `test_delete_user_data` | Pass, 6 Dec. Tested by moving dates in the database, not by waiting 30 days | pass |
 | **NFR10** Memory | Sum of container limits at most 6.2 GiB on the 8 GiB host | `docker stats`, saved. [perf/sample_resources.py] | Idle Docker stack: 770 MiB in total, saved ([compose_stack.json][R-compose]). Under the burst, 6 Dec, without containers: peak 2408 MiB summed over all processes ([resource_summary.json][V-res]). Container limits are not set in `compose.yaml` | partial |
@@ -118,7 +134,7 @@ test or script was run on 6 Dec and passed in that run ([tests_run_8110922.json]
 | **M2** Functional requirements | All must-have requirements (FR1 to FR11, FR13) implemented and demonstrated | The FR rows above | 12 of 12 implemented. 10 pass in full; FR3 and FR5 have a measured gap | partial |
 | **M3** Automated tests | 100% of critical and at least 95% of all tests pass; backend coverage at least 80% | [eval/test_record.py] | **205 of 205 pass**, 0 failed, 0 skipped; line coverage **93.5%**, 6 Dec ([tests_run_8110922.json][V-tests]) | pass |
 | **M4** Performance | p95 API response under 2 s with 50 users; p95 report time under 10 minutes | NFR1 and NFR2 rows | 11 ms; real-model reports 11.6 to 51.1 s. Both on one local machine | pass (local machine) |
-| **M5** AI quality | On the frozen final test set, used once: at least 90% of cited sentences fully supported, lower 95% bound at least 85%; 0 invented citations; human label agreement at least 85% | [eval/live_eval.py], [eval/freeze_sets.py]. Saved runs only | Release ai-1.0: **103 of 138 = 74.6%** (0.67 to 0.81), set run twice. Candidates: 100% of 16, 96.2% of 26, 95.3% of 107 on new requests but 89.7% of 58 on the validation set (Section 3.4). 0 invented citations in every run. **Human agreement: blank (not done)** | **fail** |
+| **M5** AI quality | On the frozen final test set, used once: at least 90% of cited sentences fully supported, lower 95% bound at least 85%; 0 invented citations; human label agreement at least 85% | [eval/live_eval.py], [eval/freeze_sets.py]. Saved runs only | Release ai-1.0: **103 of 138 = 74.6%** (0.67 to 0.81), set run twice. Candidates, delivered briefs only: 16 of 16, 25 of 26 = 96.2% and 65 of 68 = 95.6% on new requests, but 41 of 47 = 87.2% on the validation set. With briefs held for review also counted the last two are 102 of 107 = 95.3% and 52 of 58 = 89.7% (Section 3.4). 0 invented citations in every run. **Human agreement: blank (not done)** | **fail** |
 | **M6** Output validation and reliability rules | At least 95% of seeded wrong sentences caught, including 20 mistyped sentences; 100% of rule tests pass | FR7 and FR9 rows. [test_rules_a15.py]: `test_mistyped_sentences_are_checked_like_facts` | 98.3% with the real model, saved; rules 20 of 20. The rules alone decide 19 of the 20 mistyped sentences correctly; the 20th needs the model check and was not run separately | pass |
 | **M7** Security and privacy | No critical or high scan findings; no secrets in Git; input-policy and redaction tests pass | `make security`. CI: gitleaks, Trivy, CodeQL. Tests in NFR4 and NFR5 rows | bandit 0 findings, pip-audit 0 known vulnerabilities in 79 packages, 6 Dec ([security_bandit.json][V-bandit], [security_pip_audit.json][V-audit]). Trivy, CodeQL and gitleaks green in [CI][CI] on this commit | pass |
 | **M8** Deployment and reproducibility | Docker Compose running in the cloud; a classmate sets up in under 30 minutes; one restore drill passed | NFR8 and NFR12 rows | Restore drill passed and the stack runs locally. **No cloud host. Classmate trial blank** | partial |
@@ -298,12 +314,12 @@ ai-1.2 are intermediate steps.
 
 | Metric | Definition | Threshold set before testing |
 |---|---|---|
-| Fully supported | Share of cited sentences in delivered briefs that the judge labels fully supported by the cited evidence | At least 90%, lower 95% bound at least 85% (M5) |
+| Fully supported | Share of cited sentences in **delivered** briefs that the judge labels fully supported by the cited evidence. A brief held for review is not delivered. The saved runs also scored the sentences of held briefs, so wherever a run held briefs Section 3.4 gives two counts: **delivered briefs only** (this definition) and **all scored briefs** (delivered and held for review) | At least 90%, lower 95% bound at least 85% (M5) |
 | Invented citation | A sentence cites a claim or passage that does not exist | 0 (M5) |
 | Seeded errors caught | Share of deliberately wrong sentences that the validator blocks | At least 95% (M6) |
 | Correct sentences wrongly blocked | Share of unchanged, correct sentences that the validator blocks | none set; reported |
 | Rule cases | Share of the 20 constructed cases with the expected label | 100% (M6) |
-| Relevant; useful per brief | Share of cited sentences that answer the question; supported and relevant sentences per requested brief, empty briefs counted | none set (added later, Section 1.1); reported |
+| Relevant; useful per requested brief | Share of cited sentences that answer the question; supported and relevant sentences per requested brief, empty briefs counted. In the delivered-only count a brief held for review adds no sentence, because the requester did not receive it | none set (added later, Section 1.1); reported |
 | Grouping precision and recall | Over all pairs of the 37 corpus items, against the true groups | none set (Section 1.1, row 7) |
 | Human label agreement | Agreement between two people scoring the same sentences | At least 85% (M5); **not measured** |
 
@@ -315,13 +331,26 @@ result file gives one. All quality labels come from the automated judge. No pers
 All rows are **saved** results of paid live runs on 29 November with real Claude models and live sources.
 They were not repeated on 6 Dec. Full tables, run by run: [docs/review_round_results.md].
 
-| Configuration and request set | Briefs | Cited sentences fully supported | Relevant | Useful per brief | Seeded errors caught | Correct sentences wrongly blocked | Raw file |
+| Configuration and request set | Briefs | Cited sentences fully supported | Relevant | Useful per requested brief | Seeded errors caught | Correct sentences wrongly blocked | Raw file |
 |---|---|---|---|---|---|---|---|
 | **Release ai-1.0**, final test, 10 requests (second run of this set), judge v1 | 10 delivered | **103 of 138 = 74.6%** (0.67 to 0.81) | 54 of 138 = 39.1% | 4.0 | 118 of 120 = 98.3% (0.941 to 0.995) | 7 of 27 | [live_eval.json][R-live], [seeded-only run][R-seeded] |
 | Candidate ai-1.1, held-out reserve, 6 requests, one run | 6 delivered, 3 empty | 16 of 16 (0.81 to 1.00) with judge v2; 11 of 16 with judge v1 | 10 of 16 = 62.5% | 1.67 | 140 of 140 | 3 of 24 | [live_eval_reserve.json][R-reserve] |
 | Candidate ai-1.2, first fresh set, 8 requests, one run | 8 delivered, 5 empty | 25 of 26 = 96.2% (0.75 to 1.00) | 26 of 26 | 3.12 | 160 of 160 | 2 of 28 | [live_eval_fresh.json][R-fresh] |
-| Candidate ai-1.3, second fresh set, 8 requests, one run | 6 delivered, 2 held for review, 1 empty | 102 of 107 = 95.3% (0.929 to 0.982) with judge v2; 81 of 107 = 75.7% with judge v1 | 103 of 107 | 12.25 | 61 of 61 | 3 of 12 | [live_eval_fresh2.json][R-fresh2] |
-| Candidate ai-1.3, validation set, 8 requests (release gate) | 5 delivered, 3 held for review | **52 of 58 = 89.7%** (0.806 to 1.00) with judge v2; 36 of 58 with judge v1 | 56 of 58 | 6.25 | 129 of 129 | 2 of 23 | [release_gate.json][R-gate13] |
+| Candidate ai-1.3, second fresh set, 8 requests, one run. **Delivered briefs only** (the M5 measure) | 6 delivered, 1 of them empty | **65 of 68 = 95.6%** (0.917 to 1.00) with judge v2; 53 of 68 = 77.9% with judge v1 | 66 of 68 | 7.88 (10.5 per delivered brief) | 61 of 61 | 3 of 12 | [delivered_only.json][V-deliv] |
+| The same run, **all scored briefs**: the 6 delivered and the 2 held for review | 6 delivered, 2 held for review, 1 empty | 102 of 107 = 95.3% (0.929 to 0.982) with judge v2; 81 of 107 = 75.7% with judge v1 | 103 of 107 | 12.25 | same run | same run | [live_eval_fresh2.json][R-fresh2] |
+| Candidate ai-1.3, validation set, 8 requests (release gate). **Delivered briefs only** (the M5 measure) | 5 delivered, 1 of them empty | **41 of 47 = 87.2%** (0.786 to 1.00) with judge v2; 28 of 47 = 59.6% with judge v1 | 45 of 47 | 4.88 (7.8 per delivered brief) | 129 of 129 | 2 of 23 | [delivered_only.json][V-deliv] |
+| The same run, **all scored briefs**: the 5 delivered and the 3 held for review | 5 delivered, 3 held for review, 1 empty | 52 of 58 = 89.7% (0.806 to 1.00) with judge v2; 36 of 58 with judge v1 | 56 of 58 | 6.25 | same run | same run | [release_gate.json][R-gate13] |
+
+**Two counts for the two ai-1.3 runs.** M5 and Section 3.3 define the support rate on delivered briefs. The
+scripts that ran the live evaluations and the release gate also scored the sentences of briefs that were held
+for review and never delivered, and their summaries give the rate over all scored briefs. On 6 Dec
+[eval/delivered_only.py] counted both populations again from the saved per-sentence judge labels, with no model
+call. It reproduces all 8 saved all-scored figures, and the delivered-only rows above come from it. In the
+first three rows of the table every brief was delivered, so the two counts are the same. The intervals in these
+four rows are bootstraps over whole requests; the Wilson intervals of the two delivered-only figures are
+0.878 to 0.985 (second fresh set) and 0.748 to 0.940 (validation set). Counting only delivered briefs moves the
+second fresh set up by about 0.3 points and the validation set down by about 2.4 points. It changes no
+verdict.
 
 Other AI results, **6 Dec** unless marked:
 
@@ -340,6 +369,14 @@ Other AI results, **6 Dec** unless marked:
 |---|---|---|---|---|
 | ai-1.1 | 10 of 12 | Paired quality change against the release with the same judge: −15.5 points (interval −34.6 to −4.9, limit −5). Replay rehearsal: 1 of 4 briefs held for review | not promoted | [release_gate.json (ai-1.1)][R-gate11] |
 | ai-1.3 | 9 of 13 | Support 0.897, below 0.90. Lower bound 0.806, below 0.85. Paired change −19.9 points (interval −36.4 to +8.8, 6 requests). 23% slower than the release (51.8 s against 42.1 s; limit 15%) | not promoted | [release_gate.json (ai-1.3)][R-gate13] |
+
+The gate's quality checks use the all-scored count. On delivered briefs only, ai-1.3 has 41 of 47 = 0.872
+with a lower bound of 0.786, so the same two support checks fail. For ai-1.1 the validation count moves from
+70 of 71 to 48 of 49 (7 of 8 briefs delivered), which still passes the support check; its two failed checks are
+the paired change and the replay rehearsal, not the support rate. The paired change counts every scored brief on both sides, and in the release's own
+validation run only 3 of 8 briefs were delivered. Only 1 request was delivered with scored sentences by both
+the release and each candidate, so no delivered-only paired figure can be given ([delivered_only.json][V-deliv]).
+Both decisions stay as they were.
 
 ### 3.5 Comparison with simple baselines
 
@@ -381,14 +418,17 @@ Real model, **saved** runs. Each saved file records whether the rules or the mod
 | Candidate ai-1.3, validation set | 113 of 129 = 87.6% | 1 of 23 | 129 of 129 = 100.0% | 2 of 23 |
 
 **(c) The whole pipeline against the published release as baseline.** A candidate is compared with release
-ai-1.0 on the same requests with the same judge (v1) inside the release gate.
+ai-1.0 on the same requests with the same judge (v1) inside the release gate. Support, report time and cost
+are compared on the same validation requests. **Relevance is not:** the release and the candidate were labelled
+for relevance on different request sets, so the relevance row reports two separate results and is not a
+comparison.
 
 | Measure | Baseline: release ai-1.0 | Candidate ai-1.3 | Reading |
 |---|---|---|---|
-| Fully supported, paired on 6 validation requests, judge v1 on both | reference | −19.9 points (interval −36.4 to +8.8) | Not better than the baseline by the old judge. The interval includes zero, so the fall is not certain either |
-| Relevant to the question | 39.1% (54 of 138, final test) | 96.6% (56 of 58, validation); 96.3% (103 of 107, fresh2) | Clearly better: the candidate leaves out sentences that do not answer the question |
-| p95 report time | 42.1 s | 51.8 s | 23% slower (more sources to read) |
-| Mean recorded cost per report | US$0.123 | US$0.102 | Lower |
+| Fully supported, paired on the 6 validation requests that have scored sentences on both sides, judge v1 on both, all scored briefs | reference | −19.9 points (interval −36.4 to +8.8) | Not better than the baseline by the old judge. The interval includes zero, so the fall is not certain either. Briefs held for review are counted on both sides (release: 5 of 8 held in that run; candidate: 3 of 8) |
+| Relevant to the question. **Different request sets: two separate results, not a comparison** | 54 of 138 = 39.1% on the final test set (10 requests, all delivered) | Delivered briefs only: 45 of 47 = 95.7% on the validation set and 66 of 68 = 97.1% on the second fresh set. All scored briefs: 56 of 58 = 96.6% and 103 of 107 = 96.3% | **No improvement is claimed.** The rates come from different requests, and the rate depends strongly on the requests: candidate ai-1.1 had 10 of 16 = 62.5% on the reserve set and 68 of 71 = 95.8% on the validation set. The release's sentences on the validation requests were never labelled for relevance, so a same-request comparison does not exist |
+| p95 report time, the same 8 validation requests | 42.1 s | 51.8 s | 23% slower (more sources to read) |
+| Mean recorded cost per report, the same 8 validation requests | US$0.123 | US$0.102 | Lower |
 | Correct sentences wrongly blocked, hand-written set | 1 of 10 | 5 of 10 | Worse |
 
 **What the baselines show.** (a) Hash equality and equal headlines find 1 and 2 of the 22 true
@@ -397,9 +437,11 @@ one language. (b) With no validator every seeded error reaches the reader, and a
 catches only 28% to 40%. The deterministic rules alone catch 63% to 92% and almost never block a correct
 sentence, but they are **below the 95% target in every set**. Adding the model check is what reaches the target
 (98% to 100%), and it is also where most wrongly blocked sentences come from (all 7 of 7 for the release). The
-model check is therefore necessary, and its side effect is the price. (c) Against the published release the
-candidate is clearly better on relevance and cost, not shown to be better on support, and slower, which is why
-the gate kept the release.
+model check is therefore necessary, and its side effect is the price. (c) On the same validation requests the
+candidate is not shown to be better than the published release on support, is slower, and costs less per
+report, which is why the gate kept the release. The candidate's relevance rates are high, but they were
+measured on other requests than the release's 39.1%, so this file does not claim that relevance improved. That
+claim needs both versions labelled on the same requests, which was not done.
 
 ### 3.6 How invalid or incorrect AI outputs are detected and handled
 
@@ -428,14 +470,20 @@ empty brief or a human review to an unsupported sentence. The cost is lost conte
 ### 3.7 What the AI results mean
 
 * **The release does not meet M5.** 74.6% is below 90% and the whole interval lies below the target.
-* **No candidate reliably meets M5.** The best single run (95.3%, lower bound 0.929) is above the target, but
-  the same candidate scored 89.7% (lower bound 0.806) on the validation set in the same hour, failed the
-  release gate, and the two judge versions differ by about 20 points on the same sentences. The honest summary
-  is "close to the target, not reliably above it".
+* **No candidate reliably meets M5.** On delivered briefs the best single run (65 of 68 = 95.6%, lower bound
+  0.917) is above the target, but the same candidate scored 41 of 47 = 87.2% (lower bound 0.786) on the
+  validation set in the same hour, failed the release gate, and the two judge versions differ by about 20
+  points on the same sentences. With briefs held for review also counted, the two figures are 95.3% (lower
+  bound 0.929) and 89.7% (lower bound 0.806), and the reading is the same. The honest summary is "close to the
+  target, not reliably above it".
 * **The checks do what they were built for.** No invented citation appeared in any live run, and seeded
   errors are caught at 98% or more with the real model.
-* **Usefulness is limited by sources, not by the checking.** 3 of 6 and 5 of 8 briefs were empty when the
-  feeds held nothing on the topic or GDELT refused the queries. Widening the sources cut this to 1 of 8.
+* **Usefulness is limited by sources, not by the checking.** 3 of 6 briefs (ai-1.1, reserve set) and 5 of 8
+  (ai-1.2, first fresh set) were empty when the feeds held nothing on the topic or GDELT refused the queries.
+  After the source list was widened for ai-1.3, 1 of 8 briefs was empty on the second fresh set, but those are
+  different requests, so that alone does not show an effect. The only same-request evidence is the validation
+  set: 3 of 8 briefs had no sentence with ai-1.1 and 1 of 8 with ai-1.3, one run each on live feeds a few hours
+  apart. This is an indication, not a controlled result.
 * **Everything rests on an automated judge.** Until two people score the prepared sheets, the support rates
   are a model's opinion of another model's work.
 
@@ -550,6 +598,12 @@ No penetration test and no dynamic scan (the proposal named OWASP ZAP) was run.
 9. **Not repeated on 6 Dec** (no Docker and no API key in that environment): the six container drills, the
    Docker stack check, the restore drill, Trivy, gitleaks and CodeQL (these three ran in CI on the same commit),
    and every live model run.
+10. **The saved run summaries count briefs that were held for review.** M5 is defined on delivered briefs.
+    The delivered-only figures were counted on 6 Dec from the saved judge labels ([eval/delivered_only.py]).
+    The scripts that ran the live evaluations and the release gate were not changed, so their saved files and
+    [docs/review_round_results.md] still show the all-scored figures.
+11. **Relevance was never compared on the same requests** for the release and a candidate, and a paired
+    comparison of support on delivered briefs only is not possible with the saved runs (Section 3.5 c).
 
 ### 5.5 Checks that need a person (not done; results left blank)
 
@@ -573,24 +627,26 @@ No penetration test and no dynamic scan (the proposal named OWASP ZAP) was run.
 | PostgreSQL with pgvector | 16.15 with pgvector 0.6.0, on `localhost:5432`, user, password and database all `masader` | `make services` starts `pgvector/pgvector:pg16` in Docker |
 | Redis | 7.0.15 on `localhost:6379` | `make services` starts `redis:7.4-alpine` |
 | Python packages | Direct dependencies are pinned in [requirements.txt] and [requirements-dev.txt]. Indirect dependencies are not pinned: 10 of the 150 installed packages were newer on 6 Dec than on 29 Nov, and the tests pass with both sets. The installed set is in [pip_freeze.txt][V-freeze] | A lock file would remove this drift; there is none |
-| Docker with Compose | only for step 7 | not available in the 6 Dec environment |
+| Docker with Compose | Needed for step 2 (`make services` starts the two containers), unless PostgreSQL 16 with pgvector and Redis 7 are already running locally as in the two rows above. Always needed for step 7 | Not available in the 6 Dec environment: step 2 used locally installed services (Section 6.4) and step 7 was not run |
 | Anthropic API key | only for step 8 | paid; a few US dollars per run |
 
 No API key, account or network access to a model is needed for steps 1 to 6: `MODEL_MODE=simulated` is the
-default. The machine and package versions of the 6 Dec run are in [environment.txt][V-env].
+default. Docker is needed for step 2, unless the two services already run locally, and for step 7. The machine and package versions of the 6 Dec run are in [environment.txt][V-env].
 
 ### 6.2 Commands
 
 ```bash
 # 1. Get the code and install (24 s on 6 Dec with a warm pip cache; a few minutes on a new machine)
 git clone https://github.com/maryamrra90-create/masader.git && cd masader
-# Use the branch that contains this file. The product code (masader/) is the same as in commit 8110922;
-# later commits add only this file, its raw results and four evaluation scripts.
+git checkout 0a2da3584318946ae095360f5ac3a3f1be3a6fd7
+# ^ The pinned validation checkout: it holds this file, the five evaluation scripts and the December raw results.
+#   Product commit: 8110922. `git diff 8110922 0a2da35 -- masader tests` prints nothing (same product code and tests).
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
 
 # 2. Start PostgreSQL and Redis, create the schema, load the synthetic corpus
-make services                   # needs Docker; or use a local PostgreSQL 16 + pgvector and Redis 7
+make services                   # NEEDS DOCKER: starts the PostgreSQL and Redis containers. Skip this line only if
+                                # PostgreSQL 16 with pgvector and Redis 7 already run locally (ports, account: 6.1)
 make migrate seed
 
 # 3. All tests with coverage (about 2 minutes) -> eval/results/tests_run_<commit>.json
@@ -599,6 +655,7 @@ make lint                       # expected: All checks passed!
 
 # 4. AI evaluations without a model (under 1 minute) -> eval/results/*.json
 cd eval && python quality.py && python seeded_errors.py && python baselines.py && cd ..
+python eval/delivered_only.py   # recount of Section 3.4 from saved judge labels -> eval/results/delivered_only.json
 
 # 5. Non-functional tests
 python perf/run_load.py         # 3 minutes  -> eval/results/load_nfr1.json   (p95 under 2000 ms)
@@ -638,8 +695,17 @@ installed from Ubuntu packages because Docker is not available there (`make serv
 the two local services). The tests, the quality scripts, the baselines and the security scans ran in a virtual
 environment created that day. The three performance scripts (22 minutes together) ran in the environment
 installed on 29 Nov from the same requirement files; the two package lists are saved side by side. Steps 7 and 8
-were not run; their results in this file are the saved ones. The four new evaluation scripts were added after
-commit `8110922`; nothing under `masader/` or `tests/` changed, which `git diff 8110922 -- masader tests` shows.
+were not run; their results in this file are the saved ones.
+
+**Product commit and validation checkout.** `8110922` is the product commit: the code under `masader/` and the
+tests under `tests/` that every result in this file was measured on. Five evaluation scripts were added after
+it ([eval/baselines.py], [perf/step_load.py], [perf/sample_resources.py], [eval/validation_check.py] and, for
+the recount of Section 3.4, [eval/delivered_only.py]), together with this file and the December raw results.
+The pinned validation checkout of Section 6.2 is commit `0a2da35`. It contains `VALIDATION.md`, the five evaluation
+scripts and the December raw results ([eval/results/validation_2026-12-06/][V]). Nothing under `masader/` or
+`tests/` differs from `8110922`, which `git diff 8110922 0a2da35 -- masader tests` shows by printing nothing. The
+only change made after `0a2da35` is that its hash was written into this section and the checker's result file was
+refreshed, because a commit cannot contain its own hash. Step 6 also checks the pinned commit.
 
 ---
 
@@ -673,6 +739,7 @@ commit `8110922`; nothing under `masader/` or `tests/` changed, which `git diff 
 [V-audit]: eval/results/validation_2026-12-06/security_pip_audit.json
 [V-env]: eval/results/validation_2026-12-06/environment.txt
 [V-freeze]: eval/results/validation_2026-12-06/pip_freeze.txt
+[V-deliv]: eval/results/validation_2026-12-06/delivered_only.json
 [R]: eval/results/
 [R-run1]: eval/results/live_test_run1/
 [R-live]: eval/results/live_eval.json
@@ -722,6 +789,9 @@ commit `8110922`; nothing under `masader/` or `tests/` changed, which `git diff 
 [eval/report_time.py]: eval/report_time.py
 [eval/drills.py]: eval/drills.py
 [eval/validation_check.py]: eval/validation_check.py
+[eval/delivered_only.py]: eval/delivered_only.py
+[masader/connectors/]: masader/connectors/
+[config/sources.yaml]: config/sources.yaml
 [perf/run_load.py]: perf/run_load.py
 [perf/step_load.py]: perf/step_load.py
 [perf/locustfile.py]: perf/locustfile.py
