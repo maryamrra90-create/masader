@@ -24,6 +24,7 @@ No model was called: `MODEL_MODE=simulated`.
 | `security_pip_audit.json` | `pip-audit -r requirements.txt -f json` | Known vulnerabilities in dependencies (none) |
 | `pip_freeze.txt`, `pip_freeze_29nov_environment.txt` | `pip freeze` | The installed packages of the two environments |
 | `environment.txt` | written by hand | Machine, versions, which environment ran which script, who ran it |
+| `delivered_only.json` | `python eval/delivered_only.py` | Support, relevance and useful sentences counted on delivered briefs only and on all scored briefs, from the saved judge labels of the eight candidate runs. Added later on 6 Dec for the correction of Section 3.4; it reads only saved files |
 | `numbers_check.json` | `python eval/validation_check.py` | Result of checking VALIDATION.md: links, frozen-set hashes, and each figure counted again from its raw file |
 
 Not in this folder, because they need Docker or a paid model key and were not repeated: the failure drills,

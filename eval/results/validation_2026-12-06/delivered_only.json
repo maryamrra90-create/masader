@@ -1,0 +1,854 @@
+{
+ "environment": {
+  "at": "2026-12-06T15:52:00+00:00",
+  "git_commit": "9e12fe1",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "simulated",
+  "embedder": "hashing"
+ },
+ "what": "support rate over delivered briefs only, next to the rate over every scored brief; counted from saved judge labels, no model call",
+ "definition": "the proposal (M5) defines the support rate on delivered reports; a brief held for review is not delivered",
+ "runs": {
+  "ai-1.1, development, run 46254996508": {
+   "run_file": "eval/results/ai-1.1_development/live_eval_development.json",
+   "judge_rows": "eval/results/ai-1.1_development/live_development/judge_rows.json",
+   "status_by_request": {
+    "EE08": "delivered",
+    "EE05": "delivered",
+    "SD04": "delivered",
+    "SD08": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 21,
+     "scored": 22,
+     "support_rate": 0.955,
+     "ci95_wilson": [
+      0.782,
+      0.992
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.8,
+      1.0
+     ],
+     "relevant": 22,
+     "relevance_judged": 22,
+     "useful_supported_and_relevant": 21,
+     "useful_per_brief": 5.25,
+     "useful_per_request": 5.25
+    },
+    "delivered_briefs_only": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 21,
+     "scored": 22,
+     "support_rate": 0.955,
+     "ci95_wilson": [
+      0.782,
+      0.992
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.8,
+      1.0
+     ],
+     "relevant": 22,
+     "relevance_judged": 22,
+     "useful_supported_and_relevant": 21,
+     "useful_per_brief": 5.25,
+     "useful_per_request": 5.25
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 14,
+     "scored": 22,
+     "support_rate": 0.636,
+     "ci95_wilson": [
+      0.43,
+      0.803
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.4,
+      0.818
+     ],
+     "relevant": 22,
+     "relevance_judged": 22,
+     "useful_supported_and_relevant": 14,
+     "useful_per_brief": 3.5,
+     "useful_per_request": 3.5
+    },
+    "delivered_briefs_only": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 14,
+     "scored": 22,
+     "support_rate": 0.636,
+     "ci95_wilson": [
+      0.43,
+      0.803
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.4,
+      0.818
+     ],
+     "relevant": 22,
+     "relevance_judged": 22,
+     "useful_supported_and_relevant": 14,
+     "useful_per_brief": 3.5,
+     "useful_per_request": 3.5
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.1, release gate, development": {
+   "run_file": "eval/results/ai-1.1_release_gate/live_eval_development.json",
+   "judge_rows": "eval/results/ai-1.1_release_gate/live_development/judge_rows.json",
+   "status_by_request": {
+    "EE08": "in_review",
+    "EE05": "delivered",
+    "SD04": "delivered",
+    "SD08": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 19,
+     "scored": 20,
+     "support_rate": 0.95,
+     "ci95_wilson": [
+      0.764,
+      0.991
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.833,
+      1.0
+     ],
+     "relevant": 18,
+     "relevance_judged": 20,
+     "useful_supported_and_relevant": 18,
+     "useful_per_brief": 4.5,
+     "useful_per_request": 4.5
+    },
+    "delivered_briefs_only": {
+     "briefs": 3,
+     "briefs_with_no_sentence": 1,
+     "supported": 13,
+     "scored": 14,
+     "support_rate": 0.929,
+     "ci95_wilson": [
+      0.685,
+      0.987
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.833,
+      1.0
+     ],
+     "relevant": 13,
+     "relevance_judged": 14,
+     "useful_supported_and_relevant": 13,
+     "useful_per_brief": 4.33,
+     "useful_per_request": 3.25
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 1,
+     "supported": 14,
+     "scored": 20,
+     "support_rate": 0.7,
+     "ci95_wilson": [
+      0.481,
+      0.855
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.5,
+      1.0
+     ],
+     "relevant": 18,
+     "relevance_judged": 20,
+     "useful_supported_and_relevant": 14,
+     "useful_per_brief": 3.5,
+     "useful_per_request": 3.5
+    },
+    "delivered_briefs_only": {
+     "briefs": 3,
+     "briefs_with_no_sentence": 1,
+     "supported": 11,
+     "scored": 14,
+     "support_rate": 0.786,
+     "ci95_wilson": [
+      0.524,
+      0.924
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.5,
+      1.0
+     ],
+     "relevant": 13,
+     "relevance_judged": 14,
+     "useful_supported_and_relevant": 11,
+     "useful_per_brief": 3.67,
+     "useful_per_request": 2.75
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.1, release gate, validation, run 46255925367": {
+   "run_file": "eval/results/ai-1.1_release_gate/live_eval_validation.json",
+   "judge_rows": "eval/results/ai-1.1_release_gate/live_validation/judge_rows.json",
+   "status_by_request": {
+    "EE14": "delivered",
+    "EE04": "delivered",
+    "EE01": "delivered",
+    "EE02": "in_review",
+    "SD14": "delivered",
+    "SD09": "delivered",
+    "SD10": "delivered",
+    "SD05": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 3,
+     "supported": 70,
+     "scored": 71,
+     "support_rate": 0.986,
+     "ci95_wilson": [
+      0.924,
+      0.998
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.935,
+      1.0
+     ],
+     "relevant": 68,
+     "relevance_judged": 71,
+     "useful_supported_and_relevant": 67,
+     "useful_per_brief": 8.38,
+     "useful_per_request": 8.38
+    },
+    "delivered_briefs_only": {
+     "briefs": 7,
+     "briefs_with_no_sentence": 3,
+     "supported": 48,
+     "scored": 49,
+     "support_rate": 0.98,
+     "ci95_wilson": [
+      0.893,
+      0.996
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.913,
+      1.0
+     ],
+     "relevant": 46,
+     "relevance_judged": 49,
+     "useful_supported_and_relevant": 45,
+     "useful_per_brief": 6.43,
+     "useful_per_request": 5.62
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 3,
+     "supported": 46,
+     "scored": 71,
+     "support_rate": 0.648,
+     "ci95_wilson": [
+      0.532,
+      0.749
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.435,
+      0.722
+     ],
+     "relevant": 68,
+     "relevance_judged": 71,
+     "useful_supported_and_relevant": 45,
+     "useful_per_brief": 5.62,
+     "useful_per_request": 5.62
+    },
+    "delivered_briefs_only": {
+     "briefs": 7,
+     "briefs_with_no_sentence": 3,
+     "supported": 30,
+     "scored": 49,
+     "support_rate": 0.612,
+     "ci95_wilson": [
+      0.472,
+      0.736
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.25,
+      0.72
+     ],
+     "relevant": 46,
+     "relevance_judged": 49,
+     "useful_supported_and_relevant": 29,
+     "useful_per_brief": 4.14,
+     "useful_per_request": 3.62
+    }
+   },
+   "paired_with_release_delivered_briefs_only": {
+    "baseline_run": "eval/results/live_validation_run1/live_eval_validation.json",
+    "baseline_statuses": {
+     "delivered": 3,
+     "in_review": 5
+    },
+    "requests_scored_on_both_sides": [
+     "EE01",
+     "EE02",
+     "EE04",
+     "SD09",
+     "SD10"
+    ],
+    "requests_delivered_and_scored_on_both_sides": [
+     "EE04"
+    ],
+    "counts_on_those_requests": {
+     "EE04": {
+      "release_supported_of_scored": [
+       3,
+       4
+      ],
+      "candidate_supported_of_scored": [
+       8,
+       13
+      ]
+     }
+    },
+    "note": "the release gate's paired change is computed over requests_scored_on_both_sides, held briefs included; with fewer than two requests delivered on both sides no paired interval can be given"
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.1, held-out reserve, run 46256994852": {
+   "run_file": "eval/results/live_eval_reserve.json",
+   "judge_rows": "eval/results/live_reserve/judge_rows.json",
+   "status_by_request": {
+    "EE07": "delivered",
+    "EE03": "delivered",
+    "EE13": "delivered",
+    "SD01": "delivered",
+    "SD07": "delivered",
+    "SD02": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 3,
+     "supported": 16,
+     "scored": 16,
+     "support_rate": 1.0,
+     "ci95_wilson": [
+      0.806,
+      1.0
+     ],
+     "ci95_bootstrap_over_requests": [
+      1.0,
+      1.0
+     ],
+     "relevant": 10,
+     "relevance_judged": 16,
+     "useful_supported_and_relevant": 10,
+     "useful_per_brief": 1.67,
+     "useful_per_request": 1.67
+    },
+    "delivered_briefs_only": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 3,
+     "supported": 16,
+     "scored": 16,
+     "support_rate": 1.0,
+     "ci95_wilson": [
+      0.806,
+      1.0
+     ],
+     "ci95_bootstrap_over_requests": [
+      1.0,
+      1.0
+     ],
+     "relevant": 10,
+     "relevance_judged": 16,
+     "useful_supported_and_relevant": 10,
+     "useful_per_brief": 1.67,
+     "useful_per_request": 1.67
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 3,
+     "supported": 11,
+     "scored": 16,
+     "support_rate": 0.688,
+     "ci95_wilson": [
+      0.444,
+      0.858
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.6,
+      1.0
+     ],
+     "relevant": 10,
+     "relevance_judged": 16,
+     "useful_supported_and_relevant": 6,
+     "useful_per_brief": 1.0,
+     "useful_per_request": 1.0
+    },
+    "delivered_briefs_only": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 3,
+     "supported": 11,
+     "scored": 16,
+     "support_rate": 0.688,
+     "ci95_wilson": [
+      0.444,
+      0.858
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.6,
+      1.0
+     ],
+     "relevant": 10,
+     "relevance_judged": 16,
+     "useful_supported_and_relevant": 6,
+     "useful_per_brief": 1.0,
+     "useful_per_request": 1.0
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.2, first fresh set, run 46273754587": {
+   "run_file": "eval/results/ai-1.2_fresh/live_eval_fresh.json",
+   "judge_rows": "eval/results/ai-1.2_fresh/live_fresh/judge_rows.json",
+   "status_by_request": {
+    "FE02": "delivered",
+    "FE03": "delivered",
+    "FE01": "delivered",
+    "FE04": "delivered",
+    "FS02": "delivered",
+    "FS04": "delivered",
+    "FS01": "delivered",
+    "FS03": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 5,
+     "supported": 25,
+     "scored": 26,
+     "support_rate": 0.962,
+     "ci95_wilson": [
+      0.811,
+      0.993
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.75,
+      1.0
+     ],
+     "relevant": 26,
+     "relevance_judged": 26,
+     "useful_supported_and_relevant": 25,
+     "useful_per_brief": 3.12,
+     "useful_per_request": 3.12
+    },
+    "delivered_briefs_only": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 5,
+     "supported": 25,
+     "scored": 26,
+     "support_rate": 0.962,
+     "ci95_wilson": [
+      0.811,
+      0.993
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.75,
+      1.0
+     ],
+     "relevant": 26,
+     "relevance_judged": 26,
+     "useful_supported_and_relevant": 25,
+     "useful_per_brief": 3.12,
+     "useful_per_request": 3.12
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 5,
+     "supported": 25,
+     "scored": 26,
+     "support_rate": 0.962,
+     "ci95_wilson": [
+      0.811,
+      0.993
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.947,
+      1.0
+     ],
+     "relevant": 26,
+     "relevance_judged": 26,
+     "useful_supported_and_relevant": 25,
+     "useful_per_brief": 3.12,
+     "useful_per_request": 3.12
+    },
+    "delivered_briefs_only": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 5,
+     "supported": 25,
+     "scored": 26,
+     "support_rate": 0.962,
+     "ci95_wilson": [
+      0.811,
+      0.993
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.947,
+      1.0
+     ],
+     "relevant": 26,
+     "relevance_judged": 26,
+     "useful_supported_and_relevant": 25,
+     "useful_per_brief": 3.12,
+     "useful_per_request": 3.12
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.3, second fresh set, run 46283886217": {
+   "run_file": "eval/results/ai-1.3_fresh2/live_eval_fresh2.json",
+   "judge_rows": "eval/results/ai-1.3_fresh2/live_fresh2/judge_rows.json",
+   "status_by_request": {
+    "GE02": "delivered",
+    "GE01": "in_review",
+    "GE03": "delivered",
+    "GE04": "in_review",
+    "GS03": "delivered",
+    "GS04": "delivered",
+    "GS02": "delivered",
+    "GS01": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 1,
+     "supported": 102,
+     "scored": 107,
+     "support_rate": 0.953,
+     "ci95_wilson": [
+      0.895,
+      0.98
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.929,
+      0.982
+     ],
+     "relevant": 103,
+     "relevance_judged": 107,
+     "useful_supported_and_relevant": 98,
+     "useful_per_brief": 12.25,
+     "useful_per_request": 12.25
+    },
+    "delivered_briefs_only": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 1,
+     "supported": 65,
+     "scored": 68,
+     "support_rate": 0.956,
+     "ci95_wilson": [
+      0.878,
+      0.985
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.917,
+      1.0
+     ],
+     "relevant": 66,
+     "relevance_judged": 68,
+     "useful_supported_and_relevant": 63,
+     "useful_per_brief": 10.5,
+     "useful_per_request": 7.88
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 1,
+     "supported": 81,
+     "scored": 107,
+     "support_rate": 0.757,
+     "ci95_wilson": [
+      0.668,
+      0.828
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.629,
+      0.863
+     ],
+     "relevant": 103,
+     "relevance_judged": 107,
+     "useful_supported_and_relevant": 77,
+     "useful_per_brief": 9.62,
+     "useful_per_request": 9.62
+    },
+    "delivered_briefs_only": {
+     "briefs": 6,
+     "briefs_with_no_sentence": 1,
+     "supported": 53,
+     "scored": 68,
+     "support_rate": 0.779,
+     "ci95_wilson": [
+      0.667,
+      0.862
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.627,
+      0.882
+     ],
+     "relevant": 66,
+     "relevance_judged": 68,
+     "useful_supported_and_relevant": 51,
+     "useful_per_brief": 8.5,
+     "useful_per_request": 6.38
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.3, release gate, development": {
+   "run_file": "eval/results/ai-1.3_release_gate/live_eval_development.json",
+   "judge_rows": "eval/results/ai-1.3_release_gate/live_development/judge_rows.json",
+   "status_by_request": {
+    "EE08": "delivered",
+    "EE05": "delivered",
+    "SD04": "delivered",
+    "SD08": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 0,
+     "supported": 36,
+     "scored": 39,
+     "support_rate": 0.923,
+     "ci95_wilson": [
+      0.797,
+      0.973
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.833,
+      1.0
+     ],
+     "relevant": 39,
+     "relevance_judged": 39,
+     "useful_supported_and_relevant": 36,
+     "useful_per_brief": 9.0,
+     "useful_per_request": 9.0
+    },
+    "delivered_briefs_only": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 0,
+     "supported": 36,
+     "scored": 39,
+     "support_rate": 0.923,
+     "ci95_wilson": [
+      0.797,
+      0.973
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.833,
+      1.0
+     ],
+     "relevant": 39,
+     "relevance_judged": 39,
+     "useful_supported_and_relevant": 36,
+     "useful_per_brief": 9.0,
+     "useful_per_request": 9.0
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 0,
+     "supported": 30,
+     "scored": 39,
+     "support_rate": 0.769,
+     "ci95_wilson": [
+      0.617,
+      0.874
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.6,
+      0.861
+     ],
+     "relevant": 39,
+     "relevance_judged": 39,
+     "useful_supported_and_relevant": 30,
+     "useful_per_brief": 7.5,
+     "useful_per_request": 7.5
+    },
+    "delivered_briefs_only": {
+     "briefs": 4,
+     "briefs_with_no_sentence": 0,
+     "supported": 30,
+     "scored": 39,
+     "support_rate": 0.769,
+     "ci95_wilson": [
+      0.617,
+      0.874
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.6,
+      0.861
+     ],
+     "relevant": 39,
+     "relevance_judged": 39,
+     "useful_supported_and_relevant": 30,
+     "useful_per_brief": 7.5,
+     "useful_per_request": 7.5
+    }
+   },
+   "matches_saved_figure": true
+  },
+  "ai-1.3, release gate, validation, run 46286401046": {
+   "run_file": "eval/results/ai-1.3_release_gate/live_eval_validation.json",
+   "judge_rows": "eval/results/ai-1.3_release_gate/live_validation/judge_rows.json",
+   "status_by_request": {
+    "EE14": "delivered",
+    "EE04": "in_review",
+    "EE01": "delivered",
+    "EE02": "delivered",
+    "SD14": "delivered",
+    "SD09": "in_review",
+    "SD10": "in_review",
+    "SD05": "delivered"
+   },
+   "judge_v2": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 1,
+     "supported": 52,
+     "scored": 58,
+     "support_rate": 0.897,
+     "ci95_wilson": [
+      0.792,
+      0.952
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.806,
+      1.0
+     ],
+     "relevant": 56,
+     "relevance_judged": 58,
+     "useful_supported_and_relevant": 50,
+     "useful_per_brief": 6.25,
+     "useful_per_request": 6.25
+    },
+    "delivered_briefs_only": {
+     "briefs": 5,
+     "briefs_with_no_sentence": 1,
+     "supported": 41,
+     "scored": 47,
+     "support_rate": 0.872,
+     "ci95_wilson": [
+      0.748,
+      0.94
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.786,
+      1.0
+     ],
+     "relevant": 45,
+     "relevance_judged": 47,
+     "useful_supported_and_relevant": 39,
+     "useful_per_brief": 7.8,
+     "useful_per_request": 4.88
+    }
+   },
+   "judge_v1": {
+    "all_scored_briefs": {
+     "briefs": 8,
+     "briefs_with_no_sentence": 1,
+     "supported": 36,
+     "scored": 58,
+     "support_rate": 0.621,
+     "ci95_wilson": [
+      0.492,
+      0.734
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.424,
+      0.906
+     ],
+     "relevant": 56,
+     "relevance_judged": 58,
+     "useful_supported_and_relevant": 34,
+     "useful_per_brief": 4.25,
+     "useful_per_request": 4.25
+    },
+    "delivered_briefs_only": {
+     "briefs": 5,
+     "briefs_with_no_sentence": 1,
+     "supported": 28,
+     "scored": 47,
+     "support_rate": 0.596,
+     "ci95_wilson": [
+      0.453,
+      0.724
+     ],
+     "ci95_bootstrap_over_requests": [
+      0.393,
+      1.0
+     ],
+     "relevant": 45,
+     "relevance_judged": 47,
+     "useful_supported_and_relevant": 26,
+     "useful_per_brief": 5.2,
+     "useful_per_request": 3.25
+    }
+   },
+   "paired_with_release_delivered_briefs_only": {
+    "baseline_run": "eval/results/live_validation_run1/live_eval_validation.json",
+    "baseline_statuses": {
+     "delivered": 3,
+     "in_review": 5
+    },
+    "requests_scored_on_both_sides": [
+     "EE01",
+     "EE02",
+     "EE04",
+     "SD05",
+     "SD09",
+     "SD10"
+    ],
+    "requests_delivered_and_scored_on_both_sides": [
+     "SD05"
+    ],
+    "counts_on_those_requests": {
+     "SD05": {
+      "release_supported_of_scored": [
+       5,
+       6
+      ],
+      "candidate_supported_of_scored": [
+       2,
+       2
+      ]
+     }
+    },
+    "note": "the release gate's paired change is computed over requests_scored_on_both_sides, held briefs included; with fewer than two requests delivered on both sides no paired interval can be given"
+   },
+   "matches_saved_figure": true
+  }
+ }
+}

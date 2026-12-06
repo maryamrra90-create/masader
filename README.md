@@ -221,7 +221,9 @@ promoted either (section 10 of the results page). The five empty briefs were tra
 refused by GDELT, none was emptied by the validator. The current configuration, ai-1.3, adds 16 checked RSS feeds
 for that reason. It was run once on eight further new requests (run 46283886217): 7 of 8 requests got at least one
 supported, relevant sentence, 102 of 107 cited sentences were fully supported (interval 0.93 to 0.98), 103 of 107
-were relevant, 2 briefs were held for review and 1 was empty. These are the automated judge's labels on one run;
+were relevant, 2 briefs were held for review and 1 was empty. Those counts include the 2 held briefs; on the 6
+delivered briefs alone, which is how the target is defined, support is 65 of 68 (and 41 of 47 on the validation
+set; [VALIDATION.md](VALIDATION.md), Section 3.4). These are the automated judge's labels on one run;
 The release gate was then run for ai-1.3 (run 46286401046) and **did not pass: 9 of 13 checks** (support
 52 of 58 = 89.7% on the validation set with a lower bound of 0.81, a paired fall against ai-1.0, and 23% slower
 reports). ai-1.3 is therefore **an unpromoted candidate** and the release remains ai-1.0 (sections 11 to 13). Recorded spend is token counts times list prices and has not been reconciled with the provider

@@ -236,3 +236,10 @@ were delivered and answered (36 of 39 sentences supported). Recorded spend for t
 
 Read together with section 12: the second fresh set gave 95.3% support, the validation set 89.7%. The honest
 summary is "close to the target, not reliably above it", measured by an automated judge on small sets.
+
+**Note added on 6 December 2026.** The support figures in sections 12 and 13 count every scored brief, including
+the briefs that were held for review and not delivered. The proposal defines the rate on delivered briefs.
+Counted on delivered briefs only from the same saved labels (`eval/delivered_only.py`), the second fresh set
+gives 65 of 68 = 95.6% (in place of 102 of 107 = 95.3%) and the validation set 41 of 47 = 87.2% (in place of
+52 of 58 = 89.7%). The reading and the gate decision do not change. Both counts are in
+[`VALIDATION.md`](https://github.com/maryamrra90-create/masader/blob/main/VALIDATION.md), Section 3.4.

@@ -6,7 +6,10 @@
 3. Each figure below is counted again from its raw result file, written the way VALIDATION.md prints it,
    and looked for in VALIDATION.md. A figure that cannot be found is reported as a mismatch.
 
-Nothing is run and no model is called: the script only reads files.
+4. When section 6.2 names a pinned checkout, that commit exists, contains this file, the evaluation scripts
+   and the December raw results, and its masader/ and tests/ folders are identical to commit 8110922.
+
+No test and no model is run: the script only reads files and asks git about the pinned commit.
 Run: python eval/validation_check.py          Exit code 0 and "all checks passed" when everything matches.
 Writes eval/results/validation_2026-12-06/numbers_check.json.
 """
@@ -17,6 +20,7 @@ import hashlib
 import json
 import re
 import statistics
+import subprocess
 import sys
 from pathlib import Path
 
@@ -236,6 +240,43 @@ def figures() -> list[tuple[str, str]]:
     pc = g11["measured"]["paired_change_vs_current"]
     f.append(("ai-1.1 gate, paired change", f"−{abs(pc['delta']) * 100:.1f} points (interval −{abs(pc['ci95'][0]) * 100:.1f} to −{abs(pc['ci95'][1]) * 100:.1f}"))
 
+    # delivered briefs only, next to all scored briefs (eval/delivered_only.py)
+    do = load(V / "delivered_only.json")["runs"]
+    f.append(("delivered-only recount reproduces the saved figures",
+              f"reproduces all {sum(r['matches_saved_figure'] for r in do.values())} saved all-scored figures"))
+    fr, gt, g1 = (next(v for k, v in do.items() if k.startswith(p)) for p in
+                  ("ai-1.3, second fresh set", "ai-1.3, release gate, validation", "ai-1.1, release gate, validation"))
+    for name, run in (("fresh2", fr), ("gate", gt)):
+        d, a, d1 = run["judge_v2"]["delivered_briefs_only"], run["judge_v2"]["all_scored_briefs"], run["judge_v1"]["delivered_briefs_only"]
+        ci, w = d["ci95_bootstrap_over_requests"], d["ci95_wilson"]
+        f.append((f"ai-1.3 {name}, delivered only, supported",
+                  f"{d['supported']} of {d['scored']} = {pct(d['supported'], d['scored'])} ({ci[0]} to {ci[1]:.2f}) with judge v2; "
+                  f"{d1['supported']} of {d1['scored']} = {pct(d1['supported'], d1['scored'])} with judge v1"))
+        f.append((f"ai-1.3 {name}, delivered only, Wilson interval", f"{w[0]:.3f} to {w[1]:.3f}"))
+        f.append((f"ai-1.3 {name}, delivered only, relevant and useful",
+                  f"{d['relevant']} of {d['relevance_judged']} | {d['useful_per_request']} ({d['useful_per_brief']} per delivered brief) |"))
+        f.append((f"ai-1.3 {name}, delivered only, briefs", f"{d['briefs']} delivered, {d['briefs_with_no_sentence']} of them empty"))
+        f.append((f"ai-1.3 {name}, delivered only, relevance rate", f"{d['relevant']} of {d['relevance_judged']} = {pct(d['relevant'], d['relevance_judged'])}"))
+        f.append((f"ai-1.3 {name}, all scored, relevance rate", f"{a['relevant']} of {a['relevance_judged']} = {pct(a['relevant'], a['relevance_judged'])}"))
+        f.append((f"ai-1.3 {name}, all scored, briefs", f"the {d['briefs']} delivered and the {a['briefs'] - d['briefs']} held for review"))
+        f.append((f"ai-1.3 {name}, section 1.1 row 10", f"{d['supported']} of {d['scored']} = {pct(d['supported'], d['scored'])} delivered only, "
+                                                        f"{a['supported']} of {a['scored']} = {pct(a['supported'], a['scored'])} all scored"))
+    dg = gt["judge_v2"]["delivered_briefs_only"]
+    f.append(("ai-1.3 gate, delivered only, against the gate limits",
+              f"{dg['supported']} of {dg['scored']} = {dg['support_rate']} with a lower bound of {dg['ci95_bootstrap_over_requests'][0]}"))
+    a1, d1 = g1["judge_v2"]["all_scored_briefs"], g1["judge_v2"]["delivered_briefs_only"]
+    f.append(("ai-1.1 gate, both counts", f"{a1['supported']} of {a1['scored']} to {d1['supported']} of {d1['scored']} ({d1['briefs']} of {a1['briefs']} briefs delivered)"))
+    f.append(("ai-1.1 validation, relevance", f"{a1['relevant']} of {a1['relevance_judged']} = {pct(a1['relevant'], a1['relevance_judged'])}"))
+    f.append(("empty briefs on the validation set", f"{a1['briefs_with_no_sentence']} of {a1['briefs']} briefs had no sentence with ai-1.1 and "
+                                                    f"{gt['judge_v2']['all_scored_briefs']['briefs_with_no_sentence']} of {a1['briefs']} with ai-1.3"))
+    pr = gt["paired_with_release_delivered_briefs_only"]
+    held, n = pr["baseline_statuses"]["in_review"], sum(pr["baseline_statuses"].values())
+    f.append(("release validation run, held briefs", f"release: {held} of {n} held in that run"))
+    f.append(("release validation run, delivered briefs", f"only {n - held} of {n} briefs were delivered"))
+    both = {len(r["paired_with_release_delivered_briefs_only"]["requests_delivered_and_scored_on_both_sides"]) for r in (gt, g1)}
+    f.append(("requests delivered on both sides", f"Only {max(both)} request was delivered with scored sentences by both" if both == {1} else "MISMATCH"))
+    f.append(("paired change, requests", f"paired on the {len(pr['requests_scored_on_both_sides'])} validation requests that have scored sentences on both sides"))
+
     emb = live["embeddings"]["multilingual_minilm"]["all_pairs"]
     f.append(("MiniLM embedder", f"Precision {emb['precision']}, recall {emb['recall']}"))
 
@@ -265,8 +306,36 @@ def figures() -> list[tuple[str, str]]:
     return f
 
 
+PINNED_NEEDS = ("VALIDATION.md", "eval/baselines.py", "perf/step_load.py", "perf/sample_resources.py", "eval/validation_check.py",
+                "eval/delivered_only.py", "eval/results/validation_2026-12-06/README.md",
+                "eval/results/validation_2026-12-06/tests_run_8110922.json", "eval/results/validation_2026-12-06/delivered_only.json")
+
+
+def pinned_checkout() -> list[dict]:
+    """The commit named by `git checkout <hash>` in section 6.2 exists, holds the evidence, and has the product code of 8110922."""
+    m = re.search(r"^git checkout ([0-9a-f]{40})\b", DOC, flags=re.M)
+    if not m:       # inside the pinned commit itself: its hash is written by the commit that follows it
+        print("no pinned checkout named in this copy of VALIDATION.md (this is the pinned commit itself, or an older copy)")
+        return []
+
+    def git(*args: str) -> int | None:
+        try:
+            return subprocess.run(["git", *args], cwd=ROOT, capture_output=True).returncode
+        except OSError:
+            return None
+    h = m.group(1)
+    if git("rev-parse", "--git-dir") != 0:
+        print("not a git checkout: the pinned commit was not checked")
+        return []
+    out = [{"check": f"pinned checkout {h[:7]} exists in this repository", "ok": git("cat-file", "-e", f"{h}^{{commit}}") == 0}]
+    out += [{"check": f"pinned checkout {h[:7]} contains {path}", "ok": git("cat-file", "-e", f"{h}:{path}") == 0} for path in PINNED_NEEDS]
+    out.append({"check": f"masader/ and tests/ are identical in 8110922 and {h[:7]}", "ok": git("diff", "--quiet", "8110922", h, "--", "masader", "tests") == 0})
+    out.append({"check": f"the short hash {h[:7]} is the one named in section 6.4", "ok": DOC.count(f"`{h[:7]}`") >= 2})
+    return out
+
+
 def main() -> int:
-    rows = links() + frozen_sets()
+    rows = links() + frozen_sets() + pinned_checkout()
     for what, text in figures():
         rows.append({"check": f"figure: {what}", "text": text, "ok": re.sub(r"\s+", " ", text) in FLAT})
     bad = [r for r in rows if not r["ok"]]
