@@ -1,0 +1,21 @@
+Validation re-run of 6 December 2026
+Commit validated: 8110922 (main)
+Started 2026-12-06T14:00Z, finished 2026-12-06T14:33Z (UTC)
+
+Machine: Linux x86_64 container, kernel 6.18.44-fc-v1252, Ubuntu 24.04, 4 CPUs, 15 GiB memory
+Python: 3.13.18
+PostgreSQL: 16.15 (Ubuntu package) with pgvector 0.6.0 (package postgresql-16-pgvector), localhost:5432
+Redis: 7.0.15 (Ubuntu package), localhost:6379
+Docker: not available in this environment
+Model mode: simulated (no API key present, no model call made)
+Embedder: hashing
+
+Virtual environments
+  A. created on 6 Dec from requirements.txt and requirements-dev.txt (install 24 s, pip cache warm): pip_freeze.txt
+     used for: eval/test_record.py, make lint, eval/quality.py, eval/seeded_errors.py, eval/baselines.py, bandit, pip-audit
+  B. created on 29 Nov from the same two files: pip_freeze_29nov_environment.txt
+     used for: perf/run_load.py, eval/report_time.py, perf/step_load.py
+  The two differ in 10 indirect packages that the requirement files do not pin (botocore, filelock, httpcore2,
+  httpx2, idna, python-discovery, python-engineio, python-socketio, virtualenv, wcwidth).
+
+Who ran it: the author's AI assistant (Claude), not a second person.

@@ -1,0 +1,34 @@
+{
+ "what": "peak resident memory (MiB, summed over processes, shared pages counted once per process) and CPU cores used, sampled every 5 s; load generator excluded",
+ "from": "2026-12-06T14:06:32Z",
+ "to": "2026-12-06T14:21:03Z",
+ "samples": 175,
+ "groups": {
+  "api": {
+   "processes": 4,
+   "peak_rss_mib": 219.4,
+   "peak_cpu_cores": 0.13
+  },
+  "postgresql": {
+   "processes": 51,
+   "peak_rss_mib": 1175.0,
+   "peak_cpu_cores": 0.06
+  },
+  "redis": {
+   "processes": 1,
+   "peak_rss_mib": 8.3,
+   "peak_cpu_cores": 0.01
+  },
+  "scheduler": {
+   "processes": 1,
+   "peak_rss_mib": 76.9,
+   "peak_cpu_cores": 0.0
+  },
+  "workers": {
+   "processes": 13,
+   "peak_rss_mib": 938.6,
+   "peak_cpu_cores": 0.33
+  }
+ },
+ "peak_total_rss_mib": 2407.8
+}

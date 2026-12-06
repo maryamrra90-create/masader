@@ -1,0 +1,364 @@
+{
+ "environment": {
+  "at": "2026-12-06T14:31:32+00:00",
+  "git_commit": "8110922",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "simulated",
+  "embedder": "hashing"
+ },
+ "what": "simple baselines for duplicate grouping and for the output validator; no model call",
+ "fixed_before_the_run": {
+  "word_overlap_tolerance": 0.3,
+  "note": "baselines and their settings are defined in eval/baselines.py and were not changed after the first run"
+ },
+ "duplicate_grouping": {
+  "items": 37,
+  "true_groups": 26,
+  "true_pairs": 22,
+  "no_grouping": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 22,
+   "precision": null,
+   "recall": 0.0
+  },
+  "exact_copy": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 21,
+   "precision": 1.0,
+   "recall": 0.045
+  },
+  "same_headline": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 20,
+   "precision": 1.0,
+   "recall": 0.091
+  },
+  "system_hashing_embedder": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.636
+  },
+  "system_by_language_pair": {
+   "same_language": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "cross_language": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.2
+   }
+  }
+ },
+ "validator_simulated_mode": {
+  "set_a_handwritten": {
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 20,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.161
+    ],
+    "correct_blocked": 0,
+    "correct_total": 10,
+    "false_block_rate": 0.0
+   },
+   "word_overlap": {
+    "seeded_caught": 8,
+    "seeded_total": 20,
+    "detection_rate": 0.4,
+    "detection_ci95_wilson": [
+     0.219,
+     0.613
+    ],
+    "correct_blocked": 3,
+    "correct_total": 10,
+    "false_block_rate": 0.3
+   },
+   "rules_only": {
+    "seeded_caught": 17,
+    "seeded_total": 20,
+    "detection_rate": 0.85,
+    "detection_ci95_wilson": [
+     0.64,
+     0.948
+    ],
+    "correct_blocked": 0,
+    "correct_total": 10,
+    "false_block_rate": 0.0
+   },
+   "system_rules_plus_lexical_check": {
+    "seeded_caught": 20,
+    "seeded_total": 20,
+    "detection_rate": 1.0,
+    "detection_ci95_wilson": [
+     0.839,
+     1.0
+    ],
+    "correct_blocked": 3,
+    "correct_total": 10,
+    "false_block_rate": 0.3
+   }
+  },
+  "set_b_generated": {
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 111,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.033
+    ],
+    "correct_blocked": 0,
+    "correct_total": 16,
+    "false_block_rate": 0.0
+   },
+   "word_overlap": {
+    "seeded_caught": 31,
+    "seeded_total": 111,
+    "detection_rate": 0.279,
+    "detection_ci95_wilson": [
+     0.204,
+     0.369
+    ],
+    "correct_blocked": 0,
+    "correct_total": 16,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 94,
+    "seeded_total": 111,
+    "detection_rate": 0.847,
+    "detection_ci95_wilson": [
+     0.768,
+     0.902
+    ],
+    "correct_blocked": 0,
+    "correct_total": 16,
+    "false_block_rate": 0.0
+   },
+   "system_rules_plus_lexical_check": {
+    "seeded_caught": 107,
+    "seeded_total": 111,
+    "detection_rate": 0.964,
+    "detection_ci95_wilson": [
+     0.911,
+     0.986
+    ],
+    "correct_blocked": 0,
+    "correct_total": 16,
+    "false_block_rate": 0.0
+   }
+  }
+ },
+ "validator_live_saved_runs": {
+  "ai-1.0, final test, seeded-only run 46239964442": {
+   "file": "eval/results/live_seeded_only/seeded_errors_live_seeded_only.json",
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 120,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.031
+    ],
+    "correct_blocked": 0,
+    "correct_total": 27,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 76,
+    "seeded_total": 120,
+    "detection_rate": 0.633,
+    "detection_ci95_wilson": [
+     0.544,
+     0.714
+    ],
+    "correct_blocked": 0,
+    "correct_total": 27,
+    "false_block_rate": 0.0
+   },
+   "system_rules_plus_claude_haiku": {
+    "seeded_caught": 118,
+    "seeded_total": 120,
+    "detection_rate": 0.983,
+    "detection_ci95_wilson": [
+     0.941,
+     0.995
+    ],
+    "correct_blocked": 7,
+    "correct_total": 27,
+    "false_block_rate": 0.259
+   }
+  },
+  "ai-1.1, held-out reserve, run 46256994852": {
+   "file": "eval/results/seeded_errors_live_reserve.json",
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 140,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.027
+    ],
+    "correct_blocked": 0,
+    "correct_total": 24,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 124,
+    "seeded_total": 140,
+    "detection_rate": 0.886,
+    "detection_ci95_wilson": [
+     0.822,
+     0.928
+    ],
+    "correct_blocked": 1,
+    "correct_total": 24,
+    "false_block_rate": 0.042
+   },
+   "system_rules_plus_claude_haiku": {
+    "seeded_caught": 140,
+    "seeded_total": 140,
+    "detection_rate": 1.0,
+    "detection_ci95_wilson": [
+     0.973,
+     1.0
+    ],
+    "correct_blocked": 3,
+    "correct_total": 24,
+    "false_block_rate": 0.125
+   }
+  },
+  "ai-1.2, first fresh set, run 46273754587": {
+   "file": "eval/results/ai-1.2_fresh/seeded_errors_live_fresh.json",
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 160,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.023
+    ],
+    "correct_blocked": 0,
+    "correct_total": 28,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 144,
+    "seeded_total": 160,
+    "detection_rate": 0.9,
+    "detection_ci95_wilson": [
+     0.844,
+     0.938
+    ],
+    "correct_blocked": 0,
+    "correct_total": 28,
+    "false_block_rate": 0.0
+   },
+   "system_rules_plus_claude_haiku": {
+    "seeded_caught": 160,
+    "seeded_total": 160,
+    "detection_rate": 1.0,
+    "detection_ci95_wilson": [
+     0.977,
+     1.0
+    ],
+    "correct_blocked": 2,
+    "correct_total": 28,
+    "false_block_rate": 0.071
+   }
+  },
+  "ai-1.3, second fresh set, run 46283886217": {
+   "file": "eval/results/ai-1.3_fresh2/seeded_errors_live_fresh2.json",
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 61,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.059
+    ],
+    "correct_blocked": 0,
+    "correct_total": 12,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 56,
+    "seeded_total": 61,
+    "detection_rate": 0.918,
+    "detection_ci95_wilson": [
+     0.822,
+     0.964
+    ],
+    "correct_blocked": 1,
+    "correct_total": 12,
+    "false_block_rate": 0.083
+   },
+   "system_rules_plus_claude_haiku": {
+    "seeded_caught": 61,
+    "seeded_total": 61,
+    "detection_rate": 1.0,
+    "detection_ci95_wilson": [
+     0.941,
+     1.0
+    ],
+    "correct_blocked": 3,
+    "correct_total": 12,
+    "false_block_rate": 0.25
+   }
+  },
+  "ai-1.3, release gate, validation set, run 46286401046": {
+   "file": "eval/results/ai-1.3_release_gate/seeded_errors_live_validation.json",
+   "accept_all": {
+    "seeded_caught": 0,
+    "seeded_total": 129,
+    "detection_rate": 0.0,
+    "detection_ci95_wilson": [
+     0.0,
+     0.029
+    ],
+    "correct_blocked": 0,
+    "correct_total": 23,
+    "false_block_rate": 0.0
+   },
+   "rules_only": {
+    "seeded_caught": 113,
+    "seeded_total": 129,
+    "detection_rate": 0.876,
+    "detection_ci95_wilson": [
+     0.808,
+     0.922
+    ],
+    "correct_blocked": 1,
+    "correct_total": 23,
+    "false_block_rate": 0.043
+   },
+   "system_rules_plus_claude_haiku": {
+    "seeded_caught": 129,
+    "seeded_total": 129,
+    "detection_rate": 1.0,
+    "detection_ci95_wilson": [
+     0.971,
+     1.0
+    ],
+    "correct_blocked": 2,
+    "correct_total": 23,
+    "false_block_rate": 0.087
+   }
+  }
+ }
+}

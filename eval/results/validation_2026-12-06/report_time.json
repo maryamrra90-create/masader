@@ -1,0 +1,283 @@
+{
+ "environment": {
+  "at": "2026-12-06T14:20:41+00:00",
+  "git_commit": "8110922",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "simulated",
+  "embedder": "hashing"
+ },
+ "what": "report time and admission under a burst of 10; model latency SIMULATED",
+ "target": "p95 < 600 s",
+ "runs": [
+  {
+   "sim_latency_scale": 0.0,
+   "requests": 10,
+   "wall_s": 61.5,
+   "status_counts": {
+    "delivered": 10,
+    "in_review": 0,
+    "failed": 0
+   },
+   "refused_429_at_least_once": 4,
+   "total_s": {
+    "p50": 1.5,
+    "p95": 61.5,
+    "max": 61.5
+   },
+   "processing_s_from_db": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "stage_s_median": {
+    "extract": 0.22,
+    "render": 0.02,
+    "dedup": 0.01,
+    "label": 0.02,
+    "verify": 0.18,
+    "collect": 0.02,
+    "write": 0.05,
+    "validate": 0.05
+   },
+   "requests_detail": [
+    {
+     "i": 0,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.4,
+     "report_id": "rep_h29zsk9c2xgc",
+     "status": "delivered",
+     "total_s": 1.5
+    },
+    {
+     "i": 1,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.3,
+     "report_id": "rep_3c268a5mm8rp",
+     "status": "delivered",
+     "total_s": 1.3
+    },
+    {
+     "i": 2,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.2,
+     "report_id": "rep_kuz3hqvywquy",
+     "status": "delivered",
+     "total_s": 1.3
+    },
+    {
+     "i": 3,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.4,
+     "report_id": "rep_4mhnju2ggb3s",
+     "status": "delivered",
+     "total_s": 1.4
+    },
+    {
+     "i": 4,
+     "refusals": 1,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 60.4,
+     "report_id": "rep_shvr6frk63bw",
+     "status": "delivered",
+     "total_s": 61.5
+    },
+    {
+     "i": 5,
+     "refusals": 1,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 60.4,
+     "report_id": "rep_fc97rhaymath",
+     "status": "delivered",
+     "total_s": 61.4
+    },
+    {
+     "i": 6,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.4,
+     "report_id": "rep_izkgsddrwcu4",
+     "status": "delivered",
+     "total_s": 1.4
+    },
+    {
+     "i": 7,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 0.4,
+     "report_id": "rep_32pbnu3v9y4s",
+     "status": "delivered",
+     "total_s": 1.5
+    },
+    {
+     "i": 8,
+     "refusals": 1,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 60.4,
+     "report_id": "rep_wdpvc8kut6xd",
+     "status": "delivered",
+     "total_s": 61.5
+    },
+    {
+     "i": 9,
+     "refusals": 1,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 60.4,
+     "report_id": "rep_8t5wuedtpvip",
+     "status": "delivered",
+     "total_s": 61.5
+    }
+   ]
+  },
+  {
+   "sim_latency_scale": 60.0,
+   "requests": 10,
+   "wall_s": 745.2,
+   "status_counts": {
+    "delivered": 10,
+    "in_review": 0,
+    "failed": 0
+   },
+   "refused_429_at_least_once": 4,
+   "total_s": {
+    "p50": 374.35,
+    "p95": 745.2,
+    "max": 745.2
+   },
+   "processing_s_from_db": [
+    333,
+    342,
+    349,
+    350,
+    352,
+    352,
+    354,
+    360,
+    377,
+    381
+   ],
+   "stage_s_median": {
+    "extract": 101.87,
+    "verify": 104.26,
+    "render": 0.02,
+    "label": 0.01,
+    "write": 85.65,
+    "collect": 0.01,
+    "dedup": 0.0,
+    "validate": 64.3
+   },
+   "requests_detail": [
+    {
+     "i": 0,
+     "refusals": 6,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 366.9,
+     "report_id": "rep_ax3w55ayy6pn",
+     "status": "delivered",
+     "total_s": 717.7
+    },
+    {
+     "i": 1,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 5.7,
+     "report_id": "rep_f3z96gz9vsu3",
+     "status": "delivered",
+     "total_s": 387.8
+    },
+    {
+     "i": 2,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 5.6,
+     "report_id": "rep_svwq33tinuev",
+     "status": "delivered",
+     "total_s": 358.4
+    },
+    {
+     "i": 3,
+     "refusals": 6,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 366.8,
+     "report_id": "rep_gpi6uz8c6b9m",
+     "status": "delivered",
+     "total_s": 727.7
+    },
+    {
+     "i": 4,
+     "refusals": 6,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 367.3,
+     "report_id": "rep_mugrdjfg7sp7",
+     "status": "delivered",
+     "total_s": 745.2
+    },
+    {
+     "i": 5,
+     "refusals": 6,
+     "clarified": true,
+     "retry_after_s": 60,
+     "admitted_after_s": 367.0,
+     "report_id": "rep_zjeuhmc553xt",
+     "status": "delivered",
+     "total_s": 716.8
+    },
+    {
+     "i": 6,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 5.4,
+     "report_id": "rep_ptb2b4dkxjb5",
+     "status": "delivered",
+     "total_s": 339.1
+    },
+    {
+     "i": 7,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 5.8,
+     "report_id": "rep_eqcemqiths4r",
+     "status": "delivered",
+     "total_s": 348.6
+    },
+    {
+     "i": 8,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 6.3,
+     "report_id": "rep_5h8aj8bpiyq2",
+     "status": "delivered",
+     "total_s": 360.2
+    },
+    {
+     "i": 9,
+     "refusals": 0,
+     "clarified": true,
+     "admitted_after_s": 6.1,
+     "report_id": "rep_rrxcbe9s4tji",
+     "status": "delivered",
+     "total_s": 360.9
+    }
+   ]
+  }
+ ]
+}
