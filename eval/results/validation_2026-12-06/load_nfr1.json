@@ -1,0 +1,65 @@
+{
+ "environment": {
+  "at": "2026-12-06T14:06:57+00:00",
+  "git_commit": "8110922",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "simulated",
+  "embedder": "hashing"
+ },
+ "what": "NFR1 read load: 50 users, 3 minutes, API with 2 Uvicorn workers on the same host as Locust",
+ "target": "p95 < 2000 ms",
+ "users": 50,
+ "duration": "3m",
+ "report_ids": [
+  "rep_kpddpw7nynsc",
+  "rep_tcaej9zjd489",
+  "rep_j8z69ch556fk",
+  "rep_epe3t87v5vsw",
+  "rep_a2kf5idzes68"
+ ],
+ "by_endpoint": {
+  "/v1/me": {
+   "requests": 393,
+   "failures": 0,
+   "p50_ms": 5.0,
+   "p95_ms": 8.0,
+   "p99_ms": 27.0,
+   "rps": 2.2
+  },
+  "/v1/reports/{id}": {
+   "requests": 2022,
+   "failures": 0,
+   "p50_ms": 8.0,
+   "p95_ms": 11.0,
+   "p99_ms": 25.0,
+   "rps": 11.3
+  },
+  "/v1/reports/{id} (status poll)": {
+   "requests": 1234,
+   "failures": 0,
+   "p50_ms": 8.0,
+   "p95_ms": 12.0,
+   "p99_ms": 22.0,
+   "rps": 6.9
+  },
+  "/v1/reports/{id}.html": {
+   "requests": 790,
+   "failures": 0,
+   "p50_ms": 8.0,
+   "p95_ms": 12.0,
+   "p99_ms": 24.0,
+   "rps": 4.4
+  },
+  "Aggregated": {
+   "requests": 4439,
+   "failures": 0,
+   "p50_ms": 8.0,
+   "p95_ms": 11.0,
+   "p99_ms": 24.0,
+   "rps": 24.8
+  }
+ },
+ "met": true
+}

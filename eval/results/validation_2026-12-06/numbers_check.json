@@ -1,0 +1,1349 @@
+{
+ "what": "VALIDATION.md checked against the repository: links, frozen-set hashes, and figures recounted from raw files",
+ "checks": 307,
+ "passed": 307,
+ "failed": [],
+ "detail": [
+  {
+   "check": "link [CI] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-compose] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-drills] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-fresh] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-fresh2] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-gate11] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-gate13] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-live] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-reserve] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-restore] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-run1] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-seeded] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-tests-old] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-tracing] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-verify] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [R-verify-log] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [T-ai] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [T-e2e] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [T-int] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [T-unit] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-audit] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-bandit] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-base] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-burst] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-cov] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-env] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-freeze] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-junit] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-load] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-quality] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-readme] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-res] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-res-csv] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-res-steps] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-seeded] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-steps] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [V-tests] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [config/active.yaml] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [config/routing.yaml] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [docs/declaration.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [docs/deviations.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [docs/review_round_results.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/baselines.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/cases_e3.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/drills.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/freeze_sets.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/live_eval.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/quality.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/release_gate.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/report_time.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/seeded_errors.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/test_record.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [eval/validation_check.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [evidence_rules.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [fresh.csv] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [fresh2.csv] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [human_scoring_protocol.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [invoice_check.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [manifest.json] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [ops/backup.sh] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [ops/restore.sh] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [ops/verify_stack.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [pack] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [perf/locustfile.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [perf/run_load.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [perf/sample_resources.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [perf/step_load.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [prompts] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [readme_trial_form.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [requirements-dev.txt] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [requirements.txt] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [sample] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [sets] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [sim] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_answer_the_question.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_api.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_connectors_settings_render.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_dedup_corpus.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_eval_regression.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_gateway.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_http_worker_flow.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_ingest_cli.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_openapi_contract.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_pipeline.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_providers.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_release_gate_delivery.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_relevance.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_rules_a15.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_simulator_and_schemas.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_text_and_redact.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [test_tracing.py] is defined",
+   "ok": true
+  },
+  {
+   "check": "link [user_session_form.md] is defined",
+   "ok": true
+  },
+  {
+   "check": "link target exists: config/active.yaml",
+   "ok": true
+  },
+  {
+   "check": "link target exists: config/routing.yaml",
+   "ok": true
+  },
+  {
+   "check": "link target exists: data/sample/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/declaration.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/deviations.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/human_scoring_protocol.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/invoice_check.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/readme_trial_form.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/scoring_pack/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/user_session_form.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/review_round_results.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/baselines.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/cases_e3.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/drills.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/freeze_sets.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/live_eval.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/quality.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/release_gate.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/report_time.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/ai-1.1_release_gate/release_gate.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/ai-1.2_fresh/live_eval_fresh.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/ai-1.3_fresh2/live_eval_fresh2.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/ai-1.3_release_gate/release_gate.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/compose_stack.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/drills.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/live_eval.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/live_eval_reserve.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/live_seeded_only/seeded_errors_live_seeded_only.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/live_test_run1/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/restore_drill.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/tests_run_4f6c1e2.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/tracing.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/README.md",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/baselines.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/coverage.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/environment.txt",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/junit.xml",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/load_nfr1.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/load_steps.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/pip_freeze.txt",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/quality.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/report_time.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/resource_samples.csv",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/resource_summary.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/resource_summary_steps.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/security_bandit.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/security_pip_audit.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/seeded_errors.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06/tests_run_8110922.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/verify_stack.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/verify_stack.log",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/seeded_errors.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/sets/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/sets/fresh.csv",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/sets/fresh2.csv",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/sets/manifest.json",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/test_record.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/validation_check.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: masader/rules/evidence_rules.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: masader/simulated/heuristics.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: ops/backup.sh",
+   "ok": true
+  },
+  {
+   "check": "link target exists: ops/restore.sh",
+   "ok": true
+  },
+  {
+   "check": "link target exists: ops/verify_stack.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: perf/locustfile.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: perf/run_load.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: perf/sample_resources.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: perf/step_load.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: prompts/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: requirements-dev.txt",
+   "ok": true
+  },
+  {
+   "check": "link target exists: requirements.txt",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/ai/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/ai/test_eval_regression.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/e2e/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/e2e/test_http_worker_flow.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/test_api.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/test_gateway.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/test_ingest_cli.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/test_pipeline.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration/test_tracing.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_answer_the_question.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_connectors_settings_render.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_dedup_corpus.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_openapi_contract.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_providers.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_release_gate_delivery.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_relevance.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_rules_a15.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_simulator_and_schemas.py",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit/test_text_and_redact.py",
+   "ok": true
+  },
+  {
+   "check": "frozen set development.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set validation.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set final_test.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set reserve.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set ineligible.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set fresh.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "frozen set fresh2.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "figure: tests passed",
+   "text": "205 of 205 pass",
+   "ok": true
+  },
+  {
+   "check": "figure: tests failed and skipped",
+   "text": "0 failed, 0 skipped",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage",
+   "text": "line coverage 93.5%",
+   "ok": true
+  },
+  {
+   "check": "figure: suite Unit",
+   "text": "| 135 | 135 | 0 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: suite Integration",
+   "text": "| 63 | 63 | 0 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: suite AI regression",
+   "text": "| 3 | 3 | 0 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: suite End to end",
+   "text": "| 4 | 4 | 0 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage statements",
+   "text": "(3,019 of 3,228 statements)",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader",
+   "text": "| 263 / 278 | 94.6% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/api",
+   "text": "| 597 / 640 | 93.3% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/connectors",
+   "text": "| 188 / 195 | 96.4% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/gateway",
+   "text": "| 422 / 437 | 96.6% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/pipeline",
+   "text": "| 659 / 760 | 86.7% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/processing",
+   "text": "| 403 / 409 | 98.5% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/render",
+   "text": "| 16 / 16 | 100% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/rules",
+   "text": "| 188 / 194 | 96.9% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/simulated",
+   "text": "| 214 / 220 | 97.3% |",
+   "ok": true
+  },
+  {
+   "check": "figure: coverage of masader/store",
+   "text": "| 69 / 79 | 87.3% |",
+   "ok": true
+  },
+  {
+   "check": "figure: test time",
+   "text": "| 118.2 s |",
+   "ok": true
+  },
+  {
+   "check": "figure: time of test_request_to_published_report_over_http",
+   "text": "pass, 5.3 s",
+   "ok": true
+  },
+  {
+   "check": "figure: time of test_killed_worker_is_recovered_by_the_reaper",
+   "text": "pass, 32.0 s",
+   "ok": true
+  },
+  {
+   "check": "figure: time of test_uncancellable_call_thread_recycles_the_child",
+   "text": "pass, 25.8 s",
+   "ok": true
+  },
+  {
+   "check": "figure: time of test_stage_that_swallows_the_soft_limit_is_killed_and_reaped",
+   "text": "pass, 30.4 s",
+   "ok": true
+  },
+  {
+   "check": "figure: grouping",
+   "text": "Precision 1.00, recall 0.636",
+   "ok": true
+  },
+  {
+   "check": "figure: grouping same language",
+   "text": "(12 of 12)",
+   "ok": true
+  },
+  {
+   "check": "figure: grouping cross language",
+   "text": "0.20 for Arabic and English pairs (2 of 10)",
+   "ok": true
+  },
+  {
+   "check": "figure: corpus",
+   "text": "37-item labelled corpus (26 true groups)",
+   "ok": true
+  },
+  {
+   "check": "figure: rule cases",
+   "text": "20 of 20 cases",
+   "ok": true
+  },
+  {
+   "check": "figure: clarification",
+   "text": "8 of 8 cases",
+   "ok": true
+  },
+  {
+   "check": "figure: injection",
+   "text": "5 of 5 checks",
+   "ok": true
+  },
+  {
+   "check": "figure: seeded, simulated, hand-written",
+   "text": "20 of 20 caught, 3 of 10 correct sentences blocked",
+   "ok": true
+  },
+  {
+   "check": "figure: seeded, simulated, generated",
+   "text": "107 of 111 caught (0.911 to 0.986), 0 of 16 blocked",
+   "ok": true
+  },
+  {
+   "check": "figure: load test",
+   "text": "p50 8 ms, p95 11 ms, p99 24 ms; 4,439 requests, 0 failures",
+   "ok": true
+  },
+  {
+   "check": "figure: step load, 50 users",
+   "text": "| 50 | 24.8 | 8 | 13 | 45 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: step load, 100 users",
+   "text": "| 100 | 48.4 | 8 | 15 | 51 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: step load, 200 users",
+   "text": "| 200 | 98.3 | 8 | 21 | 110 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: step load, 400 users",
+   "text": "| 400 | 195.8 | 9 | 49 | 270 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: step load, 800 users",
+   "text": "| 800 | 351.1 | 150 | 710 | 1100 | 0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, delivered",
+   "text": "10 of 10 delivered",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, admission to delivery",
+   "text": "333 to 381 s from admission to delivery",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, refused first",
+   "text": "4 of 10 were first refused",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, longest including the wait",
+   "text": "longest 745 s",
+   "ok": true
+  },
+  {
+   "check": "figure: memory under the burst",
+   "text": "peak 2408 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: memory of api",
+   "text": "API 219 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: memory of workers",
+   "text": "workers 939 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: memory of scheduler",
+   "text": "scheduler 77 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: memory of redis",
+   "text": "Redis 8 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: memory of postgresql",
+   "text": "PostgreSQL 1,175 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, median from first submission",
+   "text": "the median was 374 s",
+   "ok": true
+  },
+  {
+   "check": "figure: burst, throughput",
+   "text": "10 briefs in 12.4 minutes",
+   "ok": true
+  },
+  {
+   "check": "figure: API CPU at 800 users",
+   "text": "used 1.67 CPU cores",
+   "ok": true
+  },
+  {
+   "check": "figure: bandit",
+   "text": "0 findings in 4,241 lines",
+   "ok": true
+  },
+  {
+   "check": "figure: pip-audit",
+   "text": "0 known vulnerabilities in 79 packages",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline grouping, No grouping",
+   "text": "| 0 | 0 | none | 0.000 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline grouping, Exact copies only",
+   "text": "| 1 | 0 | 1.00 | 0.045 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline grouping, Same headline",
+   "text": "| 2 | 0 | 1.00 | 0.091 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline grouping, Masader grouping",
+   "text": "| 14 | 0 | 1.00 | 0.636 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_a_handwritten, accept_all",
+   "text": "0 of 20 = 0.0% | 0 of 10",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_a_handwritten, word_overlap",
+   "text": "8 of 20 = 40.0% | 3 of 10",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_a_handwritten, rules_only",
+   "text": "17 of 20 = 85.0% | 0 of 10",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_a_handwritten, system_rules_plus_lexical_check",
+   "text": "20 of 20 = 100.0% | 3 of 10",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_b_generated, accept_all",
+   "text": "0 of 111 = 0.0% | 0 of 16",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_b_generated, word_overlap",
+   "text": "31 of 111 = 27.9% | 0 of 16",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_b_generated, rules_only",
+   "text": "94 of 111 = 84.7% | 0 of 16",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, set_b_generated, system_rules_plus_lexical_check",
+   "text": "107 of 111 = 96.4% | 0 of 16",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, live, ai-1.0, final test, seeded-only run 46239964442",
+   "text": "76 of 120 = 63.3% | 0 of 27 | 118 of 120 = 98.3% | 7 of 27 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, live, ai-1.1, held-out reserve, run 46256994852",
+   "text": "124 of 140 = 88.6% | 1 of 24 | 140 of 140 = 100.0% | 3 of 24 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, live, ai-1.2, first fresh set, run 46273754587",
+   "text": "144 of 160 = 90.0% | 0 of 28 | 160 of 160 = 100.0% | 2 of 28 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, live, ai-1.3, second fresh set, run 46283886217",
+   "text": "56 of 61 = 91.8% | 1 of 12 | 61 of 61 = 100.0% | 3 of 12 |",
+   "ok": true
+  },
+  {
+   "check": "figure: baseline validator, live, ai-1.3, release gate, validation set, run 46286401046",
+   "text": "113 of 129 = 87.6% | 1 of 23 | 129 of 129 = 100.0% | 2 of 23 |",
+   "ok": true
+  },
+  {
+   "check": "figure: release, supported",
+   "text": "103 of 138 = 74.6% (0.67 to 0.81)",
+   "ok": true
+  },
+  {
+   "check": "figure: release, report time",
+   "text": "11.6 to 51.1 s, median 30.0 s, 10 reports",
+   "ok": true
+  },
+  {
+   "check": "figure: release, cost per brief",
+   "text": "US$0.13 per brief on average and US$0.33 at most",
+   "ok": true
+  },
+  {
+   "check": "figure: release, valid calls",
+   "text": "216 of 216 calls",
+   "ok": true
+  },
+  {
+   "check": "figure: release, relevance",
+   "text": "54 of 138 = 39.1%",
+   "ok": true
+  },
+  {
+   "check": "figure: release, useful per brief",
+   "text": "| 4.0 |",
+   "ok": true
+  },
+  {
+   "check": "figure: release, seeded errors",
+   "text": "118 of 120 = 98.3% (0.941 to 0.995)",
+   "ok": true
+  },
+  {
+   "check": "figure: release, wrongly blocked",
+   "text": "7 of 27 correct sentences",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 reserve, supported",
+   "text": "16 of 16 (0.81 to 1.00) with judge v2; 11 of 16 with judge v1",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 reserve, relevant",
+   "text": "10 of 16 = 62.5%",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 reserve, useful and empty",
+   "text": "3 empty | ",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 reserve, seeded",
+   "text": "140 of 140 | 3 of 24 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.2 fresh, supported",
+   "text": "25 of 26 = 96.2% (0.75 to 1.00)",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.2 fresh, relevant and useful",
+   "text": "26 of 26 | 3.12 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.2 fresh, seeded",
+   "text": "160 of 160 | 2 of 28 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.2 fresh, empty",
+   "text": "8 delivered, 5 empty",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 fresh2, supported",
+   "text": "102 of 107 = 95.3% (0.929 to 0.982) with judge v2; 81 of 107 = 75.7% with judge v1",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 fresh2, relevant and useful",
+   "text": "103 of 107 | 12.25 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 fresh2, briefs",
+   "text": "6 delivered, 2 held for review, 1 empty",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 fresh2, seeded",
+   "text": "61 of 61 | 3 of 12 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 fresh2, removed",
+   "text": "removed 58 sentences and the judge labels 46 of them supported",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, supported",
+   "text": "52 of 58 = 89.7% (0.806 to 1.00) with judge v2; 36 of 58 with judge v1",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, relevant and useful",
+   "text": "56 of 58 | 6.25 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, briefs",
+   "text": "5 delivered, 3 held for review",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, seeded",
+   "text": "129 of 129 | 2 of 23 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, removed",
+   "text": "it removed 50, of which 47 were judged supported",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, checks",
+   "text": "| ai-1.3 | 9 of 13 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, paired change",
+   "text": "−19.9 points (interval −36.4 to +8.8",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, speed",
+   "text": "51.8 s against 42.1 s",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.3 gate, cost",
+   "text": "| US$0.123 | US$0.102 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 gate, checks",
+   "text": "| ai-1.1 | 10 of 12 |",
+   "ok": true
+  },
+  {
+   "check": "figure: ai-1.1 gate, paired change",
+   "text": "−15.5 points (interval −34.6 to −4.9",
+   "ok": true
+  },
+  {
+   "check": "figure: MiniLM embedder",
+   "text": "Precision 0.636, recall 0.636",
+   "ok": true
+  },
+  {
+   "check": "figure: drills",
+   "text": "12 of 12 drills",
+   "ok": true
+  },
+  {
+   "check": "figure: drill D1",
+   "text": "delivered 12.2 s after recovery",
+   "ok": true
+  },
+  {
+   "check": "figure: drill D4",
+   "text": "ready 0.7 s after restart",
+   "ok": true
+  },
+  {
+   "check": "figure: drill D6",
+   "text": "delivered 26.5 s later",
+   "ok": true
+  },
+  {
+   "check": "figure: restore drill",
+   "text": "backup 0.45 s, restore 0.41 s",
+   "ok": true
+  },
+  {
+   "check": "figure: compose stack",
+   "text": "image built in 38 s, ready 11 s after `up`",
+   "ok": true
+  },
+  {
+   "check": "figure: compose idle memory",
+   "text": "770 MiB",
+   "ok": true
+  },
+  {
+   "check": "figure: docker stack check",
+   "text": "11 of 11 checks",
+   "ok": true
+  },
+  {
+   "check": "figure: tracing",
+   "text": "442 spans",
+   "ok": true
+  },
+  {
+   "check": "figure: recorded spend",
+   "text": "all 13 saved live runs: US$17.15 (pipeline 12.07, judge 4.23, relevance labels 0.85)",
+   "ok": true
+  }
+ ]
+}

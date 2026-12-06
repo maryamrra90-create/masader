@@ -1,0 +1,38 @@
+{
+ "environment": {
+  "at": "2026-12-06T14:30:50+00:00",
+  "git_commit": "8110922",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "model_mode": "simulated",
+  "embedder": "hashing"
+ },
+ "command": "-m pytest -q -p no:cacheprovider --junitxml=/tmp/work/v2/tmp/tmpibqpb9gw/junit.xml --cov=masader --cov-report=json:/tmp/work/v2/tmp/tmpibqpb9gw/cov.json -rs",
+ "services": "PostgreSQL 16 + pgvector, Redis 7, real Celery workers (e2e)",
+ "tests": 205,
+ "passed": 205,
+ "failed": [],
+ "skipped": [],
+ "by_suite": {
+  "ai": {
+   "tests": 3,
+   "passed": 3
+  },
+  "e2e": {
+   "tests": 4,
+   "passed": 4
+  },
+  "integration": {
+   "tests": 63,
+   "passed": 63
+  },
+  "unit": {
+   "tests": 135,
+   "passed": 135
+  }
+ },
+ "line_coverage_pct": 93.5,
+ "exit_code": 0,
+ "summary_line": "205 passed in 118.22s (0:01:58)"
+}

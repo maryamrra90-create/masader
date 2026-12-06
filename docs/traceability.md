@@ -6,6 +6,9 @@ code path exists; the evidence comes from a stand-in, not the real service), **N
 of scope). Evidence points to code, tests (`tests/...::name`) and measured results (`eval/results/*.json`).
 Scoring against the proposal's success criteria M1–M10 is in the implementation report, Section 2.1.
 
+The matrix with an acceptance criterion, the tests, the measured result and a pass / fail / partial status for
+every requirement is in [`VALIDATION.md`](https://github.com/maryamrra90-create/masader/blob/main/VALIDATION.md), Section 1.2 (6 Dec 2026). This page maps requirements to components.
+
 ## Functional requirements
 
 | ID | Requirement | Component | Status | Evidence |

@@ -1,7 +1,9 @@
-# Validation appendix
+# Validation appendix (29 November, kept as history)
 
-The instructor merged the Validation Deliverable into the Implementation Deliverable, so the validation work
-is included here as an appendix to the testing and evaluation evidence.
+**Superseded on 6 December 2026.** The Validation Deliverable in the format of the official brief is
+[`VALIDATION.md`](https://github.com/maryamrra90-create/masader/blob/main/VALIDATION.md) in the repository root. It re-runs the tests and evaluations on the current code and
+adds the baseline comparison. This folder holds the earlier 18-page report of 29 November and its evidence,
+written when the validation work was handed in as an appendix to the Implementation Deliverable.
 
 | File | What it is |
 |---|---|

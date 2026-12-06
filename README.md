@@ -16,6 +16,10 @@ This repository is the course implementation of the Masader Proposal (19 Oct 202
 Architecture v1.2 (28 Oct 2026). Differences from the architecture are listed with reasons in
 [docs/deviations.md](docs/deviations.md).
 
+**Validation Deliverable:** [VALIDATION.md](VALIDATION.md) is the full validation record: acceptance criteria
+and traceability matrix, functional tests, AI evaluation with baselines, non-functional tests, limitations,
+and the exact commands to reproduce every result.
+
 > **Important: what is real and what is simulated.**
 > By default (`MODEL_MODE=simulated`) every model call is answered by a deterministic **heuristic
 > simulator**, not by Claude. The simulator reads the real stage inputs and returns schema-valid output, so
@@ -173,8 +177,9 @@ Scripts in [eval/](eval/) write raw results with the environment and commit id t
 Results and their limits are summarised in the implementation report. The figures from these scripts
 describe the simulator and the synthetic corpus; the live results are below.
 
-An independent re-run and a recount of the report's numbers are in [`docs/validation/`](docs/validation/README.md)
-(validation report, 18 pages, with its raw evidence).
+The validation record of the current code (6 Dec 2026: 205 tests, baselines, load and burst tests, limitations)
+is [VALIDATION.md](VALIDATION.md), with its raw files in `eval/results/validation_2026-12-06/`. The earlier
+18-page validation report of 29 Nov and its evidence are kept in [`docs/validation/`](docs/validation/README.md).
 
 ### Live evaluation
 
