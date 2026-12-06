@@ -1,7 +1,7 @@
 {
  "what": "VALIDATION.md checked against the repository: links, frozen-set hashes, and figures recounted from raw files",
- "checks": 340,
- "passed": 340,
+ "checks": 352,
+ "passed": 352,
  "failed": [],
  "detail": [
   {
@@ -810,6 +810,54 @@
   },
   {
    "check": "frozen set fresh2.csv matches its SHA-256 in the manifest",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 exists in this repository",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains VALIDATION.md",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/baselines.py",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains perf/step_load.py",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains perf/sample_resources.py",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/validation_check.py",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/delivered_only.py",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/README.md",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/tests_run_8110922.json",
+   "ok": true
+  },
+  {
+   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/delivered_only.json",
+   "ok": true
+  },
+  {
+   "check": "masader/ and tests/ are identical in 8110922 and 0a2da35",
+   "ok": true
+  },
+  {
+   "check": "the short hash 0a2da35 is the one named in section 6.4",
    "ok": true
   },
   {

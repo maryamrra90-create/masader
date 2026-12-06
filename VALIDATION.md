@@ -638,8 +638,9 @@ default. Docker is needed for step 2, unless the two services already run locall
 ```bash
 # 1. Get the code and install (24 s on 6 Dec with a warm pip cache; a few minutes on a new machine)
 git clone https://github.com/maryamrra90-create/masader.git && cd masader
-# The commit that follows this one writes this commit's hash here as the pinned validation checkout
-# (a commit cannot contain its own hash). The product code and the tests are those of commit 8110922.
+git checkout 0a2da3584318946ae095360f5ac3a3f1be3a6fd7
+# ^ The pinned validation checkout: it holds this file, the five evaluation scripts and the December raw results.
+#   Product commit: 8110922. `git diff 8110922 0a2da35 -- masader tests` prints nothing (same product code and tests).
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
 
@@ -700,8 +701,11 @@ were not run; their results in this file are the saved ones.
 tests under `tests/` that every result in this file was measured on. Five evaluation scripts were added after
 it ([eval/baselines.py], [perf/step_load.py], [perf/sample_resources.py], [eval/validation_check.py] and, for
 the recount of Section 3.4, [eval/delivered_only.py]), together with this file and the December raw results.
-The commit that follows this one names this commit as the pinned validation checkout in Section 6.2. Nothing
-under `masader/` or `tests/` changed after `8110922`, which `git diff 8110922 -- masader tests` shows.
+The pinned validation checkout of Section 6.2 is commit `0a2da35`. It contains `VALIDATION.md`, the five evaluation
+scripts and the December raw results ([eval/results/validation_2026-12-06/][V]). Nothing under `masader/` or
+`tests/` differs from `8110922`, which `git diff 8110922 0a2da35 -- masader tests` shows by printing nothing. The
+only change made after `0a2da35` is that its hash was written into this section and the checker's result file was
+refreshed, because a commit cannot contain its own hash. Step 6 also checks the pinned commit.
 
 ---
 
