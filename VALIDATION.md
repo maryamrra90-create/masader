@@ -4,6 +4,9 @@
 **Course:** MAAI7102 Software Engineering and Programming · **Date:** 6 December 2026 ·
 **Commit validated:** `8110922` (`main`)
 
+**Repository:** <https://github.com/maryamrra90-create/masader>. The links in this file are relative to the
+repository root, so they open when the file is read on GitHub.
+
 This file is the full validation record of the implemented system. It shows, with evidence that can be
 re-run, which requirements the system meets, which it does not meet, and why. It links to test code,
 scripts and raw result files and does not paste them. No feature was added for this deliverable; the only
