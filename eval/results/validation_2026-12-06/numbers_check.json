@@ -409,10 +409,6 @@
    "ok": true
   },
   {
-   "check": "link target exists: data/sample/",
-   "ok": true
-  },
-  {
    "check": "link target exists: docs/declaration.md",
    "ok": true
   },
@@ -430,10 +426,6 @@
   },
   {
    "check": "link target exists: docs/human_checks/readme_trial_form.md",
-   "ok": true
-  },
-  {
-   "check": "link target exists: docs/human_checks/scoring_pack/",
    "ok": true
   },
   {
@@ -481,10 +473,6 @@
    "ok": true
   },
   {
-   "check": "link target exists: eval/results/",
-   "ok": true
-  },
-  {
    "check": "link target exists: eval/results/ai-1.1_release_gate/release_gate.json",
    "ok": true
   },
@@ -521,10 +509,6 @@
    "ok": true
   },
   {
-   "check": "link target exists: eval/results/live_test_run1/",
-   "ok": true
-  },
-  {
    "check": "link target exists: eval/results/restore_drill.json",
    "ok": true
   },
@@ -534,10 +518,6 @@
   },
   {
    "check": "link target exists: eval/results/tracing.json",
-   "ok": true
-  },
-  {
-   "check": "link target exists: eval/results/validation_2026-12-06/",
    "ok": true
   },
   {
@@ -625,10 +605,6 @@
    "ok": true
   },
   {
-   "check": "link target exists: eval/sets/",
-   "ok": true
-  },
-  {
    "check": "link target exists: eval/sets/fresh.csv",
    "ok": true
   },
@@ -646,10 +622,6 @@
   },
   {
    "check": "link target exists: eval/validation_check.py",
-   "ok": true
-  },
-  {
-   "check": "link target exists: masader/connectors/",
    "ok": true
   },
   {
@@ -689,10 +661,6 @@
    "ok": true
   },
   {
-   "check": "link target exists: prompts/",
-   "ok": true
-  },
-  {
    "check": "link target exists: requirements-dev.txt",
    "ok": true
   },
@@ -701,23 +669,11 @@
    "ok": true
   },
   {
-   "check": "link target exists: tests/ai/",
-   "ok": true
-  },
-  {
    "check": "link target exists: tests/ai/test_eval_regression.py",
    "ok": true
   },
   {
-   "check": "link target exists: tests/e2e/",
-   "ok": true
-  },
-  {
    "check": "link target exists: tests/e2e/test_http_worker_flow.py",
-   "ok": true
-  },
-  {
-   "check": "link target exists: tests/integration/",
    "ok": true
   },
   {
@@ -738,10 +694,6 @@
   },
   {
    "check": "link target exists: tests/integration/test_tracing.py",
-   "ok": true
-  },
-  {
-   "check": "link target exists: tests/unit/",
    "ok": true
   },
   {
@@ -785,6 +737,54 @@
    "ok": true
   },
   {
+   "check": "link target exists: data/sample",
+   "ok": true
+  },
+  {
+   "check": "link target exists: docs/human_checks/scoring_pack",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/live_test_run1",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/results/validation_2026-12-06",
+   "ok": true
+  },
+  {
+   "check": "link target exists: eval/sets",
+   "ok": true
+  },
+  {
+   "check": "link target exists: masader/connectors",
+   "ok": true
+  },
+  {
+   "check": "link target exists: prompts",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/ai",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/e2e",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/integration",
+   "ok": true
+  },
+  {
+   "check": "link target exists: tests/unit",
+   "ok": true
+  },
+  {
    "check": "frozen set development.csv matches its SHA-256 in the manifest",
    "ok": true
   },
@@ -813,51 +813,51 @@
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 exists in this repository",
+   "check": "pinned checkout 5f583fd exists in this repository",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains VALIDATION.md",
+   "check": "pinned checkout 5f583fd contains VALIDATION.md",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/baselines.py",
+   "check": "pinned checkout 5f583fd contains eval/baselines.py",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains perf/step_load.py",
+   "check": "pinned checkout 5f583fd contains perf/step_load.py",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains perf/sample_resources.py",
+   "check": "pinned checkout 5f583fd contains perf/sample_resources.py",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/validation_check.py",
+   "check": "pinned checkout 5f583fd contains eval/validation_check.py",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/delivered_only.py",
+   "check": "pinned checkout 5f583fd contains eval/delivered_only.py",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/README.md",
+   "check": "pinned checkout 5f583fd contains eval/results/validation_2026-12-06/README.md",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/tests_run_8110922.json",
+   "check": "pinned checkout 5f583fd contains eval/results/validation_2026-12-06/tests_run_8110922.json",
    "ok": true
   },
   {
-   "check": "pinned checkout 0a2da35 contains eval/results/validation_2026-12-06/delivered_only.json",
+   "check": "pinned checkout 5f583fd contains eval/results/validation_2026-12-06/delivered_only.json",
    "ok": true
   },
   {
-   "check": "masader/ and tests/ are identical in 8110922 and 0a2da35",
+   "check": "masader/ and tests/ are identical in 8110922 and 5f583fd",
    "ok": true
   },
   {
-   "check": "the short hash 0a2da35 is the one named in section 6.4",
+   "check": "the short hash 5f583fd is the one named in section 6.4",
    "ok": true
   },
   {

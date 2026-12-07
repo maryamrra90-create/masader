@@ -5,8 +5,9 @@
 **Product commit validated:** `8110922` (`main`); the exact checkout that holds this file and its evidence is
 pinned in Section 6.2
 
-**Repository:** <https://github.com/maryamrra90-create/masader>. The links in this file are relative to the
-repository root, so they open when the file is read on GitHub.
+**Repository:** <https://github.com/maryamrra90-create/masader> (public). Every link in this file is a full
+GitHub address on the `main` branch, so the links open from any copy of this file: on GitHub, in the copy
+uploaded on the LMS, or in a PDF made from it.
 
 This file is the full validation record of the implemented system. It shows, with evidence that can be
 re-run, which requirements the system meets, which it does not meet, and why. It links to test code,
@@ -638,9 +639,9 @@ default. Docker is needed for step 2, unless the two services already run locall
 ```bash
 # 1. Get the code and install (24 s on 6 Dec with a warm pip cache; a few minutes on a new machine)
 git clone https://github.com/maryamrra90-create/masader.git && cd masader
-git checkout 0a2da3584318946ae095360f5ac3a3f1be3a6fd7
+git checkout 5f583fd28a0cf4fd756e264761d293d8339da921
 # ^ The pinned validation checkout: it holds this file, the five evaluation scripts and the December raw results.
-#   Product commit: 8110922. `git diff 8110922 0a2da35 -- masader tests` prints nothing (same product code and tests).
+#   Product commit: 8110922. `git diff 8110922 5f583fd -- masader tests` prints nothing (same product code and tests).
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
 
@@ -701,10 +702,10 @@ were not run; their results in this file are the saved ones.
 tests under `tests/` that every result in this file was measured on. Five evaluation scripts were added after
 it ([eval/baselines.py], [perf/step_load.py], [perf/sample_resources.py], [eval/validation_check.py] and, for
 the recount of Section 3.4, [eval/delivered_only.py]), together with this file and the December raw results.
-The pinned validation checkout of Section 6.2 is commit `0a2da35`. It contains `VALIDATION.md`, the five evaluation
+The pinned validation checkout of Section 6.2 is commit `5f583fd`. It contains `VALIDATION.md`, the five evaluation
 scripts and the December raw results ([eval/results/validation_2026-12-06/][V]). Nothing under `masader/` or
-`tests/` differs from `8110922`, which `git diff 8110922 0a2da35 -- masader tests` shows by printing nothing. The
-only change made after `0a2da35` is that its hash was written into this section and the checker's result file was
+`tests/` differs from `8110922`, which `git diff 8110922 5f583fd -- masader tests` shows by printing nothing. The
+only change made after `5f583fd` is that its hash was written into this section and the checker's result file was
 refreshed, because a commit cannot contain its own hash. Step 6 also checks the pinned commit.
 
 ---
@@ -721,101 +722,101 @@ refreshed, because a commit cannot contain its own hash. Step 6 also checks the 
 | Interpretation of results and limitations | 1 | 2.6, 3.7, 5 |
 | Reproducibility | 1 | 6 |
 
-[V]: eval/results/validation_2026-12-06/
-[V-readme]: eval/results/validation_2026-12-06/README.md
-[V-tests]: eval/results/validation_2026-12-06/tests_run_8110922.json
-[V-junit]: eval/results/validation_2026-12-06/junit.xml
-[V-cov]: eval/results/validation_2026-12-06/coverage.json
-[V-quality]: eval/results/validation_2026-12-06/quality.json
-[V-seeded]: eval/results/validation_2026-12-06/seeded_errors.json
-[V-base]: eval/results/validation_2026-12-06/baselines.json
-[V-load]: eval/results/validation_2026-12-06/load_nfr1.json
-[V-steps]: eval/results/validation_2026-12-06/load_steps.json
-[V-burst]: eval/results/validation_2026-12-06/report_time.json
-[V-res]: eval/results/validation_2026-12-06/resource_summary.json
-[V-res-csv]: eval/results/validation_2026-12-06/resource_samples.csv
-[V-res-steps]: eval/results/validation_2026-12-06/resource_summary_steps.json
-[V-bandit]: eval/results/validation_2026-12-06/security_bandit.json
-[V-audit]: eval/results/validation_2026-12-06/security_pip_audit.json
-[V-env]: eval/results/validation_2026-12-06/environment.txt
-[V-freeze]: eval/results/validation_2026-12-06/pip_freeze.txt
-[V-deliv]: eval/results/validation_2026-12-06/delivered_only.json
-[R]: eval/results/
-[R-run1]: eval/results/live_test_run1/
-[R-live]: eval/results/live_eval.json
-[R-seeded]: eval/results/live_seeded_only/seeded_errors_live_seeded_only.json
-[R-reserve]: eval/results/live_eval_reserve.json
-[R-fresh]: eval/results/ai-1.2_fresh/live_eval_fresh.json
-[R-fresh2]: eval/results/ai-1.3_fresh2/live_eval_fresh2.json
-[R-gate11]: eval/results/ai-1.1_release_gate/release_gate.json
-[R-gate13]: eval/results/ai-1.3_release_gate/release_gate.json
-[R-verify]: eval/results/verify_stack.json
-[R-verify-log]: eval/results/verify_stack.log
-[R-compose]: eval/results/compose_stack.json
-[R-restore]: eval/results/restore_drill.json
-[R-drills]: eval/results/drills.json
-[R-tracing]: eval/results/tracing.json
-[R-tests-old]: eval/results/tests_run_4f6c1e2.json
+[V]: https://github.com/maryamrra90-create/masader/tree/main/eval/results/validation_2026-12-06
+[V-readme]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/README.md
+[V-tests]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/tests_run_8110922.json
+[V-junit]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/junit.xml
+[V-cov]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/coverage.json
+[V-quality]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/quality.json
+[V-seeded]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/seeded_errors.json
+[V-base]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/baselines.json
+[V-load]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/load_nfr1.json
+[V-steps]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/load_steps.json
+[V-burst]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/report_time.json
+[V-res]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/resource_summary.json
+[V-res-csv]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/resource_samples.csv
+[V-res-steps]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/resource_summary_steps.json
+[V-bandit]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/security_bandit.json
+[V-audit]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/security_pip_audit.json
+[V-env]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/environment.txt
+[V-freeze]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/pip_freeze.txt
+[V-deliv]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/validation_2026-12-06/delivered_only.json
+[R]: https://github.com/maryamrra90-create/masader/tree/main/eval/results
+[R-run1]: https://github.com/maryamrra90-create/masader/tree/main/eval/results/live_test_run1
+[R-live]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/live_eval.json
+[R-seeded]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/live_seeded_only/seeded_errors_live_seeded_only.json
+[R-reserve]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/live_eval_reserve.json
+[R-fresh]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/ai-1.2_fresh/live_eval_fresh.json
+[R-fresh2]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/ai-1.3_fresh2/live_eval_fresh2.json
+[R-gate11]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/ai-1.1_release_gate/release_gate.json
+[R-gate13]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/ai-1.3_release_gate/release_gate.json
+[R-verify]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/verify_stack.json
+[R-verify-log]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/verify_stack.log
+[R-compose]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/compose_stack.json
+[R-restore]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/restore_drill.json
+[R-drills]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/drills.json
+[R-tracing]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/tracing.json
+[R-tests-old]: https://github.com/maryamrra90-create/masader/blob/main/eval/results/tests_run_4f6c1e2.json
 [CI]: https://github.com/maryamrra90-create/masader/actions/runs/46302332706
-[T-unit]: tests/unit/
-[T-int]: tests/integration/
-[T-ai]: tests/ai/
-[T-e2e]: tests/e2e/
-[test_api.py]: tests/integration/test_api.py
-[test_gateway.py]: tests/integration/test_gateway.py
-[test_pipeline.py]: tests/integration/test_pipeline.py
-[test_ingest_cli.py]: tests/integration/test_ingest_cli.py
-[test_tracing.py]: tests/integration/test_tracing.py
-[test_http_worker_flow.py]: tests/e2e/test_http_worker_flow.py
-[test_eval_regression.py]: tests/ai/test_eval_regression.py
-[test_rules_a15.py]: tests/unit/test_rules_a15.py
-[test_answer_the_question.py]: tests/unit/test_answer_the_question.py
-[test_relevance.py]: tests/unit/test_relevance.py
-[test_simulator_and_schemas.py]: tests/unit/test_simulator_and_schemas.py
-[test_providers.py]: tests/unit/test_providers.py
-[test_connectors_settings_render.py]: tests/unit/test_connectors_settings_render.py
-[test_text_and_redact.py]: tests/unit/test_text_and_redact.py
-[test_dedup_corpus.py]: tests/unit/test_dedup_corpus.py
-[test_openapi_contract.py]: tests/unit/test_openapi_contract.py
-[test_release_gate_delivery.py]: tests/unit/test_release_gate_delivery.py
-[eval/test_record.py]: eval/test_record.py
-[eval/quality.py]: eval/quality.py
-[eval/seeded_errors.py]: eval/seeded_errors.py
-[eval/baselines.py]: eval/baselines.py
-[eval/cases_e3.py]: eval/cases_e3.py
-[eval/live_eval.py]: eval/live_eval.py
-[eval/freeze_sets.py]: eval/freeze_sets.py
-[eval/release_gate.py]: eval/release_gate.py
-[eval/report_time.py]: eval/report_time.py
-[eval/drills.py]: eval/drills.py
-[eval/validation_check.py]: eval/validation_check.py
-[eval/delivered_only.py]: eval/delivered_only.py
-[masader/connectors/]: masader/connectors/
-[config/sources.yaml]: config/sources.yaml
-[perf/run_load.py]: perf/run_load.py
-[perf/step_load.py]: perf/step_load.py
-[perf/locustfile.py]: perf/locustfile.py
-[perf/sample_resources.py]: perf/sample_resources.py
-[ops/verify_stack.py]: ops/verify_stack.py
-[ops/backup.sh]: ops/backup.sh
-[ops/restore.sh]: ops/restore.sh
-[docs/deviations.md]: docs/deviations.md
-[docs/review_round_results.md]: docs/review_round_results.md
-[docs/declaration.md]: docs/declaration.md
-[human_scoring_protocol.md]: docs/human_checks/human_scoring_protocol.md
-[readme_trial_form.md]: docs/human_checks/readme_trial_form.md
-[invoice_check.md]: docs/human_checks/invoice_check.md
-[user_session_form.md]: docs/human_checks/user_session_form.md
-[pack]: docs/human_checks/scoring_pack/
-[config/routing.yaml]: config/routing.yaml
-[config/active.yaml]: config/active.yaml
-[prompts]: prompts/
-[evidence_rules.py]: masader/rules/evidence_rules.py
-[sim]: masader/simulated/heuristics.py
-[sets]: eval/sets/
-[manifest.json]: eval/sets/manifest.json
-[fresh.csv]: eval/sets/fresh.csv
-[fresh2.csv]: eval/sets/fresh2.csv
-[sample]: data/sample/
-[requirements.txt]: requirements.txt
-[requirements-dev.txt]: requirements-dev.txt
+[T-unit]: https://github.com/maryamrra90-create/masader/tree/main/tests/unit
+[T-int]: https://github.com/maryamrra90-create/masader/tree/main/tests/integration
+[T-ai]: https://github.com/maryamrra90-create/masader/tree/main/tests/ai
+[T-e2e]: https://github.com/maryamrra90-create/masader/tree/main/tests/e2e
+[test_api.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/integration/test_api.py
+[test_gateway.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/integration/test_gateway.py
+[test_pipeline.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/integration/test_pipeline.py
+[test_ingest_cli.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/integration/test_ingest_cli.py
+[test_tracing.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/integration/test_tracing.py
+[test_http_worker_flow.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/e2e/test_http_worker_flow.py
+[test_eval_regression.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/ai/test_eval_regression.py
+[test_rules_a15.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_rules_a15.py
+[test_answer_the_question.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_answer_the_question.py
+[test_relevance.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_relevance.py
+[test_simulator_and_schemas.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_simulator_and_schemas.py
+[test_providers.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_providers.py
+[test_connectors_settings_render.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_connectors_settings_render.py
+[test_text_and_redact.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_text_and_redact.py
+[test_dedup_corpus.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_dedup_corpus.py
+[test_openapi_contract.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_openapi_contract.py
+[test_release_gate_delivery.py]: https://github.com/maryamrra90-create/masader/blob/main/tests/unit/test_release_gate_delivery.py
+[eval/test_record.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/test_record.py
+[eval/quality.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/quality.py
+[eval/seeded_errors.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/seeded_errors.py
+[eval/baselines.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/baselines.py
+[eval/cases_e3.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/cases_e3.py
+[eval/live_eval.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/live_eval.py
+[eval/freeze_sets.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/freeze_sets.py
+[eval/release_gate.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/release_gate.py
+[eval/report_time.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/report_time.py
+[eval/drills.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/drills.py
+[eval/validation_check.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/validation_check.py
+[eval/delivered_only.py]: https://github.com/maryamrra90-create/masader/blob/main/eval/delivered_only.py
+[masader/connectors/]: https://github.com/maryamrra90-create/masader/tree/main/masader/connectors
+[config/sources.yaml]: https://github.com/maryamrra90-create/masader/blob/main/config/sources.yaml
+[perf/run_load.py]: https://github.com/maryamrra90-create/masader/blob/main/perf/run_load.py
+[perf/step_load.py]: https://github.com/maryamrra90-create/masader/blob/main/perf/step_load.py
+[perf/locustfile.py]: https://github.com/maryamrra90-create/masader/blob/main/perf/locustfile.py
+[perf/sample_resources.py]: https://github.com/maryamrra90-create/masader/blob/main/perf/sample_resources.py
+[ops/verify_stack.py]: https://github.com/maryamrra90-create/masader/blob/main/ops/verify_stack.py
+[ops/backup.sh]: https://github.com/maryamrra90-create/masader/blob/main/ops/backup.sh
+[ops/restore.sh]: https://github.com/maryamrra90-create/masader/blob/main/ops/restore.sh
+[docs/deviations.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/deviations.md
+[docs/review_round_results.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/review_round_results.md
+[docs/declaration.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/declaration.md
+[human_scoring_protocol.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/human_checks/human_scoring_protocol.md
+[readme_trial_form.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/human_checks/readme_trial_form.md
+[invoice_check.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/human_checks/invoice_check.md
+[user_session_form.md]: https://github.com/maryamrra90-create/masader/blob/main/docs/human_checks/user_session_form.md
+[pack]: https://github.com/maryamrra90-create/masader/tree/main/docs/human_checks/scoring_pack
+[config/routing.yaml]: https://github.com/maryamrra90-create/masader/blob/main/config/routing.yaml
+[config/active.yaml]: https://github.com/maryamrra90-create/masader/blob/main/config/active.yaml
+[prompts]: https://github.com/maryamrra90-create/masader/tree/main/prompts
+[evidence_rules.py]: https://github.com/maryamrra90-create/masader/blob/main/masader/rules/evidence_rules.py
+[sim]: https://github.com/maryamrra90-create/masader/blob/main/masader/simulated/heuristics.py
+[sets]: https://github.com/maryamrra90-create/masader/tree/main/eval/sets
+[manifest.json]: https://github.com/maryamrra90-create/masader/blob/main/eval/sets/manifest.json
+[fresh.csv]: https://github.com/maryamrra90-create/masader/blob/main/eval/sets/fresh.csv
+[fresh2.csv]: https://github.com/maryamrra90-create/masader/blob/main/eval/sets/fresh2.csv
+[sample]: https://github.com/maryamrra90-create/masader/tree/main/data/sample
+[requirements.txt]: https://github.com/maryamrra90-create/masader/blob/main/requirements.txt
+[requirements-dev.txt]: https://github.com/maryamrra90-create/masader/blob/main/requirements-dev.txt

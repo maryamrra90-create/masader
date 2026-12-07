@@ -1,7 +1,7 @@
 """Checks VALIDATION.md against the repository (validation deliverable, section 6, step 6).
 
-1. Every link in VALIDATION.md that points into the repository resolves to a file or folder, and every
-   reference-style link has a definition.
+1. Every link in VALIDATION.md that points into the repository is a full GitHub address on main whose path
+   exists in this checkout as a file or folder, and every reference-style link has a definition.
 2. The frozen evaluation sets still match the SHA-256 hashes in eval/sets/manifest.json.
 3. Each figure below is counted again from its raw result file, written the way VALIDATION.md prints it,
    and looked for in VALIDATION.md. A figure that cannot be found is reported as a mismatch.
@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 R = ROOT / "eval" / "results"
 V = R / "validation_2026-12-06"
 DOC = (ROOT / "VALIDATION.md").read_text()
+REPO_URL = "https://github.com/maryamrra90-create/masader"
 FLAT = re.sub(r"\s+", " ", DOC.replace("**", ""))
 
 
@@ -57,9 +58,14 @@ def links() -> list[dict]:
         out.append({"check": f"link [{name}] is defined", "ok": name in defs})
     targets = set(defs.values()) | set(re.findall(r"\]\(([^)\s]+)\)", body))
     for t in sorted(targets):
-        if t.startswith("http"):
-            continue
-        out.append({"check": f"link target exists: {t}", "ok": (ROOT / t.split("#")[0]).exists()})
+        # links are full GitHub addresses on main, so that they open from the LMS copy or a PDF as well;
+        # each one is mapped back to its path in this checkout and must exist, as a file (blob) or a folder (tree)
+        m = re.fullmatch(re.escape(REPO_URL) + r"/(blob|tree)/main/(.+?)/?(#.*)?", t)
+        if m:
+            local = ROOT / m.group(2)
+            out.append({"check": f"link target exists: {m.group(2)}", "ok": local.is_dir() if m.group(1) == "tree" else local.is_file()})
+        elif not t.startswith("http"):
+            out.append({"check": f"link is a full address, not a relative path: {t}", "ok": False})
     for name in sorted(set(defs) - used):
         out.append({"check": f"link definition [{name}] is used", "ok": False})
     return out
