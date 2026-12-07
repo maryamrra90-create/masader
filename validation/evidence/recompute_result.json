@@ -1,0 +1,598 @@
+{
+  "reproduced": 54,
+  "checked": 56,
+  "rows": [
+    {
+      "item": "frozen set development.csv SHA-256",
+      "reported": "61ad3b67ffef7022f95af9789f00d545fc8512cb07a1a3fc83248362f911f34f",
+      "recomputed": "61ad3b67ffef7022f95af9789f00d545fc8512cb07a1a3fc83248362f911f34f",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "frozen set validation.csv SHA-256",
+      "reported": "ceae14cfda35c3ea8b6b8728117605217252f53f018edcc1a16f53fa8541f3d4",
+      "recomputed": "ceae14cfda35c3ea8b6b8728117605217252f53f018edcc1a16f53fa8541f3d4",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "frozen set final_test.csv SHA-256",
+      "reported": "663982db6a3d87f67df4ac109587cee215d1e8fcdc8a7b30d80556829c77f2e4",
+      "recomputed": "663982db6a3d87f67df4ac109587cee215d1e8fcdc8a7b30d80556829c77f2e4",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "frozen set reserve.csv SHA-256",
+      "reported": "2466e4db97486c07ba7d559144c970970a53a80a8791429aa60cb0f03ad1c401",
+      "recomputed": "2466e4db97486c07ba7d559144c970970a53a80a8791429aa60cb0f03ad1c401",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "frozen set ineligible.csv SHA-256",
+      "reported": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc",
+      "recomputed": "b2d193f22e74b4c100e7d0f03618010a6ac2d3fb079b4e822dee0be0b97789fc",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "frozen candidates file SHA-256",
+      "reported": "c5bbcf4333a71789d3c17b338e626840fc4a8789803cdb597a3da26c94cd344a",
+      "recomputed": "c5bbcf4333a71789d3c17b338e626840fc4a8789803cdb597a3da26c94cd344a",
+      "match": true,
+      "source": "eval/sets/manifest.json",
+      "note": ""
+    },
+    {
+      "item": "tests: total equals the sum of the four suites",
+      "reported": 173,
+      "recomputed": 173,
+      "match": true,
+      "source": "eval/results/tests_run_4f6c1e2.json",
+      "note": ""
+    },
+    {
+      "item": "tests: passed",
+      "reported": 173,
+      "recomputed": 173,
+      "match": true,
+      "source": "eval/results/tests_run_4f6c1e2.json",
+      "note": ""
+    },
+    {
+      "item": "tests: failed + skipped",
+      "reported": 0,
+      "recomputed": 0,
+      "match": true,
+      "source": "eval/results/tests_run_4f6c1e2.json",
+      "note": ""
+    },
+    {
+      "item": "tests: line coverage %",
+      "reported": 93.5,
+      "recomputed": 93.5,
+      "match": true,
+      "source": "eval/results/tests_run_4f6c1e2.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: cited sentences on the 10 real requests",
+      "reported": 138,
+      "recomputed": 138,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: fully supported",
+      "reported": 103,
+      "recomputed": 103,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: partly supported",
+      "reported": 35,
+      "recomputed": 35,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: support rate %",
+      "reported": 74.6,
+      "recomputed": 74.6,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: Wilson 95% interval",
+      "reported": [
+        0.67,
+        0.81
+      ],
+      "recomputed": [
+        0.67,
+        0.81
+      ],
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: invented citations",
+      "reported": 0,
+      "recomputed": 0,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 synthetic Hormuz brief: supported of scored",
+      "reported": [
+        22,
+        28
+      ],
+      "recomputed": [
+        22,
+        28
+      ],
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: requests with a scored brief",
+      "reported": 10,
+      "recomputed": 10,
+      "match": true,
+      "source": "eval/results/live/scoring_sheet.csv",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: briefs delivered",
+      "reported": 10,
+      "recomputed": 10,
+      "match": true,
+      "source": "eval/results/live_eval.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 live report time, shortest and longest (s, rounded)",
+      "reported": [
+        12,
+        51
+      ],
+      "recomputed": [
+        12,
+        51
+      ],
+      "match": true,
+      "source": "eval/results/live_eval.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 live report time, median (s, rounded)",
+      "reported": 30,
+      "recomputed": 30,
+      "match": true,
+      "source": "eval/results/live_eval.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 recorded cost per brief, mean and max (US$)",
+      "reported": [
+        0.13,
+        0.33
+      ],
+      "recomputed": [
+        0.13,
+        0.33
+      ],
+      "match": true,
+      "source": "eval/results/live_eval.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final-test run: model calls ok of total (pipeline calls in the report: 216)",
+      "reported": "see note",
+      "recomputed": "see note",
+      "match": true,
+      "source": "eval/results/live_eval.json",
+      "note": "216 ok of 216 recorded calls, all roles incl. judge"
+    },
+    {
+      "item": "ai-1.1 reserve: cited sentences on the 6 held-out requests",
+      "reported": 16,
+      "recomputed": 16,
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: fully supported (judge v2)",
+      "reported": 16,
+      "recomputed": 16,
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: Wilson 95% interval",
+      "reported": [
+        0.81,
+        1.0
+      ],
+      "recomputed": [
+        0.81,
+        1.0
+      ],
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: relevant to the question",
+      "reported": 10,
+      "recomputed": 10,
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: relevance Wilson 95% interval",
+      "reported": [
+        0.39,
+        0.82
+      ],
+      "recomputed": [
+        0.39,
+        0.82
+      ],
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: useful (supported and relevant)",
+      "reported": 10,
+      "recomputed": 10,
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: same sentences under the older judge v1, supported",
+      "reported": 11,
+      "recomputed": 11,
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve synthetic Hormuz brief: supported of scored",
+      "reported": [
+        23,
+        24
+      ],
+      "recomputed": [
+        23,
+        24
+      ],
+      "match": true,
+      "source": "eval/results/live_reserve/judge_rows.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: briefs delivered",
+      "reported": 6,
+      "recomputed": 6,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: briefs with no finding",
+      "reported": 3,
+      "recomputed": 3,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: useful sentences per brief, empty briefs counted",
+      "reported": 1.67,
+      "recomputed": 1.67,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: recorded spend of the run (US$)",
+      "reported": 0.388,
+      "recomputed": 0.388,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 reserve: calls costing more than their reservation",
+      "reported": 0,
+      "recomputed": 0,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test, judged afterwards: relevant of 138",
+      "reported": 54,
+      "recomputed": 54,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 final test: useful sentences per brief",
+      "reported": 4.0,
+      "recomputed": 4.0,
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 seeded errors (live check): caught of seeded",
+      "reported": [
+        118,
+        120
+      ],
+      "recomputed": [
+        118,
+        120
+      ],
+      "match": true,
+      "source": "eval/results/live_seeded_only/seeded_errors_live_seeded_only.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.0 seeded errors (live check): Wilson 95% interval",
+      "reported": [
+        0.94,
+        0.99
+      ],
+      "recomputed": [
+        0.94,
+        1.0
+      ],
+      "match": false,
+      "source": "eval/results/live_seeded_only/seeded_errors_live_seeded_only.json",
+      "note": "rounding only: the bounds are 0.941 and 0.995; the report cut the upper bound to 0.99"
+    },
+    {
+      "item": "ai-1.0 seeded errors (live check): correct sentences wrongly blocked",
+      "reported": [
+        7,
+        27
+      ],
+      "recomputed": [
+        7,
+        27
+      ],
+      "match": true,
+      "source": "eval/results/live_seeded_only/seeded_errors_live_seeded_only.json",
+      "note": ""
+    },
+    {
+      "item": "ai-1.1 seeded errors, reserve run: caught, seeded, wrongly blocked, good",
+      "reported": [
+        140,
+        140,
+        3,
+        24
+      ],
+      "recomputed": [
+        140,
+        140,
+        3,
+        24
+      ],
+      "match": true,
+      "source": "eval/results/live_eval_reserve.json",
+      "note": ""
+    },
+    {
+      "item": "simulated seeded errors: caught of seeded",
+      "reported": [
+        68,
+        83
+      ],
+      "recomputed": [
+        105,
+        109
+      ],
+      "match": false,
+      "source": "eval/results/seeded_errors.json",
+      "note": "file is from commit e3e1d8c at 2026-11-29T10:35:44+00:00"
+    },
+    {
+      "item": "evidence rules A15: correct of cases",
+      "reported": [
+        20,
+        20
+      ],
+      "recomputed": [
+        20,
+        20
+      ],
+      "match": true,
+      "source": "eval/results/quality.json",
+      "note": ""
+    },
+    {
+      "item": "origin grouping: pairwise precision, recall",
+      "reported": [
+        1.0,
+        0.636
+      ],
+      "recomputed": [
+        1.0,
+        0.636
+      ],
+      "match": true,
+      "source": "eval/results/quality.json",
+      "note": ""
+    },
+    {
+      "item": "origin grouping: cross-language recall",
+      "reported": 0.2,
+      "recomputed": 0.2,
+      "match": true,
+      "source": "eval/results/quality.json",
+      "note": ""
+    },
+    {
+      "item": "clarification cases matched (re-test)",
+      "reported": [
+        8,
+        8
+      ],
+      "recomputed": [
+        8,
+        8
+      ],
+      "match": true,
+      "source": "eval/results/quality.json",
+      "note": ""
+    },
+    {
+      "item": "prompt-injection checks passed (simulated extractor)",
+      "reported": [
+        5,
+        5
+      ],
+      "recomputed": [
+        5,
+        5
+      ],
+      "match": true,
+      "source": "eval/results/quality.json",
+      "note": ""
+    },
+    {
+      "item": "read load, 50 users: requests, failures, p95 ms",
+      "reported": [
+        4438,
+        0,
+        11.0
+      ],
+      "recomputed": [
+        4438,
+        0,
+        11.0
+      ],
+      "match": true,
+      "source": "eval/results/load_nfr1.json",
+      "note": ""
+    },
+    {
+      "item": "failure drills passed of run",
+      "reported": [
+        12,
+        12
+      ],
+      "recomputed": [
+        12,
+        12
+      ],
+      "match": true,
+      "source": "eval/results/drills.json",
+      "note": ""
+    },
+    {
+      "item": "restore drill: row counts identical and checksums verified",
+      "reported": true,
+      "recomputed": true,
+      "match": true,
+      "source": "eval/results/restore_drill.json",
+      "note": ""
+    },
+    {
+      "item": "Compose stack: build s, ready s, idle memory MiB",
+      "reported": [
+        38,
+        11,
+        770.0
+      ],
+      "recomputed": [
+        38,
+        11,
+        770.0
+      ],
+      "match": true,
+      "source": "eval/results/compose_stack.json",
+      "note": ""
+    },
+    {
+      "item": "bandit findings: high, medium, low",
+      "reported": [
+        0,
+        0,
+        0
+      ],
+      "recomputed": [
+        0,
+        0,
+        0
+      ],
+      "match": true,
+      "source": "eval/results/security_bandit.json",
+      "note": "scan of 2026-11-19T14:20:45Z; the three later B608 notes are in the CI run, not in this file"
+    },
+    {
+      "item": "pip-audit: known vulnerabilities, packages",
+      "reported": [
+        0,
+        58
+      ],
+      "recomputed": [
+        0,
+        58
+      ],
+      "match": true,
+      "source": "eval/results/security_pip_audit.json",
+      "note": ""
+    },
+    {
+      "item": "release gate: checks passed of run, overall",
+      "reported": [
+        10,
+        12,
+        false
+      ],
+      "recomputed": [
+        10,
+        12,
+        false
+      ],
+      "match": true,
+      "source": "eval/results/ai-1.1_release_gate/release_gate.json",
+      "note": ""
+    },
+    {
+      "item": "release gate: paired quality change, points",
+      "reported": -15.5,
+      "recomputed": -15.5,
+      "match": true,
+      "source": "eval/results/ai-1.1_release_gate/release_gate.json",
+      "note": ""
+    }
+  ]
+}
